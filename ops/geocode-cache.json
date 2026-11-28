@@ -28,6 +28,10 @@
   "lat": 47.6173,
   "lon": -122.19152
  },
+ "11281 summerlin square drive, fort myers beach, fl 33931": {
+  "lat": 26.49295,
+  "lon": -81.9389
+ },
  "11313 kingsley rd, dallas, tx 75041": {
   "lat": 32.87884,
   "lon": -96.6849
@@ -44,6 +48,7 @@
   "lat": 30.45548,
   "lon": -97.79641
  },
+ "1299-1303 east algonquin road, schaumburg, il 60196": null,
  "1301 west long lake road, troy, mi 48098": {
   "lat": 42.59077,
   "lon": -83.17423
