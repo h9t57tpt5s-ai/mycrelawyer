@@ -3381,12 +3381,12 @@
    "action": "skipped: 17:00 UTC leasing-and-development beat -- all structured feeds (fresh-filings, federal-suits, sec-litigation-leads, securities-suit-leads, opinion-leads, docket-activity) already fully triaged by the 06:00 and 12:00 UTC runs today (only unhandled items were the 3 docket-activity entries worked under Step 1C this run: live-333, live-175, live-004). General WebSearch rounds (commercial landlord lawsuits, data center zoning, construction/mechanics liens, ground lease disputes, eminent domain/condemnation, warehouse rezoning) and a geographic-diversity search (Wyoming, South Dakota -- both near-zero-count states) turned up only already-tracked or already-triaged matters (Chisholm Properties/Evanston Insurance, Mirmelli/Kimpton Surfcomber, Prologis/Trenton, Hexa Builders/Monroe Township, Safehold/Thakkar) or stale/thin items with no new ruling (Ricketts Wyoming resort fraud suit -- no plaintiff/court named in source; Andover Township NJ data center ban suit -- July 2026, no update found; Logan Township NJ warehouse appeal -- no filing date confirmed). No fresh, unduplicated, sourced commercial real estate story cleared the verification bar this run."
   },
   "petition:https://www.courtlistener.com/docket/75181470/colangelo-massachusetts-real-estate-llc/": {
-   "at": "2026-11-27",
-   "action": "skipped: no coverage found explaining the filing (Colangelo Massachusetts Real Estate, LLC, D. Mass. Ch. 11, 26-41431, filed 2026-11-27; WebSearch found no secondary reporting on this debtor, only unrelated MA bankruptcy/developer items)"
+   "at": "2026-11-29",
+   "action": "skipped: no coverage found explaining the filing (Colangelo Massachusetts Real Estate, LLC, D. Mass. Ch. 11, 26-41431, filed 2026-11-27; no secondary reporting found on this debtor or any property)"
   },
   "petition:https://www.courtlistener.com/docket/75181651/32-42-55th-street-realty-llc/": {
-   "at": "2026-11-27",
-   "action": "skipped: no coverage found explaining the filing (32-42 55th Street Realty LLC, E.D.N.Y. Ch. 11, 1-26-45493, filed 2026-11-27, Woodside/Queens single-asset entity; no secondary reporting found, only unrelated nearby Woodside Ch. 11 filings)"
+   "at": "2026-11-29",
+   "action": "skipped: no coverage found explaining the filing (32-42 55th Street Realty LLC, E.D.N.Y. Ch. 11, 1-26-45493, filed 2026-11-27; no secondary reporting found on this debtor or the 32-42 West 55th Street address)"
   },
   "federal-suit:https://www.courtlistener.com/docket/75175881/fisherville-properties-llc-v-united-states-liability-insurance-company/": {
    "at": "2026-11-27",

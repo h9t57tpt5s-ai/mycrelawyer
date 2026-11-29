@@ -4443,7 +4443,8 @@ const RELAW_DATA = {
       timeline: [
         { when: "July 9, 2026", label: "Town attorney advises the Board of Appeals it lacks jurisdiction to vary the Route 1 location rule" },
         { when: "August 20, 2026", label: "Waldoboro Board of Appeals unanimously denies Blue Sky's variance request" },
-        { when: "September 11, 2026", label: "Blue Sky Towers IV LLC files suit in the U.S. District Court for the District of Maine", current: true }
+        { when: "September 11, 2026", label: "Blue Sky Towers IV LLC files suit in the U.S. District Court for the District of Maine" },
+        { when: "November 17, 2026", label: "Court enters order on the motion to stay (docket entry 13)", current: true }
       ],
       tags: ["zoning", "telecommunications act", "wireless siting", "maine", "land use"],
       docketUrl: "https://www.courtlistener.com/docket/74781923/blue-sky-towers-iv-llc-v-town-of-waldoboro/",
@@ -7593,6 +7594,7 @@ const RELAW_DATA = {
         { when: "November 19, 2026", label: "Scheduled hearing on the sale, X-Caliber's motion and cash collateral" },
         { when: "November 19, 2026", label: "Court enters order on motion for relief from stay/co-debtor stay (docket entry 92)" },
         { when: "November 19, 2026", label: "Court enters order on the motion to use cash collateral (docket entry 93)" },
+        { when: "November 19, 2026", label: "Court enters order on the motion to strike (docket entry 94)" },
         { when: "November 19, 2026", label: "Court enters order on the motion to sell (docket entry 95)", current: true }
       ]
     },
@@ -12127,7 +12129,8 @@ const RELAW_DATA = {
         { when: "2020", label: "ZT Development ends the purchase agreement; another ZOM affiliate buys four properties out of bankruptcy for $82 million" },
         { when: "2022", label: "Gray sues ZOM Holding" },
         { when: "May 2026", label: "Maricopa County court enters a $308.6 million judgment after a unanimous jury verdict" },
-        { when: "October 30, 2026", label: "ZOM Holding and two affiliates file Chapter 11 in the Middle District of Florida", current: true }
+        { when: "October 30, 2026", label: "ZOM Holding and two affiliates file Chapter 11 in the Middle District of Florida" },
+        { when: "November 25, 2026", label: "A motion to dismiss the case is filed, and the court enters a related order (docket entries 104-105)", current: true }
       ],
       docketUrl: "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
       docketLabel: "CourtListener docket"

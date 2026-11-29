@@ -249,6 +249,26 @@
    "caseId": "live-004",
    "at": "2026-11-27",
    "action": "docket text only -- same combined timeline entry covering entries 77-78, see entry 77 above"
+  },
+  "75047315:104:2026-11-25:order (generic)": {
+   "caseId": "live-379",
+   "at": "2026-11-29",
+   "action": "docket text only -- WebSearch (Bondoro, Law360) found reporting on the Oct. 30, 2026 ZOM Holding Chapter 11 filing but no secondary reporting on this Nov. 25, 2026 order (entry 104); added a combined timeline entry with entry 105 restating the docket text without asserting any ruling"
+  },
+  "75047315:105:2026-11-25:motion to dismiss case": {
+   "caseId": "live-379",
+   "at": "2026-11-29",
+   "action": "docket text only -- same combined timeline entry covering entries 104-105, see entry 104 above; WebSearch found no secondary reporting on who moved to dismiss the case or why"
+  },
+  "74927117:94:2026-11-19:order on motion to strike": {
+   "caseId": "live-265",
+   "at": "2026-11-29",
+   "action": "docket text only -- WebSearch found no secondary reporting on this Nov. 19, 2026 order on the motion to strike (entry 94), a separate same-day entry from the already-handled relief-from-stay, cash-collateral and sale orders (entries 92/93/95); added a timeline entry restating the docket text without changing status"
+  },
+  "74781923:13:2026-11-17:order on motion to stay": {
+   "caseId": "live-146",
+   "at": "2026-11-29",
+   "action": "docket text only -- WebSearch (Wireless Estimator) found coverage of the original September 2026 filing but no reporting on this Nov. 17, 2026 order on the motion to stay (entry 13); added a timeline entry restating the docket text without asserting who moved or how the court ruled"
   }
  }
 }
