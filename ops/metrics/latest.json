@@ -1,18 +1,18 @@
 {
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T21:52:13+00:00",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T21:55:09+00:00",
  "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
  "last1Day": {
-  "visits": 37,
-  "pageViews": 48,
-  "multiPageVisits": 9,
-  "multiPageRate": 0.2432,
+  "visits": 29,
+  "pageViews": 30,
+  "multiPageVisits": 1,
+  "multiPageRate": 0.0345,
   "funnel": {
-   "viewedAMatter": 3,
+   "viewedAMatter": 10,
    "sawSignInPrompt": 0,
    "openedSignIn": 0,
    "signedUpOrIn": 0,
-   "readFullWriteUp": 3,
+   "readFullWriteUp": 10,
    "clickedWatchlist": 0,
    "shared": 0
   },
@@ -20,53 +20,52 @@
   "follows": 0,
   "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 2,
+  "sourceClicks": 0,
   "searches": 0,
   "byEvent": {
-   "page_view": 45,
-   "full_read": 3,
-   "matter_page_view": 3,
-   "source_click": 2
+   "page_view": 20,
+   "matter_page_view": 10,
+   "full_read": 10
   },
   "topPages": [
    [
     "/litigation.html",
-    14
+    12
    ],
    [
-    "/markets/california.html",
-    6
-   ],
-   [
-    "/cmbs/parker-square-apartments-houston-tx-foreclosure-2026-10.html",
+    "/matters/live-208.html",
     3
    ],
    [
-    "/cmbs/doubletree-berkeley-marina-berkeley-ca-foreclosure-2026-10.html",
-    2
-   ],
-   [
-    "/cmbs/one-california-plaza-los-angeles-ca-foreclosure-2026-10.html",
-    2
-   ],
-   [
-    "/distress-radar.html",
-    2
-   ],
-   [
-    "/procurement.html",
+    "/matters/live-109.html",
     1
    ],
    [
-    "/matters/live-264.html",
+    "/updates.html",
     1
    ],
    [
-    "/tracker-overview.html",
+    "/calendar.html",
     1
    ],
    [
-    "/cmbs/miami-gardens-apartments-houston-tx-reo-2026-10.html",
+    "/company-broadrange-logistics.html",
+    1
+   ],
+   [
+    "/matters/live-040.html",
+    1
+   ],
+   [
+    "/matters/live-226.html",
+    1
+   ],
+   [
+    "/matters/live-228.html",
+    1
+   ],
+   [
+    "/matters/live-265.html",
     1
    ]
   ],
@@ -80,45 +79,61 @@
   "landingReferrers": [
    [
     "direct or unknown",
-    16
-   ],
-   [
-    "utm:chatgpt.com",
-    15
+    17
    ],
    [
     "google.com",
-    4
+    9
    ],
    [
-    "ecosia.org",
-    1
+    "utm:chatgpt.com",
+    2
    ],
    [
-    "bing.com",
+    "duckduckgo.com",
     1
    ]
   ],
   "topMatters": [
    [
-    "live-264",
+    "live-208",
+    3
+   ],
+   [
+    "live-109",
     1
    ],
    [
-    "live-315",
+    "live-040",
     1
    ],
    [
-    "live-464",
+    "live-226",
+    1
+   ],
+   [
+    "live-228",
+    1
+   ],
+   [
+    "live-265",
+    1
+   ],
+   [
+    "live-289",
+    1
+   ],
+   [
+    "live-052",
     1
    ]
   ]
  },
  "last7Days": {
-  "visits": 284,
-  "pageViews": 350,
-  "multiPageVisits": 39,
-  "multiPageRate": 0.1373,
+  "visits": 287,
+  "pageViews": 348,
+  "multiPageVisits": 33,
+  "multiPageRate": 0.115,
   "funnel": {
    "viewedAMatter": 107,
    "sawSignInPrompt": 0,
@@ -132,13 +147,13 @@
   "follows": 0,
   "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 12,
+  "sourceClicks": 9,
   "searches": 1,
   "byEvent": {
-   "page_view": 239,
-   "full_read": 112,
-   "matter_page_view": 111,
-   "source_click": 12,
+   "page_view": 238,
+   "full_read": 111,
+   "matter_page_view": 110,
+   "source_click": 9,
    "signin_open": 6,
    "search": 1,
    "panel_open": 1
@@ -146,11 +161,11 @@
   "topPages": [
    [
     "/litigation.html",
-    48
+    57
    ],
    [
     "/",
-    24
+    23
    ],
    [
     "/distress-radar.html",
@@ -165,24 +180,24 @@
     12
    ],
    [
-    "/updates.html",
-    9
-   ],
-   [
     "/state-guides.html",
     9
    ],
    [
+    "/updates.html",
+    8
+   ],
+   [
     "/matters/live-265.html",
-    9
+    7
    ],
    [
     "/matters/live-379.html",
-    9
+    7
    ],
    [
-    "/matters/live-205.html",
-    7
+    "/matters/live-208.html",
+    6
    ]
   ],
   "toolViews": {
@@ -195,15 +210,15 @@
   "landingReferrers": [
    [
     "google.com",
-    113
+    108
    ],
    [
     "direct or unknown",
-    97
+    106
    ],
    [
     "utm:chatgpt.com",
-    61
+    59
    ],
    [
     "bing.com",
@@ -214,15 +229,15 @@
     2
    ],
    [
+    "duckduckgo.com",
+    2
+   ],
+   [
     "l.meta.ai",
     1
    ],
    [
     "go.bsky.app",
-    1
-   ],
-   [
-    "duckduckgo.com",
     1
    ],
    [
@@ -241,19 +256,19 @@
    ],
    [
     "live-265",
-    9
+    7
    ],
    [
     "live-379",
-    9
-   ],
-   [
-    "live-205",
     7
    ],
    [
     "live-208",
-    4
+    6
+   ],
+   [
+    "live-205",
+    5
    ],
    [
     "live-221",
@@ -278,16 +293,16 @@
   ]
  },
  "last28Days": {
-  "visits": 1950,
-  "pageViews": 2525,
-  "multiPageVisits": 177,
-  "multiPageRate": 0.0908,
+  "visits": 1679,
+  "pageViews": 2260,
+  "multiPageVisits": 176,
+  "multiPageRate": 0.1048,
   "funnel": {
-   "viewedAMatter": 855,
+   "viewedAMatter": 765,
    "sawSignInPrompt": 29,
    "openedSignIn": 18,
    "signedUpOrIn": 13,
-   "readFullWriteUp": 707,
+   "readFullWriteUp": 643,
    "clickedWatchlist": 0,
    "shared": 0
   },
@@ -295,14 +310,14 @@
   "follows": 0,
   "newsletterSignups": 5,
   "contactSends": 0,
-  "sourceClicks": 63,
+  "sourceClicks": 61,
   "searches": 37,
   "byEvent": {
-   "page_view": 1726,
-   "full_read": 905,
-   "matter_page_view": 799,
-   "panel_open": 267,
-   "source_click": 63,
+   "page_view": 1474,
+   "full_read": 838,
+   "matter_page_view": 786,
+   "panel_open": 187,
+   "source_click": 61,
    "search": 37,
    "gate_shown": 29,
    "signin_open": 19,
@@ -314,15 +329,15 @@
   "topPages": [
    [
     "/litigation.html",
-    340
-   ],
-   [
-    "/contact.html",
-    202
+    272
    ],
    [
     "/",
-    123
+    121
+   ],
+   [
+    "/contact.html",
+    102
    ],
    [
     "/matters/live-221.html",
@@ -334,40 +349,40 @@
    ],
    [
     "/judges.html",
-    48
+    46
    ],
    [
     "/matters/live-208.html",
-    45
-   ],
-   [
-    "/data-center-litigation-tracker.html",
-    43
+    46
    ],
    [
     "/updates.html",
-    42
+    43
    ],
    [
     "/matters/live-265.html",
+    43
+   ],
+   [
+    "/data-center-litigation-tracker.html",
     42
    ]
   ],
   "toolViews": {
-   "case-valuation": 12,
+   "case-valuation": 7,
    "lease-clause-redline": 0,
    "settlement-benchmarks": 2,
    "litigation-index": 7,
-   "-tracker": 57
+   "-tracker": 55
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    1040
+    780
    ],
    [
     "google.com",
-    678
+    672
    ],
    [
     "utm:chatgpt.com",
@@ -383,7 +398,7 @@
    ],
    [
     "duckduckgo.com",
-    11
+    12
    ],
    [
     "utm:credocket",
@@ -394,12 +409,12 @@
     6
    ],
    [
-    "utm:perplexity",
+    "ecosia.org",
     3
    ],
    [
-    "ecosia.org",
-    3
+    "gemini.google.com",
+    2
    ]
   ],
   "topMatters": [
@@ -417,15 +432,15 @@
    ],
    [
     "live-208",
-    45
+    46
    ],
    [
     "live-265",
-    42
+    43
    ],
    [
     "live-205",
-    32
+    31
    ],
    [
     "live-137",
@@ -464,23 +479,23 @@
    "heavyPages": 0
   },
   "freshness": {
-   "matters": 378,
-   "newestMatterAdded": "2026-11-28",
+   "matters": 379,
+   "newestMatterAdded": "2026-11-29",
    "daysSinceNewestMatter": 0,
    "ch11Petitions": 210,
    "newestCh11Petition": "2026-11-27",
-   "daysSinceNewestCh11": 1,
+   "daysSinceNewestCh11": 2,
    "federalSuits": 148,
    "newestFederalSuit": "2026-11-25",
-   "daysSinceNewestSuit": 3
+   "daysSinceNewestSuit": 4
   },
-  "pagesChecked": 972
+  "pagesChecked": 973
  },
  "pipelines": {
   "chapter11Petitions": 210,
   "federalSuits": 148,
   "secLeads": 73,
-  "wireLeads": 4,
-  "leadsHandled": 852
+  "wireLeads": 6,
+  "leadsHandled": 855
  }
 }
