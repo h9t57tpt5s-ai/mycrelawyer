@@ -1,44 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-11-28",
-      "title": "First Western Bank & Trust guaranty suit tied to Grand Forks, ND clinic/dialysis Chapter 11 group (KDJ Properties, LLC real estate collateral)",
-      "urls": [
-        "https://www.valleynewslive.com/2026/11/02/bank-sues-grand-forks-doctor-over-loans-affiliated-companies/",
-        "https://www.valleynewslive.com/2026/10/19/grand-forks-clinic-affiliated-dialysis-companies-file-bankruptcy/"
-      ],
-      "why": "Geographic-diversity candidate: North Dakota currently has zero tracked matters in js/data.js (checked state distribution this run). Valley News Live (2026-11-02) reports First Western Bank & Trust sued Dr. Khaled Rabadi in Grand Forks County District Court as personal guarantor on commercial loans to KDJ Properties, LLC, KDJ Investment Group, LLC and Kidney and Hypertension Center, PLC; the suit moved to U.S. Bankruptcy Court, D.N.D. after those and four affiliated entities filed Chapter 11 petitions on 2026-10-16 (lead case reported as 26-30886, filed within 26 minutes of six others, per secondary docket aggregators -- not independently confirmed on PACER/CourtListener from this environment). The bank's collateral reportedly includes mortgages on clinic real estate held by the affiliated entities; a 2026-11-02 report states Rabadi's deadline to respond to the bank's summary-judgment motion was 2026-11-30. CAVEATS the newsroom should weigh before publishing: (1) the named defendant in the guaranty suit itself is an individual (Dr. Rabadi) -- CLAUDE.md and the digest's own PARTIES rule bar naming individuals, so any matter would need to be framed around the business entities/bank/Chapter 11 case rather than the personal-guaranty defendant, or skipped if that can't be done cleanly; (2) scope is borderline -- the debtor group is primarily a medical/dialysis practice, with real estate held only by one affiliated single-purpose LLC (KDJ Properties, LLC), so this may not clear the 'commercial real estate on its face' bar even though loan collateral includes clinic property. Only WebSearch snippets were available (no WebFetch/PACER access from this cloud environment) -- verify docket numbers, loan balances and the Nov. 30 deadline against primary sources before writing anything up."
-    },
-    {
-      "found": "2026-11-28",
-      "title": "Chester County judge clears Abrams Realty's Exton Square Mall redevelopment over West Whiteland Township's denial; township to appeal",
-      "urls": [
-        "https://www.bisnow.com/news/philadelphia/mixed-use/exton-square-lawsuit-decision",
-        "https://www.inquirer.com/news/pennsylvania/exton-square-mall-future-south-coatesville-ems-randolph-woods-deer-20261118.html",
-        "https://www.mychesco.com/a/news/government/west-whiteland-to-appeal-exton-square-mall-redevelopment-ruling/",
-        "https://6abc.com/post/judge-rules-redevelopment-exton-mall-can-move-forward-township-intends-appeal/20049614/"
-      ],
-      "why": "Zoning/land-use candidate from this run's general research (22:00 UTC beat). Chester County, PA Judge Sarah Black ruled on 2026-11-13 (multiple outlets reported 2026-11-13 through -18) that Abrams Realty & Development (through ARD Exton Square LLC, which bought the roughly 75-acre mall for $34.25M in 2025) can proceed with a 718-home redevelopment of the Exton Square Mall site, reversing West Whiteland Township's Board of Supervisors' October 2025 denial. Bisnow reported the judge called the board's reasoning an 'illogical train of thought.' The township (board chair Brian Dunn) says it will appeal; the ruling is not final construction approval -- engineering, infrastructure and permitting steps remain. Case: ARD Exton Square LLC v. Board of Supervisors of West Whiteland Township, Chester County C.P. docket 2025-10318-MJ (docket number per mychesco.com reporting, not independently confirmed via a court portal from this environment -- no WebFetch/docket access here). Event is ~2 weeks old, not within the 3-day/7-day freshness preference, but multiple independent outlets (Bisnow, Philadelphia Inquirer, 6ABC, MyChesCo, PhillyVoice) cover it and it's a live zoning/land-use fight with a stated appeal still to come, which should give it a natural follow-up hook. Only WebSearch snippets available; verify the judge's full reasoning, the exact docket number and whether the township has actually filed its appeal before publishing."
-    },
-    {
-      "found": "2026-11-29",
-      "title": "Bridgewater Commons mall (Bridgewater, NJ): $235M CMBS loan sent to special servicing ahead of extended October 2026 maturity",
-      "urls": [
-        "https://commercialobserver.com/2026/11/cmbs-loan-new-jerseys-bridgewater-commons-special-servicing/",
-        "https://www.connectcre.com/?p=505084"
-      ],
-      "why": "Lending/distress beat candidate (06:00 UTC run). Commercial Observer and ConnectCRE reported in late November 2026 that the $235M CMBS loan (GSMS 2012-BWTR single-asset single-borrower deal) on Bridgewater Commons, a 1.15M-SF mall in Bridgewater, NJ (88% occupied; tenants include Bloomingdale's, Macy's and a Fogo de Chao), was sent to special servicing per a Morningstar Credit alert after failing a debt-yield test ahead of its already-extended October 2026 maturity (a further extension option to November 2027 requires a 9.25% debt-yield hurdle) -- this despite a $3.4M principal curtailment funded by the borrower's April 2026 sale of an adjacent parcel, The Village at Bridgewater Commons, for $54.3M. CAVEAT: this is loan distress/special servicing, not yet a filed lawsuit, foreclosure complaint or receivership -- no litigation has been reported. May fit better as a Market Signal than a tracker matter unless/until litigation follows (this environment cannot draft Market Signals per CLAUDE.md/digest-playbook.md); flagging either way as a fresh, sourced CMBS mall-distress story for the newsroom to verify (WebFetch the primary Commercial Observer/ConnectCRE pages, which this environment cannot open) and route appropriately."
-    },
-    {
-      "found": "2026-11-29",
-      "title": "50 Sussex Redevelopment Urban Renewal, LLC adversary proceeding -- NJ bankruptcy court ruling on Bravo Capital/BPT 50S Funding's motion to dismiss (Nov. 3, 2026)",
-      "urls": [
-        "https://www.leagle.com/decision/inbco20261104915",
-        "https://www.inforuptcy.com/browse-filings/new-jersey-bankruptcy-court/3:26-bk-17635/bankruptcy-case-50-sussex-redevelopment-urban-renewal-llc"
-      ],
-      "why": "Lending/distress beat candidate. Leagle shows a New Jersey bankruptcy court (Judge Michael B. Kaplan) issued a Nov. 3, 2026 opinion on a motion to dismiss filed by lender-side entities BPT 50S Funding LLC and Bravo Capital LLC in an adversary proceeding brought by the Chapter 11 debtor 50 Sussex Redevelopment Urban Renewal, LLC, a Freehold, NJ redevelopment project (main case no. 26-17635, Adv. Pro. No. 26-01323). CAVEAT: WebSearch snippets show only the caption and date -- the actual claims, the lender/funding arrangement, and whether the motion was granted or denied are NOT confirmed (no WebFetch/PACER/Leagle full-text access from this environment). The underlying event (Nov. 3) is 26 days old, outside the normal 3-day/7-day freshness preference, so this is only worth adding if the newsroom's read of the full opinion shows something significant; flagging it because the Leagle link is a genuine, specific primary source for whoever can open it, not because it's independently confirmed newsworthy.",
-      "handledNote": "Reviewed and ruled out as duplicates/too stale this run (not queued): Wells Fargo v. Workspace Property Trust Affiliates multistate CMBS foreclosure (already tracked live in js/data.js); Worldwide Plaza $940M foreclosure / SL Green-RXR-Extell mezz fight (already tracked live); Cottonwood Group v. JDS/Michael Stern Mercedes-Benz Places foreclosure-and-countersuit saga (extensively covered by Bisnow/The Real Deal/Law360 April-July 2026, nothing newly reported this week)."
-    }
-  ]
+  "leads": []
 }

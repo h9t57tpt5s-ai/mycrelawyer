@@ -988,6 +988,22 @@
      "https://www.wsbtv.com/news/local/coweta-county/judge-allows-voters-decide-fate-17-billion-data-center-metro-atlanta-county/BQWVJUPJX5EFHO4JQRPWNUQFMQ/"
     ]
    }
+  },
+  "live-469": {
+   "verifiedOn": "2026-11-29",
+   "sourceUrl": "https://www4.courts.ca.gov/opinions/documents/D086956.PDF",
+   "urls": [
+    "https://www4.courts.ca.gov/opinions/documents/D086956.PDF"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www4.courts.ca.gov/opinions/documents/D086956.PDF"
+    ]
+   }
   }
  }
 }

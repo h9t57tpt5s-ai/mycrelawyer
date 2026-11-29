@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-11-28",
+  lastUpdatedDate: "2026-11-29",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -15539,6 +15539,46 @@ const RELAW_DATA = {
         { when: "October 23, 2026", label: "Court receives Atlas Development's objection to the petition" },
         { when: "November 20, 2026", label: "County director of elections certifies in a written report that 11,065 signatures were verified" },
         { when: "November 23, 2026", label: "Probate judge finds the petition valid, orders a Jan. 12, 2027 special election and dismisses Atlas Development's objection in a separate order", current: true }
+      ]
+    },
+    {
+      id: "live-469",
+      seoTitle: "4040 Park Boulevard San Diego: Apartment JV Suit Stays in Court",
+      seoDescription: "California Court of Appeal affirms denial of arbitration in E&N, Inc.'s suit against Haas Development over a stalled 60-unit San Diego apartment venture.",
+      property: {"name": null, "address": "4040 Park Boulevard", "city": "San Diego", "state": "CA"},
+      addedDate: "2026-11-29",
+      title: "4040 Park Boulevard, San Diego: California Court of Appeal Keeps E&N, Inc.'s Suit Over Stalled 60-Unit Apartment Joint Venture Out of Arbitration",
+      brief: "A California appeals court kept E&N, Inc.'s suit over a stalled 60-unit apartment joint venture at 4040 Park Boulevard, San Diego, out of arbitration: the operating agreement's arbitration clause did not meet a real property statute's requirements.",
+      category: "construction-defect",
+      status: "ruling",
+      date: "2026-11-23",
+      jurisdiction: "California Court of Appeal, Fourth Appellate District, Division One",
+      state: "CA",
+      amount: "Arbitration ruling; no damages figure stated",
+      source: "live",
+      sourceUrl: "https://www4.courts.ca.gov/opinions/documents/D086956.PDF",
+      propertyType: "Multifamily",
+      summary: "On November 23, 2026, the California Court of Appeal affirmed a San Diego County Superior Court order denying a motion to compel arbitration of E&N, Inc.'s suit against a developer and his companies, Haas Development, LLC and HD Capital Partners, LLC. The court held that the operating agreement of the parties' joint venture company conveys real property, or at least contemplates conveying it, so its arbitration provision was subject to a California statute that sets content and formatting requirements for such provisions. The opinion says it is undisputed that the provision does not satisfy those requirements.",
+      significance: "The opinion, certified for publication, treats a limited liability company operating agreement that requires a member to contribute real property to the company as a contract to convey real property under California's statute on arbitration provisions in such contracts. The court rejected the developer side's arguments that the statute does not reach the agreement because operating agreements are missing from the statute's list of contracts, and because E&N was a sophisticated party represented by an attorney when the agreement was drafted.",
+      body: [
+        "According to the opinion, E&N, Inc. owned a commercial property at 4040 Park Boulevard in San Diego. In July 2021 it entered into a joint venture with a real estate developer and his companies, Haas Development, LLC and HD Capital Partners, LLC, to develop the property into a 60-unit apartment building with ground-floor retail space. The parties formed 4040 Park LLC, whose operating agreement required E&N to contribute the property to the company by grant deed. The agreement values the property at $3,150,000. HD Capital received an ownership interest in the company of 88.89 percent and E&N 11.11 percent.",
+        "The opinion says E&N sued in July 2024 in San Diego County Superior Court, alleging that the developer side misrepresented the project's development timeline and projected income, failed to take preliminary actions necessary to construct the apartment building, and denied E&N access to the company's books and records. In May 2025 the developer side moved to compel arbitration under the operating agreement. Judge Matthew C. Braner denied the motion, finding that the agreement is at a minimum a contract that contemplates the conveyance of real property in the future and that its arbitration provision does not comply with the statute.",
+        "On appeal the developer side argued that the operating agreement is a real estate development and profit-sharing agreement, not a contract to convey real property. The Court of Appeal disagreed, reasoning that the agreement compels E&N to transfer the property to the company and that a contract can both establish a joint venture and provide for the conveyance of real property. The court held that the developer side waived its argument that federal securities law preempts the statute because it did not identify the federal law it relied on, and waived a Federal Arbitration Act preemption argument first raised in its reply brief. The opinion, signed by Presiding Justice McConnell with two justices concurring, affirmed the order and awarded E&N its appellate costs."
+      ],
+      tags: ["arbitration", "joint venture", "operating agreement", "apartment development", "california"],
+      parties: [
+        { name: "E&N, Inc.", role: "Plaintiff and Respondent" },
+        { name: "Haas Development, LLC", role: "Defendant and Appellant" },
+        { name: "HD Capital Partners, LLC", role: "Defendant and Appellant" },
+        { name: "4040 Park LLC", role: "Joint venture company" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "July 2021", label: "E&N enters a joint venture to develop its San Diego property into a 60-unit apartment building with ground-floor retail space" },
+        { when: "July 2024", label: "E&N sues in San Diego County Superior Court" },
+        { when: "May 2025", label: "Developer side moves to compel arbitration; the trial court later denies the motion" },
+        { when: "November 23, 2026", label: "Court of Appeal affirms the order denying the motion to compel arbitration", current: true }
       ]
     }
   ],
