@@ -1,7 +1,31 @@
 {
- "updatedAt": "2026-11-28T20:54:07+00:00",
+ "updatedAt": "2026-11-29T08:42:08+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/11/27/3411513/673/en/mrp-deadline-notice-rosen-top-ranked-global-counsel-encourages-millrose-properties-inc-investors-to-secure-counsel-before-important-december-8-deadline-in-securities-class-action-m.html",
+   "title": "MRP DEADLINE NOTICE: ROSEN, TOP RANKED GLOBAL COUNSEL, Encourages Millrose Properties, Inc. Investors to Secure Counsel Before Important December 8 Deadline in Securities Class Action - MRP",
+   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411513/673/en/mrp-deadline-notice-rosen-top-ranked-global-counsel-encourages-millrose-properties-inc-investors-to-secure-counsel-before-important-december-8-deadline-in-securities-class-action-m.html",
+   "published": "Fri, 27 Nov 2026 23:57 GMT",
+   "ticker": "MRP",
+   "company": "Millrose Properties, Inc.",
+   "cik": 2017206,
+   "firm": null,
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/11/27/3411467/1020/en/kaplan-fox-announces-a-securities-class-action-against-millrose-properties-inc-nyse-mrp-lead-plaintiff-deadline-is-december-8-2026.html",
+   "title": "Kaplan Fox Announces a Securities Class Action Against Millrose Properties, Inc. (NYSE: MRP) \u2013 Lead Plaintiff Deadline is December 8, 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/11/27/3411467/1020/en/kaplan-fox-announces-a-securities-class-action-against-millrose-properties-inc-nyse-mrp-lead-plaintiff-deadline-is-december-8-2026.html",
+   "published": "Fri, 27 Nov 2026 18:10 GMT",
+   "ticker": "MRP",
+   "company": "Millrose Properties, Inc.",
+   "cik": 2017206,
+   "firm": null,
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-11-29"
+  },
   {
    "key": "https://www.globenewswire.com/news-release/2026/11/13/3402911/1020/en/kaplan-fox-notifies-investors-of-millrose-properties-inc-nyse-mrp-of-a-securities-fraud-class-action-deadline-on-december-8-2026.html",
    "title": "Kaplan Fox Notifies Investors of Millrose Properties, Inc. (NYSE: MRP) of a Securities Fraud Class Action Deadline on December 8, 2026",
