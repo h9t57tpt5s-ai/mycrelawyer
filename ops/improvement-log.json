@@ -2493,6 +2493,23 @@
       },
       "checkAfter": "2026-12-13",
       "status": "watching"
+    },
+    {
+      "id": "imp-103",
+      "date": "2026-11-29",
+      "track": "traffic",
+      "title": "Refresh LinkedIn drafts for 5 new matters (backlog G5)",
+      "why": "Every numeric goal with an open watcher was blocked (imp-088 traffic until 2026-12-05, imp-093 conversion until 2026-12-01; imp-102 calculator just shipped this morning and calculatorViews7/finalRangeHitRate are both covered/Jeff-gated). News (on track, gap 0.0) was the one goal free of a confound this run -- its own open watcher, imp-095, is a narrow ticker-filter precision fix that does not cover sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded -- but hand-checked the 7 ops/leads-handled.json entries logged since imp-098 last checked (2026-11-27) for a new recurring false-positive/wasted-research fingerprint in the G16/G18/G21/G23/G26/G27/G30 style and found none: all 7 are individually-correct bare-docket 'no coverage found' skips, the same already-addressed G1 shape, too few (7) and too uniform to support a new guidance change. Subscription checklist items 1-5 were re-verified against the live site as recently as imp-100/101 (2026-11-28) with nothing new found. ops/social-drafts/ last refreshed 2026-11-26 (imp-097); 5 new eligible matters (live-464 through live-468, all addedDate 2026-11-28) had piled up since -- screened all 5 for an individual named as a case-caption party before drafting (none found; the 4 named judges -- Brennan, Mullin, Markham, Gibson -- are presiding judges, not parties).",
+      "files": [
+        "ops/social-drafts/2026-11-29.md",
+        "ops/improvement-playbook.md"
+      ],
+      "commit": "PENDING",
+      "metric": "none (backlog item not measured by a goal metric)",
+      "window": "n/a",
+      "baseline": "n/a",
+      "checkAfter": "2026-11-29",
+      "status": "helped"
     }
   ]
 }
