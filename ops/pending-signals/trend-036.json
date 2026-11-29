@@ -1,0 +1,47 @@
+{
+ "trend": {
+  "id": "trend-036",
+  "title": "Trepp: $98.3B of CMBS Loans Modified Since 2022, and a Little Over 21% of the Remaining Balance Is Delinquent",
+  "category": "lending-foreclosure",
+  "date": "2026-11-19",
+  "scope": "U.S. CMBS loans modified by servicers, January 2022 through October 2026 (Trepp data, as reported by CRE Daily)",
+  "metric": "966 modified loans since January 2022 ($98.3B); about $49.8B of that balance remains; a little over 21% of it delinquent vs. 4.7% for loans never modified",
+  "sourceUrl": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/",
+  "summary": "CRE Daily reports, citing Trepp, that servicers have reworked $98.3 billion of CMBS loans since 2022 and that about $49.8 billion of that balance remains. A little over 21% of the remaining balance is delinquent, against 4.7% for loans that were never modified. Trepp counts 966 modified loans since January 2022. The peak year was 2025, with 281 loans carrying $28.4 billion; through October 2026 the count is 141 loans and $17.4 billion.",
+  "significance": "A modification is often the alternative to a foreclosure suit or a receiver, and these figures measure how often it has not held. Borrowers negotiating an extension and lenders weighing a workout against enforcement can use the gap between 21% and 4.7% as a benchmark. The figures are Trepp's CMBS data as reported by CRE Daily, not the whole commercial mortgage market.",
+  "tags": [
+   "cmbs",
+   "loan modifications",
+   "delinquency",
+   "special servicing",
+   "trepp"
+  ]
+ },
+ "verification": [
+  {
+   "claim": "Servicers have reworked $98.3 billion of CMBS loans since 2022, according to Trepp",
+   "quote": "Since 2022, servicers have reworked $98.3 billion of CMBS loans, and about one in five dollars left on those deals has slid back into delinquency, according to Trepp.",
+   "url": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/"
+  },
+  {
+   "claim": "About $49.8 billion of that balance remains; a little over 21% of it is delinquent vs. 4.7% for loans never modified",
+   "quote": "About $49.8 billion of that balance remains. A little over 21% of it is delinquent, versus 4.7% for loans never modified.",
+   "url": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/"
+  },
+  {
+   "claim": "966 modified loans since January 2022",
+   "quote": "Trepp tallies 966 modified loans since January 2022.",
+   "url": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/"
+  },
+  {
+   "claim": "2025 peak: 281 loans carrying $28.4 billion",
+   "quote": "The peak came in 2025, when servicers reworked 281 loans carrying $28.4 billion.",
+   "url": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/"
+  },
+  {
+   "claim": "2026 through October: 141 loans and $17.4 billion",
+   "quote": "So far in 2026, the count is 141 loans and $17.4 billion through October.",
+   "url": "https://www.credaily.com/briefs/cmbs-modifications-top-98b-but-21-are-delinquent-again/"
+  }
+ ]
+}
