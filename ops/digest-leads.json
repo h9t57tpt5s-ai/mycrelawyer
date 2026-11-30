@@ -1,38 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-11-30",
-      "title": "United Community Bank forecloses on 45 condo-hotel units at the Altair Bay Harbor Hotel (Bay Harbor Islands, FL)",
-      "urls": [
-        "https://therealdeal.com/miami/2026/11/24/foreclosure-suit-targets-altair-bay-harbor-hotel-units/",
-        "https://vinnews.com/2026/11/21/9-73m-foreclosure-puts-45-altair-bay-harbor-hotel-condos-at-risk/",
-        "https://theamericandeveloper.com/news/altair-bay-harbor-hotel-45-units-9-73m-foreclosure/"
-      ],
-      "why": "United Community Bank filed a ~$9.73M foreclosure complaint against 45 of 96 condo-hotel units at the Altair, held via three LLCs (LC Altair LLC, LC Altair II LLC, LC Altair III LLC) tied to owner Yitzchok Karasick; alleges multiple defaults including ~$299K unpaid property taxes. Independently corroborated by three outlets (The Real Deal, VINnews, The American Developer). Court not stated in any source found -- likely Miami-Dade Circuit Court but UNCONFIRMED; newsroom should pull the docket before writing this up.",
-      "eventDate": "2026-11-21"
-    },
-    {
-      "found": "2026-11-30",
-      "title": "Peachtree Group vs. Landmark Companies -- $47M foreclosure dispute over new 288-unit Burleson, TX apartment complex (901 Rendon)",
-      "urls": [
-        "https://therealdeal.com/texas/2026/11/24/fort-worth-class-a-apartments-face-47m-foreclosure/",
-        "https://therealdeal.com/texas/2026/11/24/fort-worth-class-a-apartments-avoid-47m-foreclosure/",
-        "https://www.credaily.com/briefs/burleson-apartments-face-47m-foreclosure-sale-in-december/"
-      ],
-      "why": "Lender Peachtree Group and borrower Landmark Companies in a live default/workout dispute over a new Class A 288-unit apartment complex near Fort Worth; multifamily as a commercial financing asset, not a residential tenant dispute. The Real Deal published two conflicting pieces within hours on 2026-11-24 (one saying an extension was reached, a follow-up saying the December foreclosure sale was NOT actually canceled and remains pending) -- CRE Daily also flagged the correction. Newsroom should confirm current status (sale pending vs. resolved) before writing this up.",
-      "eventDate": "2026-11-24"
-    },
-    {
-      "found": "2026-11-30",
-      "title": "Indeed, Inc. v. 200 Elm Partners BH LLC -- Stamford, CT office landlord sued over concealed fireproofing defects (D. Conn. 3:26-cv-00772)",
-      "urls": [
-        "https://hartfordbusiness.com/article/indeed-sues-stamford-landlord-alleges-fire-safety-defects-delayed-office-move/",
-        "https://patch.com/connecticut/stamford/amp/34201826/prominent-stamford-company-files-lawsuit-against-landlord",
-        "https://www.law360.com/real-estate-authority/cases/6a0c9b0d842936ef1f25ed32/articles"
-      ],
-      "why": "Geographic-diversity pick (Connecticut has only 2 tracked matters). Indeed, Inc. sued the owner of 'The Link,' its co-headquarters office tower at 200 Elm St., Stamford, CT, in U.S. District Court for the District of Connecticut (Case No. 3:26-cv-00772, Judge Victor A. Bolden), seeking at least $1.2M over alleged concealed fireproofing defects that delayed its office move-in (breach of lease, breach of implied covenant of good faith and fair dealing, reckless misrepresentation, CT Unfair Trade Practices Act). Filed May 19, 2026 -- well outside the usual freshness window, so flagging plainly: a later Law360 headline indicates Indeed subsequently dropped the suit after a counsel-conflict claim by the landlord. Still a real, documented filing (and apparent voluntary dismissal) with a full docket number and named judge; newsroom's call whether an aged, since-dropped suit is still worth a write-up for the geographic-diversity goal.",
-      "eventDate": "2026-05-19"
-    }
-  ]
+  "leads": []
 }
