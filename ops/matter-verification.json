@@ -1004,6 +1004,23 @@
      "https://www4.courts.ca.gov/opinions/documents/D086956.PDF"
     ]
    }
+  },
+  "live-470": {
+   "verifiedOn": "2026-11-30",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11139808/shanghai-commercial-bank-limited-v-yihe-forbes-llc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11139808/shanghai-commercial-bank-limited-v-yihe-forbes-llc/"
+   ],
+   "quotes": 27,
+   "confirmedByChecker": 27,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11139808/shanghai-commercial-bank-limited-v-yihe-forbes-llc/",
+     "/Users/jeffnovel/RELAW/.task-tmp/yihe-forbes.pdf (complete CourtListener copy of the SJC-13879 slip opinion, all 30 pages read)"
+    ]
+   }
   }
  }
 }

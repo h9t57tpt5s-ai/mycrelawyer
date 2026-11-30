@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-11-29",
+  lastUpdatedDate: "2026-11-30",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -15582,6 +15582,49 @@ const RELAW_DATA = {
         { when: "July 2024", label: "E&N sues in San Diego County Superior Court" },
         { when: "May 2025", label: "Developer side moves to compel arbitration; the trial court later denies the motion" },
         { when: "November 23, 2026", label: "Court of Appeal affirms the order denying the motion to compel arbitration", current: true }
+      ]
+    },
+    {
+      id: "live-470",
+      seoTitle: "1 Forbes Street Chelsea: SJC Upholds $8,360,000 Receiver Sale",
+      seoDescription: "Massachusetts Supreme Judicial Court affirms a receiver's $8,360,000 sale of Yihe Forbes, LLC's Chelsea property to Massachusetts Audubon Society Inc.",
+      property: {"name": null, "address": "1 Forbes Street, 353 Crescent Avenue, 405 Crescent Avenue, and 413 Crescent Avenue", "city": "Chelsea", "state": "MA"},
+      addedDate: "2026-11-30",
+      title: "Shanghai Commercial Bank Limited v. Yihe Forbes, LLC: Massachusetts Supreme Judicial Court Upholds Receiver's $8,360,000 Sale of Former Industrial Site in Chelsea",
+      brief: "The Supreme Judicial Court affirmed a public health receiver's $8,360,000 sale of Yihe Forbes, LLC's former industrial property in Chelsea, holding that price is relevant but not predominant and that the price and process only had to be reasonable.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-11-30",
+      jurisdiction: "Massachusetts Supreme Judicial Court",
+      state: "MA",
+      amount: "$8,360,000 receivership sale",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11139808/shanghai-commercial-bank-limited-v-yihe-forbes-llc/",
+      propertyType: "Land/Development",
+      summary: "On November 30, 2026, the Massachusetts Supreme Judicial Court affirmed a Superior Court order approving a receiver's sale of Yihe Forbes, LLC's property in Chelsea to the Massachusetts Audubon Society Inc. for $8,360,000. Yihe had asked the court to unwind the sale, arguing that the receiver had a duty to maximize the sale price and failed to do so. The court held that for a receiver appointed under the state's public health receivership statute, price is a relevant consideration but not the predominant one, and that the sale price and sale process must only be reasonable in that context.",
+      significance: "The court concluded that the statute applies to nonresidential as well as residential properties when they present a nuisance and danger to public health and safety. It said the duties of a public health receiver differ from those in other receiverships, including financial receiverships imposed on a failing business. The opinion says such a receiver must prioritize the protection of the public, including the speed and certainty with which public safety is restored, with price a relevant consideration at least between competing proposals that address the safety concerns.",
+      body: [
+        "The opinion, written by Justice Kafker, says Yihe purchased the property, at 1 Forbes Street, 353 Crescent Avenue, 405 Crescent Avenue, and 413 Crescent Avenue in Chelsea, for $11,550,000 in November 2014. The property is about eighteen acres and was previously used for industrial purposes. According to the opinion, city permits for a mixed-use development expired before Yihe began development, and a renewal was denied because the city had changed its zoning code so that fewer acres were available for development. The court said that under Yihe's control the property became hazardous and derelict.",
+        "Shanghai Commercial Bank Limited filed the original petition to appoint a receiver on September 9, 2024, alleging that Yihe had defaulted on a loan and neglected the property, which secured the loan. The city of Chelsea intervened with its own petition, and the judge later allowed the bank's motion to withdraw as a plaintiff. Yihe opposed the city's petition, claiming that it had adequately repaired the property and was actively marketing it. A receiver was appointed on November 25, 2024, and the court approved a $400,000 loan from the city to the receiver, which Yihe opposed.",
+        "The opinion says Audubon's price was based on an appraisal obtained by the bank that listed the \"as is\" value as $8,800,000 and the liquidation value as $8,360,000, and that the receiver's negotiations raised Audubon's offer from $6 million to over $8 million. Yihe opposed the sale, contending among other things that the receiver had not adequately considered interest from other potential buyers and was selling the property below market value. The motion judge was presented with three other proposals, and the Supreme Judicial Court said it was within his discretion to conclude they were not viable. The Superior Court approved the sale on March 25, 2025, and Audubon has since closed on its purchase.",
+        "The Supreme Judicial Court found no abuse of discretion and affirmed the order approving the sale. It did not address Yihe's argument that the sale was an unconstitutional taking, saying the argument was not presented to the Superior Court."
+      ],
+      tags: ["receivership", "receiver sale", "industrial site", "massachusetts", "public health receiver"],
+      parties: [
+        { name: "Yihe Forbes, LLC", role: "Defendant-Appellant (property owner)" },
+        { name: "City of Chelsea", role: "Intervener" },
+        { name: "Massachusetts Audubon Society Inc.", role: "Intervener (buyer)" },
+        { name: "Shanghai Commercial Bank Limited", role: "Original plaintiff (withdrew)" }
+      ],
+      judge: null,
+      amountUsd: 8360000,
+      amountBasis: "purchase price",
+      timeline: [
+        { when: "November 2014", label: "Yihe Forbes, LLC purchases the Chelsea property for $11,550,000" },
+        { when: "September 9, 2024", label: "Shanghai Commercial Bank Limited files the original petition to appoint a receiver" },
+        { when: "November 25, 2024", label: "Receiver appointed" },
+        { when: "March 25, 2025", label: "Superior Court approves the sale to the Massachusetts Audubon Society Inc. for $8,360,000" },
+        { when: "November 30, 2026", label: "Supreme Judicial Court affirms the order approving the sale", current: true }
       ]
     }
   ],

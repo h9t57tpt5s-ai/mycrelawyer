@@ -1,25 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-11-30",
-      "title": "New Arbor Realty Trust securities class action over nonperforming-loan disclosures (E.D.N.Y., filed Nov. 9, 2026)",
-      "urls": [
-        "https://www.investmentnews.com/regulation-legal-compliance/investor-alleges-arbor-realty-trust-misled-market-on-125b-loan-mess/268963",
-        "https://www.mpamag.com/us/specialty/commercial/lawsuit-accuses-arbor-realty-of-hiding-125-billion-in-bad-loans/596857"
-      ],
-      "why": "A shareholder filed a proposed securities class action against Arbor Realty Trust, Inc. (NYSE: ABR), CEO Ivan Kaufman and CFO Paul Elenio on Nov. 9, 2026 in E.D.N.Y., under Exchange Act Sections 10(b)/20(a) and Rule 10b-5. The complaint says Arbor overstated its progress resolving nonperforming multifamily bridge loans during 2026, citing a jump the complaint describes as 19 nonperforming loans/$428.8M UPB to 32 nonperforming loans/$647.6M UPB (before $41.9M in loss reserves); proposed class period Feb. 27-Oct. 30, 2026. This is a distinct, newly filed case from the earlier 2024 Arbor securities suit that was dismissed in full on March 31, 2026 (plaintiffs did not amend) -- not a duplicate of that case or of the already-tracked live-NNN Cimerring v. Arbor Realty Trust Georgia bridge-loan foreclosure suit. Searched js/data.js for 'Arbor Realty' -- only the unrelated Cimerring matter is present, confirming this is new. Lead plaintiff deadline reported as Jan. 8, 2027 (law-firm notices, so treat as advertising-sourced); I did not locate the complaint itself or a docket number -- the newsroom should pull the actual E.D.N.Y. docket before writing this up.",
-      "eventDate": "2026-11-09"
-    },
-    {
-      "found": "2026-11-30",
-      "title": "GO Residential REIT sues H&R REIT for ~C$102M termination fee after unitholders voted down C$6.7B take-private deal (Ontario Superior Court, filed ~Nov. 13, 2026)",
-      "urls": [
-        "https://www.cantechletter.com/newswires/go-residential-reit-announces-commencement-of-proceedings-against-hr-real-estate-investment-trust/",
-        "https://www.cantechletter.com/newswires/hr-reit-responds-to-go-residential-reit-statement-of-claim/"
-      ],
-      "why": "H&R unitholders voted down a C$6.7B take-private/breakup arrangement at a special meeting on Nov. 13, 2026, and H&R terminated the arrangement agreement immediately after. GO Residential REIT and a purchaser consortium then filed a Statement of Claim in the Ontario Superior Court of Justice against H&R Real Estate Investment Trust seeking a termination fee of approximately C$102,131,000 (about 3% of H&R's equity value), alleging H&R breached the agreement and its duty of good faith by withdrawing support after its own board had unanimously recommended the deal; H&R's public response (dated ~Nov. 16, 2026) says it complied with its obligations and no fee is owed. Not in js/data.js (checked for 'H&R' and 'GO Residential' -- no match). FLAGGING FOR A SCOPE CALL: this is a Canadian matter (Ontario Superior Court, Canadian REITs), not a U.S. court, and the tracker's jurisdiction/state schema otherwise appears to be U.S.-only -- the newsroom should decide whether it fits CREdocket's scope before writing it up.",
-      "eventDate": "2026-11-13"
-    }
-  ]
+  "leads": []
 }
