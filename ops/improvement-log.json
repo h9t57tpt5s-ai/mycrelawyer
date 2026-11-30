@@ -2510,6 +2510,22 @@
       "baseline": "n/a",
       "checkAfter": "2026-11-29",
       "status": "helped"
+    },
+    {
+      "id": "imp-104",
+      "date": "2026-11-30",
+      "track": "news",
+      "title": "Dedup securities-suit deadline-reminder/investigation wires by company (backlog pattern: G18/G23 shape)",
+      "why": "Nothing due to judge this run (earliest open watcher is imp-093's 2026-12-01). goal_scoreboard.py mostBehind: conversion/calculator/traffic/news (gaps 0.75/0.646/0.32/0.0). Last 2 log entries (imp-102 calculator, imp-103 traffic) excluded both from 'hasn't had a change in the last 2 runs'; conversion is next in mostBehind order but fully blocked (signUps7/newsletterSignups7 inside imp-093's open watcher until 2026-12-01; follows7 is G17's structural NEEDS JEFF, already fully investigated) -- no goal is over the 7-day no-change limit either (subscription, the longest-untouched, was last worked imp-094 on 2026-11-24, 6 days ago). News (on track, gap 0.0) was the one goal genuinely free of a confound (its own open watcher, imp-095, covers only a narrow ticker-citation filter, not sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded) and had only 1 new matter (live-469) since imp-103's social-drafts refresh, too thin for that fallback. Hand-read ops/leads-handled.json's last 12 entries (since 2026-11-27) for a new recurring wasted-research fingerprint in the G16/G18/G21/G23/G26/G27/G30 style and found one: Millrose Properties, Inc. (MRP) was independently read and skipped as a 'not a new filing, just a deadline reminder' duplicate four separate times (2026-10-08 Kirby McInerney investigation notice, 2026-11-13 Kaplan Fox, then twice more on 2026-11-29 -- Rosen, then Kaplan Fox again) for the same underlying Rubenstein v. Millrose Properties, Inc. securities class action; Arbor Realty Trust hit the identical shape twice on 2026-11-20 (Kaplan Fox, then Frank R. Cruz). Confirmed from the actual data: all of these share the same ticker/company/cik fields in ops/securities-suit-leads.json despite a different key/URL each time (different law firm, different release date) -- the same cross-source-rename dedup gap G18 (bankruptcy clusters) and G23 (SEC quarterly re-disclosures) already fixed, just for law-firm wire reminders instead of docket filings or 10-Q exhibits. Added a new ops/digest-playbook.md section directing the digest to check leads-handled.json for an existing skip on the same ticker/company/cik before re-researching a new 'deadline'/'notifies investors'/'investigation' wire, and to record a match as an explicit duplicate in the skip text rather than re-deriving the same conclusion from scratch. Doesn't change what gets published or skipped for any individual release -- only how much reading it takes to reach the same answer the second, third and fourth time one company's class action resurfaces. Doc-only change (ops/digest-playbook.md), no code touched, so no tag-balance/deno checks apply. site_audit.py/check_case_fields.py both re-run clean (pagesChecked unchanged, missingDescription still 3 already-explained noindex set; 379 matters). Reverted this run's own goal_scoreboard.py regeneration of ops/metrics/goals.json before committing.",
+      "files": [
+        "ops/digest-playbook.md"
+      ],
+      "commit": "70a336d6612b57d747652d566b2506cf861f053c",
+      "metric": "news.metrics.leadsToMattersRatio7 (weak proxy; the real test is whether the Millrose/Arbor Realty duplicate-wire shape stops being independently re-researched in ops/leads-handled.json)",
+      "window": "7 days",
+      "baseline": "0.015 (2026-11-29 snapshot, ops/metrics/goals.json)",
+      "checkAfter": "2026-12-07",
+      "status": "watching"
     }
   ]
 }
