@@ -1,0 +1,37 @@
+{
+ "trend": {
+  "id": "trend-037",
+  "title": "Trepp: 42.7% of the $71.2B in CMBS Special Servicing Had Been There at Least Two Years as of October",
+  "category": "lending-foreclosure",
+  "date": "2026-11-25",
+  "scope": "U.S. CMBS loans in special servicing as of October 2026 (Trepp data, as reported by CRE Daily)",
+  "metric": "42.7% of the $71.2B in special servicing there at least two years ($30.4B); 30.6% two years ago and 34.2% last October; overall rate 11.74%; liquidations 23.3% of resolved balance",
+  "sourceUrl": "https://www.credaily.com/newsletters/national/issue/cmbs-special-servicing-backlog-ages-as-43-of-loans-top-two-years/",
+  "summary": "CRE Daily reports, citing Trepp, that 42.7% of the $71.2B in CMBS special servicing, or $30.4B, had been there at least two years as of October. That share was 30.6% two years ago and 34.2% last October, and the overall special servicing rate is 11.74%. Liquidations reached 23.3% of resolved balance, the most since 2022.",
+  "significance": "A growing share of specially serviced CMBS debt has gone two years without a resolution, and more of what does resolve is being liquidated. Borrowers and guarantors on loans that have sat with a special servicer should expect less patience for further extensions, and lenders and servicers should prepare for more foreclosure suits and receiver motions on those loans. The figures are Trepp's CMBS data as reported by CRE Daily, not the whole commercial mortgage market.",
+  "tags": [
+   "cmbs",
+   "special servicing",
+   "trepp",
+   "liquidations",
+   "foreclosure"
+  ]
+ },
+ "verification": [
+  {
+   "claim": "42.7% of the $71.2B in CMBS special servicing had been there at least two years as of October, or $30.4B",
+   "quote": "According to Trepp, 42.7% of the $71.2B in CMBS special servicing had been there at least two years as of October, or $30.4B.",
+   "url": "https://www.credaily.com/newsletters/national/issue/cmbs-special-servicing-backlog-ages-as-43-of-loans-top-two-years/"
+  },
+  {
+   "claim": "The share was 30.6% two years ago and 34.2% last October; the overall rate is 11.74%",
+   "quote": "That share was 30.6% two years ago and 34.2% last October, and the overall rate now sits at 11.74%.",
+   "url": "https://www.credaily.com/newsletters/national/issue/cmbs-special-servicing-backlog-ages-as-43-of-loans-top-two-years/"
+  },
+  {
+   "claim": "Liquidations reached 23.3% of resolved balance, the most since 2022",
+   "quote": "Liquidations reached 23.3% of resolved balance, the most since 2022.",
+   "url": "https://www.credaily.com/newsletters/national/issue/cmbs-special-servicing-backlog-ages-as-43-of-loans-top-two-years/"
+  }
+ ]
+}
