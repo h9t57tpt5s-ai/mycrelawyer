@@ -16021,6 +16021,19 @@ const RELAW_DATA = {
       summary: "CRE Daily reports, citing Trepp, that servicers have reworked $98.3 billion of CMBS loans since 2022 and that about $49.8 billion of that balance remains. A little over 21% of the remaining balance is delinquent, against 4.7% for loans that were never modified. Trepp counts 966 modified loans since January 2022. The peak year was 2025, with 281 loans carrying $28.4 billion; through October 2026 the count is 141 loans and $17.4 billion.",
       significance: "A modification is often the alternative to a foreclosure suit or a receiver, and these figures measure how often it has not held. Borrowers negotiating an extension and lenders weighing a workout against enforcement can use the gap between 21% and 4.7% as a benchmark. The figures are Trepp's CMBS data as reported by CRE Daily, not the whole commercial mortgage market.",
       tags: ["cmbs", "loan modifications", "delinquency", "special servicing", "trepp"]
+    },
+    {
+      id: "trend-037",
+      title: "Trepp: 42.7% of the $71.2B in CMBS Special Servicing Had Been There at Least Two Years as of October",
+      category: "lending-foreclosure",
+      date: "2026-11-25",
+      scope: "U.S. CMBS loans in special servicing as of October 2026 (Trepp data, as reported by CRE Daily)",
+      metric: "42.7% of the $71.2B in special servicing there at least two years ($30.4B); 30.6% two years ago and 34.2% last October; overall rate 11.74%; liquidations 23.3% of resolved balance",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/newsletters/national/issue/cmbs-special-servicing-backlog-ages-as-43-of-loans-top-two-years/",
+      summary: "CRE Daily reports, citing Trepp, that 42.7% of the $71.2B in CMBS special servicing, or $30.4B, had been there at least two years as of October. That share was 30.6% two years ago and 34.2% last October, and the overall special servicing rate is 11.74%. Liquidations reached 23.3% of resolved balance, the most since 2022.",
+      significance: "A growing share of specially serviced CMBS debt has gone two years without a resolution, and more of what does resolve is being liquidated. Borrowers and guarantors on loans that have sat with a special servicer should expect less patience for further extensions, and lenders and servicers should prepare for more foreclosure suits and receiver motions on those loans. The figures are Trepp's CMBS data as reported by CRE Daily, not the whole commercial mortgage market.",
+      tags: ["cmbs", "special servicing", "trepp", "liquidations", "foreclosure"]
     }
   ],
 
