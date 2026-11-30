@@ -322,6 +322,38 @@ skipped for any individual filing, only how much reading it takes to reach
 the same answer the second and third time a quarter's disclosure repeats
 itself.
 
+## Securities-suit wire reminders: the same class action, a new law firm, every few weeks (added 2026-11-30)
+
+ops/securities-suit-leads.json carries one entry per press-release URL, but
+several plaintiff firms routinely put out their own "lead plaintiff deadline"
+or "investors encouraged to contact us" wire for the exact same underlying
+securities class action, each with a different key/URL and `firstSeen` date,
+weeks apart. Checked ops/leads-handled.json: Millrose Properties, Inc.
+(ticker MRP) was independently read and skipped as "not a new filing, just a
+deadline reminder" four separate times -- 2026-10-08 (Kirby McInerney
+investigation notice), 2026-11-13 (Kaplan Fox), and twice more on 2026-11-29
+(Rosen, then Kaplan Fox again) for the same case, Rubenstein v. Millrose
+Properties, Inc. Arbor Realty Trust hit the same shape twice on 2026-11-20
+(Kaplan Fox, then Frank R. Cruz). Every lead already carries `ticker`,
+`company` and `cik` fields, so the company is always identifiable even
+though the `key`/`url` differ every time.
+
+Before spending a full read on a new WIRE_LEADS entry (a "deadline,"
+"notifies investors," or "investigation" release), check whether the same
+`ticker`/`company`/`cik` already has a skip recorded in
+ops/leads-handled.json for its underlying class action (search the action
+text for the company name or ticker). If so, this is the same already-
+evaluated case re-announced by a different firm or a later deadline --
+confirm there's no new filed suit, judgment or settlement figure in the new
+release's own headline/text (a firm's reminder occasionally does carry real
+news, e.g. a settlement announcement), and if not, record it as a duplicate
+in the skip's action text ("duplicate lead-plaintiff-deadline reminder for
+the same already-evaluated <Company> class action, see <date> skip") rather
+than re-deriving "not CRE-specific enough to write up" or "no new
+development" from scratch. This doesn't change what gets published for any
+individual release, only how much reading it takes to reach the same answer
+the second, third and fourth time one company's class action resurfaces.
+
 ## What we have learned
 
 <!-- The self-improvement routine adds dated lines here: what changed in the digest's guidance and what happened to the news metrics afterwards. -->
