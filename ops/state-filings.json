@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-11-30T03:40:52+00:00",
+ "updatedAt": "2026-12-01T00:20:56+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "265200525606",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-11-25",
+   "caseName": "3BN HOLDINGS, LLC v. JOHN GRAY MINISTRIES, INC",
+   "plaintiffs": [
+    "3BN HOLDINGS, LLC"
+   ],
+   "defendants": [
+    "JOHN GRAY MINISTRIES, INC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "3bn-holdings-llc-v-john-gray-ministries-inc-tx-harris-265200525606"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",

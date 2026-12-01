@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-11-30T03:40:05+00:00",
+ "updatedAt": "2026-12-01T00:20:09+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Pittsburg Tank & Tower Group, Inc. v. PERC Development, LLC",
+   "court": "District Court, W.D. Louisiana",
+   "courtId": "lawd",
+   "docketNumber": "6:26-cv-05008",
+   "dateFiled": "2026-11-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75241709/pittsburg-tank-tower-group-inc-v-perc-development-llc/",
+   "docketId": 75241709,
+   "suitNature": "",
+   "cause": "",
+   "slug": "pittsburg-tank-tower-group-inc-v-perc-development-llc-lawd-6-26-cv-05008",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "P & R Properties and Design LLC v. Ace Funding Source LLC",
+   "court": "District Court, S.D. New York",
+   "courtId": "nysd",
+   "docketNumber": "1:26-cv-10505",
+   "dateFiled": "2026-11-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75243551/p-r-properties-and-design-llc-v-ace-funding-source-llc/",
+   "docketId": 75243551,
+   "suitNature": "",
+   "cause": "",
+   "slug": "p-r-properties-and-design-llc-v-ace-funding-source-llc-nysd-1-26-cv-10505",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Fisherville Properties LLC v. United States Liability Insurance Company",
    "court": "District Court, E.D. Wisconsin",
