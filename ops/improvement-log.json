@@ -2554,6 +2554,26 @@
       },
       "checkAfter": "2026-12-08",
       "status": "watching"
+    },
+    {
+      "id": "imp-106",
+      "date": "2026-12-01",
+      "track": "subscription",
+      "title": "coverage.html now describes the Court Outcomes (opinion-mining) dataset",
+      "why": "Step 2: no watching entry due today (second run) -- earliest remaining checkAfter is imp-088's 2026-12-05 (confirmed against ops/improvement-log.json); nothing new to judge. Audit clean (989 pages, missingDescription 3, same already-explained noindex set; check_case_fields.py OK, 380 matters). Step 3: goal_scoreboard.py mostBehind was calculator/conversion/traffic/news (gaps 0.636/0.617/0.185/0.0). Checked the 7-day-no-change rule before mostBehind order: subscription's last tracked change was imp-094 (2026-11-24), 7 days ago, which forces subscription first regardless of mostBehind rank; calculator (imp-102, open until 2026-12-13) is also blocked by 'one open experiment per goal' regardless. Re-audited the subscription checklist's 5 items against the live site rather than re-citing an old verdict: items 1/3/4 (sample alert/report, procurement/data-security, operational+public monitoring reliability) all re-checked current and complete -- scripts/health_check.py's WORKFLOWS dict now covers every scheduled workflow in .github/workflows/ (diffed directly; the only unwatched files are push-triggered or workflow_dispatch-only, correctly excluded), and no commit has touched js/auth.js, js/supabase-client.js, js/digest-prefs.js, js/alert-slack.js or supabase/ since imp-094 (checked with a deepened, non-shallow git log). Item 5 ('coverage depth stated honestly') had a real, previously-unflagged gap: coverage.html's three existing cards (the litigation tracker, Distress Radar/Bank CRE Stress, and the account-level disclosures) never mentioned outcomes.html's opinion-mining dataset at all -- 10,268 real court opinions (js/opinion-outcomes.json, generated 2026-11-30) mined from CourtListener's bulk data and broken out by category and state, used for the Case Value Calculator's own backtest work. A buyer evaluating coverage depth from coverage.html alone would never learn this dataset exists.",
+      "files": [
+        "coverage.html",
+        "scripts/prerender.ts"
+      ],
+      "commit": "bc8940c215d62cd0e85a2d85755715b32c9fa708",
+      "metric": "none (no dedicated subscription metric in goals.json, same as imp-082/imp-094/imp-099)",
+      "window": "next prerender run",
+      "baseline": {
+        "note": "cov-outcomes/cov-outcomes-states cards did not exist before this change",
+        "date": "2026-12-01"
+      },
+      "checkAfter": "2026-12-02",
+      "status": "watching"
     }
   ]
 }
