@@ -426,6 +426,34 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
   } catch { /* radar or bank-cre data not present in this checkout */ }
 }
 
+// ---- coverage.html: Court Outcomes (opinion-mining) coverage -----------
+// outcomes.html's opinion-mining dataset (scripts/mine_opinions.py onward,
+// 10,268 written court opinions as of 2026-11-30) was never described on
+// coverage.html, the one page subscription-readiness checklist item 5
+// (ops/improvement-playbook.md) asks to state coverage depth honestly.
+{
+  const f = "coverage.html";
+  let h = await Deno.readTextFile(f);
+  try {
+    type OutcomeCat = { cases: number; states: Record<string, unknown>; years: [number, number] };
+    const oo = JSON.parse(await Deno.readTextFile("js/opinion-outcomes.json")) as {
+      generated: string; opinions: number; minN: number; categories: Record<string, OutcomeCat>;
+    };
+    const cats = Object.entries(oo.categories);
+    const allStates = new Set<string>();
+    for (const [, c] of cats) for (const s of Object.keys(c.states)) allStates.add(s);
+    const rows = cats.map(([id, c]) => [cat(id).label, c.cases] as const).sort((a, b) => b[1] - a[1]);
+    const row = (k: string, v: string, note = "") => `<tr><td style="padding:10px 0; border-bottom:1px solid var(--border-soft);">${k}${note ? `<div class="text-muted" style="font-size:12px; margin-top:2px;">${note}</div>` : ""}</td><td class="mono" style="padding:10px 0; border-bottom:1px solid var(--border-soft); text-align:right; white-space:nowrap; vertical-align:top;">${v}</td></tr>`;
+    const table = `<table style="width:100%; border-collapse:collapse; font-size:14px;"><tbody>` +
+      row("Written court opinions mined", oo.opinions.toLocaleString("en-US"), "CourtListener's public bulk data, 2000&ndash;2026; totals only, case-level data not published") +
+      rows.map(([l, n]) => row(esc(l), n.toLocaleString("en-US"))).join("") +
+      `</tbody></table>`;
+    h = fill(h, "cov-outcomes", table, f);
+    h = fill(h, "cov-outcomes-states", `<p style="font-size:14px; margin:0;">At least one opinion exists in <strong>${allStates.size} states</strong>; a state/category only gets its own page at ${oo.minN}+ opinions. Outcome data last generated ${esc(oo.generated)}.</p>`, f);
+    await Deno.writeTextFile(f, h); written.push(f);
+  } catch { /* opinion-outcomes data not present in this checkout */ }
+}
+
 // ---- alert-log.html: freshness of the Distress Radar / Bank CRE Stress
 // feeds (subscription checklist item 4: "monitoring reliability shown
 // publicly ... uptime of the daily jobs"). health_check.py (2026-11-20)
