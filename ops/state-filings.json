@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-01T00:20:56+00:00",
+ "updatedAt": "2026-12-01T11:09:59+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-059283",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-11-30",
+   "caseName": "NAHOMY LLC v. CENTAURAUS GROUP INC",
+   "plaintiffs": [
+    "NAHOMY LLC"
+   ],
+   "defendants": [
+    "CENTAURAUS GROUP INC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-11-30",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261130.csv",
+   "slug": "nahomy-llc-v-centauraus-group-inc-fl-hillsborough-26-cc-059283"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",
