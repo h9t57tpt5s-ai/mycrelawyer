@@ -2230,7 +2230,7 @@
     },
     "0002071778-26-000058:frmi-20260930.htm": {
       "at": "2026-11-13",
-      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Pe\u00f1a and Summers) is an equity/employment dispute with individual parties, not CRE"
+      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Peña and Summers) is an equity/employment dispute with individual parties, not CRE"
     },
     "opinion:11060461": {
       "at": "2026-11-13",
@@ -2558,7 +2558,7 @@
     },
     "opinion:11064355": {
       "at": "2026-11-18",
-      "action": "skipped: borderline scope \u2014 DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
+      "action": "skipped: borderline scope — DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
     },
     "opinion:11065705": {
       "at": "2026-11-19",
@@ -2882,7 +2882,7 @@
     },
     "opinion:11067772": {
       "at": "2026-11-20",
-      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. \u2014 individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
+      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. — individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
     },
     "petition:https://www.courtlistener.com/docket/75149152/roque-estate-development-llc/": {
       "at": "2026-11-24",
@@ -3431,6 +3431,46 @@
     "beat:2026-11-30-22utc": {
       "at": "2026-11-30",
       "action": "22:00 UTC big-players beat (PM run). Repo CLAUDE.md's 2026-11-16 rule (cloud routines never publish matters; queue leads in ops/digest-leads.json instead) applies, overriding the digest prompt's own Steps 2-4; also skipped the digest prompt's Step 4E (Market Signals) per CLAUDE.md and the playbook -- this environment cannot open web pages so drafted quotes don't verify. Structured feeds all already fully triaged by the 06:00 and 12:00 UTC runs today: both ops/fresh-filings.json petitions already skipped 2026-11-29; ops/federal-suits.json newest entry 2026-11-25, outside the 3-day window; ops/sec-litigation-leads.json newest firstSeen 2026-11-24, outside the window; ops/securities-suit-leads.json's 2 newest entries (firstSeen 2026-11-29, Rosen/Kaplan Fox Millrose Properties deadline reminders) confirmed already skipped 2026-11-29 as duplicate reminders of an out-of-scope residential SFR case; ops/docket-activity.json has zero unhandled ruling/closed events. Spent this run's own beat effort (REIT securities suits actually filed, sponsor/fund disputes, JV fights at major owners, brokerage/proptech suits, SEC and state enforcement) plus a New Hampshire geographic-diversity search (NH has only 2 tracked matters; Wyoming/Rhode Island/Alaska/Vermont/North Dakota/Montana/South Dakota/Connecticut/Idaho/New Mexico/Utah were already tried by other runs this week). No genuinely new, dated, unduplicated, verifiable candidate cleared the bar. Found again but already queued (do not re-queue): Arbor Realty Trust securities suit and GO Residential REIT v. H&R REIT, both already in ops/digest-leads.json from the 17:12 UTC run today. Found again but already published (confirmed by name search in js/data.js, do not queue): the Phoenix/American Hospitality Properties REIT securities class action. Checked and left out as stale with no fresh development (all genuine, unduplicated, NH-based CRE disputes, but 5-9+ months old by report and no ruling/update found): North Side Realty Trust v. NH Liquor Commission (Hillsborough Superior Court, commercial lease-termination suit over a March 2026 sprinkler loss, Union Leader/WMUR); Tatro Road Realty LLC v. Goodell (Cheshire County Superior Court, $1.625M Keene apartment-building purchase-rescission suit filed June 17, 2026, motion to dismiss Aug. 21, 2026, mykeenenow.com); Plymouth Industrial REIT adviser-fee suit over its $2.1B take-private deal (Law360, Jan. 12, 2026, paywalled); a REIT shareholders' delayed-liquidation suit (MLex, Aug. 7, 2026, paywalled, conflicts with an earlier 2025 dismissal report, unresolved without the docket). Dead ends: general searches for sponsor/fund-investor suits, developer JV fights, brokerage suits and proptech suits returned only stale (pre-November) matters already reported on; the CoStar/CBRE/Colliers antitrust suit and a Compass 15-listing-services suit surfaced but are not clearly CRE litigation in this site's sense; no November 2026 SEC litigation release against a real estate company found. Nothing added to ops/digest-leads.json this run."
+    },
+    "petition:https://www.courtlistener.com/docket/75243795/westpoint-village-shopping-center-i-llc/": {
+      "at": "2026-12-01",
+      "action": "skipped: no coverage found explaining the filing (Westpoint Village Shopping Center I, LLC, D.S.C. Ch. 11, 26-05582, filed 2026-11-30; no secondary reporting found on this debtor or any shopping center property)"
+    },
+    "petition:https://www.courtlistener.com/docket/75242078/ajmd-realty-llc/": {
+      "at": "2026-12-01",
+      "action": "skipped: no coverage found explaining the filing (A.J.M.D. Realty, LLC, M.D. Ga. Ch. 11, 26-11312, filed 2026-11-30; no secondary reporting found on this debtor)"
+    },
+    "petition:https://www.courtlistener.com/docket/75241601/495-north-ave-llc/": {
+      "at": "2026-12-01",
+      "action": "skipped: no coverage found explaining the filing (495 North Ave LLC, N.D. Ga. Ch. 11, 26-66126, filed 2026-11-30; search surfaced only unrelated same-named debtors in other states, no match for this entity)"
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75241709/pittsburg-tank-tower-group-inc-v-perc-development-llc/": {
+      "at": "2026-12-01",
+      "action": "skipped: no coverage found (Pittsburg Tank & Tower Group, Inc. v. PERC Development, LLC, W.D. La., filed 2026-11-30); no named major player, one targeted search found nothing (search engine returned an unrelated CEQA/data-center case from Pittsburg, CA)"
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75243551/p-r-properties-and-design-llc-v-ace-funding-source-llc/": {
+      "at": "2026-12-01",
+      "action": "skipped: no coverage found (P & R Properties and Design LLC v. Ace Funding Source LLC, S.D.N.Y., filed 2026-11-30); Ace Funding Source appears to be a merchant-cash-advance/receivables financer that routinely sues small businesses for breach of contract (several unrelated Ace suits turned up) -- likely a debt-collection-style dispute out of this site's scope even if coverage existed, not just unreported"
+    },
+    "opinion:11145023": {
+      "at": "2026-12-01",
+      "action": "skipped: not commercial real estate -- Liberty Dialysis-Hawaii, LLC v. Health Management Network, Inc. (Haw. ICA, CAAP-24-0000193, 2026-11-30) is a health-insurance-plan reimbursement/third-party dispute between a dialysis provider and health plans; matchedTerms 'hotel' came from a party name (AFL Hotel and Restaurant Workers Health and Welfare Trust Fund, a union benefits trust), not a real estate fact"
+    },
+    "opinion:11141696": {
+      "at": "2026-12-01",
+      "action": "residential mortgage foreclosure (caseName pattern), not read -- Eaglebank v. Yajia Hu Schwartz Revocable Trust (10th Cir., 2026-11-30); matchedTerms exactly ['foreclos','mortgage'], defendant is an individual's revocable trust with no LLC/Inc/Corp/LLP/Partners/Group/Realty suffix on either side, matching the playbook's established skip-without-reading pattern"
+    },
+    "opinion:11141691": {
+      "at": "2026-12-01",
+      "action": "skipped: not real estate -- Center for Biological Diversity v. EPA (9th Cir., 2026-11-30) is an environmental/EPA-regulatory case with no real estate dispute on its face; matchedTerms 'foreclos'/'industrial' did not reflect the case's actual subject"
+    },
+    "opinion:11139808": {
+      "at": "2026-12-01",
+      "action": "matter lead queued to ops/digest-leads.json -- Shanghai Commercial Bank Limited v. Yihe Forbes, LLC (Mass. SJC, SJC-13879, decided 2026-11-30): public-health receivership sale of a 19-acre Chelsea Creek commercial property for .36M to Massachusetts Audubon Society, owner's appeal of the sale. Read opinion text directly (truncated 12,000/45,024 chars) plus WebSearch corroboration (Boston Globe, Axios, Winthrop Transcript, Banker & Tradesman)"
+    },
+    "beat:2026-12-01-06utc": {
+      "at": "2026-12-01",
+      "action": "06:00 UTC lending-and-distress beat (AM run). Structured feeds: 3 of 5 ops/fresh-filings.json petitions were new (Westpoint Village Shopping Center I LLC SC, A.J.M.D. Realty LLC GA, 495 North Ave LLC GA, all filed 2026-11-30) -- one targeted search each found no coverage, all skipped (the other 2, Colangelo Massachusetts Real Estate and 32-42 55th Street Realty, were already skipped 2026-11-29). ops/federal-suits.json had 2 filings within the 3-day window (Pittsburg Tank & Tower Group v. PERC Development LLC, W.D. La.; P & R Properties and Design LLC v. Ace Funding Source LLC, S.D.N.Y., both filed 2026-11-30) -- neither named a major player, one search each found no coverage, skipped. ops/sec-litigation-leads.json had zero entries with firstSeen in the last 3 days. ops/securities-suit-leads.json's newest entries (firstSeen 2026-11-29, Rosen/Kaplan Fox Millrose Properties deadline reminders) were already skipped 2026-11-29 as duplicate reminders of an out-of-scope residential SFR/land-banking case (Rubenstein v. Millrose, S.D. Fla.) -- confirmed no new filing or settlement in the headlines, nothing new to record. ops/docket-activity.json / ops/docket-activity-handled.json: all 23 events already handled, zero unhandled. ops/opinion-leads.json had 4 unhandled leads: Liberty Dialysis-Hawaii v. Health Management Network (not CRE, a dialysis-reimbursement dispute; 'hotel' term came from an unrelated union trust fund's name), Eaglebank v. Yajia Hu Schwartz Revocable Trust (residential mortgage foreclosure caseName pattern, skipped without reading per playbook rule), Center for Biological Diversity v. EPA (not real estate), and Shanghai Commercial Bank Limited v. Yihe Forbes, LLC (Mass. SJC-13879, 2026-11-30) -- a genuine, well-corroborated commercial real estate receivership-sale ruling, queued as a lead. This run's own lending/distress beat search found one additional strong candidate: Wells Fargo's foreclosure (for a CMBS trust) on Workspace Property Trust's ~143-146 office/industrial-property portfolio (~.23-1.28B unpaid principal) across AZ/FL/MN/PA (Bisnow, CRE Daily) -- queued as a lead, flagging that the exact Hennepin County, MN filing date could not be confirmed from search snippets and needs a direct source check by the newsroom. Geographic-diversity search this run: Washington, DC (2 tracked matters) -- found only stale (2024-2025) or vaguely-dated 2026 roundup items (an October 2026 deed-in-lieu transfer near Capital One Arena, a June 2026 GSA-tenancy bankruptcy/foreclosure roundup with no property named) with no filing/ruling specific enough to queue; not added. Other rejected/stale candidates from the general lending/distress search: Greystone (Chicago multifamily CMBS foreclosure, June 2026), Rialto/Jenel Loop retail foreclosure (April 2026), SitusAMC Loop office tower foreclosure, Rialto/Accesso Partners (Sept. 2024) -- all months-old roundup items, not fresh."
     }
   }
 }
