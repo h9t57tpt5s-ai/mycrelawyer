@@ -2346,7 +2346,15 @@
         "date": "2026-11-24"
       },
       "checkAfter": "2026-12-01",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-01",
+        "value": {
+          "newsletterSignups7": 0,
+          "signUps7": 0
+        },
+        "note": "Both dropped to 0 from baselines of 2/3 (-100%, clears 25% threshold), but ops/metrics/history/last1Day shows newsletterSignups and signUps have been 0 on every single day since 2026-11-24 (the ship date) through today, with no pre-ship vs post-ship contrast at all -- not attributable to the change either way. Root cause found this run: scripts/build_weekly_issues.ts (run by prerender.yml on every push) regenerates brief-2026-09-28.html through brief-2026-11-16.html from a template whose own line 106 still had the pre-imp-093 \"Subscribe free\" link-out, silently overwriting imp-093's hand-edit within hours of it shipping (git show e255ff798 on brief-2026-09-28.html, a prerender-bot commit from 2026-11-24 06:26 UTC). Only brief-2026-09-21.html (the hand-written shell this script reads as a template but never itself overwrites) actually kept the embedded form; every other issue page, including every one generated since, has shown the old link the entire time. The experiment was never actually live past its first few hours, so this verdict is a measurement artifact, not evidence the embedded-form idea itself failed. Not reverted (there is nothing to revert -- imp-093's files were already overwritten by the bot, and this run fixed the real cause)."
+      }
     },
     {
       "id": "imp-094",
@@ -2525,6 +2533,26 @@
       "window": "7 days",
       "baseline": "0.015 (2026-11-29 snapshot, ops/metrics/goals.json)",
       "checkAfter": "2026-12-07",
+      "status": "watching"
+    },
+    {
+      "id": "imp-105",
+      "date": "2026-12-01",
+      "track": "conversion",
+      "title": "Fixed build_weekly_issues.ts so the embedded newsletter form on Brief archive pages actually survives prerendering",
+      "why": "Step 2: judging imp-093 (checkAfter today) surfaced that its embedded-newsletter-form change had been silently overwritten by the very builder that regenerates these pages on every push, so the real root cause (not the idea) was the thing worth fixing this run -- see imp-093's verdict. Step 3: goal_scoreboard.py mostBehind was conversion/calculator/traffic/news (gaps 0.75/0.646/0.32/0.0). Last 2 log entries (imp-103 traffic, imp-104 news) excluded both from the 'last 2 runs' rule, leaving conversion (mostBehind #1) and calculator (#2) as candidates. Calculator's calculatorViews7 is covered by imp-102's still-open watcher (until 2026-12-13); conversion's signUps7/newsletterSignups7 watcher (imp-093) was just closed by this run's own judgment, so conversion is now the first unblocked, mostBehind-ranked goal -- and follows7 remains G17's structural NEEDS JEFF, unrelated to this fix. Chose this over a fresh conversion experiment because it's a measurement-problem fix in the backlog's own sense: imp-093's idea has never actually been tested, and a new, different conversion change this run would add a second confound before the first one even got a real trial.",
+      "files": [
+        "scripts/build_weekly_issues.ts"
+      ],
+      "commit": "cd928c4e881f99d09d23608850a763d9fdb2bc3f",
+      "metric": "ops/metrics/goals.json conversion.metrics.newsletterSignups7 (secondary: signUps7)",
+      "window": "7 days",
+      "baseline": {
+        "newsletterSignups7": 0,
+        "signUps7": 0,
+        "date": "2026-12-01"
+      },
+      "checkAfter": "2026-12-08",
       "status": "watching"
     }
   ]
