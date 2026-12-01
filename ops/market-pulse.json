@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T18:59:23Z",
+  "generated": "2026-12-01T00:08:24Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -339,30 +339,30 @@
       "id": "fred-dgs10",
       "seriesId": "DGS10",
       "label": "10-year U.S. Treasury yield (constant maturity)",
-      "value": 4.85,
+      "value": 4.94,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-11-25",
+      "asOf": "2026-11-27",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-11-24",
-          "value": 4.91,
-          "change": -0.06,
+          "date": "2026-11-25",
+          "value": 4.85,
+          "change": 0.09,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-11-18",
-          "value": 5.07,
-          "change": -0.22,
+          "date": "2026-11-20",
+          "value": 4.92,
+          "change": 0.02,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-11-25",
-          "value": 4.01,
-          "change": 0.84,
+          "date": "2025-11-26",
+          "value": 4.0,
+          "change": 0.94,
           "changeUnit": "percentage points"
         }
       ],
