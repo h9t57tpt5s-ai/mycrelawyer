@@ -104,6 +104,10 @@
   "lat": 29.71763,
   "lon": -95.38047
  },
+ "2201, 2241 & 2251 harvard street, sacramento, ca 95815": {
+  "lat": 38.60744,
+  "lon": -121.4349
+ },
  "2213 hermann dr, houston, tx 77004": {
   "lat": 29.71759,
   "lon": -95.38031
@@ -170,6 +174,10 @@
  "3626, 3700, 3708 buena vista road, columbus, ga 31906": {
   "lat": 32.46174,
   "lon": -84.93071
+ },
+ "3708 lickridge lane north drive, indianapolis, in 46237": {
+  "lat": 39.7018,
+  "lon": -86.10456
  },
  "403 south raymond avenue, pasadena, ca 91105": {
   "lat": 34.13889,
