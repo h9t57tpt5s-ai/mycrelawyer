@@ -27,7 +27,7 @@
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"G & K Covenant Properties II, LLC — Chapter 11 case","description":"A Chapter 11 bankruptcy case for G & K Covenant Properties II, LLC opened in the U.S. Bankruptcy Court, N.D. Georgia on November 30, 2026 (case no. 26-66166). Court record, latest orders and case alerts.","url":"https://credocket.com/chapter-11/g-k-covenant-properties-ii-llc-ganb-26-66166.html","datePublished":"2026-11-30","dateModified":"2026-11-30","about":[{"@type":"Organization","name":"G & K Covenant Properties II, LLC"}],"publisher":{"@type":"Organization","name":"CREdocket","url":"https://credocket.com"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chapter 11 Watch","item":"https://credocket.com/bankruptcy-watch.html"},{"@type":"ListItem","position":2,"name":"G & K Covenant Properties II, LLC","item":"https://credocket.com/chapter-11/g-k-covenant-properties-ii-llc-ganb-26-66166.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"G & K Covenant Properties II, LLC — Chapter 11 case","description":"A Chapter 11 bankruptcy case for G & K Covenant Properties II, LLC opened in the U.S. Bankruptcy Court, N.D. Georgia on November 30, 2026 (case no. 26-66166). Court record, latest orders and case alerts.","url":"https://credocket.com/chapter-11/g-k-covenant-properties-ii-llc-ganb-26-66166.html","datePublished":"2026-11-30","dateModified":"2026-12-01","about":[{"@type":"Organization","name":"G & K Covenant Properties II, LLC"}],"publisher":{"@type":"Organization","name":"CREdocket","url":"https://credocket.com"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Chapter 11 Watch","item":"https://credocket.com/bankruptcy-watch.html"},{"@type":"ListItem","position":2,"name":"G & K Covenant Properties II, LLC","item":"https://credocket.com/chapter-11/g-k-covenant-properties-ii-llc-ganb-26-66166.html"}]}]}</script>
   </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -165,6 +165,7 @@
       <div><div class="label">Case number</div><div class="value">26-66166</div></div>
       <div><div class="label">Case opened</div><div class="value">November 30, 2026</div></div>
       <div><div class="label">Chapter</div><div class="value">11</div></div>
+      <div><div class="label">Docket status</div><div class="value">Open</div></div>
     </div>
 
     <p class="body-text">A Chapter 11 bankruptcy case for G &amp; K Covenant Properties II, LLC was opened in the U.S. Bankruptcy Court, N.D. Georgia on November 30, 2026, case no. 26-66166, according to the federal court record.</p>
@@ -175,8 +176,10 @@
 
     <h2 class="matter-h2" style="margin-top:32px;">Latest orders and rulings</h2>
     
-    <p class="text-secondary">Not checked yet.</p>
-    <p class="text-secondary docket-activity-note">Orders, judgments, dismissals and closings from the docket via CourtListener. CREdocket checks each case daily for its first 30 days, and for as long as anyone follows it. Entries reach CourtListener with some delay, and not every entry does.</p>
+    <ul class="docket-activity-list">
+      <li><span class="docket-activity-date">Dec 1, 2026</span><span class="docket-activity-text"><a href="https://www.courtlistener.com/docket/75251997/4/g-k-covenant-properties-ii-llc/" target="_blank" rel="noopener">Order Setting Deadlines for Debtor to Correct Filing Deficiencies (Non-Individual)</a> <span class="docket-activity-no">No. 4</span></span></li>
+    </ul>
+    <p class="text-secondary docket-activity-note">Orders, judgments, dismissals and closings from the docket via CourtListener, checked Dec 2, 2026. CREdocket checks each case daily for its first 30 days, and for as long as anyone follows it. Entries reach CourtListener with some delay, and not every entry does.</p>
 
     <div class="matter-cta-row">
       <div class="card matter-cta" data-follow-box data-follow="{&quot;docketId&quot;:75251997,&quot;label&quot;:&quot;G &amp; K Covenant Properties II, LLC (Chapter 11, N.D. Georgia)&quot;,&quot;path&quot;:&quot;/chapter-11/g-k-covenant-properties-ii-llc-ganb-26-66166.html&quot;}">
@@ -318,6 +321,55 @@
         "</tbody></table></div>";
       el.innerHTML = table;
     }).catch(function () { /* leave the prerendered table in place */ });
+  })();
+
+  // Per-source ingestion freshness: each pull job's own output file carries
+  // its own "updatedAt"/"generated" timestamp, read live from the browser
+  // the same way the flagship-feed table above is. A job that keeps
+  // succeeding on paper (its workflow run is green) but stops actually
+  // writing new data -- as happened to the Texas foreclosure-sale pull when
+  // continue-on-error masked a CI dependency failure -- shows up here as a
+  // growing day count instead of staying invisible.
+  (function () {
+    var el = document.getElementById("al-ingest-freshness");
+    if (!el) return;
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function row(job, note, dateStr) {
+      var d = new Date(dateStr + "T00:00:00Z");
+      var days = Math.round((Date.now() - d.getTime()) / 86400000);
+      var stale = isNaN(days) || days > 2;
+      var status = isNaN(days) ? "Unknown" : (stale ? days + " days since last refresh" : "Current");
+      return "<tr><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;\">" + esc(job) + "<div class=\"text-muted\" style=\"font-size:12px; margin-top:2px;\">" + esc(note) + "</div></td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;\">" + esc(dateStr) + "</td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;" + (stale ? " color:#b45309;" : "") + "\">" + esc(status) + "</td></tr>";
+    }
+    Promise.all([
+      fetch("ops/ch11-petitions.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/federal-suits.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/state-filings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/cmbs-distress.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/tx-foreclosures.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/docket-activity.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/opinion-leads.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/sec-litigation-leads.json", { cache: "no-cache" }).then(function (r) { return r.json(); })
+    ]).then(function (results) {
+      var ch11 = results[0], suits = results[1], state = results[2], cmbs = results[3], tx = results[4], docket = results[5], opinions = results[6], sec = results[7];
+      var table = "<div style=\"overflow-x:auto;\"><table style=\"width:100%; border-collapse:collapse; font-size:13.5px;\"><thead><tr><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;\">Feed</th><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left; white-space:nowrap;\">Last refreshed</th><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;\">Status</th></tr></thead><tbody>" +
+        row("Chapter 11 petitions (nationwide)", "scripts/ingest_court_filings.py, twice daily", String(ch11.updatedAt).slice(0, 10)) +
+        row("New federal civil suits", "scripts/ingest_court_filings.py, twice daily", String(suits.updatedAt).slice(0, 10)) +
+        row("State court filings (Hillsborough FL, Harris TX & other free sources)", "scripts/pull_state_filings.py, twice daily", String(state.updatedAt).slice(0, 10)) +
+        row("CMBS distress events", "scripts/pull_cmbs_distress.py, twice daily", String(cmbs.generated).slice(0, 10)) +
+        row("Texas foreclosure-sale notices", "scripts/pull_tx_foreclosures.py, twice daily", String(tx.generated).slice(0, 10)) +
+        row("Counterparty docket activity", "scripts/track_dockets.py, daily", String(docket.updatedAt).slice(0, 10)) +
+        row("Court opinion leads", "scripts/pull_opinions.py, twice daily", String(opinions.updatedAt).slice(0, 10)) +
+        row("SEC & wire litigation leads", "scripts/pull_leads.py, up to 4x daily", String(sec.updatedAt).slice(0, 10)) +
+        "</tbody></table></div>";
+      el.innerHTML = table;
+    }).catch(function () {
+      el.innerHTML = "<p class=\"text-muted\" style=\"font-size:13px; margin:0;\">Could not load the live freshness data just now &mdash; try again shortly.</p>";
+    });
   })();
 </script>
 </body>

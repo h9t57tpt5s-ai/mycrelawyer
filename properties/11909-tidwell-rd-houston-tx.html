@@ -150,7 +150,7 @@
   <div class="container" style="max-width:860px;">
     <nav class="matter-crumbs" aria-label="Breadcrumb"><a href="/texas-foreclosures.html">Texas Foreclosure Sales</a><span aria-hidden="true">/</span><span>Properties</span></nav>
     <h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">11909 Tidwell Rd (Houston, TX): Foreclosure Sale Notice</h1>
-    <p class="lede mt-16">The Harris County Clerk posted a notice that this commercial property is scheduled to be sold at a trustee's foreclosure sale on Tuesday, December 1, 2026. A posted sale can be postponed or called off before it happens, for example if the loan is brought current or the owner files for bankruptcy.</p>
+    <p class="lede mt-16">The Harris County Clerk posted a notice that this commercial property was scheduled to be sold at a trustee's foreclosure sale on Tuesday, December 1, 2026. A posted sale can be postponed or called off before it happens, for example if the loan is brought current or the owner files for bankruptcy.</p>
   </div>
 </header>
 
@@ -160,7 +160,7 @@
     <ul class="entity-matters" style="list-style:none; padding:0; display:grid; gap:16px;">
       <li class="card entity-matter">
         <div class="entity-matter-meta" style="display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--text-muted); margin-bottom:8px;"><span>Sale date December 1, 2026</span><span>Notice of trustee's sale</span><span>Harris County, TX</span></div>
-        <h2 class="matter-h2">Scheduled for foreclosure sale December 1, 2026</h2>
+        <h2 class="matter-h2">Posted for foreclosure sale December 1, 2026</h2>
         <p class="text-secondary">Lender named in the notice: New Era Life Insurance Company. Original loan amount: $9,100,000. Texas trustee's sales are held on the first Tuesday of the month, between 10 a.m. and 4 p.m., at the place the county designates.</p>
         <p class="text-muted" style="font-size:13px;">Source: <a href="https://www.cclerk.hctx.net/Applications/WebSearch/FRCL_R.aspx" rel="nofollow noopener" target="_blank">Harris County Clerk foreclosure notice search, December 2026 sales, document FRCL-2026-8536</a>. Matched to the appraisal roll by reserve and subdivision.</p>
       </li>
@@ -268,6 +268,55 @@
         "</tbody></table></div>";
       el.innerHTML = table;
     }).catch(function () { /* leave the prerendered table in place */ });
+  })();
+
+  // Per-source ingestion freshness: each pull job's own output file carries
+  // its own "updatedAt"/"generated" timestamp, read live from the browser
+  // the same way the flagship-feed table above is. A job that keeps
+  // succeeding on paper (its workflow run is green) but stops actually
+  // writing new data -- as happened to the Texas foreclosure-sale pull when
+  // continue-on-error masked a CI dependency failure -- shows up here as a
+  // growing day count instead of staying invisible.
+  (function () {
+    var el = document.getElementById("al-ingest-freshness");
+    if (!el) return;
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function row(job, note, dateStr) {
+      var d = new Date(dateStr + "T00:00:00Z");
+      var days = Math.round((Date.now() - d.getTime()) / 86400000);
+      var stale = isNaN(days) || days > 2;
+      var status = isNaN(days) ? "Unknown" : (stale ? days + " days since last refresh" : "Current");
+      return "<tr><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;\">" + esc(job) + "<div class=\"text-muted\" style=\"font-size:12px; margin-top:2px;\">" + esc(note) + "</div></td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;\">" + esc(dateStr) + "</td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;" + (stale ? " color:#b45309;" : "") + "\">" + esc(status) + "</td></tr>";
+    }
+    Promise.all([
+      fetch("ops/ch11-petitions.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/federal-suits.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/state-filings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/cmbs-distress.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/tx-foreclosures.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/docket-activity.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/opinion-leads.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
+      fetch("ops/sec-litigation-leads.json", { cache: "no-cache" }).then(function (r) { return r.json(); })
+    ]).then(function (results) {
+      var ch11 = results[0], suits = results[1], state = results[2], cmbs = results[3], tx = results[4], docket = results[5], opinions = results[6], sec = results[7];
+      var table = "<div style=\"overflow-x:auto;\"><table style=\"width:100%; border-collapse:collapse; font-size:13.5px;\"><thead><tr><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;\">Feed</th><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left; white-space:nowrap;\">Last refreshed</th><th style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;\">Status</th></tr></thead><tbody>" +
+        row("Chapter 11 petitions (nationwide)", "scripts/ingest_court_filings.py, twice daily", String(ch11.updatedAt).slice(0, 10)) +
+        row("New federal civil suits", "scripts/ingest_court_filings.py, twice daily", String(suits.updatedAt).slice(0, 10)) +
+        row("State court filings (Hillsborough FL, Harris TX & other free sources)", "scripts/pull_state_filings.py, twice daily", String(state.updatedAt).slice(0, 10)) +
+        row("CMBS distress events", "scripts/pull_cmbs_distress.py, twice daily", String(cmbs.generated).slice(0, 10)) +
+        row("Texas foreclosure-sale notices", "scripts/pull_tx_foreclosures.py, twice daily", String(tx.generated).slice(0, 10)) +
+        row("Counterparty docket activity", "scripts/track_dockets.py, daily", String(docket.updatedAt).slice(0, 10)) +
+        row("Court opinion leads", "scripts/pull_opinions.py, twice daily", String(opinions.updatedAt).slice(0, 10)) +
+        row("SEC & wire litigation leads", "scripts/pull_leads.py, up to 4x daily", String(sec.updatedAt).slice(0, 10)) +
+        "</tbody></table></div>";
+      el.innerHTML = table;
+    }).catch(function () {
+      el.innerHTML = "<p class=\"text-muted\" style=\"font-size:13px; margin:0;\">Could not load the live freshness data just now &mdash; try again shortly.</p>";
+    });
   })();
 </script>
 </body>
