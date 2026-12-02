@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-02T09:24:37+00:00",
+ "updatedAt": "2026-12-02T17:51:50+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Tower Semiconductor Ltd. v. Globalfoundries Inc.",
+   "court": "District Court, W.D. Texas",
+   "courtId": "txwd",
+   "docketNumber": "7:26-cv-00469",
+   "dateFiled": "2026-12-02",
+   "docketUrl": "https://www.courtlistener.com/docket/75289688/tower-semiconductor-ltd-v-globalfoundries-inc/",
+   "docketId": 75289688,
+   "suitNature": "",
+   "cause": "",
+   "slug": "tower-semiconductor-ltd-v-globalfoundries-inc-txwd-7-26-cv-00469",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "J Mike Riley Ranch Properties, LLC v. Canopius US Insurance, Inc.",
+   "court": "District Court, E.D. Texas",
+   "courtId": "txed",
+   "docketNumber": "4:26-cv-01818",
+   "dateFiled": "2026-12-02",
+   "docketUrl": "https://www.courtlistener.com/docket/75288988/j-mike-riley-ranch-properties-llc-v-canopius-us-insurance-inc/",
+   "docketId": 75288988,
+   "suitNature": "",
+   "cause": "",
+   "slug": "j-mike-riley-ranch-properties-llc-v-canopius-us-insurance-inc-txed-4-26-cv-01818",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "United States v. W And M Development Llc",
    "court": "District Court, D. Maryland",

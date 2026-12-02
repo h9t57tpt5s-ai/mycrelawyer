@@ -1,7 +1,48 @@
 {
- "updatedAt": "2026-12-01T11:09:59+00:00",
+ "updatedAt": "2026-12-02T17:52:49+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CA-012813",
+   "caseType": "Eminent domain",
+   "dateFiled": "2026-12-01",
+   "caseName": "Hillsborough County a political subdivision v. Mansour Industries Inc a Florida corporation et al.",
+   "plaintiffs": [
+    "Hillsborough County a political subdivision"
+   ],
+   "defendants": [
+    "Mansour Industries Inc a Florida corporation",
+    "Aliva Properties Inc a Florida corporation",
+    "Hillsborough County Tax Collector",
+    "Hillsborough County Property Appraiser"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-01",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261201.csv",
+   "slug": "hillsborough-county-a-political-subdivision-v-mansour-industries-inc-a-fl-hillsborough-26-ca-012813"
+  },
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-059608",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-01",
+   "caseName": "E.M. Corrigan LLC and H. Corrigan LLC v. Sindbad LLC",
+   "plaintiffs": [
+    "E.M. Corrigan LLC and H. Corrigan LLC"
+   ],
+   "defendants": [
+    "Sindbad LLC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-01",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261201.csv",
+   "slug": "e-m-corrigan-llc-and-h-corrigan-llc-v-sindbad-llc-fl-hillsborough-26-cc-059608"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",
@@ -20,6 +61,44 @@
    "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-11-30",
    "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261130.csv",
    "slug": "nahomy-llc-v-centauraus-group-inc-fl-hillsborough-26-cc-059283"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "261100529353",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-11-30",
+   "caseName": "COMPUTERSHARE DELAWARE TRUST COMPANY, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF EASY STREET MORTGAGE LOAN TRUST 2025-RTL2 v. PRYCELESS VENTURES TEXAS LLC",
+   "plaintiffs": [
+    "COMPUTERSHARE DELAWARE TRUST COMPANY, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF EASY STREET MORTGAGE LOAN TRUST 2025-RTL2"
+   ],
+   "defendants": [
+    "PRYCELESS VENTURES TEXAS LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "computershare-delaware-trust-company-not-in-its-individual-capacity-bu-tx-harris-261100529353"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "261100529654",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-11-30",
+   "caseName": "3415 ALBA LLC v. SPORTS 1121 LLC",
+   "plaintiffs": [
+    "3415 ALBA LLC"
+   ],
+   "defendants": [
+    "SPORTS 1121 LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "3415-alba-llc-v-sports-1121-llc-tx-harris-261100529654"
   },
   {
    "source": "harris_jp_tx",
@@ -331,16 +410,7 @@
    ],
    "sourceName": "Harris County Justice Courts, Public Data Extract",
    "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
-   "slug": "regalia-at-the-park-holdings-llc-v-arian-global-llc-tx-harris-261200502571",
-   "relatedCaseNumbers": [
-    "261200502563",
-    "261200502556",
-    "261200502538",
-    "261200502518",
-    "261200502487",
-    "261200502477",
-    "261200502454"
-   ]
+   "slug": "regalia-at-the-park-holdings-llc-v-arian-global-llc-tx-harris-261200502571"
   },
   {
    "source": "hillsborough_fl",
