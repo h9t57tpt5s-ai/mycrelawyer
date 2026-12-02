@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-471.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Quantum Park LLC and Ox LLC Sue Loudoun County for a Combined $344 million Over Data Center and Substation Denials</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-470.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
