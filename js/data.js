@@ -16077,6 +16077,19 @@ const RELAW_DATA = {
       summary: "CRE Daily reports, citing Trepp, that 42.7% of the $71.2B in CMBS special servicing, or $30.4B, had been there at least two years as of October. That share was 30.6% two years ago and 34.2% last October, and the overall special servicing rate is 11.74%. Liquidations reached 23.3% of resolved balance, the most since 2022.",
       significance: "A growing share of specially serviced CMBS debt has gone two years without a resolution, and more of what does resolve is being liquidated. Borrowers and guarantors on loans that have sat with a special servicer should expect less patience for further extensions, and lenders and servicers should prepare for more foreclosure suits and receiver motions on those loans. The figures are Trepp's CMBS data as reported by CRE Daily, not the whole commercial mortgage market.",
       tags: ["cmbs", "special servicing", "trepp", "liquidations", "foreclosure"]
+    },
+    {
+      id: "trend-038",
+      title: "CRED iQ: Reappraisals of 295 Securitized Apartment Loans Cut Values 33 Percent, and 57 Percent of the Loans Now Exceed the New Value",
+      category: "lending-foreclosure",
+      date: "2026-11-30",
+      scope: "U.S. securitized apartment loans reappraised January through October 2026 (CRED iQ analysis, as published by Commercial Observer)",
+      metric: "295 loans: $9.7 billion at securitization vs. $6.5 billion on new appraisals (down 33 percent); median property down 44 percent; 57 percent of the loans, carrying $3.7 billion of debt, exceed the new value",
+      source: "live",
+      sourceUrl: "https://commercialobserver.com/2026/11/2026-apartment-reappraisals/",
+      summary: "A CRED iQ analysis published by Commercial Observer tracked 295 securitized apartment loans that received a new appraisal between January and October 2026. The properties were valued at $9.7 billion at securitization and $6.5 billion on the new appraisals, down 33 percent. The median loan's property lost 44 percent of its value, and 57 percent of the loans, carrying $3.7 billion of debt, now exceed the new value. The analysis cautions that servicers order new appraisals when loans get into trouble: 92 percent of these loans were delinquent or with the special servicer, so the figures describe distressed apartments, not the whole market. For the 272 distressed loans the median property lost 45 percent and the loan-to-value ratio went from 63 percent at securitization to 101 percent, while the 23 performing loans that were reappraised had a median gain of 24 percent. The New York metro area accounts for 130 of the loans, and the median reappraisal was down 42 percent in Dallas-Fort Worth and 35 percent in Houston.",
+      significance: "A servicer's new appraisal is the number a workout, a receiver's sale or a foreclosure bid starts from, and a loan that exceeds it leaves the borrower with little equity to negotiate with. Apartment owners with loans in special servicing should expect new appraisals to shape modification terms and lenders' decisions to seek receivers or foreclose. The figures cover loans that were mostly already delinquent or in special servicing, not apartment values generally.",
+      tags: ["multifamily", "appraisals", "special servicing", "cred iq", "loan-to-value"]
     }
   ],
 
