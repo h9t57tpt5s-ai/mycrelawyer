@@ -7,7 +7,10 @@ export const STRENGTH_BANDS = {
   conceded: [0.95, 0.99],
   strong: [0.80, 0.90],
   favorable: [0.60, 0.75],
-  even: [0.45, 0.55],
+  // 'even' was 45-55%. Recalibrated to 30-40% (Jeff approved 2026-12-02): in
+  // the band calibration check, issues rated 'even' were won 31% of the time
+  // (n=31); every other band matched its observed rate.
+  even: [0.30, 0.40],
   unfavorable: [0.25, 0.40],
   weak: [0.05, 0.20],
 } as const satisfies Record<string, readonly [number, number]>;

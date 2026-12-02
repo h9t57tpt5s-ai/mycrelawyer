@@ -1293,3 +1293,17 @@ figure" warning instead of silent $0) already covers it. Folded into
 decision 9's evidence; the 2026-11-16 entry's "fourth case, flagged but
 not fully diagnosed" is resolved, not open. No code or prompt change made
 (NEEDS JEFF, not cloud-deployable regardless — CLAUDE.md).
+
+## 2026-12-02 — 'Even' strength band recalibrated to 30-40% (APPROVED by Jeff, deployed)
+
+The band calibration check (2026-11-30, issue-coding-v4.3.json, 33 cases,
+~180 decided issues, partial wins counted as half) found 'even' the one
+miscalibrated band: assumed 45-55%, observed 31% (n=31). Every other band
+was within its range or close (conceded 80% / 93% won-or-partial, strong
+92%, favorable 71%, unfavorable 25%, weak 13%). Free replay with even =
+30-40%: v4.3 final range hits 19 -> 20/32; v4.5 23 -> 24/33 and median
+best-guess error +13% -> 0%; v6 hits unchanged, best guess -10% -> -15%
+(v6 already runs low because figures are missing, not because of the
+probabilities). Jeff approved 2026-12-02. `STRENGTH_BANDS.even` in
+valuation-math.ts is now [0.30, 0.40]. Earlier versions' published
+backtest results are unchanged (they were run under 45-55%).
