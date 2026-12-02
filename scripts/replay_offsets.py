@@ -10,6 +10,11 @@ and the case is re-scored under the live v6 math (scripts/replay_backtest.py). N
 changes the live calculator.
 
   python3 -I scripts/replay_offsets.py [results-v6]
+  python3 -I scripts/replay_offsets.py --interest [results-v6]
+
+--interest does the same for interest terms (research/offsets-sim/interest-out/<id>.json), each
+checked as the live verifyInterest() checks one: both quotes in the materials, the rate quote
+stating the rate as a percent, the date quote naming the year and month.
 """
 
 import copy
@@ -23,6 +28,8 @@ import replay_backtest as rb  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SIM = ROOT / "case_valuation_project/data/research/offsets-sim/out"
+ISIM = ROOT / "case_valuation_project/data/research/offsets-sim/interest-out"
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 MONEY = re.compile(r"(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?\s*(million|billion|thousand|mm|m|bn|k)?\b", re.I)
 
 
@@ -47,16 +54,47 @@ def verified(c, key):
     return any(abs(x - v) <= max(0.5, v * 0.005) for x in money_values(q))
 
 
+def interest_ok(it, key):
+    rate, frm = it.get("ratePercent"), it.get("fromDate") or ""
+    rq, dq = it.get("rateQuote") or "", it.get("dateQuote") or ""
+    if not isinstance(rate, (int, float)) or not 0 < rate <= 30 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm):
+        return False
+    if any(len(alnum(q)) < 8 or alnum(q) not in key for q in (rq, dq)):
+        return False
+    if not any(abs(float(m) - rate) < 1e-9 for m in re.findall(r"(\d+(?:\.\d+)?)\s*(?:%|percent|per cent)", rq, re.I)):
+        return False
+    y, m = int(frm[:4]), int(frm[5:7])
+    d = dq.lower()
+    return str(y) in d and (MONTHS[m - 1][:3] in d or re.search(rf"(^|\D)0?{m}[/.-]", d) is not None)
+
+
 def main():
-    d = sys.argv[1] if len(sys.argv) > 1 else "results-v6"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    do_interest = "--interest" in sys.argv
+    d = args[0] if args else "results-v6"
     cases = {c["id"]: c for c in json.load(open(ROOT / "case_valuation_project/backtest/cases.json"))}
     res = rb.load(d)
     rows, n_found, n_ok, touched = [], 0, 0, []
     for cid, r in sorted(res.items()):
         pred = r["prediction"] or {}
         new = copy.deepcopy(pred)
-        f = SIM / f"{cid}.json"
-        if f.exists() and cid in cases:
+        f = (ISIM if do_interest else SIM) / f"{cid}.json"
+        if do_interest and f.exists() and cid in cases:
+            inp = cases[cid]["input"]
+            key = alnum((inp.get("description") or "") + " " + (inp.get("documentText") or ""))
+            try:
+                terms = json.loads(f.read_text()).get("interest") or []
+            except ValueError:
+                terms = []
+            for it in terms:
+                n_found += 1
+                k = it.get("issueIndex")
+                if not interest_ok(it, key) or not isinstance(k, int) or not 0 <= k < len(new.get("issues") or []):
+                    continue
+                n_ok += 1
+                new["issues"][k]["interest"] = {"ratePercent": float(it["ratePercent"]), "from": it["fromDate"]}
+                touched.append((cid, k, it["ratePercent"], it["fromDate"], it.get("why", "")[:120]))
+        elif f.exists() and cid in cases:
             inp = cases[cid]["input"]
             key = alnum((inp.get("description") or "") + " " + (inp.get("documentText") or ""))
             try:
@@ -74,7 +112,7 @@ def main():
                 touched.append((cid, k, c["value"], c.get("label", ""), c.get("why", "")[:120]))
         o = r["outcome"]
         rows.append((cid, o.get("amount"), o.get("finalAmount"), rb.replay(pred), rb.replay(new)))
-    print(f"{d}: credits proposed {n_found}, verified {n_ok}, cases changed {len({t[0] for t in touched})}")
+    print(f"{d}: {'interest terms' if do_interest else 'credits'} proposed {n_found}, verified {n_ok}, cases changed {len({t[0] for t in touched})}")
 
     def summ(sel, j):
         fin = [(x[2], x[j]) for x in sel if x[j] and x[2] is not None]
@@ -96,7 +134,7 @@ def main():
         print(f"  {cid}: final {x[2]}  {fmt(x[3])} -> {fmt(x[4])}")
         for t in touched:
             if t[0] == cid:
-                print(f"      issue {t[1]} credit {t[2]:,.2f} {t[3]} -- {t[4]}")
+                print(f"      issue {t[1]} {'interest' if do_interest else 'credit'} {t[2]} {t[3]} -- {t[4]}")
 
 
 if __name__ == "__main__":
