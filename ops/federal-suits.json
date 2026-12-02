@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T11:09:08+00:00",
+ "updatedAt": "2026-12-02T09:24:37+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -29,6 +29,45 @@
    "type": "Federal civil case"
   },
   {
+   "caseName": "The Trustees of the Line Construction Benefit Fund v. Cinnovas Development Group, a limited liability company",
+   "court": "District Court, N.D. Illinois",
+   "courtId": "ilnd",
+   "docketNumber": "1:26-cv-14955",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75278944/the-trustees-of-the-line-construction-benefit-fund-v-cinnovas-development/",
+   "docketId": 75278944,
+   "suitNature": "",
+   "cause": "",
+   "slug": "the-trustees-of-the-line-construction-benefit-fund-v-cinnovas-developm-ilnd-1-26-cv-14955",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "RRR HOTEL, LLC v. LANDMARK AMERICAN INSURANCE COMPANY",
+   "court": "District Court, E.D. Pennsylvania",
+   "courtId": "paed",
+   "docketNumber": "2:26-cv-09112",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75277137/rrr-hotel-llc-v-landmark-american-insurance-company/",
+   "docketId": 75277137,
+   "suitNature": "110 Contract: Insurance",
+   "cause": "28:1441 Notice of Removal- Breach of Contract",
+   "slug": "rrr-hotel-llc-v-landmark-american-insurance-company-paed-2-26-cv-09112",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Wells Fargo Bank, National Association v. 866 3rd Retail Owner LLC",
+   "court": "District Court, S.D. New York",
+   "courtId": "nysd",
+   "docketNumber": "1:26-cv-10486",
+   "dateFiled": "2026-11-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75238749/wells-fargo-bank-national-association-v-866-3rd-retail-owner-llc/",
+   "docketId": 75238749,
+   "suitNature": "220 Real Property: Foreclosure",
+   "cause": "28:1332 Diversity Action",
+   "slug": "wells-fargo-bank-national-association-v-866-3rd-retail-owner-llc-nysd-1-26-cv-10486",
+   "type": "Federal civil case"
+  },
+  {
    "caseName": "Southern Charm Eatery LLC v. NNN REIT, LP",
    "court": "District Court, N.D. Ohio",
    "courtId": "ohnd",
@@ -36,13 +75,13 @@
    "dateFiled": "2026-11-30",
    "docketUrl": "https://www.courtlistener.com/docket/75250492/southern-charm-eatery-llc-v-nnn-reit-lp/",
    "docketId": 75250492,
-   "suitNature": "",
-   "cause": "",
+   "suitNature": "190 Contract: Other",
+   "cause": "28:1441 Petition for Removal- Breach of Contract",
    "slug": "southern-charm-eatery-llc-v-nnn-reit-lp-ohnd-5-26-cv-03146",
    "type": "Federal civil case"
   },
   {
-   "caseName": "SCHOTTENSTEIN REALTY, LLC v. Jaguar Land Rover North America, LLC",
+   "caseName": "Schottenstein Realty LLC v. Jaguar Land Rover North America, LLC",
    "court": "District Court, S.D. Ohio",
    "courtId": "ohsd",
    "docketNumber": "2:26-cv-01752",
@@ -91,6 +130,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "jetall-croix-properties-lp-v-security-state-bank-trust-txsd-4-26-cv-10360",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Byblos Development, Inc. v. First-Citizens Bank & Trust Company",
+   "court": "District Court, E.D. North Carolina",
+   "courtId": "nced",
+   "docketNumber": "5:26-cv-00970",
+   "dateFiled": "2026-11-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75277324/byblos-development-inc-v-first-citizens-bank-trust-company/",
+   "docketId": 75277324,
+   "suitNature": "",
+   "cause": "",
+   "slug": "byblos-development-inc-v-first-citizens-bank-trust-company-nced-5-26-cv-00970",
    "type": "Federal civil case"
   },
   {

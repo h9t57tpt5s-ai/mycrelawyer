@@ -1,14 +1,14 @@
 {
  "ok": true,
- "generatedAt": "2026-12-01T11:09:09.933Z",
+ "generatedAt": "2026-12-02T09:24:40.087Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 612,
+   "stored": 595,
    "liveSince": "2026-09-19",
-   "lagSample": 612,
+   "lagSample": 595,
    "medianLagDays": 1,
    "p90LagDays": 1
   },
@@ -35,13 +35,8 @@
   }
  },
  "byDay": {
-  "2026-11-01": {
-   "stored": 2,
-   "alerts": 0,
-   "emailed": 0
-  },
   "2026-11-02": {
-   "stored": 41,
+   "stored": 26,
    "alerts": 0,
    "emailed": 0
   },

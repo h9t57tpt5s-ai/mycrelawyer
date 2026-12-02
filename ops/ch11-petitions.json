@@ -1,7 +1,95 @@
 {
- "updatedAt": "2026-12-01T11:09:08+00:00",
+ "updatedAt": "2026-12-02T09:24:37+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last year, from federal court records via CourtListener; is_cre_debtor in scripts/ingest_court_filings.py decides which. Business debtors only. Builds bankruptcy-watch.html and chapter-11/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Unique Luxury Properties Boutique PC",
+   "court": "United States Bankruptcy Court, N.D. Georgia",
+   "courtId": "ganb",
+   "docketNumber": "26-66189",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75271089/unique-luxury-properties-boutique-pc/",
+   "docketId": 75271089,
+   "slug": "unique-luxury-properties-boutique-pc-ganb-26-66189",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Sunshine Properties RLB LLC",
+   "court": "United States Bankruptcy Court, W.D. Texas",
+   "courtId": "txwb",
+   "docketNumber": "26-53544",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75271933/sunshine-properties-rlb-llc/",
+   "docketId": 75271933,
+   "slug": "sunshine-properties-rlb-llc-txwb-26-53544",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "R. Gant Properties, LLC",
+   "court": "United States Bankruptcy Court, N.D. Ohio",
+   "courtId": "ohnb",
+   "docketNumber": "26-32863",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75278035/r-gant-properties-llc/",
+   "docketId": 75278035,
+   "slug": "r-gant-properties-llc-ohnb-26-32863",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "LANDCROWD DEVELOPERS LLC",
+   "court": "United States Bankruptcy Court, E.D. Texas",
+   "courtId": "txeb",
+   "docketNumber": "26-44272",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75276617/landcrowd-developers-llc/",
+   "docketId": 75276617,
+   "slug": "landcrowd-developers-llc-txeb-26-44272",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Hunt Properties Jackson, GP",
+   "court": "United States Bankruptcy Court, W.D. Tennessee",
+   "courtId": "tnwb",
+   "docketNumber": "26-11820",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75273075/hunt-properties-jackson-gp/",
+   "docketId": 75273075,
+   "slug": "hunt-properties-jackson-gp-tnwb-26-11820",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Erion Real Estate Investors, LLC",
+   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
+   "courtId": "paeb",
+   "docketNumber": "26-15085",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75268608/erion-real-estate-investors-llc/",
+   "docketId": 75268608,
+   "slug": "erion-real-estate-investors-llc-paeb-26-15085",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "3600 Lower Roswell Road LLC",
+   "court": "United States Bankruptcy Court, N.D. Georgia",
+   "courtId": "ganb",
+   "docketNumber": "26-66179",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75269979/3600-lower-roswell-road-llc/",
+   "docketId": 75269979,
+   "slug": "3600-lower-roswell-road-llc-ganb-26-66179",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "127 Lakes Rd, LLC",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-36277",
+   "dateFiled": "2026-12-01",
+   "docketUrl": "https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/",
+   "docketId": 75281234,
+   "slug": "127-lakes-rd-llc-nysb-26-36277",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Westpoint Village Shopping Center I, LLC",
    "court": "United States Bankruptcy Court, D. South Carolina",
@@ -11,6 +99,17 @@
    "docketUrl": "https://www.courtlistener.com/docket/75243795/westpoint-village-shopping-center-i-llc/",
    "docketId": 75243795,
    "slug": "westpoint-village-shopping-center-i-llc-scb-26-05582",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "West End Hotel, LLC",
+   "court": "United States Bankruptcy Court, N.D. Texas",
+   "courtId": "txnb",
+   "docketNumber": "26-50475",
+   "dateFiled": "2026-11-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75244034/west-end-hotel-llc/",
+   "docketId": 75244034,
+   "slug": "west-end-hotel-llc-txnb-26-50475",
    "type": "Chapter 11 petition"
   },
   {
