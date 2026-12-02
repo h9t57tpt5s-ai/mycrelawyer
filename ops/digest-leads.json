@@ -25,6 +25,30 @@
       ],
       "why": "Wells Fargo Bank, acting for a CMBS trust, filed foreclosure suits on Workspace Property Trust's roughly 143-146 office and industrial properties (nearly 10M SF) across Arizona, Florida, Minnesota and Pennsylvania, after the $1.28B 2018 loan (unpaid principal ~$1.23B as of Sept. 29, 2026) went to special servicing in May 2023. One suit is in Hennepin County, Minnesota; a related suit in Maricopa County, Arizona (filed Sept. 2025) already produced a Trigild receivership over the Arizona assets. Bisnow/CRE Daily both describe the Hennepin County filing as happening 'this month' relative to their own publication date, but neither search result gave an exact filing date or the article's own dateline -- the newsroom should WebFetch both articles (or the Hennepin County and Maricopa County dockets) to pin down the actual filing date before treating this as fresh; if the filing is more than ~2-3 weeks old by the time this is checked, it may already be outside the usual freshness window even though it is a very large, significant loan default. Workspace Property Trust had not commented per Bisnow.",
       "eventDate": "2026-11-xx (unconfirmed -- Bisnow/CRE Daily describe the Hennepin County, MN foreclosure filing as this-month-relative-to-publication; exact date not found in search results, needs direct source check)"
+    },
+    {
+      "found": "2026-12-02",
+      "title": "California appeals court affirms dismissal of landowner's inverse-condemnation/easement claims against City of San Diego and Sycamore Landfill over East Elliott development rights",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11181891/allan-v-city-of-san-diego/",
+        "https://storage.courtlistener.com/pdf/2026/12/01/allan_v._city_of_san_diego.pdf"
+      ],
+      "why": "Primary source (opinion itself, unpublished, Court of Appeal Fourth Appellate District, Division One, filed 11/30/26, case Nos. D086263/D087309). Allan Family Trust sued City of San Diego, State of California, and landfill operators Sycamore Landfill, Inc. and San Diego Landfill Systems, LLC over ~2,800 undeveloped acres (East Elliott) adjacent to a landfill, alleging 1963 federal easement deeds obligate the City to build roads and that the landfill's operations and a 1993 highway gate interfere with those easement rights; trial court sustained demurrers, appeals court affirmed (forfeiture on inverse condemnation/nuisance timeliness, declaratory relief derivative, denied landfill's fee motion). Genuinely commercial real estate (eminent domain/land-use category) -- a decades-long development-rights dispute between a landowner, a municipality/state, and a landfill business. Not a duplicate (grepped js/data.js for Sycamore Landfill/East Elliott/Allan Family Trust, zero hits).",
+      "eventDate": "2026-11-30"
+    },
+    {
+      "found": "2026-12-02",
+      "title": "NY judge halts Town of Victor's eminent-domain plan for Eastview Mall after CMBS lenders call it a 'debt evasion scheme'",
+      "urls": [
+        "https://rbj.net/2026/11/20/lenders-block-eminent-domain-eastview-mall-victor/",
+        "https://rbj.net/2026/11/24/court-blocks-victor-eminent-domain-eastview-mall/",
+        "https://www.whec.com/top-news/new-tonight-court-order-paused-victors-plan-to-take-use-eminent-domain-on-eastview-mall/",
+        "https://nydailyrecord.com/2026/11/24/court-blocks-eminent-domain-plan-for-eastview-mall-at-least-temporarily/",
+        "https://crenews.com/2026/11/30/court-rules-in-favor-of-cmbs-trusts-in-mall-eminent-domain-case/",
+        "https://13wham.com/news/local/eastview-mall-lenders-accuse-victor-wilmorite-of-debt-evasion-scheme"
+      ],
+      "why": "Trade press (RBJ, WHEC, NY Daily Record, CRE News, 13WHAM), multiple independently corroborating. NY Supreme Court (New York County) Justice Andrew Borrok signed a TRO around Monday 11/23/26 barring the Town of Victor, mall owner/operator Wilmorite, and newly-formed entity Victor 2040, LLC from condemning/seizing Eastview Mall parcels, after lenders U.S. Bank, Wells Fargo and special servicer Rialto Capital Advisors sued, arguing Victor's plan to take the mall by eminent domain (paying lenders fair market value of ~$112M against a $210M mortgage) and resell to Victor 2040 is an alter-ego 'debt evasion scheme' designed to let Wilmorite escape its CMBS debt; a preliminary-injunction hearing was set for Dec. 4. Strong CRE story: eminent domain plus CMBS/receivership-adjacent plus a live, actively litigated injunction fight involving named lenders, a special servicer, and a municipality -- likely flagship-caliber for the local newsroom. Not a duplicate (grepped js/data.js for Eastview/Wilmorite/Rialto/Victor 2040 -- only hit was an unrelated Rialto v. Jenel Chicago foreclosure case). Note: confirm the exact TRO signing date against the court record before publishing (reports vary 'around Nov. 23'); a preliminary-injunction hearing was reportedly set for Dec. 4, which may have already produced a further ruling by the time this is checked.",
+      "eventDate": "2026-11-23"
     }
   ]
 }
