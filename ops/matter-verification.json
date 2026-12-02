@@ -1021,6 +1021,24 @@
      "/Users/jeffnovel/RELAW/.task-tmp/yihe-forbes.pdf (complete CourtListener copy of the SJC-13879 slip opinion, all 30 pages read)"
     ]
    }
+  },
+  "live-471": {
+   "verifiedOn": "2026-12-02",
+   "sourceUrl": "https://www.winchesterstar.com/winchester_star/landowners-sue-loudoun-county-for-344m-over-data-center-substation-denials/article_ceeaddab-91e3-5b1f-ba67-6831cdfa1544.html",
+   "urls": [
+    "https://wjla.com/newsletter-daily/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology",
+    "https://www.winchesterstar.com/winchester_star/landowners-sue-loudoun-county-for-344m-over-data-center-substation-denials/article_ceeaddab-91e3-5b1f-ba67-6831cdfa1544.html"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.winchesterstar.com/winchester_star/landowners-sue-loudoun-county-for-344m-over-data-center-substation-denials/article_ceeaddab-91e3-5b1f-ba67-6831cdfa1544.html",
+     "https://wjla.com/newsletter-daily/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology"
+    ]
+   }
   }
  }
 }

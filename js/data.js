@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-11-30",
+  lastUpdatedDate: "2026-12-02",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -15625,6 +15625,45 @@ const RELAW_DATA = {
         { when: "November 25, 2024", label: "Receiver appointed" },
         { when: "March 25, 2025", label: "Superior Court approves the sale to the Massachusetts Audubon Society Inc. for $8,360,000" },
         { when: "November 30, 2026", label: "Supreme Judicial Court affirms the order approving the sale", current: true }
+      ]
+    },
+    {
+      id: "live-471",
+      seoTitle: "Loudoun County sued for $344 million over data center denials",
+      seoDescription: "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million after the Board of Supervisors denied data center and substation plans.",
+      addedDate: "2026-12-02",
+      title: "Quantum Park LLC and Ox LLC Sue Loudoun County for a Combined $344 million Over Data Center and Substation Denials",
+      brief: "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million after its Board of Supervisors denied applications for two data centers and substations, WJLA and the Loudoun Times-Mirror reported Dec. 1.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-01",
+      jurisdiction: "Court not named in the reports (Loudoun County, Virginia)",
+      state: "VA",
+      amount: "$344 million in damages sought (two suits combined)",
+      source: "live",
+      sourceUrl: "https://www.winchesterstar.com/winchester_star/landowners-sue-loudoun-county-for-344m-over-data-center-substation-denials/article_ceeaddab-91e3-5b1f-ba67-6831cdfa1544.html",
+      propertyType: "Data Center",
+      summary: "Two landowners, Quantum Park LLC and Ox LLC, are suing Loudoun County, Virginia, after the Board of Supervisors denied their applications, according to Dec. 1, 2026 reports by the Loudoun Times-Mirror (republished by The Winchester Star) and WJLA. Quantum Park LLC wants $184 million in damages and Ox LLC $160 million, and both ask that the denials be thrown out. The reports do not name the court or say when the suits were filed; this entry is dated to the reports.",
+      significance: "The two suits put a combined $344 million in damages claims against a county over land-use denials for data center projects. The Times-Mirror reported that the suits come after recent debate over a potential data center moratorium, and that the board voted in November to temporarily pause some data center and substation applications while the county finishes related zoning updates.",
+      body: [
+        "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million in damages, WJLA reported on Dec. 1, 2026. The Loudoun Times-Mirror, in a report republished the same day by The Winchester Star, said the companies are asking the court to invalidate the Board of Supervisors' denials of their zoning applications. Neither report names the court or gives a filing date, so this entry carries the date of the reports.",
+        "According to the Times-Mirror, the board rejected a substation application for land owned by Ox LLC along Old Ox Road in September, citing hesitancy about replacing the current auction facility and added pressure on the power grid. The next month, supervisors denied an application for two data centers and a substation on the Quantum Park campus, owned by Quantum Park LLC along Loudoun County Parkway; the campus already has data centers, and supervisors said they were concerned about land use compatibility and strain on the electric grid.",
+        "The Times-Mirror reported that Quantum Park LLC alleges violations of due process, protected property rights and the equal protection clause, and has asked that the denial be invalidated and the application sent back to the board, along with $184 million in damages. Ox LLC, the paper reported, alleges its denial was \"arbitrary and capricious,\" impermissible discrimination and a violation of due process and equal protection, and asks the courts to void the denial and award $160 million in damages. WJLA reported that Ox LLC said the board's denial of a special exception for a substation was unlawful.",
+        "County spokesperson Glen Barbour declined to comment on the litigation, the Times-Mirror reported. Supervisor Sylvia Glass said in a written statement to the paper that the County Attorney's Office will defend the board's vote and that she believes the denial of the Quantum Park data centers and substation will be upheld. WJLA said it reached out to attorneys for both companies for comment."
+      ],
+      tags: ["data centers", "zoning denial", "substation", "loudoun county", "damages claim"],
+      parties: [
+        { name: "Quantum Park LLC", role: "Plaintiff" },
+        { name: "Ox LLC", role: "Plaintiff" },
+        { name: "Loudoun County", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 344000000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "September 2026", label: "Board of Supervisors rejects a substation application for land owned by Ox LLC along Old Ox Road, per the Loudoun Times-Mirror" },
+        { when: "October 2026", label: "Supervisors deny an application for two data centers and a substation on the Quantum Park campus, per the Loudoun Times-Mirror" },
+        { when: "December 1, 2026", label: "WJLA and the Loudoun Times-Mirror report that Quantum Park LLC and Ox LLC are suing the county for a combined $344 million; the court and filing dates are not reported", current: true }
       ]
     }
   ],
