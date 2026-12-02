@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-02",
+      "title": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC: Delaware Superior Court post-trial opinion on defaulted $6.6M Austin multifamily construction loan",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
+        "https://courts.delaware.gov/opinions/download.aspx?id=404310"
+      ],
+      "why": "Post-trial memorandum opinion decided today (Dec. 2, 2026) by Delaware Superior Court (Complex Commercial Litigation Division), C.A. No. N24C-09-104 PAW CCLD, read directly from the court's own text in ops/opinion-leads.json (key 11195692). Plaintiff Amstar-Aspen 1, LLC -- a joint venture between Amstar-317, LLC and Breckenridge Multifamily Riverside GP, LLC formed to build a multifamily housing complex in Austin, TX -- loaned general contractor Aspen Topco II Construction, LLC $6.6 million via a promissory note (amended five times) to cover cost overruns on the project. The contractor defaulted on a mandatory partial payment (most recently amended to $1,800,990.22), plaintiff accelerated the note, defendants (who had conceded liability and agreed to a paper-record trial on damages) argued damages were speculative because the note/LLC agreement let the balance be offset by sale proceeds once the project sells; the court rejected that, holding the note's acceleration/maturity provisions would be illusory otherwise, and that no sale proceeds exist yet to offset. A second defendant, Greg Henry (an individual, Manager of the contractor entities and a guarantor) is also a defendant -- newsroom should keep him out of any public-facing parties list per CLAUDE.md's individuals rule, but his guarantor role is in the opinion. The stored opinion text is truncated at 12,000 of 46,446 total characters (ops/opinion-leads.json textChars field) and cuts off before the court's final damages/judgment figure -- a WebSearch for the case name found no secondary coverage, so the newsroom will need to WebFetch the full opinion (downloadUrl above, or the CourtListener opinion page) to get the final judgment amount and complete party/counsel details before publishing. Fresh (decided today), real commercial construction-loan dispute on a real multifamily development, no duplicate found in js/data.js (checked Amstar/Aspen Topco/Breckenridge).",
+      "eventDate": "2026-12-02"
+    }
+  ]
 }

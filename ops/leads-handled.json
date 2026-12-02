@@ -3579,6 +3579,50 @@
   "opinion:11181891": {
    "at": "2026-12-02",
    "action": "lead queued in ops/digest-leads.json (Allan v. City of San Diego, Sycamore Landfill / East Elliott inverse-condemnation opinion)"
+  },
+  "petition:https://www.courtlistener.com/docket/75271089/unique-luxury-properties-boutique-pc/": {
+   "at": "2026-12-02",
+   "action": "skipped: not commercial real estate on its face (Unique Luxury Properties Boutique PC, N.D. Ga. Ch. 11, 26-66189, filed 2026-12-01; name and PC suffix indicate a boutique/professional-services business, not a CRE owner/developer; no coverage found)"
+  },
+  "petition:https://www.courtlistener.com/docket/75271933/sunshine-properties-rlb-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found explaining the filing (Sunshine Properties RLB LLC, W.D. Tex. Ch. 11, 26-53544, filed 2026-12-01; no secondary reporting found, no property or debt figure named)"
+  },
+  "petition:https://www.courtlistener.com/docket/75278035/r-gant-properties-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found explaining the filing (R. Gant Properties, LLC, N.D. Ohio Ch. 11, 26-32863, filed 2026-12-01; targeted search found nothing)"
+  },
+  "petition:https://www.courtlistener.com/docket/75276617/landcrowd-developers-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found explaining the filing (LANDCROWD DEVELOPERS LLC, E.D. Tex. Ch. 11, 26-44272, filed 2026-12-01; targeted search found nothing)"
+  },
+  "petition:https://www.courtlistener.com/docket/75273075/hunt-properties-jackson-gp/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage confirmed connecting this debtor to a real-world property or dispute (Hunt Properties Jackson, GP, W.D. Tenn. Ch. 11, 26-11820, filed 2026-12-01; found a possibly related earlier Hunt Properties Ch. 11, 1:26-bk-10889, filed 2026-06-25, same court/city, plus an unsourced search-summary claim tying a Hunt Properties hotel incentive deal, Henderson West Main Street Hotel Plan, to an Industrial Development Board termination letter, but could not verify that claim against any citable article or confirm it relates to this petition -- left out rather than publish an unverified connection)"
+  },
+  "petition:https://www.courtlistener.com/docket/75268608/erion-real-estate-investors-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found for this filing (Erion Real Estate Investors, LLC, E.D. Pa. Ch. 11, filed 2026-12-01; found only an unrelated earlier Erion Ch. 11, 2:26-bk-13670, filed 2026-09-01, Bala Cynwyd, PA, no coverage on that one either)"
+  },
+  "petition:https://www.courtlistener.com/docket/75269979/3600-lower-roswell-road-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found connecting this entity to a specific property or dispute (3600 Lower Roswell Road LLC, N.D. Ga. Ch. 11, filed 2026-12-01; searched the address directly, found only unrelated Marietta-area Ch. 11 filings on the same road at different addresses)"
+  },
+  "petition:https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found connecting this entity to a specific property (127 Lakes Rd, LLC, S.D.N.Y. Ch. 11, filed 2026-12-01; searched the address directly, no exact match found)"
+  },
+  "petition:https://www.courtlistener.com/docket/75244034/west-end-hotel-llc/": {
+   "at": "2026-12-02",
+   "action": "skipped: no coverage found explaining the filing (West End Hotel, LLC, N.D. Tex. Ch. 11, filed 2026-11-30; targeted search found no Chapter 11 case or news coverage matching this debtor name)"
+  },
+  "opinion:11195982": {
+   "at": "2026-12-02",
+   "action": "skipped: not commercial real estate -- personal guaranty dispute between two individuals (Simeon Garcia v. Gabriela Aponte/Wilson Jesus Aponte, Fla. 3d DCA, No. 3D25-1731) over a $2,000,000 loan to Garcia's company Pan Am World Airways Dominicana, Inc., an airline, not real estate; matchedTerms were only guarantor/guaranty with no real-estate-specific term and no business-entity suffix on either named party"
+  },
+  "opinion:11195692": {
+   "at": "2026-12-02",
+   "action": "lead queued in ops/digest-leads.json: Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC (Del. Super. Ct. CCLD, N24C-09-104 PAW CCLD, decided 2026-12-02), post-trial opinion on a defaulted 6.6 million dollar Austin, TX multifamily construction loan, read from the opinion's own stored text; stored text truncated at 12,000 of 46,446 chars (final damages figure not in the stored excerpt), no secondary coverage found by WebSearch, queued for the local newsroom to WebFetch the full opinion and confirm the judgment amount before publishing"
   }
  }
 }
