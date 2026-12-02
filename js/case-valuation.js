@@ -660,7 +660,7 @@
       return a.statutoryInterestNote ? `<p class="text-muted" style="font-size:12px; line-height:1.5; margin-top:10px;">${e(a.statutoryInterestNote)}</p>` : "";
     }
     const date = (iso) => { const d = new Date(iso + "T00:00:00Z"); return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }); };
-    const sign = si.best < 0 ? "less" : "plus";
+    const sign = si.best < 0 ? "Less" : "Plus";
     const amount = si.range[0] === si.range[1] ? V.fmt(Math.abs(si.best)) : `about ${V.fmt(Math.abs(si.best))} (range ${V.fmtRange(si.range[0], si.range[1])})`;
     const froms = [...new Set((si.issues || []).map((i) => i.from))].sort();
     const fromText = froms.length === 1 ? `from ${date(froms[0])}` : froms.length ? `from ${date(froms[0])}–${date(froms[froms.length - 1])}` : "";
