@@ -2401,7 +2401,12 @@
         "date": "2026-11-25"
       },
       "checkAfter": "2026-12-02",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-02",
+        "value": 0,
+        "note": "Zero recurrences of the O-I Glass/Lululemon ticker-O false positive in all 108 ops/leads-handled.json entries since the 2026-11-25 ship date, versus 2 independent recurrences in the 2 weeks before it."
+      }
     },
     {
       "id": "imp-096",
@@ -2573,6 +2578,30 @@
         "date": "2026-12-01"
       },
       "checkAfter": "2026-12-02",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-02",
+        "value": "cov-outcomes present with real data",
+        "note": "git fetch confirmed the next prerender commit (418f2cf) after bc8940c regenerated coverage.html with real baked numbers (10,268 opinions, 9-category breakdown, 44 states, generated 2026-11-30); card survives prerendering as intended."
+      }
+    },
+    {
+      "id": "imp-107",
+      "date": "2026-12-02",
+      "track": "subscription",
+      "title": "alert-log.html: added a \"Litigation data ingestion: source freshness\" table covering all 8 scheduled source pulls",
+      "why": "Step 2: judged imp-095 (news, helped) and imp-106 (subscription, helped) above. Step 3: goal_scoreboard.py mostBehind calculator/conversion/traffic/news (gaps 0.636/0.617/0.185/0.0), but all four have a legitimate open watcher on their own behind metric (imp-102 until 2026-12-13, imp-105 until 2026-12-08, imp-088 until 2026-12-05, imp-104 until 2026-12-07) -- full one-open-experiment-per-goal gridlock, same pattern as G20 (2026-11-28), now extending into December. Subscription had no open experiment, so it took the run. Rather than re-auditing the same 5 checklist items a third day running, used the gh CLI (gh run list / gh run view --log, confirmed working from this cloud environment despite the general network-restriction note) to check item 4 (\"monitoring reliability shown publicly, uptime of the daily jobs\") against more than the 2 feeds alert-log.html already covered, and found ops/tx-foreclosures.json has been stuck at 2026-11-12 for ~20 days despite 15+ consecutive green runs of court-filings-ingest.yml. Root cause (see backlog G32): the Texas-foreclosures step's playwright install --with-deps chromium fails on the runner's now-upgraded ubuntu-26.04 image, aborting the step under bash -e before pull_tx_foreclosures.py ever runs, with continue-on-error:true hiding the failure from the workflow's status. The actual fix is a one-line change to .github/workflows/court-filings-ingest.yml, outside this routine's editable scope -- filed as G32 for Jeff/a local session instead.",
+      "files": [
+        "alert-log.html"
+      ],
+      "commit": "263e290",
+      "metric": "none (no dedicated subscription metric in goals.json, same as imp-082/094/099/106); judged by whether the table correctly reflects real per-source freshness (verified locally against today's ops/ files before shipping: 7 of 8 sources show current, Texas foreclosures correctly shows ~20 days stale) and, longer-term, by whether it helps future runs or Jeff catch a continue-on-error-masked failure sooner.",
+      "window": "n/a",
+      "baseline": {
+        "note": "al-ingest-freshness section did not exist before this change; the TX foreclosures staleness it surfaces (~20 days as of 2026-12-02) predates this change and is tracked separately as backlog G32.",
+        "date": "2026-12-02"
+      },
+      "checkAfter": "2026-12-09",
       "status": "watching"
     }
   ]
