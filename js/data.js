@@ -15665,6 +15665,85 @@ const RELAW_DATA = {
         { when: "October 2026", label: "Supervisors deny an application for two data centers and a substation on the Quantum Park campus, per the Loudoun Times-Mirror" },
         { when: "December 1, 2026", label: "WJLA and the Loudoun Times-Mirror report that Quantum Park LLC and Ox LLC are suing the county for a combined $344 million; the court and filing dates are not reported", current: true }
       ]
+    },
+    {
+      id: "live-472",
+      seoTitle: "Austin Multifamily Project: $7,128,139.09 Contractor Loan Ruling",
+      seoDescription: "Delaware Superior Court entered a $7,128,139.09 judgment for Amstar-Aspen 1, LLC on a defaulted loan to the contractor of an Austin multifamily project.",
+      property: {"name": null, "address": null, "city": "Austin", "state": "TX"},
+      addedDate: "2026-12-02",
+      title: "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC: $7,128,139.09 Judgment for Joint Venture on Loan to Austin Multifamily Project's General Contractor",
+      brief: "Delaware's Superior Court entered judgment of $7,128,139.09, plus interest and costs, for a joint venture that loaned $6.6 million to the general contractor on its Austin, Texas multifamily project. The defendants had conceded liability.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-02",
+      jurisdiction: "Superior Court of Delaware",
+      state: "DE",
+      amount: "$7,128,139.09 judgment, plus interest and costs",
+      source: "live",
+      sourceUrl: "https://courts.delaware.gov/opinions/download.aspx?id=404310",
+      propertyType: "Multifamily",
+      summary: "On December 2, 2026, the Superior Court of Delaware issued a post-trial opinion entering judgment for Amstar-Aspen 1, LLC against Aspen Topco II Construction, LLC and guarantor Aspen Topco II, LLC for $7,128,139.09, plus interest accruing after July 27, 2026, and reasonable costs and expenses in an amount to be determined. According to the opinion, Amstar-Aspen is a joint venture formed to build a multi-family housing complex in Austin, Texas; it loaned the general contractor $6.6 million after the project suffered cost overruns, and the contractor did not make a $1,800,990.22 mandatory payment due August 31, 2024. The defendants had conceded liability, and damages were tried on a paper record.",
+      significance: "The court enforced the note's acceleration clause as written and held that the defendants, having defaulted, cannot delay judgment based on the possibility of future returns from a sale of the project. It said the defendants' reading would make the note's provisions on mandatory partial payments, maturity date and acceleration illusory. The court said the judgment will not include language allowing the amount owed to be reduced by future project distributions.",
+      body: [
+        "Judge Patricia A. Winston of the Superior Court of Delaware entered judgment on December 2, 2026 for Amstar-Aspen 1, LLC on a loan it made to Aspen Topco II Construction, LLC, the general contractor on a multi-family housing complex in Austin, Texas. According to the opinion, Amstar-Aspen is a joint venture formed to build and sell the complex, and it loaned the contractor $6.6 million to complete the project after it suffered cost overruns. Aspen Topco II, LLC guaranteed the note.",
+        "The opinion says the contractor was due to make a $1,800,990.22 mandatory payment on August 31, 2024 and did not make it, and that when the lender then accelerated the note, the full principal and accrued interest became due as of September 5, 2024. Amstar-Aspen sued later in September 2024. In April 2026 the court granted summary judgment on liability, noting that the defendants had conceded it, and the parties then agreed to resolve damages by a trial on a paper record.",
+        "The defendants argued that damages were uncertain and could result in a windfall, because the note and the joint venture's LLC agreement provide that the amount due under the note may be reduced by returns from a sale of the project. The court found that the project has not yet sold and no returns have been received, and said the defendants did not challenge the lender's damages calculation or any of its inputs. The opinion notes that Amstar-Aspen received offers for the property of $68 million around March or April 2026 and $67.5 million in July 2026 and did not accept them, and that the property has been appraised at values ranging from $65 million to $83 million.",
+        "Judgment against the contractor and Aspen Topco II, LLC is $7,128,139.09, plus interest accruing after July 27, 2026, and reasonable costs and expenses, including attorneys' fees, in an amount to be determined after further submissions. Judgment against a second guarantor, an individual, is limited to $1,800,990.22; the opinion says the Aspen Topco II guaranty contains no similar liability cap."
+      ],
+      tags: ["construction loan", "guaranty", "acceleration", "multifamily", "delaware"],
+      parties: [
+        { name: "Amstar-Aspen 1, LLC", role: "Plaintiff (lender)" },
+        { name: "Aspen Topco II Construction, LLC", role: "Defendant (borrower, general contractor)" },
+        { name: "Aspen Topco II, LLC", role: "Defendant (guarantor)" }
+      ],
+      judge: "Patricia A. Winston",
+      amountUsd: 7128139.09,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "August 31, 2024", label: "A $1,800,990.22 mandatory payment comes due under the note and is not made" },
+        { when: "September 5, 2024", label: "The lender accelerates the note; the full principal and accrued interest become due" },
+        { when: "September 2024", label: "Amstar-Aspen files its breach of contract action (the opinion gives no day)" },
+        { when: "April 2026", label: "The court grants summary judgment on liability, which the defendants had conceded, and leaves damages open (the opinion gives no day)" },
+        { when: "December 2, 2026", label: "Post-trial opinion enters judgment of $7,128,139.09, plus interest accruing after July 27, 2026, and costs and expenses to be determined", current: true }
+      ]
+    },
+    {
+      id: "live-473",
+      seoTitle: "Fairfield, Alabama Data Center Suit: Patmos, Former Walmart Site",
+      seoDescription: "Fairfield Environmental Justice Alliance and four homeowners sued Fairfield, Ala. to stop Patmos Hosting's $150 million data center at a former Walmart.",
+      property: {"name": "Former Walmart Supercenter", "address": "Aaron Aronov Drive", "city": "Fairfield", "state": "AL"},
+      addedDate: "2026-12-02",
+      title: "Fairfield Environmental Justice Alliance and Homeowners Sue City of Fairfield, Ala. to Stop Patmos Hosting's $150 Million Data Center at Former Walmart Supercenter",
+      brief: "The Fairfield Environmental Justice Alliance and four homeowners sued the City of Fairfield, Ala. on Dec. 2 to stop a $150 million data center planned by Patmos Hosting at a former Walmart Supercenter. Patmos has said the site is already properly zoned.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-02",
+      jurisdiction: "Jefferson County Circuit Court, Bessemer Division",
+      state: "AL",
+      amount: "Declaratory and injunctive relief; $150 million data center",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/residents-sue-over-150-million-163629310.html",
+      propertyType: "Data Center",
+      summary: "AL.com reported, in a story carried by Yahoo News, that the Fairfield Environmental Justice Alliance and four Fairfield homeowners filed a 23-page suit on Wednesday, Dec. 2, 2026 in Jefferson County Circuit Court, Bessemer Division, to stop construction of a $150 million data center on the site of a former Walmart Supercenter. The suit names as defendants the City of Fairfield, its mayor, a building official, the developer and the property's former owner. It asks the court to declare a zoning amendment void or inapplicable to the property and to bar the city from issuing permits for a data center there. Patmos Hosting, the data center company planning the development, has said the site is already properly zoned under the city's mixed use district designation.",
+      significance: "The suit challenges both the zoning the project relies on and the project's exception from Fairfield's temporary ban on new data centers. According to AL.com, the plaintiffs contend the zoning amendment was never lawfully adopted and that the exception for the Patmos site was introduced and adopted the same day without legal notice or a required public hearing. AL.com's story says Patmos bought the former Walmart Supercenter this month for $32 million, per land records.",
+      body: [
+        "A group of Fairfield, Alabama residents has sued to stop construction of a $150 million data center on the site of a former Walmart Supercenter, AL.com reported in a story carried by Yahoo News. The 23-page suit was filed in Jefferson County Circuit Court, Bessemer Division, by the Fairfield Environmental Justice Alliance and four Fairfield homeowners. The story, published Wednesday, Dec. 2, 2026, says the suit was filed Wednesday. It names as defendants the City of Fairfield, the mayor, a building official, the developer and the property's former owner.",
+        "According to AL.com, the issue is whether the site is properly zoned for a data center. The suit contends that a claim that the area does not need rezoning depends on a zoning amendment that the plaintiffs say was never lawfully adopted, and that the mixed use designation cannot be applied to the property. In a statement quoted by AL.com, the plaintiffs' attorney said Alabama law requires notice and a public hearing before a city changes its zoning and that the city's own records show that did not happen here. Patmos Hosting, the data center company planning the development, has said the site is already properly zoned for a data center under the city's mixed use district designation. Fairfield's city attorney told AL.com that the city provided records to the plaintiffs' attorney and the Alliance on Nov. 5.",
+        "The suit asks the court to declare the zoning amendment void or inapplicable to the property and to declare that the city's moratorium on new data centers applies to the Patmos site. AL.com reported that Fairfield has a temporary ban on new data centers with an exception for the Patmos project, and that the plaintiffs contend the exception was introduced and adopted the same day without legal notice or a required public hearing. The suit also seeks preliminary and permanent injunctions barring the city from issuing any building permit, site plan approval or certificate of occupancy for a data center on the property.",
+        "AL.com reported that Patmos bought the former Walmart Supercenter on Aaron Aronov Drive this month for $32 million, per land records, and that Patmos has said the data center could begin operating next year."
+      ],
+      tags: ["data center", "zoning", "moratorium", "alabama", "injunction"],
+      parties: [
+        { name: "Fairfield Environmental Justice Alliance", role: "Plaintiff" },
+        { name: "City of Fairfield", role: "Defendant" },
+        { name: "Patmos Hosting", role: "Developer of the data center" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 2, 2026", label: "Suit filed in Jefferson County Circuit Court, Bessemer Division, per AL.com", current: true }
+      ]
     }
   ],
 

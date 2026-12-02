@@ -1039,6 +1039,38 @@
      "https://wjla.com/newsletter-daily/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology"
     ]
    }
+  },
+  "live-472": {
+   "verifiedOn": "2026-12-02",
+   "sourceUrl": "https://courts.delaware.gov/opinions/download.aspx?id=404310",
+   "urls": [
+    "https://courts.delaware.gov/opinions/download.aspx?id=404310"
+   ],
+   "quotes": 31,
+   "confirmedByChecker": 31,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://courts.delaware.gov/opinions/download.aspx?id=404310"
+    ]
+   }
+  },
+  "live-473": {
+   "verifiedOn": "2026-12-02",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/residents-sue-over-150-million-163629310.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/residents-sue-over-150-million-163629310.html"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/residents-sue-over-150-million-163629310.html"
+    ]
+   }
   }
  }
 }
