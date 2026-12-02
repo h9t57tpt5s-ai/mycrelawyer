@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T12:38:15+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 108,
+  "pageViews": 139,
+  "multiPageVisits": 13,
+  "multiPageRate": 0.1204,
+  "funnel": {
+   "viewedAMatter": 43,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 2,
+   "signedUpOrIn": 2,
+   "readFullWriteUp": 43,
+   "clickedWatchlist": 0,
+   "shared": 2
+  },
+  "signUps": 2,
+  "follows": 0,
+  "newsletterSignups": 1,
+  "contactSends": 0,
+  "sourceClicks": 7,
+  "searches": 1,
+  "byEvent": {
+   "page_view": 94,
+   "full_read": 51,
+   "matter_page_view": 45,
+   "source_click": 7,
+   "panel_open": 6,
+   "share": 2,
+   "signin_open": 2,
+   "signup": 2,
+   "magic_link_sent": 2,
+   "search": 1,
+   "signin": 1,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    10
+   ],
+   [
+    "/markets/new-york.html",
+    7
+   ],
+   [
+    "/matters/live-133.html",
+    5
+   ],
+   [
+    "/cmbs/norwood-court-apartments-st-louis-mo-foreclosure-2026-10.html",
+    5
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    3
+   ],
+   [
+    "/",
+    3
+   ],
+   [
+    "/distress-radar.html",
+    3
+   ],
+   [
+    "/bank-cre-stress.html",
+    3
+   ],
+   [
+    "/matters/live-470.html",
+    2
+   ],
+   [
+    "/federal-cases/cooperstown-properties-llc-v-redbird-capital-partners-management-llc-nynd-6-26-mc-00041.html",
+    2
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 3,
+   "lease-clause-redline": 1,
+   "settlement-benchmarks": 0,
+   "litigation-index": 1,
+   "-tracker": 1
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    48
+   ],
+   [
+    "direct or unknown",
+    39
+   ],
+   [
+    "utm:chatgpt.com",
+    15
+   ],
+   [
+    "bing.com",
+    3
+   ],
+   [
+    "duckduckgo.com",
+    1
+   ],
+   [
+    "ecosia.org",
+    1
+   ],
+   [
+    "google.lu",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-228",
+    8
+   ],
+   [
+    "live-133",
+    5
+   ],
+   [
+    "live-470",
+    2
+   ],
+   [
+    "live-338",
+    2
+   ],
+   [
+    "live-148",
+    2
+   ],
+   [
+    "live-265",
+    2
+   ],
+   [
+    "live-031",
+    2
+   ],
+   [
+    "live-229",
+    2
+   ],
+   [
+    "live-173",
+    2
+   ],
+   [
+    "live-365",
+    2
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 397,
+  "pageViews": 489,
+  "multiPageVisits": 41,
+  "multiPageRate": 0.1033,
+  "funnel": {
+   "viewedAMatter": 130,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 7,
+   "signedUpOrIn": 3,
+   "readFullWriteUp": 130,
+   "clickedWatchlist": 0,
+   "shared": 2
+  },
+  "signUps": 3,
+  "follows": 0,
+  "newsletterSignups": 2,
+  "contactSends": 1,
+  "sourceClicks": 22,
+  "searches": 1,
+  "byEvent": {
+   "page_view": 357,
+   "full_read": 140,
+   "matter_page_view": 132,
+   "source_click": 22,
+   "panel_open": 8,
+   "signin_open": 7,
+   "signup": 3,
+   "share": 2,
+   "magic_link_sent": 2,
+   "contact_submit": 1,
+   "search": 1,
+   "signin": 1,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    85
+   ],
+   [
+    "/distress-radar.html",
+    24
+   ],
+   [
+    "/",
+    19
+   ],
+   [
+    "/matters/live-266.html",
+    12
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    12
+   ],
+   [
+    "/matters/live-265.html",
+    8
+   ],
+   [
+    "/cmbs/norwood-court-apartments-st-louis-mo-foreclosure-2026-10.html",
+    7
+   ],
+   [
+    "/cmbs-watch.html",
+    7
+   ],
+   [
+    "/cmbs/the-wymore-360-altamonte-springs-fl-foreclosure-2026-09.html",
+    7
+   ],
+   [
+    "/markets/new-york.html",
+    7
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 4,
+   "lease-clause-redline": 2,
+   "settlement-benchmarks": 0,
+   "litigation-index": 1,
+   "-tracker": 6
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    174
+   ],
+   [
+    "google.com",
+    145
+   ],
+   [
+    "utm:chatgpt.com",
+    52
+   ],
+   [
+    "bing.com",
+    14
+   ],
+   [
+    "search.yahoo.com",
+    3
+   ],
+   [
+    "ecosia.org",
+    2
+   ],
+   [
+    "duckduckgo.com",
+    2
+   ],
+   [
+    "hoteliertimes.com",
+    1
+   ],
+   [
+    "utm:defebdxfg",
+    1
+   ],
+   [
+    "perplexity.ai",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-266",
+    12
+   ],
+   [
+    "live-228",
+    9
+   ],
+   [
+    "live-265",
+    8
+   ],
+   [
+    "live-208",
+    6
+   ],
+   [
+    "live-133",
+    5
+   ],
+   [
+    "live-229",
+    4
+   ],
+   [
+    "live-221",
+    4
+   ],
+   [
+    "live-440",
+    4
+   ],
+   [
+    "live-173",
+    3
+   ],
+   [
+    "live-409",
+    3
+   ]
+  ]
+ },
+ "last28Days": {
+  "visits": 1557,
+  "pageViews": 2192,
+  "multiPageVisits": 195,
+  "multiPageRate": 0.1252,
+  "funnel": {
+   "viewedAMatter": 758,
+   "sawSignInPrompt": 29,
+   "openedSignIn": 17,
+   "signedUpOrIn": 16,
+   "readFullWriteUp": 700,
+   "clickedWatchlist": 0,
+   "shared": 2
+  },
+  "signUps": 12,
+  "follows": 0,
+  "newsletterSignups": 7,
+  "contactSends": 1,
+  "sourceClicks": 76,
+  "searches": 38,
+  "byEvent": {
+   "page_view": 1385,
+   "full_read": 903,
+   "matter_page_view": 807,
+   "panel_open": 164,
+   "source_click": 76,
+   "search": 38,
+   "gate_shown": 29,
+   "signin_open": 18,
+   "signup": 12,
+   "magic_link_sent": 6,
+   "signin": 3,
+   "share": 2,
+   "contact_submit": 1,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    250
+   ],
+   [
+    "/",
+    118
+   ],
+   [
+    "/distress-radar.html",
+    76
+   ],
+   [
+    "/matters/live-221.html",
+    73
+   ],
+   [
+    "/matters/live-265.html",
+    50
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    46
+   ],
+   [
+    "/matters/live-208.html",
+    45
+   ],
+   [
+    "/updates.html",
+    42
+   ],
+   [
+    "/matters/live-266.html",
+    39
+   ],
+   [
+    "/cmbs-watch.html",
+    33
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 9,
+   "lease-clause-redline": 2,
+   "settlement-benchmarks": 2,
+   "litigation-index": 7,
+   "-tracker": 60
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    713
+   ],
+   [
+    "direct or unknown",
+    584
+   ],
+   [
+    "utm:chatgpt.com",
+    167
+   ],
+   [
+    "bing.com",
+    34
+   ],
+   [
+    "duckduckgo.com",
+    13
+   ],
+   [
+    "utm:defebdxfg",
+    9
+   ],
+   [
+    "search.yahoo.com",
+    8
+   ],
+   [
+    "utm:credocket",
+    4
+   ],
+   [
+    "ecosia.org",
+    4
+   ],
+   [
+    "gemini.google.com",
+    2
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-221",
+    73
+   ],
+   [
+    "live-050",
+    71
+   ],
+   [
+    "live-265",
+    50
+   ],
+   [
+    "live-266",
+    46
+   ],
+   [
+    "live-208",
+    45
+   ],
+   [
+    "live-205",
+    31
+   ],
+   [
+    "live-137",
+    23
+   ],
+   [
+    "live-173",
+    21
+   ],
+   [
+    "live-379",
+    20
+   ],
+   [
+    "live-376",
+    18
+   ]
+  ]
+ },
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 0
+  },
+  "freshness": {
+   "matters": 380,
+   "newestMatterAdded": "2026-11-30",
+   "daysSinceNewestMatter": 2,
+   "ch11Petitions": 226,
+   "newestCh11Petition": "2026-12-01",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 159,
+   "newestFederalSuit": "2026-12-01",
+   "daysSinceNewestSuit": 1
+  },
+  "pagesChecked": 1002
+ },
+ "pipelines": {
+  "chapter11Petitions": 226,
+  "federalSuits": 159,
+  "secLeads": 73,
+  "wireLeads": 6,
+  "leadsHandled": 895
+ }
+}
