@@ -649,6 +649,37 @@
     </div>`;
   }
 
+  // Statutory prejudgment interest (2026-12-02): its own line under the
+  // value, never added into it. Computed server-side from the state's
+  // statute and the dates the materials state (statutory-interest.ts in
+  // the analyze function); the model supplies no rate and no arithmetic.
+  function statutoryInterestHtml(a) {
+    const e = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const si = a.statutoryInterest;
+    if (!si || !Array.isArray(si.range)) {
+      return a.statutoryInterestNote ? `<p class="text-muted" style="font-size:12px; line-height:1.5; margin-top:10px;">${e(a.statutoryInterestNote)}</p>` : "";
+    }
+    const date = (iso) => { const d = new Date(iso + "T00:00:00Z"); return isNaN(d) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }); };
+    const sign = si.best < 0 ? "less" : "plus";
+    const amount = si.range[0] === si.range[1] ? V.fmt(Math.abs(si.best)) : `about ${V.fmt(Math.abs(si.best))} (range ${V.fmtRange(si.range[0], si.range[1])})`;
+    const froms = [...new Set((si.issues || []).map((i) => i.from))].sort();
+    const fromText = froms.length === 1 ? `from ${date(froms[0])}` : froms.length ? `from ${date(froms[0])}–${date(froms[froms.length - 1])}` : "";
+    const cite = si.citation ? (si.url ? `<a class="text-accent" href="${e(si.url)}" target="_blank" rel="noopener noreferrer">${e(si.citation.length > 120 ? si.citation.slice(0, 120).replace(/\s+\S*$/, "") + "…" : si.citation)}</a>` : e(si.citation)) : "";
+    const caveats = [
+      si.discretionary ? "In this state the court decides whether to award it." : "",
+      si.formula ? "The rate is the statute's 2026 rate; earlier years may differ." : "",
+      si.contractRateControls ? "A rate set in the lease or note usually controls instead." : "",
+      si.filedDate ? `Runs from the filing date (${date(si.filedDate)}), as the statute provides.` : "",
+    ].filter(Boolean).join(" ");
+    const skipped = (si.notComputed || []).length
+      ? ` Not estimated for: ${si.notComputed.map((n) => `${e(n.label)} (${e(n.reason)})`).join("; ")}.`
+      : "";
+    return `<div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border-soft);">
+        <div style="font-size:14px; color:var(--text-primary);"><strong>${sign} statutory prejudgment interest ${amount}</strong></div>
+        <p class="text-muted" style="font-size:12px; line-height:1.55; margin-top:4px;">Simple interest at ${e(si.ratePct)}% a year ${fromText} to ${date(si.valuationDate)}, on fixed-sum contract claims only, under ${cite || "the state's statute"}. Not included in the value above: courts add it on top of the award. ${caveats}${skipped}</p>
+      </div>`;
+  }
+
   // v6 outcome scenarios (2026-10-17): shown only when the analysis
   // includes them. Computed in code from the same per-claim ratings and
   // figures as the range above (valuation-v6.ts in the analyze function).
@@ -779,6 +810,7 @@
         <div class="eyebrow" style="margin-bottom:8px;">AI Analysis — Probability-Weighted Prediction${a.roleLabel ? ` — ${a.roleLabel} view` : ""}</div>
         ${typeof a.bestGuessValue === "number" ? `<div class="cv-net">${V.fmt(a.bestGuessValue)}</div><p class="text-muted" style="font-size:12px; margin-top:2px;">Best-guess case value</p>` : (a.damagesRange ? `<div class="cv-net">${V.fmtRange(a.damagesRange[0], a.damagesRange[1])}</div>` : `<div class="cv-net" style="font-size:1.3rem; color:var(--text-muted);">No estimate yet</div><p class="text-muted" style="font-size:12px; margin-top:2px;">See "Can't Estimate a Dollar Value Yet" above</p>`)}
         ${a.damagesRange && typeof a.bestGuessValue === "number" ? `<div style="margin-top:12px;"><span class="detail-tag" title="Kept alongside the single figure above because the range itself is informative, not just noise around a guess.">Full range: ${V.fmtRange(a.damagesRange[0], a.damagesRange[1])}</span></div>` : ""}
+        ${a.damagesRange ? statutoryInterestHtml(a) : ""}
         ${metaRowHtml}
       </div>
       ${scenariosHtml(a.scenarios)}
@@ -839,6 +871,7 @@
           whatIsNeededForEstimate: a.whatIsNeededForEstimate || null,
           bestGuessValue: typeof a.bestGuessValue === "number" ? a.bestGuessValue : null,
           likelyOutcome: a.likelyOutcome || null,
+          statutoryInterest: a.statutoryInterest || null,
           narrativeSections: a.narrativeSections || [],
           catSpec: null,
           costData

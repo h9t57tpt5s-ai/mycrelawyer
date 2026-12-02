@@ -184,7 +184,12 @@ window.CV_REPORT = (function () {
     body(`Your side: ${roleLabel}`, { bold: true, gap: 4 });
     if (typeof ctx.bestGuessValue === "number") {
       body(`Best-guess case value: ${fmtMoney(ctx.bestGuessValue)}`, { bold: true, size: 12, gap: 4 });
-      body(`Full range: ${fmtMoneyRange(ctx.net)}`, { gap: 16 });
+      body(`Full range: ${fmtMoneyRange(ctx.net)}`, { gap: ctx.statutoryInterest ? 4 : 16 });
+      // Statutory prejudgment interest: a separate line, not part of the value.
+      const si = ctx.statutoryInterest;
+      if (si && Array.isArray(si.range)) {
+        body(`${si.best < 0 ? "Less" : "Plus"} statutory prejudgment interest: about ${fmtMoney(Math.abs(si.best))} (range ${fmtMoneyRange(si.range)}), simple interest at ${si.ratePct}% a year to ${si.valuationDate} on fixed-sum contract claims${si.citation ? ` (${si.citation.length > 90 ? si.citation.slice(0, 90) + "…" : si.citation})` : ""}. Not included in the value above${si.discretionary ? "; the court decides whether to award it" : ""}${si.contractRateControls ? "; a rate set in the lease or note usually controls instead" : ""}.`, { size: 9.5, gap: 16 });
+      }
     } else if (ctx.net) {
       body(`Total estimated net position: ${fmtMoneyRange(ctx.net)}`, { bold: true, size: 12, gap: 16 });
     } else {

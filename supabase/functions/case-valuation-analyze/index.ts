@@ -1,6 +1,7 @@
 // =========================================================
 import { alnumKey, dedupeRepresentedFigures, issueRange, STRENGTH_BANDS, verifyFigure, type VerifiedFigure } from "./valuation-math.ts";
-import { jurisdictionRules } from "./state-rules.ts";
+import { jurisdictionRules, stateCode } from "./state-rules.ts";
+import { ACCRUAL_CLAIM_TYPES, type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled } from "./statutory-interest.ts";
 import { dropLargeTotals, FIGURE_ROLES, type FigureRole, RENT_END_EVENTS, rentDue, type RoleFigure, seedFrom, simulateOutcomes, v6IssueRange, v6Spread, verifyInterest, verifyRentTerms } from "./valuation-v6.ts";
 // CREdocket -- Case Value Calculator: AI document analysis
 //
@@ -2403,6 +2404,16 @@ async function handle(req: Request): Promise<Response> {
           anyOf: [{ type: "string" }, { type: "null" }],
           description: "REQUIRED (non-null) whenever damagesRange/bestGuessValue above are null; MUST be null when they aren't. A short, specific, plain-English list of exactly what facts are missing to compute a real dollar estimate -- e.g. 'the monthly rent amount and how much time remains on the lease' or 'the property's appraised value and the amount of the lender's claimed deficiency.' Name the actual missing inputs for THIS category and these facts, not a generic 'more information needed.' This is shown to the user as a direct, actionable prompt for what to add next -- write it that way, addressed to the user (\"the monthly rent...\" not \"the model requires...\").",
         },
+        filed: {
+          type: "object",
+          properties: {
+            date: { type: "string", description: "YYYY-MM-DD the lawsuit was filed, if the materials state it; empty string otherwise." },
+            quote: { type: "string", description: "Verbatim passage from the materials stating the filing date; empty string if none." },
+          },
+          required: ["date", "quote"],
+          additionalProperties: false,
+          description: "The filing date, for states whose prejudgment interest runs from filing.",
+        },
         issues: {
           type: "array",
           description: "Every distinct claim, defense, or issue you identified in the actual document(s) -- may include ones the fixed baseline model doesn't capture at all (e.g. a specific factual dispute, an evidentiary weakness, a procedural defect, a defense actually raised in an answer). Order by significance.",
@@ -2447,18 +2458,34 @@ async function handle(req: Request): Promise<Response> {
               claimant: { type: "string", enum: ["represented", "opposing"], description: "Whose money this issue is about. 'represented': a claim, counterclaim or affirmative recovery of the side being valued (the filing party), or a defense that protects that side's recovery. 'opposing': a claim, counterclaim or fee/interest exposure that the OTHER side would recover from the represented side. Every issue with a damagesRange must say which." },
               liabilityStatus: { type: "string", enum: ["contested", "conceded", "defaulted", "unknown"], description: "'conceded' when the record shows liability admitted, stipulated, undisputed or established by an order; 'defaulted' when the other side has not answered or responded; 'contested' when it is actually disputed on the record; 'unknown' when the materials do not say." },
               kind: { type: "string", enum: ["claim", "defense"], description: "'claim': an affirmative claim, counterclaim or setoff that seeks money or property for its claimant. 'defense': a defense, argument or procedural issue that only reduces or defeats the other side's recovery and seeks no money of its own." },
+              // Statutory interest dates (2026-12-02). Empty strings, not
+              // nulls: the API caps a schema's nullable fields at 16.
+              accrual: {
+                type: "object",
+                properties: {
+                  claimType: { type: "string", enum: [...ACCRUAL_CLAIM_TYPES], description: "'liquidated-contract': a sum fixed by a contract or instrument or computable from it (unpaid rent, a loan or note balance, a guaranty, an unpaid invoice or contract price, a deposit to return, a stated fee, liquidated damages). 'unliquidated-contract': contract damages that depend on judgment (lost profits, diminution in value, cost of repair, reletting-based future rent). 'tort', 'condemnation' (just compensation, severance), or 'other'. A claim against the United States or a federal agency is always 'other': federal interest rules apply there, not the state's." },
+                  fromDate: { type: "string", description: "YYYY-MM-DD the money became owed or the claim accrued (the missed payment's due date, maturity or acceleration, default, breach, the invoice due date, the loss, the taking); for installments, the FIRST installment. Empty string if the materials do not state it." },
+                  dateQuote: { type: "string", description: "Verbatim passage from the case materials naming fromDate's month and year. Empty string if fromDate is empty." },
+                  throughDate: { type: "string", description: "Installment claims only: YYYY-MM-DD of the LAST installment. Empty string otherwise." },
+                  throughQuote: { type: "string", description: "Verbatim passage naming throughDate's month and year. Empty string if throughDate is empty." },
+                  includesInterest: { type: "boolean", description: "True if this issue's figures already include accrued interest, or another issue prices that interest." },
+                },
+                required: ["claimType", "fromDate", "dateQuote", "throughDate", "throughQuote", "includesInterest"],
+                additionalProperties: false,
+                description: "When the money in this issue became owed, for statutory prejudgment interest. See STATUTORY INTEREST DATES.",
+              },
             },
             // Structured-output schemas require every property in
             // `required` (nullable types carry the real "optional"
             // semantics) plus additionalProperties:false on every object,
             // same as the top-level schema below -- both were missing
             // here, which the API rejects.
-            required: ["label", "analysis", "claimType", "strength", "amount", "citedCaseNames", "claimant", "liabilityStatus", "kind"],
+            required: ["label", "analysis", "claimType", "strength", "amount", "citedCaseNames", "claimant", "liabilityStatus", "kind", "accrual"],
             additionalProperties: false,
           },
         },
       },
-      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "issues", "requestedReliefCeiling"],
+      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "filed", "issues", "requestedReliefCeiling"],
       additionalProperties: false,
     };
     // v6: each figure gets a role and each issue may carry interest terms.
@@ -2556,6 +2583,7 @@ async function handle(req: Request): Promise<Response> {
         "REQUESTED-RELIEF CEILING: if the case materials include or describe a specific motion, pleading, or demand that states a specific dollar amount actually being requested/prayed for from the court (e.g. a motion for summary judgment asking for a stated total, a demand letter with a stated figure, a petition with a specific prayer rather than an open-ended 'to be proven at trial'), populate requestedReliefCeiling with that exact total and your damagesRange/bestGuessValue for the side making that request must NEVER exceed it, even if your own analysis of the underlying facts would support a larger recovery -- the system also enforces this in code as a backstop, so treat it as a real constraint, not a soft suggestion. Reasoning that a bigger number is legally defensible belongs in the analysis prose as an explicit note (e.g. 'the record separately supports an additional $X not included in this motion's request') -- it must never be folded into the numeric damagesRange/bestGuessValue themselves. This mirrors real practice: a party's own choice about what to formally put in front of a court is real information about the state of that specific proceeding, not a ceiling this tool gets to second-guess upward. This ceiling applies only to the side that made the request and only up to what THAT request actually seeks -- it doesn't cap the other side's claims, and it doesn't apply when the operative pleading seeks unliquidated damages 'to be proven at trial' with no specific number attached (there, requestedReliefCeiling is null and your own analysis sets the range as usual). " +
         "Every dollar range must be a range, never a single number -- EXCEPT bestGuessValue, which (when a real number is warranted at all, per the requirement above) is deliberately the one point estimate in this whole analysis: after laying out the honest range, commit to the single number inside it you'd actually tell the client to plan around, reasoned from the same probability-weighting you used for the range and issues, not just its arithmetic midpoint. Write like a sharp litigator's internal case assessment memo for a client deciding whether to settle or fight -- direct and specific, not hedged into vagueness. " +
         "HOW THE NUMBERS ARE MADE (version 4 -- read carefully): you do NOT write probabilities or dollar ranges for issues. The system computes them in code so that the same record always produces the same numbers. For each issue you make two kinds of input only. (1) strength: one band for how likely the issue's claimant is to win it -- 'conceded' (liability admitted, stipulated, defaulted, unanswered or established by an order), 'strong' (well-settled law on facts the record shows), 'favorable' (more likely than not, with a real dispute), 'even' (a genuine toss-up), 'unfavorable', or 'weak'. Pick the band the record supports; when a key fact is simply unknown, that is 'even', not 'strong'. (2) amount: the dollar figures the record states for this issue, each with a VERBATIM quote copied from the case materials that contains the number -- the rent the lease states, the balance the note states, the invoices, each side's appraisal, the demand in the prayer. Use a rate and a number of periods when the value is rent or interest over time. Mark a figure disputed only when the other side contests that amount. Choose basis 'itemized' when the figures add up to the issue's value and 'competing' when they are alternative values of the same thing. The code checks every quote against the materials and drops any figure it cannot find word for word, so copy exactly; do not round, restate or compute a figure yourself. If the record states no figure for an issue, set amount to null. " +
+        "STATUTORY INTEREST DATES: for every issue, fill accrual: the kind of claim, and the date the money became owed as the materials state it (for installments such as monthly rent, the first and last installment dates), each with a verbatim quote naming the month and year, and whether the figures already include interest. Also fill filed with the date the lawsuit was filed, if stated. Leave a date empty when the materials do not state it; never infer one from the filing or trial date. A claim against the United States or a federal agency is claimType 'other'. Do not give a rate or compute interest: the system takes the rate from the state's statute and shows statutory interest as a separate line, not part of the value. " +
         "CLAIM TYPES: map every issue to the category's standard claimType, and use 'other' only when none fits. Two issues about the same claim type for the same claimant are one issue. Defenses are their own issues with kind 'defense' and usually no amount. " +
         "MITIGATION AND OFFSETS: apply a mitigation, reletting or offset discount to a landlord's or lender's recovery ONLY where the case materials contain actual evidence of it -- a reletting at a stated rent, a rejected replacement tenant, a sale, a payment, a stated credit. In most jurisdictions the breaching party bears the burden of proving failure to mitigate; where the materials show no such evidence, say so in the issue's analysis and carry the claim at its supported amount rather than assuming a haircut. " +
         "THE REPRESENTED PARTY'S OWN CLAIMS: when the side being valued is a defendant -- a tenant, borrower, guarantor or contractor -- the matter is not only defense. List every affirmative claim, counterclaim and setoff the represented side asserts (constructive eviction, deposit return, unjust enrichment, lien foreclosure, contract damages, moving costs, lost profits) as its own issue with claimant 'represented', its own probability and its own damagesRange, and state in likelyOutcome which side's NET position the numbers describe. A defendant who wins its counterclaim has a positive value; do not report zero because the other side's claim fails. " +
@@ -2703,6 +2731,7 @@ async function handle(req: Request): Promise<Response> {
         figures: rentFigure ? [...figures.filter((f) => (f as RoleFigure).role !== "amount"), rentFigure] : figures,
         droppedFigures,
         ...(useV6 ? { interest: verifyInterest(iss.interest as Record<string, unknown> | null, caseTextKey), rentTerms } : {}),
+        accrual: verifyAccrual(iss.accrual as Record<string, unknown> | null, caseTextKey),
         citations: resolveCitations(iss.citedCaseNames),
       };
     }) : [];
@@ -2773,6 +2802,7 @@ async function handle(req: Request): Promise<Response> {
     let mechanicalDamagesRange: [number, number] | null = null;
     let mechanicalExpectedValue: number | null = null;
     let mechanicalBestGuess: number | null = null;
+    const pricedForInterest: PricedIssue[] = [];
     for (const iss of issues) {
       if (!iss.damagesRange || !iss.probabilityRange) continue;
       const [pLo, pHi] = iss.probabilityRange;
@@ -2789,7 +2819,9 @@ async function handle(req: Request): Promise<Response> {
         : [evLow, top];
       mechanicalExpectedValue = (mechanicalExpectedValue ?? 0) + (evLow + evHigh) / 2;
       const pMid = (pLo + pHi) / 2;
-      mechanicalBestGuess = (mechanicalBestGuess ?? 0) + (iss.claimant === "opposing" ? pMid * (dLo + dHi) / 2 : pMid * dHi);
+      const bestPart = iss.claimant === "opposing" ? pMid * (dLo + dHi) / 2 : pMid * dHi;
+      mechanicalBestGuess = (mechanicalBestGuess ?? 0) + bestPart;
+      pricedForInterest.push({ label: iss.label, claimant: iss.claimant, accrual: iss.accrual ?? null, hasContractInterest: !!iss.interest, evLow, best: bestPart, top });
     }
 
     // v3 ONE-SIDED BACKSTOP: when the other side's claims are priced but
@@ -2860,6 +2892,22 @@ async function handle(req: Request): Promise<Response> {
       : rawBestGuess === null
         ? (aiDamagesRange[0] + aiDamagesRange[1]) / 2
         : Math.min(Math.max(rawBestGuess, aiDamagesRange[0]), aiDamagesRange[1]);
+
+    // STATUTORY INTEREST (2026-12-02, Jeff-approved): its own line beside
+    // the value, never added into it. Computed on the same per-issue
+    // amounts as the range; each end shrinks by the share of its principal
+    // the requested-relief ceiling kept. See statutory-interest.ts.
+    const interestRule = statutoryRule(stateCode(str(extractedFacts, "state")));
+    const statutoryInterestLine = aiDamagesRange && mechanicalDamagesRange && "ratePct" in interestRule
+      ? statutoryInterest(pricedForInterest, interestRule, verifyFiled(analysisParsed.filed as Record<string, unknown> | null, caseTextKey), asOf, {
+        lo: mechanicalDamagesRange[0] > 0 ? aiDamagesRange[0] / mechanicalDamagesRange[0] : 1,
+        hi: mechanicalDamagesRange[1] > 0 ? aiDamagesRange[1] / mechanicalDamagesRange[1] : 1,
+        best: rawBestGuess && rawBestGuess > 0 && bestGuessValue !== null ? bestGuessValue / rawBestGuess : 1,
+      })
+      : null;
+    const statutoryInterestNote = aiDamagesRange && mechanicalDamagesRange && !statutoryInterestLine
+      ? ("reason" in interestRule ? `Statutory interest is not estimated: ${interestRule.reason}.` : "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.")
+      : null;
 
     const costData = computeCostData(
       !!requestBody.expectToTrial,
@@ -2955,6 +3003,8 @@ async function handle(req: Request): Promise<Response> {
         // v5: the state's interest, fee and deficiency rules, with statute
         // citations, shown beside the valuation (not folded into it).
         jurisdictionRules: jurisdictionRules(str(extractedFacts, "state"), category),
+        statutoryInterest: statutoryInterestLine,
+        statutoryInterestNote,
         // Backtest callers get the run's estimated API cost so spending is
         // measured per run (Jeff, 2026-09-25, on API cost).
         ...(isBacktest ? { cost: { totalUsd: Number(totalEstCost.toFixed(4)), analysisUsd: Number(analysisCost.toFixed(4)), analysisUsage: analysis.usage } } : {}),

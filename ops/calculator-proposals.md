@@ -1307,3 +1307,32 @@ best-guess error +13% -> 0%; v6 hits unchanged, best guess -10% -> -15%
 probabilities). Jeff approved 2026-12-02. `STRENGTH_BANDS.even` in
 valuation-math.ts is now [0.30, 0.40]. Earlier versions' published
 backtest results are unchanged (they were run under 45-55%).
+
+## 2026-12-02 — Statutory prejudgment interest as a separate line (APPROVED by Jeff, deployed)
+
+Free replay (scripts/replay_statutory_interest.py) showed adding statutory
+interest into the value raised range hits, but mostly by lifting low v6
+estimates: only 4 of 22 changed awards included interest. Recommended, and
+Jeff approved, a separate line instead: "plus statutory prejudgment interest
+about $X", never added into damagesRange or bestGuessValue.
+
+Built in `statutory-interest.ts`: the model gives each issue an `accrual`
+(claim type, the date the money became owed and, for installments, the last
+date, each with a verbatim quote; whether the figures already include
+interest) and the case's `filed` date. Code verifies each date quote, takes
+the rate and start rule from state-rules.json, and computes simple interest
+to the valuation date on each issue's own contribution to the range, with
+each end scaled by the requested-relief ceiling's cut. Liquidated contract
+claims only; filing-date states (MI, ME, MN, AK, TX, NH, WY) need a verified
+filing date; no line where the rate is case-by-case (AR, DE, ME, NJ, NM) or
+the start is unverified (WV); discretionary states and a lease/note rate
+that controls are stated on the line. Claims against the United States are
+typed 'other' (federal rules).
+
+Check of the live code on the saved v6 runs (accrual dates from the replay's
+in-session agents): 18 of 82 cases get a line. Against the 4 courts that
+stated the interest: GSL 13,575 vs 12,417 (+9%); Globe 36,607 vs 108,798;
+Slyce 53,933 vs 19,629; 1215 Superior 180,763 vs 419,227 (the court used
+the note's contract rate, which the line says controls). So the line is a
+labeled estimate, not a calibrated one; backtest outcomes should record the
+court's interest separately from principal from now on so it can be scored.
