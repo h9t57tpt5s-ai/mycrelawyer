@@ -1,33 +1,33 @@
 {
-  "generated": "2026-12-01T00:08:24Z",
+  "generated": "2026-12-02T09:05:40Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
       "id": "fred-drcrelexfacbs",
       "seriesId": "DRCRELEXFACBS",
       "label": "Delinquency rate on commercial real estate loans (excluding farmland), all U.S. commercial banks",
-      "value": 1.53,
+      "value": 1.48,
       "unit": "percent",
       "frequency": "quarterly",
-      "asOf": "2026-04-01",
-      "period": "Q2 2026",
+      "asOf": "2026-07-01",
+      "period": "Q3 2026",
       "asOfNote": "FRED dates a quarterly observation by the first day of the quarter.",
       "comparisons": [
         {
           "label": "previous quarter",
-          "date": "2026-01-01",
-          "value": 1.56,
-          "change": -0.03,
+          "date": "2026-04-01",
+          "value": 1.52,
+          "change": -0.04,
           "changeUnit": "percentage points",
-          "period": "Q1 2026"
+          "period": "Q2 2026"
         },
         {
           "label": "same quarter a year earlier",
-          "date": "2025-04-01",
+          "date": "2025-07-01",
           "value": 1.57,
-          "change": -0.04,
+          "change": -0.09,
           "changeUnit": "percentage points",
-          "period": "Q2 2025"
+          "period": "Q3 2025"
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -37,28 +37,28 @@
       "id": "fred-drcrelexft100s",
       "seriesId": "DRCRELEXFT100S",
       "label": "Delinquency rate on commercial real estate loans (excluding farmland), 100 largest U.S. banks by assets",
-      "value": 1.7,
+      "value": 1.6,
       "unit": "percent",
       "frequency": "quarterly",
-      "asOf": "2026-04-01",
-      "period": "Q2 2026",
+      "asOf": "2026-07-01",
+      "period": "Q3 2026",
       "asOfNote": "FRED dates a quarterly observation by the first day of the quarter.",
       "comparisons": [
         {
           "label": "previous quarter",
-          "date": "2026-01-01",
-          "value": 1.78,
-          "change": -0.08,
+          "date": "2026-04-01",
+          "value": 1.69,
+          "change": -0.09,
           "changeUnit": "percentage points",
-          "period": "Q1 2026"
+          "period": "Q2 2026"
         },
         {
           "label": "same quarter a year earlier",
-          "date": "2025-04-01",
-          "value": 1.89,
-          "change": -0.19,
+          "date": "2025-07-01",
+          "value": 1.87,
+          "change": -0.27,
           "changeUnit": "percentage points",
-          "period": "Q2 2025"
+          "period": "Q3 2025"
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -68,28 +68,28 @@
       "id": "fred-drcrelexfobs",
       "seriesId": "DRCRELEXFOBS",
       "label": "Delinquency rate on commercial real estate loans (excluding farmland), banks outside the 100 largest",
-      "value": 1.27,
+      "value": 1.31,
       "unit": "percent",
       "frequency": "quarterly",
-      "asOf": "2026-04-01",
-      "period": "Q2 2026",
+      "asOf": "2026-07-01",
+      "period": "Q3 2026",
       "asOfNote": "FRED dates a quarterly observation by the first day of the quarter.",
       "comparisons": [
         {
           "label": "previous quarter",
-          "date": "2026-01-01",
-          "value": 1.25,
-          "change": 0.02,
+          "date": "2026-04-01",
+          "value": 1.27,
+          "change": 0.04,
           "changeUnit": "percentage points",
-          "period": "Q1 2026"
+          "period": "Q2 2026"
         },
         {
           "label": "same quarter a year earlier",
-          "date": "2025-04-01",
-          "value": 1.11,
-          "change": 0.16,
+          "date": "2025-07-01",
+          "value": 1.14,
+          "change": 0.17,
           "changeUnit": "percentage points",
-          "period": "Q2 2025"
+          "period": "Q3 2025"
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -99,28 +99,28 @@
       "id": "fred-corcrexfacbs",
       "seriesId": "CORCREXFACBS",
       "label": "Net charge-off rate on commercial real estate loans (excluding farmland), all U.S. commercial banks, annualized",
-      "value": 0.14,
+      "value": 0.12,
       "unit": "percent",
       "frequency": "quarterly",
-      "asOf": "2026-04-01",
-      "period": "Q2 2026",
+      "asOf": "2026-07-01",
+      "period": "Q3 2026",
       "asOfNote": "FRED dates a quarterly observation by the first day of the quarter.",
       "comparisons": [
         {
           "label": "previous quarter",
-          "date": "2026-01-01",
-          "value": 0.17,
-          "change": -0.03,
+          "date": "2026-04-01",
+          "value": 0.13,
+          "change": -0.01,
           "changeUnit": "percentage points",
-          "period": "Q1 2026"
+          "period": "Q2 2026"
         },
         {
           "label": "same quarter a year earlier",
-          "date": "2025-04-01",
+          "date": "2025-07-01",
           "value": 0.18,
-          "change": -0.04,
+          "change": -0.06,
           "changeUnit": "percentage points",
-          "period": "Q2 2025"
+          "period": "Q3 2025"
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -339,30 +339,30 @@
       "id": "fred-dgs10",
       "seriesId": "DGS10",
       "label": "10-year U.S. Treasury yield (constant maturity)",
-      "value": 4.94,
+      "value": 4.93,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-30",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-11-25",
-          "value": 4.85,
-          "change": 0.09,
+          "date": "2026-11-27",
+          "value": 4.94,
+          "change": -0.01,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-11-20",
+          "date": "2026-11-23",
           "value": 4.92,
-          "change": 0.02,
+          "change": 0.01,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-11-26",
-          "value": 4.0,
-          "change": 0.94,
+          "date": "2025-11-28",
+          "value": 4.02,
+          "change": 0.91,
           "changeUnit": "percentage points"
         }
       ],
