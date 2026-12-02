@@ -179,6 +179,10 @@
   "lat": 39.7018,
   "lon": -86.10456
  },
+ "3711 19th avenue, san francisco, ca 94132": {
+  "lat": 37.72081,
+  "lon": -122.47542
+ },
  "403 south raymond avenue, pasadena, ca 91105": {
   "lat": 34.13889,
   "lon": -118.14889
@@ -249,6 +253,10 @@
   "lat": 33.54925,
   "lon": -101.9531
  },
+ "650 madison avenue, new york, ny 10022": {
+  "lat": 40.76416,
+  "lon": -73.97109
+ },
  "6700 & 6750 west loop south and 4710 bellaire boulevard, bellaire, tx 77401": {
   "lat": 29.70559,
   "lon": -95.45975
@@ -281,6 +289,10 @@
   "lat": 38.71044,
   "lon": -90.28793
  },
+ "7240 parkway drive, hanover, md 21076": {
+  "lat": 39.17608,
+  "lon": -76.73127
+ },
  "7614 pecan villas dr, houston, tx 77061": {
   "lat": 29.67119,
   "lon": -95.28858
@@ -310,6 +322,7 @@
   "lat": 29.72931,
   "lon": -95.51719
  },
+ "88 vilcom center drive, chapel hill, nc 27514": null,
  "8800 baymeadows way west, jacksonville, fl 32256": {
   "lat": 30.23327,
   "lon": -81.58143

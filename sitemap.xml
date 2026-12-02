@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://credocket.com/cmbs-watch.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1112,7 +1112,7 @@
   </url>
   <url>
     <loc>https://credocket.com/state-court-watch.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -4191,6 +4191,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://credocket.com/federal-cases/tower-semiconductor-ltd-v-globalfoundries-inc-txwd-7-26-cv-00469.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/federal-cases/j-mike-riley-ranch-properties-llc-v-canopius-us-insurance-inc-txed-4-26-cv-01818.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/federal-cases/united-states-v-w-and-m-development-llc-mdd-8-26-po-04624.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
@@ -4986,7 +4996,27 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://credocket.com/state-cases/hillsborough-county-a-political-subdivision-v-mansour-industries-inc-a-fl-hillsborough-26-ca-012813.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/state-cases/e-m-corrigan-llc-and-h-corrigan-llc-v-sindbad-llc-fl-hillsborough-26-cc-059608.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/state-cases/nahomy-llc-v-centauraus-group-inc-fl-hillsborough-26-cc-059283.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/state-cases/computershare-delaware-trust-company-not-in-its-individual-capacity-bu-tx-harris-261100529353.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/state-cases/3415-alba-llc-v-sports-1121-llc-tx-harris-261100529654.html</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
   </url>
@@ -5258,6 +5288,56 @@
   <url>
     <loc>https://credocket.com/state-cases/department-of-transportation-v-ct-investment-holdings-llc-et-al-ga-fulton-26cv009786.html</loc>
     <lastmod>2026-07-09</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/woodman-townhomes-van-nuys-ca-reo-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/vilcom-office-chapel-hill-nc-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/sugar-creek-center-sugar-land-tx-reo-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/parkmerced-san-francisco-ca-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/marshall-apartments-hartford-ct-reo-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/hayes-court-jackson-heights-ny-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/gm-holdings-portfolio-philadelphia-pa-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/7240-parkway-drive-hanover-md-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/650-madison-avenue-new-york-ny-foreclosure-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/cmbs/63-spring-street-new-york-ny-bankruptcy-2026-11.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -5877,6 +5957,11 @@
   </url>
   <url>
     <loc>https://credocket.com/markets/louisiana.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/markets/maryland.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
   </url>
