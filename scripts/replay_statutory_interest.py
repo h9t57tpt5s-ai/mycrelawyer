@@ -41,33 +41,12 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july", "augus
           "november", "december"]
 FILING_STATES = {"MI", "AK", "TX", "MN"}  # state-rules.json accrualStart: filing, service or notice, not breach
 
-# What the courts' outcome text says about prejudgment interest, read from cases.json outcome
-# descriptions (2026-12-02). included = the recorded amount already contains it; stated = the
-# prejudgment interest figure the outcome gives (None if not stated).
-OUTCOME_PJI = {
-    "gsl-investments-v-bella-nails-2026": (True, 12416.92),
-    "lbj-venture-v-kolaj-2025": (True, None),
-    "1215-superior-v-berger-2025": (True, 419226.93),  # contract interest, not statutory
-    "slyce-v-metropolitan-square-plaza-2025": (True, 19629.02),
-    "south-pacific-lumber-v-imperial-pacific-2023": (True, 84433.33),  # contract 1%/month
-    "preston-hollow-v-senior-care-living-vi-2024": (True, 7922040.06),
-    "exxon-mobil-v-united-states-2020": (True, 3333855),
-    "westdale-northwest-v-united-states-2021": (True, None),
-    "lemartec-v-east-coast-metal-2024": (False, 6820.81),
-    "waterwood-v-long-beach-2020": (False, 1987.06),
-    "globe-contracting-v-hour-2025": (False, 108798.14),  # vacated on appeal and remanded
-    "indian-river-county-v-ocean-concrete-2020": (False, 1302577),
-    "wvdoh-v-pifer-2019": (False, 287149),  # $466,114 total less $178,965; reversed for recompute
-    "navient-v-bpg-office-partners-2023": (False, None),
-    "garmong-v-edgerock-development-2025": (False, None),
-    "windsor-tower-v-speedy-maintenance-2024": (False, None),
-    "state-v-speedway-grapevine-2017": (False, None),
-    "cle-venture-fund-v-coventry-2025": (False, None),
-    "nco-montgomery-park-2025": (False, None),
-    "igcfco-iii-v-one-way-loans-2024": (False, None),
-    "kotis-associates-v-united-states-2025": (False, None),
-    "burns-concrete-v-teton-county-2020": (False, 0),  # denied
-}
+# What the courts said about prejudgment interest: outcome.interest in cases.json (recorded
+# 2026-12-02 with verbatim quotes; see the backtest README). included = the recorded amount
+# already contains it; stated = the court's prejudgment interest figure (None if not stated).
+def outcome_pji(case):
+    it = case.get("outcome", {}).get("interest") or {}
+    return (bool(it.get("inAmount")), it.get("prejudgment") if it.get("status") == "stated" else None)
 
 STATE_NAMES = {"Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA",
                "Colorado": "CO", "Connecticut": "CT", "Delaware": "DE", "District of Columbia": "DC",
@@ -206,7 +185,7 @@ def main():
     print("\nchanged cases: final outcome | before -> after | outcome's own prejudgment interest")
     for cid in sorted(changed):
         x = next(r for r in rows if r[0] == cid)
-        inc, stated = OUTCOME_PJI.get(cid, (False, None))
+        inc, stated = outcome_pji(cases[cid]) if cid in cases else (False, None)
         add = (x[4]["best"] - x[3]["best"]) if x[3] and x[4] else None
         pji = ("award INCLUDES interest" if inc else "award excludes interest") + (
             f", court's figure {stated:,.0f}" if stated is not None else "")
