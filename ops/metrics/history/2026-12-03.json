@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T16:50:34+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 123,
+  "pageViews": 165,
+  "multiPageVisits": 16,
+  "multiPageRate": 0.1301,
+  "funnel": {
+   "viewedAMatter": 42,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 1,
+   "signedUpOrIn": 4,
+   "readFullWriteUp": 42,
+   "clickedWatchlist": 0,
+   "shared": 0
+  },
+  "signUps": 4,
+  "follows": 0,
+  "newsletterSignups": 2,
+  "contactSends": 0,
+  "sourceClicks": 16,
+  "searches": 3,
+  "byEvent": {
+   "page_view": 124,
+   "full_read": 48,
+   "matter_page_view": 41,
+   "source_click": 16,
+   "panel_open": 7,
+   "signup": 4,
+   "search": 3,
+   "magic_link_sent": 1,
+   "signin_open": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    14
+   ],
+   [
+    "/texas-foreclosures.html",
+    8
+   ],
+   [
+    "/distress-radar.html",
+    7
+   ],
+   [
+    "/",
+    5
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    5
+   ],
+   [
+    "/matters/live-177.html",
+    5
+   ],
+   [
+    "/chapter-11/wilton-pointe-apartments-llc-flsb-26-24206.html",
+    4
+   ],
+   [
+    "/properties/12403-mellow-meadows-dr-austin-tx.html",
+    4
+   ],
+   [
+    "/about.html",
+    4
+   ],
+   [
+    "/matters/live-226.html",
+    3
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 1,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 2,
+   "-tracker": 5
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    51
+   ],
+   [
+    "google.com",
+    41
+   ],
+   [
+    "utm:chatgpt.com",
+    26
+   ],
+   [
+    "bing.com",
+    2
+   ],
+   [
+    "duckduckgo.com",
+    2
+   ],
+   [
+    "com.google.android.gm",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-177",
+    5
+   ],
+   [
+    "live-471",
+    4
+   ],
+   [
+    "live-226",
+    3
+   ],
+   [
+    "live-173",
+    2
+   ],
+   [
+    "live-211",
+    2
+   ],
+   [
+    "live-026",
+    2
+   ],
+   [
+    "live-221",
+    2
+   ],
+   [
+    "live-145",
+    2
+   ],
+   [
+    "live-436",
+    2
+   ],
+   [
+    "live-426",
+    2
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 494,
+  "pageViews": 626,
+  "multiPageVisits": 57,
+  "multiPageRate": 0.1154,
+  "funnel": {
+   "viewedAMatter": 155,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 8,
+   "signedUpOrIn": 7,
+   "readFullWriteUp": 155,
+   "clickedWatchlist": 0,
+   "shared": 2
+  },
+  "signUps": 7,
+  "follows": 0,
+  "newsletterSignups": 4,
+  "contactSends": 1,
+  "sourceClicks": 37,
+  "searches": 6,
+  "byEvent": {
+   "page_view": 470,
+   "full_read": 171,
+   "matter_page_view": 156,
+   "source_click": 37,
+   "panel_open": 15,
+   "signin_open": 8,
+   "signup": 7,
+   "search": 6,
+   "magic_link_sent": 3,
+   "share": 2,
+   "contact_submit": 1,
+   "signin": 1,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    97
+   ],
+   [
+    "/",
+    25
+   ],
+   [
+    "/distress-radar.html",
+    24
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    14
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    11
+   ],
+   [
+    "/texas-foreclosures.html",
+    11
+   ],
+   [
+    "/cmbs-watch.html",
+    9
+   ],
+   [
+    "/matters/live-265.html",
+    9
+   ],
+   [
+    "/matters/live-266.html",
+    8
+   ],
+   [
+    "/cmbs/norwood-court-apartments-st-louis-mo-foreclosure-2026-10.html",
+    7
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 6,
+   "lease-clause-redline": 2,
+   "settlement-benchmarks": 0,
+   "litigation-index": 4,
+   "-tracker": 12
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    214
+   ],
+   [
+    "google.com",
+    181
+   ],
+   [
+    "utm:chatgpt.com",
+    71
+   ],
+   [
+    "bing.com",
+    14
+   ],
+   [
+    "duckduckgo.com",
+    4
+   ],
+   [
+    "ecosia.org",
+    2
+   ],
+   [
+    "search.yahoo.com",
+    2
+   ],
+   [
+    "hoteliertimes.com",
+    1
+   ],
+   [
+    "utm:defebdxfg",
+    1
+   ],
+   [
+    "perplexity.ai",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-228",
+    9
+   ],
+   [
+    "live-265",
+    9
+   ],
+   [
+    "live-266",
+    8
+   ],
+   [
+    "live-208",
+    7
+   ],
+   [
+    "live-133",
+    6
+   ],
+   [
+    "live-226",
+    5
+   ],
+   [
+    "live-177",
+    5
+   ],
+   [
+    "live-221",
+    4
+   ],
+   [
+    "live-440",
+    4
+   ],
+   [
+    "live-470",
+    4
+   ]
+  ]
+ },
+ "last28Days": {
+  "visits": 1626,
+  "pageViews": 2268,
+  "multiPageVisits": 203,
+  "multiPageRate": 0.1248,
+  "funnel": {
+   "viewedAMatter": 760,
+   "sawSignInPrompt": 29,
+   "openedSignIn": 17,
+   "signedUpOrIn": 20,
+   "readFullWriteUp": 732,
+   "clickedWatchlist": 0,
+   "shared": 2
+  },
+  "signUps": 16,
+  "follows": 0,
+  "newsletterSignups": 9,
+  "contactSends": 1,
+  "sourceClicks": 88,
+  "searches": 22,
+  "byEvent": {
+   "page_view": 1466,
+   "full_read": 939,
+   "matter_page_view": 802,
+   "panel_open": 170,
+   "source_click": 88,
+   "gate_shown": 29,
+   "search": 22,
+   "signin_open": 18,
+   "signup": 16,
+   "magic_link_sent": 7,
+   "signin": 3,
+   "share": 2,
+   "contact_submit": 1,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    244
+   ],
+   [
+    "/",
+    123
+   ],
+   [
+    "/distress-radar.html",
+    83
+   ],
+   [
+    "/matters/live-221.html",
+    70
+   ],
+   [
+    "/matters/live-265.html",
+    51
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    48
+   ],
+   [
+    "/updates.html",
+    44
+   ],
+   [
+    "/matters/live-208.html",
+    42
+   ],
+   [
+    "/matters/live-266.html",
+    37
+   ],
+   [
+    "/texas-foreclosures.html",
+    37
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 11,
+   "lease-clause-redline": 2,
+   "settlement-benchmarks": 2,
+   "litigation-index": 9,
+   "-tracker": 62
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    727
+   ],
+   [
+    "direct or unknown",
+    612
+   ],
+   [
+    "utm:chatgpt.com",
+    193
+   ],
+   [
+    "bing.com",
+    35
+   ],
+   [
+    "duckduckgo.com",
+    14
+   ],
+   [
+    "utm:defebdxfg",
+    9
+   ],
+   [
+    "search.yahoo.com",
+    8
+   ],
+   [
+    "utm:credocket",
+    4
+   ],
+   [
+    "ecosia.org",
+    4
+   ],
+   [
+    "perplexity.ai",
+    2
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-050",
+    71
+   ],
+   [
+    "live-221",
+    70
+   ],
+   [
+    "live-265",
+    51
+   ],
+   [
+    "live-266",
+    44
+   ],
+   [
+    "live-208",
+    42
+   ],
+   [
+    "live-205",
+    30
+   ],
+   [
+    "live-137",
+    23
+   ],
+   [
+    "live-379",
+    21
+   ],
+   [
+    "live-376",
+    18
+   ],
+   [
+    "live-173",
+    15
+   ]
+  ]
+ },
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 0
+  },
+  "freshness": {
+   "matters": 383,
+   "newestMatterAdded": "2026-12-02",
+   "daysSinceNewestMatter": 1,
+   "ch11Petitions": 230,
+   "newestCh11Petition": "2026-12-02",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 164,
+   "newestFederalSuit": "2026-12-02",
+   "daysSinceNewestSuit": 1
+  },
+  "pagesChecked": 1014
+ },
+ "pipelines": {
+  "chapter11Petitions": 230,
+  "federalSuits": 164,
+  "secLeads": 73,
+  "wireLeads": 6,
+  "leadsHandled": 938
+ }
+}
