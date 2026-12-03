@@ -1,0 +1,524 @@
+{
+ "id": "gsl-investments-v-bella-nails-2026",
+ "ranAt": "2026-12-03T02:46:02+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "claude-sonnet-5",
+  "analysisVersion": "v4.4",
+  "cost": {
+   "totalUsd": 0.2198,
+   "analysisUsd": 0.2089,
+   "analysisUsage": {
+    "input_tokens": 2762,
+    "cache_creation_input_tokens": 10470,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 10470,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 10759,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 5179
+    }
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   93292.55200000001,
+   119722.32
+  ],
+  "bestGuessValue": 99589.331,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "GSL is well positioned to obtain summary judgment against both the tenant and Nguyen individually as guarantor for substantially all of the $132,139.24 requested in the pending motion (unpaid rent/fees, clean-out costs, prejudgment interest, attorney's fees, and costs), with the only likely trim being a modest reduction to the attorney-fee component absent detailed billing records. The pro se lockout/conversion allegations create some reputational and discovery friction but are unpled as a formal counterclaim, carry no stated damages, and are unlikely to defeat or substantially reduce recovery on this record.",
+  "issues": [
+   {
+    "label": "Unpaid Rent, Operating Expense Rent and Prejudgment Interest Through Termination",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     104295.8,
+     104295.8
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 104295.8,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "overdue rent and fees through termination",
+      "value": 104295.8,
+      "disputed": false,
+      "quote": "defendants owed GSL Investments $104,295.80 in overdue rent and fees as of the August 15, 2024 termination of the lease",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null
+   },
+   {
+    "label": "Clean-Out / Removal Costs",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     3000,
+     3000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 3000,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "clean-out/removal vendor payment",
+      "value": 3000,
+      "disputed": false,
+      "quote": "GSL Investments paid Advanced Concepts, Inc. $3,000 to have the defendants' furnishings, equipment, and inventory removed",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null
+   },
+   {
+    "label": "Attorney's Fees and Court Costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     12426.52,
+     12426.52
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 12426.52,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "attorneys' fees",
+      "value": 12010.52,
+      "disputed": false,
+      "quote": "$12,010.52 in attorneys' fees",
+      "computed": null
+     },
+     {
+      "label": "court costs",
+      "value": 416,
+      "disputed": false,
+      "quote": "$416.00 in court costs",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null
+   },
+   {
+    "label": "Future/Accelerated Rent Beyond Termination (Not Currently Pressed)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null
+   },
+   {
+    "label": "Phantom-LLC / Wrong-Party Defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null
+   },
+   {
+    "label": "Alleged Wrongful Lockout and Conversion of Equipment",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "wrongful_lockout",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    235611.39915257943,
+    369408.90708320704
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      104295.8,
+      104295.8
+     ],
+     "expectedValueRange": [
+      57362.69000000001,
+      78221.85
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high",
+       "dollarAmount": 672100
+      },
+      {
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high",
+       "dollarAmount": 520361
+      },
+      {
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium",
+       "dollarAmount": 3559407
+      },
+      {
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium",
+       "dollarAmount": 35511
+      }
+     ]
+    },
+    {
+     "claimKey": "accelerated_rent",
+     "label": "Accelerated / Future Rent",
+     "probability": [
+      0.65,
+      0.9
+     ],
+     "damagesRange": [
+      253124.9371578145,
+      285731.7995368967
+     ],
+     "expectedValueRange": [
+      164531.20915257942,
+      257158.61958320704
+     ],
+     "note": "Discounted to present value using a 5%-9% annual rate range (industry/court practice, not a flat percentage haircut). Net of actual/anticipated replacement-tenant rent.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "year": 2023,
+       "outcome": "Trial court awarded Cummings $68,650.24, the balance of accelerated rent owed after crediting payments already made and rent from the replacement tenant. The Supreme Judicial Court affirmed, holding the guarantor (a sophisticated businessperson) failed to prove the liquidated-damages clause was an unreasonable forecast of damages at lease signing, applying the 'single look' approach to assess reasonableness at contract formation rather than in hindsight.",
+       "caseName": "Cummings Properties, LLC v. Hines",
+       "citation": "492 Mass. 867, 217 N.E.3d 604 (2023) (SJC-13406)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/ma-supreme-judicial-court/115141290.html",
+       "confidence": "high",
+       "dollarAmount": 68650
+      },
+      {
+       "year": 2025,
+       "outcome": "Trial court granted summary judgment to the landlord and, after a damages hearing, awarded $6,616,025.53 total, including $4,603,463.36 in accelerated rent for the remaining ~3.5 years of the lease term. The Court of Appeals affirmed, holding that two sophisticated commercial parties may contractually waive the landlord's common-law duty to mitigate, and the express no-mitigation/acceleration language was clear, unambiguous, and enforceable (not a void penalty), even though the landlord in fact tried but failed to re-let the space for 21 months.",
+       "caseName": "CSRA Columbus OH Fitness Master Lessee, L.L.C. v. Fitness & Sports Clubs, L.L.C.",
+       "citation": "2025-Ohio-2645 (5th Dist. Ct. App., Delaware County, July 24, 2025) (Case No. 24 CAE 08 0052)",
+       "sourceUrl": "https://www.supremecourt.ohio.gov/rod/docs/pdf/5/2025/2025-Ohio-2645.pdf",
+       "confidence": "high",
+       "dollarAmount": 6616025
+      },
+      {
+       "year": 2025,
+       "outcome": "The circuit court entered judgment for the landlord of $410,391.77 in damages plus $18,000 in attorney fees; the Court of Appeals of Virginia affirmed, holding the accelerated-rent liquidated-damages clause enforceable (since it included mechanisms preventing over-recovery) and that the landlord had no duty to mitigate under the lease's terms.",
+       "caseName": "Bistro Manila, LLC v. Alvah I, LLC",
+       "citation": "83 Va. App. 300 (2025) (Record No. 0463-23-4)",
+       "sourceUrl": "https://law.justia.com/cases/virginia/court-of-appeals-published/2025/0463-23-4.html",
+       "confidence": "medium",
+       "dollarAmount": 410391
+      },
+      {
+       "year": 1997,
+       "outcome": "Jury awarded Palisades $29,716 in damages plus $16,500 in attorney's fees; trial court entered judgment on the verdict, and the court of appeals affirmed. The Texas Supreme Court then held, as a matter of first impression for the state, that a commercial landlord has a duty to use reasonable efforts to mitigate damages when a tenant breaches and abandons the lease, unless the lease itself provides otherwise -- rejecting the trial judge's instruction that landlords have no such duty.",
+       "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.",
+       "citation": "948 S.W.2d 293 (Tex. 1997); jury verdict from underlying case at 938 S.W.2d 469 (Tex. App.-Austin 1995)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-supreme-court/1013257.html",
+       "confidence": "medium",
+       "dollarAmount": 29716
+      }
+     ]
+    },
+    {
+     "claimKey": "property_damage",
+     "label": "Property Damage / Repairs",
+     "probability": [
+      0.7,
+      0.9
+     ],
+     "damagesRange": [
+      2400,
+      2700
+     ],
+     "expectedValueRange": [
+      1680,
+      2430
+     ],
+     "note": "Reduced for a typical 10-20% normal-wear-and-tear haircut.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "year": 2024,
+       "outcome": "Court of Appeals affirmed summary judgment for the landlord, awarding roughly $26,930 in repair costs (graffiti/wall damage, damaged gates and windows, removal of interior doors and a rooftop signage box) after applying a $1,000 security deposit offset (total judgment including a separate unpaid-rent component was $29,043.23). The court held a commercial landlord need not prove diminution in market value to recover the reasonable cost of repair.",
+       "caseName": "Oxford Campus I, LLC v. Michael",
+       "citation": "2024-Ohio-5614, 259 N.E.3d 54 (Ohio Ct. App., 10th Dist., Franklin County, Nov. 27, 2024)",
+       "sourceUrl": "https://www.courtlistener.com/opinion/10285114/oxford-campus-i-llc-v-michael/",
+       "confidence": "high",
+       "dollarAmount": 26930
+      },
+      {
+       "year": 2023,
+       "outcome": "The Second Department affirmed the landlord's right to recover restoration costs after the tenant failed to replace offices and bathrooms it had removed during the tenancy, but reduced the award from $596,894 to $128,487.50 because several major cost-estimate line items (masonry, electrical, HVAC, contractor fees) lacked adequate evidentiary support.",
+       "caseName": "Valco Building and Maintenance Supplies Corp. v. Werwaiss & Co., Inc.",
+       "citation": "215 A.D.3d 890, 188 N.Y.S.3d 95 (N.Y. App. Div., 2d Dep't, Apr. 19, 2023)",
+       "sourceUrl": "https://www.courtlistener.com/opinion/9392652/valco-bldg-maintenance-supplies-corp-v-werwaiss-co-inc/",
+       "confidence": "high",
+       "dollarAmount": 128487.5
+      },
+      {
+       "year": 2016,
+       "outcome": "Part of a long-running Louisiana commercial lease dispute over a Hurricane Katrina-damaged New Orleans building; the Fourth Circuit affirmed a trial court award against the tenant of $3,230,126.72 in restoration costs (the lower of two competing cost estimates) plus $193,749.69 in back rent and $166,484.73 in attorney fees, for failing to maintain required insurance and restore the property as the lease and a consent agreement required.",
+       "caseName": "Lobell v. Rosenberg (sub nom. 2025 Canal Street, L.L.C. v. Lobell)",
+       "citation": "2014-0060 (La. App. 4 Cir. 1/27/16), 184 So. 3d 850",
+       "sourceUrl": "https://www.courtlistener.com/opinion/7699749/lobell-v-denn/",
+       "confidence": "medium",
+       "dollarAmount": 3230126.72
+      },
+      {
+       "year": 2021,
+       "outcome": "The Arkansas Court of Appeals affirmed a jury verdict awarding the landlord $8,326 for a dental-office tenant's removal of millwork, cabinets, and fixtures at lease end, plus $78,439.72 in attorney fees to the landlord as prevailing party. The court held damages for breach of a commercial lease are measured as of lease termination, so a subsequent tenant's later repairs (or lack thereof) were properly excluded from evidence.",
+       "caseName": "Boatright v. S-R Plaza, LLC",
+       "citation": "2021 Ark. App. 47, 617 S.W.3d 726 (Ark. Ct. App., Feb. 3, 2021)",
+       "sourceUrl": "https://caselaw.findlaw.com/court/crt-app-ark-div-iii/2109409.html",
+       "confidence": "high",
+       "dollarAmount": 8326
+      },
+      {
+       "year": 2021,
+       "outcome": "The Alaska Supreme Court affirmed summary judgment for the landlord against a brewpub tenant and its guarantor, including $2,525.98 specifically for property repairs and cleanup after the tenant defaulted and was locked out (that repair figure was part of a larger $221,980.24 total judgment that also included unpaid rent, late fees, a contractor settlement, and a broker's commission). The court held the landlord's detailed affidavit adequately supported each itemized amount, which the tenant did not specifically dispute.",
+       "caseName": "Kimp v. Fire Lake Plaza II, LLC",
+       "citation": "484 P.3d 80 (Alaska 2021, decided Mar. 5, 2021)",
+       "sourceUrl": "https://www.courtlistener.com/opinion/10635391/danyelle-d-kimp-v-fire-lake-plaza-ii-llc/",
+       "confidence": "high",
+       "dollarAmount": 2525.98
+      },
+      {
+       "year": 1970,
+       "outcome": "Landmark, still frequently-cited decision defining 'ordinary wear and tear' as normal depreciation from ordinary use, while damage from a tenant's willful, negligent, or accidental acts remains compensable. The court remanded for a new trial on damages because the landlord's evidence on roof-restoration costs failed to account for the roof's pre-existing depreciation at lease inception.",
+       "caseName": "Zeeman Manufacturing Co. v. L.R. Sams Co.",
+       "citation": "123 Ga. App. 99, 179 S.E.2d 552 (Ga. Ct. App. 1970)",
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/1970/45748-0.html",
+       "confidence": "high",
+       "dollarAmount": null
+      },
+      {
+       "year": 2015,
+       "outcome": "Houston's First Court of Appeals reversed a $15,000 jury award to a landlord for a restaurant tenant's alleged property damage (mold, drywall holes, damaged bar and booths, exposed wiring), holding the landlord's sole damages witness could not segregate which repair costs were attributable specifically to the tenant's space versus other spaces in the shopping center. Remanded for a new trial on both liability and damages.",
+       "caseName": "Pointe West Center, LLC v. It's Alive, Inc.",
+       "citation": "476 S.W.3d 141 (Tex. App. \u2014 Houston [1st Dist.] 2015, decided Sept. 10, 2015)",
+       "sourceUrl": "https://www.courtlistener.com/opinion/2924262/pointe-west-center-llc-v-its-alive-inc-and-shamil-qureshi/",
+       "confidence": "high",
+       "dollarAmount": 15000
+      }
+     ]
+    },
+    {
+     "claimKey": "wrongful_lockout",
+     "label": "Wrongful Eviction / Unlawful Lockout",
+     "probability": [
+      0.3,
+      0.6
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "No damages amount entered -- probability shown reflects state self-help law and whether statutory process was followed.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "year": 2016,
+       "outcome": "Directed verdict for the tenant on wrongful eviction affirmed on appeal; the appellate court held that Florida Statutes section 83.20 requires a landlord to recover possession only by court order, tenant surrender, or tenant abandonment, and a lease's private self-help clause cannot override that statutory requirement. The $8.8 million damages award was affirmed.",
+       "caseName": "Palm Beach Florida Hotel & Office Building Corp. v. Nantucket Enterprises, Inc.",
+       "citation": "211 So. 3d 42",
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high",
+       "dollarAmount": 8800000
+      },
+      {
+       "year": 1978,
+       "outcome": "Minnesota Supreme Court affirmed judgment for the tenant, holding that a landlord may no longer use self-help/forcible re-entry against a tenant in possession, even a holdover tenant, and must use judicial process. This case abolished self-help eviction for commercial landlords in Minnesota.",
+       "caseName": "Berg v. Wiley",
+       "citation": "264 N.W.2d 145",
+       "sourceUrl": "https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html",
+       "confidence": "high",
+       "dollarAmount": 34540
+      },
+      {
+       "year": 1994,
+       "outcome": "Trial court's summary judgment for the landlord affirmed. The Georgia Court of Appeals held that where a commercial lease grants the landlord a right to reenter and retake possession without judicial process, the landlord may lawfully do so if it can be accomplished without a breach of the peace.",
+       "caseName": "Rucker v. Wynn",
+       "citation": "212 Ga. App. 69",
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high",
+       "dollarAmount": null
+      },
+      {
+       "year": 2011,
+       "outcome": "The Third Circuit held the landlord's self-help lockout was a wrongful eviction under Louisiana law (which requires judicial process, absent abandonment), but found the tenant failed to prove its claimed lost-equipment and lost-profits damages. The court also reduced the landlord's attorney-fee award from $12,725 to $1,750 because most fees stemmed from defending the improper eviction rather than collecting rent.",
+       "caseName": "Platinum City, LLC v. Boudreaux",
+       "citation": "81 So. 3d 780",
+       "sourceUrl": "https://www.steeglaw.com/louisiana-getting-court-order-evict-tenant-essential/",
+       "confidence": "medium",
+       "dollarAmount": null
+      }
+     ]
+    },
+    {
+     "claimKey": "attorney_fees",
+     "label": "Attorney's Fees",
+     "probability": [
+      0.6018749999999999,
+      0.7021875
+     ],
+     "damagesRange": [
+      20000,
+      45000
+     ],
+     "expectedValueRange": [
+      12037.499999999998,
+      31598.4375
+     ],
+     "note": "Posture-tiered flat-dollar estimate (actively contested, resolved on summary judgment) -- fees are driven by procedural effort, not claim size, for a typical matter in this range; a large or unusually complex matter can run higher.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "year": 2019,
+       "outcome": "The Texas Supreme Court affirmed that UTSW was the prevailing party but reversed the attorney's-fee award for legally insufficient evidence, holding fee-shifting claimants must prove fees under the lodestar method (reasonable hours x reasonable rate, supported by contemporaneous billing records), not generalized testimony about a fee range; the case was remanded for a new fee determination.",
+       "caseName": "Rohrmoos Venture v. UTSW DVA Healthcare, LLP",
+       "citation": "578 S.W.3d 469 (Tex. 2019)",
+       "sourceUrl": "https://www.txcourts.gov/media/1443994/160006.pdf",
+       "confidence": "high",
+       "dollarAmount": 800000
+      },
+      {
+       "year": 2021,
+       "outcome": "The trial court granted the landlord's fee motion in part but denied the tenant's competing fee motion, rejecting the tenant's argument that it was the 'prevailing party' merely because the landlord had separately failed on a bad-faith fee claim under O.C.G.A. \u00a7 13-6-11; the Court of Appeals affirmed both rulings in companion appeals.",
+       "caseName": "Wells & McElwee, P.C. v. Tiffany & Tomato, Inc. (companion appeals: Tiffany & Tomato, Inc. v. Wells & McElwee, P.C.)",
+       "citation": "358 Ga. App. 311, 855 S.E.2d 55 (Ga. Ct. App. 2021) (Case Nos. A20A2042 & A20A2043)",
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/2021/a20a2043.html",
+       "confidence": "medium",
+       "dollarAmount": 45667
+      },
+      {
+       "year": 2007,
+       "outcome": "The Georgia Supreme Court held that O.C.G.A. \u00a7 13-1-11 \u2014 a statute historically applied to promissory notes \u2014 also applies to commercial leases, capping recoverable attorney's fees at the statutory formula (15% of the first $500 collected plus 10% of the remainder) rather than the actual contractual fee amount, cutting the landlord's fee recovery to roughly $17,000\u2013$17,288 instead of the ~$280,000 sought.",
+       "caseName": "RadioShack Corp. v. Cascade Crossing II, LLC",
+       "citation": "282 Ga. 841, 653 S.E.2d 680 (Ga. 2007) (answering a certified question from the U.S. Court of Appeals for the Eleventh Circuit)",
+       "sourceUrl": "https://www.deflaw.com/insights/georgia-supreme-court-affirms-application-of-attorney-fees-cap-commercial-leases/",
+       "confidence": "medium",
+       "dollarAmount": 280000
+      },
+      {
+       "year": 1981,
+       "outcome": "The Court of Appeals held that an agreement in a commercial lease for recovery of reasonable attorney's fees is valid and enforceable under Kansas law.",
+       "caseName": "Oak Park Investment Co. v. Lundy's, Inc.",
+       "citation": "6 Kan. App. 2d 133, 626 P.2d 1236 (Kan. Ct. App. 1981)",
+       "sourceUrl": "https://www.poolehuffman.com/blog/commercial-leases-attorneys-fees-provisions-and-breach-of-lease-cases-in-georgia/",
+       "confidence": "medium",
+       "dollarAmount": null
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null
+ },
+ "error": null,
+ "outcome": {
+  "amount": 120128.72,
+  "amountIsTheRequestedAmount": true,
+  "date": "2026-07-27",
+  "description": "On September 4, 2025 the trial court granted the landlord summary judgment for $132,139.24, exactly the sum itemized in the landlord's affidavit ($104,295.80 overdue rent and fees, $3,000 clean-out costs, $12,416.92 prejudgment interest, $12,010.52 attorneys' fees and $416 court costs), plus 8 percent post-judgment interest and collection fees; the amount recorded here is the judgment less the $12,010.52 in attorneys' fees. The Twelfth District affirmed on July 27, 2026, holding the guarantor forfeited his lockout, notarization and phantom-LLC arguments by not opposing the motion.",
+  "attorneysFeesAtTrial": 12010.52,
+  "appellateChange": "affirmed",
+  "finalAmount": 120128.72,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "GSL Investments I, LLC v. Bella Nails & Spa, LLC, et al.",
+  "court": "Ohio Court of Appeals, Twelfth District, Butler County (appeal from Butler County Court of Common Pleas, Case No. CV 2024 02 0451)",
+  "docket": "CA2025-09-108; 2026-Ohio-2858",
+  "decided": "2026-07-27",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/12/2026/2026-Ohio-2858.pdf",
+  "excerptNote": "Verbatim from Part I (Facts & Procedural History, paragraphs 2-3, 7-9, 12-14, first sentence of 15) plus the tenant's contentions from paragraphs 21 and 27. Removed: the sentence stating the trial court's summary-judgment amount and post-judgment terms (rest of paragraph 15), the trial court's orders striking filings, the Section 21.2 default definition and Section 22 remedies clause, the First Amendment rent table, the base-rent table, and all appellate analysis. Lease-table rows are joined on one line."
+ }
+}
