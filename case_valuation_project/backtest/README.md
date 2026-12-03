@@ -45,6 +45,17 @@ is public. Results are published, good or bad.
    dropped.
 6. Results live in `results/<id>.json`, one file per case, written the
    moment the call returns. A case is never re-run once a result exists.
+7. **Court interest is recorded apart from principal** (added 2026-12-02),
+   so the calculator's separate statutory-interest line can be scored.
+   `outcome.interest` has a `status`: `stated` (the court's prejudgment
+   interest figure is in `prejudgment`), `included-not-separated` (interest
+   is inside `outcome.amount` with no figure), `awarded-not-stated`
+   (awarded on top, no figure) or `denied`. `inAmount` says whether
+   `outcome.amount` already includes it, and `quote` is verbatim from the
+   outcome description or the saved source (`quoteFrom`). A figure marked
+   in `note` as the difference of two stated totals is arithmetic on the
+   court's own numbers. Cases with no `interest` key either had none or the
+   record does not say. New cases should fill it at intake.
 
 ## Known limits
 

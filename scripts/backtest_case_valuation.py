@@ -112,7 +112,7 @@ def summarize(analysis):
              "claimant": i.get("claimant"), "liabilityStatus": i.get("liabilityStatus"), "supportedCeiling": i.get("supportedCeiling"),
              "kind": i.get("kind"), "claimType": i.get("claimType"), "strength": i.get("strength"),
              "figures": i.get("figures"), "droppedFigures": i.get("droppedFigures"), "basis": i.get("basis"),
-             "interest": i.get("interest")}
+             "interest": i.get("interest"), "accrual": i.get("accrual")}
             for i in analysis.get("issues", [])
         ],
         "citationCoverage": analysis.get("citationCoverage"),
@@ -124,6 +124,10 @@ def summarize(analysis):
         # the extraction model filled in.
         "baseline": analysis.get("baseline"),
         "extractedFacts": analysis.get("extractedFacts"),
+        # v4.4: the separate statutory prejudgment-interest line (or the note
+        # saying why there is none), scored against outcome.interest.
+        "statutoryInterest": analysis.get("statutoryInterest"),
+        "statutoryInterestNote": analysis.get("statutoryInterestNote"),
     }
 
 

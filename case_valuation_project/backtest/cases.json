@@ -110,7 +110,14 @@
    "attorneysFeesAtTrial": 12010.52,
    "appellateChange": "affirmed",
    "finalAmount": 120128.72,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 12416.92,
+    "inAmount": true,
+    "quote": "$12,416.92 prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "category": "lease-disputes"
@@ -255,7 +262,14 @@
    "attorneysFeesAtTrial": 0,
    "appellateChange": "affirmed",
    "finalAmount": 96072.49,
-   "finalNote": "Damages affirmed; fee denial reversed and remanded."
+   "finalNote": "Damages affirmed; fee denial reversed and remanded.",
+   "interest": {
+    "status": "included-not-separated",
+    "prejudgment": null,
+    "inAmount": true,
+    "quote": "late fees, and prejudgment interest)",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "category": "lease-disputes"
@@ -458,7 +472,16 @@
    "attorneysFeesAtTrial": 2074379.88,
    "appellateChange": "affirmed",
    "finalAmount": 9854566.95,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 1576036.07,
+    "inAmount": false,
+    "contractRate": true,
+    "quote": "$1,576,036.07 default interest",
+    "note": "Contract default interest; vacated on appeal and remanded for recalculation.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "category": "lease-disputes"
@@ -516,7 +539,14 @@
    "attorneysFeesAtTrial": null,
    "appellateChange": "affirmed",
    "finalAmount": 42641740,
-   "finalNote": "No appeal reflected."
+   "finalNote": "No appeal reflected.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "plus interest at the Moody's Aaa corporate bond rate compounded annually",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner",
   "category": "eminent-domain"
@@ -661,7 +691,15 @@
    "attorneysFeesAtTrial": null,
    "appellateChange": "reversed",
    "finalAmount": 44000,
-   "finalNote": "Reversed: only the strip taking is compensable, about $40,500-$47,400 on the record; midpoint used."
+   "finalNote": "Reversed: only the strip taking is compensable, about $40,500-$47,400 on the record; midpoint used.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "and 8% prejudgment interest",
+    "ratePercent": 8,
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner",
   "category": "eminent-domain"
@@ -719,7 +757,14 @@
    "attorneysFeesAtTrial": null,
    "appellateChange": "none (trial-level post-trial opinion; no appeal in source)",
    "finalAmount": 424172.72,
-   "finalNote": "Trial-level post-trial opinion; no appeal reflected."
+   "finalNote": "Trial-level post-trial opinion; no appeal reflected.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "plus prejudgment interest from March 17, 2020",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Tenant",
   "category": "lease-disputes"
@@ -779,7 +824,14 @@
    "attorneysFeesAtTrial": null,
    "attorneysFeesOnAppeal": null,
    "finalAmount": 943042.64,
-   "finalNote": "In personam contract judgment undisturbed; lien security narrowed on transfer."
+   "finalNote": "In personam contract judgment undisturbed; lien security narrowed on transfer.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "for $943,042.64 plus interest and costs",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Contractor / Design Professional",
   "category": "construction-defect",
@@ -872,7 +924,15 @@
    "attorneysFeesAtTrial": 98531.0,
    "attorneysFeesOnAppeal": "vacated and remanded",
    "finalAmount": 61901.92,
-   "finalNote": "Damages affirmed; interest, costs and fees vacated and remanded."
+   "finalNote": "Damages affirmed; interest, costs and fees vacated and remanded.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 108798.14,
+    "inAmount": false,
+    "quote": "later awarded $108,798.14 prejudgment interest",
+    "note": "Vacated on appeal and remanded.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Contractor / Design Professional",
   "category": "construction-defect",
@@ -965,7 +1025,14 @@
    "attorneysFeesAtTrial": null,
    "attorneysFeesOnAppeal": null,
    "finalAmount": 48260.0,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "plus prejudgment and postjudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Owner / Developer",
   "category": "construction-defect",
@@ -1058,7 +1125,15 @@
    "attorneysFeesAtTrial": null,
    "attorneysFeesOnAppeal": null,
    "finalAmount": 1735579.45,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "contractRate": true,
+    "quote": "plus default-rate interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Lender",
   "category": "lending-foreclosure",
@@ -1089,7 +1164,14 @@
    "attorneysFeesAtTrial": 36211.5,
    "attorneysFeesOnAppeal": null,
    "finalAmount": 1510705.93,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 419226.93,
+    "inAmount": true,
+    "quote": "$1,091,479 in outstanding principal and $419,226.93 in interest ($1,510,705.93)",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Lender",
   "category": "lending-foreclosure",
@@ -1182,7 +1264,15 @@
    "attorneysFeesAtTrial": 250000.0,
    "attorneysFeesOnAppeal": "vacated",
    "finalAmount": null,
-   "finalNote": "Reversed and remanded for new trial on the contract claim; guaranty judgment reversed and rendered. Pending."
+   "finalNote": "Reversed and remanded for new trial on the contract claim; guaranty judgment reversed and rendered. Pending.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 7922040.06,
+    "inAmount": true,
+    "quote": "($44,675,000 principal plus $7,922,040.06 pre-judgment interest)",
+    "note": "Judgment later reversed and remanded for a new trial.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Lender",
   "category": "lending-foreclosure",
@@ -1501,7 +1591,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "affirmed",
    "finalAmount": 4353677,
-   "finalNote": "Damages affirmed; tortious-interference liability vacated without changing the amount."
+   "finalNote": "Damages affirmed; tortious-interference liability vacated without changing the amount.",
+   "interest": {
+    "status": "included-not-separated",
+    "prejudgment": null,
+    "inAmount": true,
+    "quote": "savings under the stipulated price, and interest)",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner / Developer",
   "category": "zoning-land-use",
@@ -1565,7 +1662,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "modified",
    "finalAmount": null,
-   "finalNote": "Vacated and remanded for recalculation; the final figure is pending rather than computed by us."
+   "finalNote": "Vacated and remanded for recalculation; the final figure is pending rather than computed by us.",
+   "interest": {
+    "status": "denied",
+    "prejudgment": 0,
+    "inAmount": false,
+    "quote": "denied prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner / Developer",
   "category": "zoning-land-use",
@@ -1597,7 +1701,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "affirmed",
    "finalAmount": 2000000,
-   "finalNote": "Affirmed (plus $1,302,577 prejudgment interest)."
+   "finalNote": "Affirmed (plus $1,302,577 prejudgment interest).",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 1302577,
+    "inAmount": false,
+    "quote": "final judgment was entered for $2 million plus $1,302,577 in prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner / Developer",
   "category": "zoning-land-use",
@@ -1783,7 +1894,14 @@
    "attorneysFeesAtTrial": null,
    "appellateChange": "affirmed",
    "finalAmount": 52500000,
-   "finalNote": "Contribution award to Flint Hills affirmed; only the injunction was remanded for more specificity."
+   "finalNote": "Contribution award to Flint Hills affirmed; only the injunction was remanded for more specificity.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "excluding prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner / PRP",
   "category": "environmental",
@@ -1814,7 +1932,14 @@
    "attorneysFeesAtTrial": null,
    "appellateChange": "none",
    "finalAmount": null,
-   "finalNote": "Trial judgment; appeal status could not be verified, so the final figure is pending."
+   "finalNote": "Trial judgment; appeal status could not be verified, so the final figure is pending.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 3333855,
+    "inAmount": true,
+    "quote": "$16,994,815 in allocated past costs plus $3,333,855 in accrued prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner / PRP",
   "category": "environmental",
@@ -2069,7 +2194,14 @@
    "attorneysFeesOnAppeal": "reversed and remanded for evidentiary hearing",
    "appellateChange": "modified",
    "finalAmount": 824421.64,
-   "finalNote": "Affirmed except the $28,000 brokerage-fee component, which was reversed; fee award remanded."
+   "finalNote": "Affirmed except the $28,000 brokerage-fee component, which was reversed; fee award remanded.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 19629.02,
+    "inAmount": true,
+    "quote": "and $19,629.02 prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "category": "lease-disputes",
@@ -2165,7 +2297,14 @@
    "attorneysFeesOnAppeal": "affirmed",
    "appellateChange": "affirmed",
    "finalAmount": 19330,
-   "finalNote": "Affirmed."
+   "finalNote": "Affirmed.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "accounting for the damages award, prejudgment interest on the damages award",
+    "quoteFrom": "source"
+   }
   },
   "expectedRole": "Tenant",
   "category": "lease-disputes",
@@ -2197,7 +2336,15 @@
    "attorneysFeesOnAppeal": "reversed; fees directed to the defendants instead (amount to be set on remand)",
    "appellateChange": "affirmed",
    "finalAmount": 29483.7,
-   "finalNote": "Merits judgment affirmed per curiam in 2023; the subcontractor's $446,628.65 fee-and-cost award was reversed in 2024 and fees were directed to the defendants, so the subcontractor's net position after fees is well below the $29,483.70 damages figure."
+   "finalNote": "Merits judgment affirmed per curiam in 2023; the subcontractor's $446,628.65 fee-and-cost award was reversed in 2024 and fees were directed to the defendants, so the subcontractor's net position after fees is well below the $29,483.70 damages figure.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 6820.81,
+    "inAmount": false,
+    "quote": "a net $29,483.70 ($36,304.51 with interest)",
+    "note": "Figure is $36,304.51 with interest less the $29,483.70 net.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Contractor / Design Professional",
   "offers": [
@@ -2277,7 +2424,14 @@
    "attorneysFeesOnAppeal": "the City's $172,375 fee award was reversed; on remand Waterwood may be found the prevailing party (it had sought $307,068.50 plus $15,000) or no party may be",
    "appellateChange": "affirmed",
    "finalAmount": 45050,
-   "finalNote": "Damages affirmed; the fee award against the landlord was reversed and remanded."
+   "finalNote": "Damages affirmed; the fee award against the landlord was reversed and remanded.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 1987.06,
+    "inAmount": false,
+    "quote": "(plus $1,987.06 interest;",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "offers": [
@@ -2762,7 +2916,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "none",
    "finalAmount": 2533122,
-   "finalNote": "Verdict undisturbed; only the litigation-expense order was vacated and remanded (owners sought $345,306)."
+   "finalNote": "Verdict undisturbed; only the litigation-expense order was vacated and remanded (owners sought $345,306).",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "total judgment $2,533,122 exclusive of interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner",
   "offers": [
@@ -3060,7 +3221,15 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "modified",
    "finalAmount": 178965,
-   "finalNote": "Principal affirmed ($178,965, the sum of the three verdict items; the opinion never states it as one figure); only the interest computation was reversed and remanded, so the $466,114 judgment total will change."
+   "finalNote": "Principal affirmed ($178,965, the sum of the three verdict items; the opinion never states it as one figure); only the interest computation was reversed and remanded, so the $466,114 judgment total will change.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 287149,
+    "inAmount": false,
+    "quote": "added 10% pre-petition and post-petition interest for a total of $466,114",
+    "note": "Figure is $466,114 less the $178,965 award; reversed on appeal and remanded for recomputation.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner",
   "offers": [
@@ -3170,7 +3339,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "affirmed",
    "finalAmount": 4493218,
-   "finalNote": "Affirmed; amount is the sum of the two verdict lines (the deposit is part of it; judgment $3,538,933 is net of the $954,285 deposit)."
+   "finalNote": "Affirmed; amount is the sum of the two verdict lines (the deposit is part of it; judgment $3,538,933 is net of the $954,285 deposit).",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "$3,538,933 plus prejudgment interest",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Property Owner",
   "offers": [
@@ -3345,7 +3521,16 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "none",
    "finalAmount": 766595.33,
-   "finalNote": "No appeal reflected in the source. Amount verified against the conclusion. It includes the 1%-per-month interest ($84,433.33) because the court awarded it as part of the damages and the landlord's own demands ($787,436.01 at trial) include it, as the set does for other lease judgments with contract-rate interest (e.g. GSL Investments, Slyce); without interest the award is $682,162. Fees awarded, amount not stated."
+   "finalNote": "No appeal reflected in the source. Amount verified against the conclusion. It includes the 1%-per-month interest ($84,433.33) because the court awarded it as part of the damages and the landlord's own demands ($787,436.01 at trial) include it, as the set does for other lease judgments with contract-rate interest (e.g. GSL Investments, Slyce); without interest the award is $682,162. Fees awarded, amount not stated.",
+   "interest": {
+    "status": "stated",
+    "prejudgment": 84433.33,
+    "inAmount": true,
+    "ratePercent": 12,
+    "quote": "($675,461 rent, $84,433.33 interest, $6,701 utilities)",
+    "note": "Interest at 1% per month.",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "offers": [
@@ -3424,7 +3609,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "none",
    "finalAmount": 1475000,
-   "finalNote": "No appeal reflected in the opinion text (subsequent history not otherwise checked). Interest and contractual fees were left to a later submission and are not stated, so attorneysFeesAtTrial is null; the non-monetary forfeiture of the Developer's ground-lease rights is not valued in the amount."
+   "finalNote": "No appeal reflected in the opinion text (subsequent history not otherwise checked). Interest and contractual fees were left to a later submission and are not stated, so attorneysFeesAtTrial is null; the non-monetary forfeiture of the Developer's ground-lease rights is not valued in the amount.",
+   "interest": {
+    "status": "awarded-not-stated",
+    "prejudgment": null,
+    "inAmount": false,
+    "quote": "with interest and fees in an amount to be determined on a later submission",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "offers": [
@@ -3464,7 +3656,14 @@
    "attorneysFeesOnAppeal": null,
    "appellateChange": "none",
    "finalAmount": 173226.14,
-   "finalNote": "Neither party appealed. The amount is the final judgment, which includes interest; neither opinion states a principal-only figure. attorneysFeesAtTrial is the trial court's post-judgment EAJA award (fees and research expenses), not a contractual fee award."
+   "finalNote": "Neither party appealed. The amount is the final judgment, which includes interest; neither opinion states a principal-only figure. attorneysFeesAtTrial is the trial court's post-judgment EAJA award (fees and research expenses), not a contractual fee award.",
+   "interest": {
+    "status": "included-not-separated",
+    "prejudgment": null,
+    "inAmount": true,
+    "quote": "$173,226.14 (inclusive of interest)",
+    "quoteFrom": "outcome.description"
+   }
   },
   "expectedRole": "Landlord",
   "offers": [
