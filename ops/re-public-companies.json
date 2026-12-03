@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-25T09:48:32+00:00",
+ "updatedAt": "2026-12-03T08:58:56+00:00",
  "about": "Listed companies filing under real estate SIC codes 6798, 6500, 6510, 6512, 6513, 6519, 6531, 6552, 7011 (EDGAR). Used to pick real estate companies out of press-release feeds.",
  "companies": [
   {
@@ -144,6 +144,12 @@
    "cik": 1750106,
    "ticker": "AEI",
    "name": "Alset Inc.",
+   "sic": "6500"
+  },
+  {
+   "cik": 1932470,
+   "ticker": "AGII",
+   "name": "AgiiPlus Inc.",
    "sic": "6500"
   },
   {
@@ -651,12 +657,6 @@
    "sic": "7011"
   },
   {
-   "cik": 2066925,
-   "ticker": "CAPI",
-   "name": "CAPSTONE 72, INC.",
-   "sic": "6500"
-  },
-  {
    "cik": 910612,
    "ticker": "CBL",
    "name": "CBL & ASSOCIATES PROPERTIES INC",
@@ -1080,12 +1080,6 @@
    "cik": 1560672,
    "ticker": "ELLA",
    "name": "Ellington Credit Co",
-   "sic": "6798"
-  },
-  {
-   "cik": 104894,
-   "ticker": "ELMES",
-   "name": "Elme Communities",
    "sic": "6798"
   },
   {
@@ -2147,24 +2141,6 @@
   {
    "cik": 1801169,
    "ticker": "OPEN",
-   "name": "Opendoor Technologies Inc.",
-   "sic": "6531"
-  },
-  {
-   "cik": 1801169,
-   "ticker": "OPENL",
-   "name": "Opendoor Technologies Inc.",
-   "sic": "6531"
-  },
-  {
-   "cik": 1801169,
-   "ticker": "OPENW",
-   "name": "Opendoor Technologies Inc.",
-   "sic": "6531"
-  },
-  {
-   "cik": 1801169,
-   "ticker": "OPENZ",
    "name": "Opendoor Technologies Inc.",
    "sic": "6531"
   },
