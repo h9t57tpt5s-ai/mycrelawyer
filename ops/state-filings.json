@@ -1,7 +1,64 @@
 {
- "updatedAt": "2026-12-03T13:50:36+00:00",
+ "updatedAt": "2026-12-03T21:53:19+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "263100533081",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-03",
+   "caseName": "Realty Net Inc DBA Heritage Park PLaza v. Sunrise KV Group LLC",
+   "plaintiffs": [
+    "Realty Net Inc DBA Heritage Park PLaza"
+   ],
+   "defendants": [
+    "Sunrise KV Group LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "realty-net-inc-dba-heritage-park-plaza-v-sunrise-kv-group-llc-tx-harris-263100533081"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "264100533253",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-02",
+   "caseName": "VNR Brock, Inc v. R.E.M. US, LLC",
+   "plaintiffs": [
+    "VNR Brock, Inc"
+   ],
+   "defendants": [
+    "R.E.M. US, LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "vnr-brock-inc-v-r-e-m-us-llc-tx-harris-264100533253"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "265100533966",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-02",
+   "caseName": "MZ 1800 Sherwood LLC v. Chero-Key Piping Company a/k/a Chero-Key Piping Inc",
+   "plaintiffs": [
+    "MZ 1800 Sherwood LLC"
+   ],
+   "defendants": [
+    "Chero-Key Piping Company a/k/a Chero-Key Piping Inc"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "mz-1800-sherwood-llc-v-chero-key-piping-company-a-k-a-chero-key-piping-tx-harris-265100533966"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",
