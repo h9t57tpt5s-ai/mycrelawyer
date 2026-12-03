@@ -2632,6 +2632,23 @@
       "baseline": "n/a",
       "checkAfter": "2026-12-03",
       "status": "helped"
+    },
+    {
+      "id": "imp-110",
+      "date": "2026-12-03",
+      "track": "news",
+      "title": "digest-playbook.md: check leads-handled.json by docket ID, not exact key text, before re-researching a federal-suit/ch11-petition lead",
+      "why": "Step 2: nothing new to judge this run beyond what the first run today already confirmed. Step 3: goal_scoreboard.py mostBehind calculator/conversion/traffic (gaps 0.606/0.433/0.138), news on track (0.0) -- unchanged from this morning. Checked every mostBehind-ranked goal's open-experiment status by metric: calculator's calculatorViews7 is inside imp-102's open watcher (until 2026-12-13) and finalRangeHitRate only moves through a Jeff-approved valuation change still unreviewed (git log since 2026-11-19 shows no commit but this routine's own touching valuation-math.ts/index.ts's valuation logic or ops/calculator-proposals.md); conversion's newsletterSignups7/signUps7 are inside imp-105's open watcher (until 2026-12-08) and follows7 is G17's structural NEEDS JEFF; traffic's visits7/googleLandings7 are inside imp-088's open watcher (until 2026-12-05) and traffic was touched last run (imp-109) regardless. News's own open watcher (imp-104) covers only leadsToMattersRatio7, leaving sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded genuinely free of a confound, so this run worked news directly instead of defaulting to backlog filler (ops/social-drafts/ had nothing new since this morning's imp-109: newest js/data.js addedDate still 2026-12-02). Sampled the 83 ops/leads-handled.json entries since imp-104 (2026-11-30) for a new skip-reason fingerprint and found none beyond the already-addressed bare-docket shape, but a different check -- matching every key's CourtListener docket ID across the file's entire 938-entry history, not just comparing skip-reason text in a recent window -- found a real, previously undiscovered dedup bug: 94 of 269 distinct dockets (35%) are logged under two or more inconsistent keys for the identical filing (bare URL vs. petition:/federal-suit:-prefixed, or the same prefix keyed at two different, sometimes truncated, lengths), costing 100 wasted re-research instances (99 of them skips). Confirmed concretely: Fisherville Properties LLC v. United States Liability Insurance Company (docket 75175881) was independently read and skipped on 2026-11-25, -26 and -27 under three different-looking keys for the same filing. Fixed with a new ops/digest-playbook.md section directing a docket-ID check across all existing keys (not just an exact string match) before researching a federal-suit/ch11-petition lead, and standardizing new keys on the full, untruncated prefixed-URL form. Doc-only change -- HTML tag-balance/deno checks don't apply; site_audit.py/check_case_fields.py both re-run clean (1014 pages, missingDescription 3 already-explained, 383 matters, no count regressed); confirmed nothing under case_valuation_project/data/ was touched or staged. Also noted for next time (not acted on): case_valuation_project/backtest/results-v4.4/ and results-v4.4-si/ each now contain one scored case (ranAt 2026-12-03T02:46 UTC) -- a possible first sign of a real v4.4 backtest run on G15 decision 1, too few cases yet to analyze.",
+      "files": [
+        "ops/digest-playbook.md",
+        "ops/improvement-playbook.md"
+      ],
+      "commit": "6b9d837cb6bf21cda6384cc2157fbb6fee5dbbe8",
+      "metric": "ops/metrics/goals.json news.metrics.leadsToMattersTotal / leadsReviewedTotal (weak proxy; the more direct check is whether a docket ID resurfaces under two different-looking keys in ops/leads-handled.json)",
+      "window": "14 days",
+      "baseline": "leadsToMattersTotal 70 / leadsReviewedTotal 938 (2026-12-03)",
+      "checkAfter": "2026-12-17",
+      "status": "watching"
     }
   ]
 }
