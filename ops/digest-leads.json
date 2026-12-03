@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-03",
+      "title": "Update to tracked matter live-009 (SCLS Realty, LLC v. Town of Johnston): Rhode Island state court reportedly dismisses the town's parallel state-court eminent domain petition over the George Waterman Road site",
+      "urls": [
+        "https://www.oceanstatemedia.org/news-and-culture/community/state-court-dismisses-attempted-johnston-land-grab",
+        "https://rhodeislandcurrent.com/2026/08/04/federal-judge-schedules-contempt-hearing-in-johnston-eminent-domain-dispute/"
+      ],
+      "why": "Search snippets describe a Rhode Island Current story (republished by Ocean State Media) reporting that Providence County Superior Court Judge Christopher Smith dismissed Johnston's state-court petition to seize the 31-acre George Waterman Road site, leaving the case in federal court alone -- a development to live-009's docket not yet in its timeline. The snippets only give 'Monday' for the ruling, not a calendar date, and I could not open rhodeislandcurrent.com to confirm the exact date or read the ruling itself. Needs a session that can open the source to confirm the date and add a timeline entry.",
+      "eventDate": null
+    }
+  ]
 }
