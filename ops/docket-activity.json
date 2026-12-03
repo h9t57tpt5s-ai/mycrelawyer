@@ -1,11 +1,19 @@
 {
- "updatedAt": "2026-12-02T07:07:12+00:00",
+ "updatedAt": "2026-12-03T11:49:48+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 20,
  "errors": [],
  "dockets": {
   "14669317": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-02",
+     "number": 126,
+     "text": "Mandate/Judgment",
+     "url": "https://www.courtlistener.com/docket/14669317/126/ab-realty-llc-v-lane/",
+     "ruling": true
+    }
+   ],
    "caseIds": [
     "live-380"
    ],
@@ -13,7 +21,7 @@
    "docketNumber": "8:19-cv-00102",
    "dateTerminated": "2021-11-17",
    "url": "https://www.courtlistener.com/docket/14669317/ab-realty-llc-v-lane/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-02"
   },
   "63107484": {
    "entries": [],
@@ -276,6 +284,13 @@
   "69074245": {
    "entries": [
     {
+     "date": "2026-12-02",
+     "number": 235,
+     "text": "Notice of Special Appearance",
+     "url": "https://www.courtlistener.com/docket/69074245/235/united-states-of-america-v-realpage-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 234,
      "text": "Notice of Special Appearance",
@@ -323,13 +338,6 @@
      "text": "Exhibit 1 - Public Comment Regarding the Proposed Final Judgment [200-1] submitt",
      "url": "https://www.courtlistener.com/docket/69074245/229/1/united-states-of-america-v-realpage-inc/",
      "ruling": true
-    },
-    {
-     "date": "2026-11-05",
-     "number": 229,
-     "text": "Response - non motion",
-     "url": "https://www.courtlistener.com/docket/69074245/229/united-states-of-america-v-realpage-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -339,10 +347,31 @@
    "docketNumber": "1:24-cv-00710",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69074245/united-states-of-america-v-realpage-inc/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-02"
   },
   "69353264": {
    "entries": [
+    {
+     "date": "2026-12-02",
+     "number": 56,
+     "text": "Response in Support of Motion",
+     "url": "https://www.courtlistener.com/docket/69353264/56/ayer-v-lightstone-value-plus-reit-i-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 55,
+     "text": "Proposed Order",
+     "url": "https://www.courtlistener.com/docket/69353264/55/ayer-v-lightstone-value-plus-reit-i-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 54,
+     "text": "Response in Support of Motion",
+     "url": "https://www.courtlistener.com/docket/69353264/54/ayer-v-lightstone-value-plus-reit-i-inc/",
+     "ruling": false
+    },
     {
      "date": "2026-11-13",
      "number": null,
@@ -377,27 +406,6 @@
      "text": "Magistrate Judge",
      "url": "https://www.courtlistener.com/docket/69353264/51/ayer-v-lightstone-value-plus-reit-i-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-05",
-     "number": null,
-     "text": "Set/Reset Motion and R&R Deadlines/Hearings",
-     "url": "https://www.courtlistener.com/docket/69353264/ayer-v-lightstone-value-plus-reit-i-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-04",
-     "number": 50,
-     "text": "Response in Opposition to Motion",
-     "url": "https://www.courtlistener.com/docket/69353264/50/ayer-v-lightstone-value-plus-reit-i-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-04",
-     "number": 49,
-     "text": "Judgment on the Pleadings",
-     "url": "https://www.courtlistener.com/docket/69353264/49/ayer-v-lightstone-value-plus-reit-i-inc/",
-     "ruling": true
     }
    ],
    "caseIds": [
@@ -407,7 +415,7 @@
    "docketNumber": "3:24-cv-10371",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69353264/ayer-v-lightstone-value-plus-reit-i-inc/",
-   "lastEntryDate": "2026-11-13"
+   "lastEntryDate": "2026-12-02"
   },
   "69463265": {
    "entries": [],
@@ -1289,6 +1297,20 @@
   "73684397": {
    "entries": [
     {
+     "date": "2026-12-02",
+     "number": 22,
+     "text": "Proposed Case Management Plan",
+     "url": "https://www.courtlistener.com/docket/73684397/22/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 21,
+     "text": "Letter",
+     "url": "https://www.courtlistener.com/docket/73684397/21/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-18",
      "number": 20,
      "text": "Certificate of Service Complaints",
@@ -1329,20 +1351,6 @@
      "text": "Order on Motion to Adjourn Conference",
      "url": "https://www.courtlistener.com/docket/73684397/15/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
      "ruling": false
-    },
-    {
-     "date": "2026-10-30",
-     "number": 14,
-     "text": "Summons Returned Executed",
-     "url": "https://www.courtlistener.com/docket/73684397/14/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
-    },
-    {
-     "date": "2026-10-30",
-     "number": 13,
-     "text": "Adjourn Conference",
-     "url": "https://www.courtlistener.com/docket/73684397/13/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1352,7 +1360,7 @@
    "docketNumber": "1:26-cv-06435",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73684397/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-   "lastEntryDate": "2026-11-18"
+   "lastEntryDate": "2026-12-02"
   },
   "73687065": {
    "entries": [
@@ -1423,7 +1431,15 @@
    "lastEntryDate": "2026-11-24"
   },
   "73737749": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-02",
+     "number": 14,
+     "text": "Stipulation and Order AND ~Util - Set Deadlines/Hearings",
+     "url": "https://www.courtlistener.com/docket/73737749/14/wixom-industrial-one-llc-v-wixom-city-of/",
+     "ruling": false
+    }
+   ],
    "caseIds": [
     "live-236"
    ],
@@ -1431,7 +1447,7 @@
    "docketNumber": "2:26-cv-12754",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73737749/wixom-industrial-one-llc-v-wixom-city-of/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-02"
   },
   "73738334": {
    "entries": [
@@ -1544,6 +1560,13 @@
   "74638795": {
    "entries": [
     {
+     "date": "2026-12-02",
+     "number": null,
+     "text": "QC - Lack of Corporate Disclosure Statement",
+     "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 14,
      "text": "Answer to Amended Complaint",
@@ -1591,13 +1614,6 @@
      "text": "Amended Complaint",
      "url": "https://www.courtlistener.com/docket/74638795/10/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
      "ruling": false
-    },
-    {
-     "date": "2026-10-28",
-     "number": 9,
-     "text": "Order on Motion for Leave to File",
-     "url": "https://www.courtlistener.com/docket/74638795/9/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1607,10 +1623,17 @@
    "docketNumber": "3:26-cv-10200",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-02"
   },
   "74650685": {
    "entries": [
+    {
+     "date": "2026-12-02",
+     "number": 23,
+     "text": "Memo Endorsement",
+     "url": "https://www.courtlistener.com/docket/74650685/23/bnk-2018-bnk13-llc-10-east-34th-street-llc-v-10east34th-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-01",
      "number": 22,
@@ -1626,7 +1649,7 @@
    "docketNumber": "1:26-cv-06952",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74650685/bnk-2018-bnk13-llc-10-east-34th-street-llc-v-10east34th-llc/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-02"
   },
   "74701388": {
    "entries": [],
@@ -1838,6 +1861,13 @@
   "74922581": {
    "entries": [
     {
+     "date": "2026-12-02",
+     "number": null,
+     "text": "Close bankruptcy case",
+     "url": "https://www.courtlistener.com/docket/74922581/travis-property-owner-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-24",
      "number": 58,
      "text": "Request for transcript/audio",
@@ -1885,13 +1915,6 @@
      "text": "Response",
      "url": "https://www.courtlistener.com/docket/74922581/50/travis-property-owner-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-10",
-     "number": 48,
-     "text": "Statement of financial affairs",
-     "url": "https://www.courtlistener.com/docket/74922581/48/travis-property-owner-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1901,10 +1924,38 @@
    "docketNumber": "26-90220",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74922581/travis-property-owner-llc/",
-   "lastEntryDate": "2026-11-24"
+   "lastEntryDate": "2026-12-02"
   },
   "74927117": {
    "entries": [
+    {
+     "date": "2026-12-02",
+     "number": 103,
+     "text": "Order (Generic)",
+     "url": "https://www.courtlistener.com/docket/74927117/103/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 102,
+     "text": "Order on Motion To Set Bar Date",
+     "url": "https://www.courtlistener.com/docket/74927117/102/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 101,
+     "text": "Set Bar Date",
+     "url": "https://www.courtlistener.com/docket/74927117/101/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 100,
+     "text": "Certificate of Service",
+     "url": "https://www.courtlistener.com/docket/74927117/100/southbridge-associates-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-11-25",
      "number": 99,
@@ -1932,34 +1983,6 @@
      "text": "Certificate of Service of Notice of Hearing",
      "url": "https://www.courtlistener.com/docket/74927117/96/southbridge-associates-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-19",
-     "number": 95,
-     "text": "Order on Motion To Sell",
-     "url": "https://www.courtlistener.com/docket/74927117/95/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-19",
-     "number": 94,
-     "text": "Order on Motion to Strike",
-     "url": "https://www.courtlistener.com/docket/74927117/94/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-19",
-     "number": 93,
-     "text": "Order on Motion to Use Cash Collateral",
-     "url": "https://www.courtlistener.com/docket/74927117/93/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-19",
-     "number": 92,
-     "text": "Order on Motion For Relief From Stay/Co-Debtor Stay",
-     "url": "https://www.courtlistener.com/docket/74927117/92/southbridge-associates-llc/",
-     "ruling": true
     }
    ],
    "caseIds": [
@@ -1969,7 +1992,7 @@
    "docketNumber": "26-41208",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74927117/southbridge-associates-llc/",
-   "lastEntryDate": "2026-11-25"
+   "lastEntryDate": "2026-12-02"
   },
   "74945850": {
    "entries": [
@@ -2177,6 +2200,20 @@
   "75047315": {
    "entries": [
     {
+     "date": "2026-12-02",
+     "number": 113,
+     "text": "Objection",
+     "url": "https://www.courtlistener.com/docket/75047315/113/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-02",
+     "number": 111,
+     "text": "Objection",
+     "url": "https://www.courtlistener.com/docket/75047315/111/zom-holding-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 109,
      "text": "Proof of Service (BK)",
@@ -2217,20 +2254,6 @@
      "text": "Order (Generic)",
      "url": "https://www.courtlistener.com/docket/75047315/104/zom-holding-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-25",
-     "number": 103,
-     "text": "Proof of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/103/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-25",
-     "number": 102,
-     "text": "Proof of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/102/zom-holding-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2240,10 +2263,23 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-02"
   }
  },
  "events": [
+  {
+   "key": "14669317:126:2026-12-02:mandate/judgment",
+   "docketId": "14669317",
+   "caseIds": [
+    "live-380"
+   ],
+   "date": "2026-12-02",
+   "kind": "ruling",
+   "text": "Mandate/Judgment",
+   "entry": 126,
+   "url": "https://www.courtlistener.com/docket/14669317/126/ab-realty-llc-v-lane/",
+   "firstSeen": "2026-12-03"
+  },
   {
    "key": "66581116:186:2026-11-20:memorandum opinion and order",
    "docketId": "66581116",
