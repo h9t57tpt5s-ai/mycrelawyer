@@ -269,6 +269,11 @@
    "caseId": "live-146",
    "at": "2026-11-29",
    "action": "docket text only -- WebSearch (Wireless Estimator) found coverage of the original September 2026 filing but no reporting on this Nov. 17, 2026 order on the motion to stay (entry 13); added a timeline entry restating the docket text without asserting who moved or how the court ruled"
+  },
+  "14669317:126:2026-12-02:mandate/judgment": {
+   "caseId": "live-380",
+   "at": "2026-12-03",
+   "action": "docket text only -- WebSearch found no secondary reporting on the Eighth Circuit's Dec. 2, 2026 mandate/judgment (entry 126) formally closing the already-reported Nov. 6, 2026 affirmance; added a timeline entry restating the docket text, status left as \"ruling\""
   }
  }
 }

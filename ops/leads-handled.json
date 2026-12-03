@@ -3687,6 +3687,70 @@
   "https://www.courtlistener.com/docket/75277324/byblos-development-inc-v-first-citizens-bank-trust-company/": {
    "at": "2026-12-03",
    "action": "skipped: no coverage found explaining the filing (Byblos Development, Inc. v. First-Citizens Bank & Trust Company, E.D.N.C., filed 2026-11-30; no secondary reporting found connecting these parties)"
+  },
+  "https://www.courtlistener.com/docket/75271089/unique-luxury-properties-boutique-pc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Unique Luxury Properties Boutique PC, N.D. Ga., 26-66189, filed 2026-12-01); targeted search found no matching entity at all, so could not even confirm this is CRE rather than a retail boutique business"
+  },
+  "https://www.courtlistener.com/docket/75271933/sunshine-properties-rlb-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Sunshine Properties RLB LLC, W.D. Tex., 26-53544, filed 2026-12-01); found only an unrelated San Antonio real-estate-investor directory profile, no bankruptcy coverage"
+  },
+  "https://www.courtlistener.com/docket/75278035/r-gant-properties-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (R. Gant Properties, LLC, N.D. Ohio, 26-32863, filed 2026-12-01)"
+  },
+  "https://www.courtlistener.com/docket/75276617/landcrowd-developers-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (LANDCROWD DEVELOPERS LLC, E.D. Tex., 26-44272, filed 2026-12-01); a Law360 piece on an unnamed Texas workforce-housing multifamily developer with $73M in lender suits could not be confirmed as the same debtor, so not usable as coverage"
+  },
+  "https://www.courtlistener.com/docket/75273075/hunt-properties-jackson-gp/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Hunt Properties Jackson, GP, W.D. Tenn., 26-11820, filed 2026-12-01); docket aggregator confirms the filing and a related earlier Hunt Properties, GP case, but no news coverage"
+  },
+  "https://www.courtlistener.com/docket/75268608/erion-real-estate-investors-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Erion Real Estate Investors, LLC, E.D. Pa., 26-15085, filed 2026-12-01); docket aggregator shows a prior dismissed 2025 case for the same debtor, no news coverage"
+  },
+  "https://www.courtlistener.com/docket/75269979/3600-lower-roswell-road-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (3600 Lower Roswell Road LLC, N.D. Ga., 26-66179, filed 2026-12-01)"
+  },
+  "https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (127 Lakes Rd, LLC, S.D.N.Y., 26-36277, filed 2026-12-01)"
+  },
+  "https://www.courtlistener.com/docket/75243795/westpoint-village-shopping-center-i-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Westpoint Village Shopping Center I, LLC, D.S.C., 26-05582, filed 2026-11-30); despite being a named shopping center, no secondary reporting found"
+  },
+  "https://www.courtlistener.com/docket/75244034/west-end-hotel-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (West End Hotel, LLC, N.D. Tex., 26-50475, filed 2026-11-30)"
+  },
+  "https://www.courtlistener.com/docket/75251775/g-k-covenant-properties-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found -- one combined search for G & K Covenant Properties, LLC and G & K Covenant Properties II, LLC (both N.D. Ga., filed same day/court, see playbook's related-entity-cluster guidance); a similarly-named but unconfirmed Covenant Land Holdings LLC in the same court was not established as the same entity"
+  },
+  "https://www.courtlistener.com/docket/75251997/g-k-covenant-properties-ii-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found -- same combined search as G & K Covenant Properties, LLC (docket 75251775), see that entry"
+  },
+  "https://www.courtlistener.com/docket/75256437/crown-property-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (Crown Property LLC, E.D.N.Y., 1-26-45542, filed 2026-11-30); several similarly-named but distinct entities turned up (124 Crown LLC, Crown Capital Holdings), none matching"
+  },
+  "https://www.courtlistener.com/docket/75242078/ajmd-realty-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (A.J.M.D. Realty, LLC, M.D. Ga., 26-11312, filed 2026-11-30)"
+  },
+  "https://www.courtlistener.com/docket/75252848/5410-springfield-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (5410 Springfield, LLC, E.D. Pa., 26-15083, filed 2026-11-30)"
+  },
+  "https://www.courtlistener.com/docket/75241601/495-north-ave-llc/": {
+   "at": "2026-12-03",
+   "action": "skipped: no coverage found explaining the filing (495 North Ave LLC, N.D. Ga., 26-66126, filed 2026-11-30)"
   }
  }
 }

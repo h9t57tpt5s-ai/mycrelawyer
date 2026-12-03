@@ -12176,7 +12176,8 @@ const RELAW_DATA = {
         { when: "January 2019", label: "AB Realty appeals to the city's Property Management Appeals Board" },
         { when: "March 11, 2019", label: "AB Realty and two individuals file suit in federal court" },
         { when: "Spring 2021", label: "AB Realty reopens Yale Park after repairs" },
-        { when: "November 6, 2026", label: "Eighth Circuit affirms dismissal of all claims", current: true }
+        { when: "November 6, 2026", label: "Eighth Circuit affirms dismissal of all claims" },
+        { when: "December 2, 2026", label: "Eighth Circuit issues mandate/judgment following its November 6 ruling (docket entry 126)", current: true }
       ],
       docketUrl: "https://www.courtlistener.com/docket/14669317/ab-realty-llc-v-lane/",
       docketLabel: "CourtListener docket"
