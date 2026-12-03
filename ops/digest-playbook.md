@@ -249,6 +249,49 @@ type, that is exactly the case worth a second, differently-worded search
 before giving up -- this guidance is about the ordinary small-LLC-vs-insurer
 case, not about trying less hard on the leads most likely to matter.
 
+## Check leads-handled.json by docket ID, not by exact key text (added 2026-12-03)
+
+Found while checking why a federal-suit lead read "no coverage found" three
+days running (Fisherville Properties LLC v. United States Liability
+Insurance Company, CourtListener docket 75175881, skipped 2026-11-25,
+-26 and -27): the same docket was logged under three different keys -- the
+bare URL, a `federal-suit:`-prefixed URL, and a `federal-suit:`-prefixed URL
+truncated mid-string -- so no two of the three skip records look like
+duplicates of each other, even though they're the identical filing.
+Checking every docket ID that appears more than once in
+ops/leads-handled.json (matching `/docket/<id>/` across all keys) found
+this is not a one-off: 94 of 269 distinct dockets on file (35%) are logged
+under two or more different-looking keys, for 100 wasted re-research
+instances (99 of them skips) out of 938 total entries -- roughly 1 in 9 of
+everything ever logged is a repeat of a lead already handled under a
+different-looking key for the same filing. The dominant shape (66 of 94) is
+a `petition:` prefix vs. no prefix on the same bare Chapter 11 docket URL;
+21 are the same split for `federal-suit:`; the rest are same-prefix pairs
+where the URL itself was keyed at two different lengths (one run's key cut
+off mid-word, as in the Fisherville example).
+
+Before researching any ops/federal-suits.json or ops/ch11-petitions.json
+lead, extract its CourtListener docket ID (the number between `/docket/`
+and the next `/`) and check it against every existing key in
+ops/leads-handled.json, not just an exact string match -- the docket ID
+appearing in ANY existing key (with or without a `petition:`/
+`federal-suit:` prefix, truncated or not) means this filing was already
+handled; record the new entry as a duplicate ("already handled under
+<existing key>, see <its date>") without spending a fresh search, the same
+shape the bankruptcy-cluster and wire-reminder guidance below already uses
+for cross-source renames. Going forward, always key a new entry as
+`petition:<the full, untruncated CourtListener docket URL>` or
+`federal-suit:<the full, untruncated URL>` -- never a bare URL with no
+prefix, and never a shortened copy of it -- so a future run's exact-match
+check stops missing these on its own; the docket-ID check above is the
+safety net for the 269 dockets already on file under the old, inconsistent
+format, not a replacement for keying new ones correctly.
+
+This doesn't change what gets published -- every one of these filings
+already gets its own record page automatically regardless of the digest's
+skip decision, the same as the bare-docket guidance above -- it only stops
+the same research from being paid for twice.
+
 ## Related-entity bankruptcy clusters: research once, remember the case (added 2026-10-29)
 
 ops/leads-handled.json shows the "5 Star Tech I/II PropCo/HoldCo/L5" debtors
@@ -357,6 +400,7 @@ the second, third and fourth time one company's class action resurfaces.
 ## What we have learned
 
 <!-- The self-improvement routine adds dated lines here: what changed in the digest's guidance and what happened to the news metrics afterwards. -->
+- 2026-12-03: News is on track (gap 0.0) with only a narrow open watcher (imp-104, leadsToMattersRatio7 only), while calculator/conversion/traffic were all fully blocked this run by their own open experiments or Jeff-gated metrics -- worked news directly rather than falling back to backlog filler. Sampled the 83 ops/leads-handled.json entries since imp-104 (2026-11-30) for a new skip-reason fingerprint and found none beyond the already-addressed bare-docket shape, but a different check (matching every key's CourtListener docket ID, not just comparing skip-reason text) turned up a real, previously undiscovered dedup bug: 94 of 269 distinct dockets logged across the file's full history are recorded under two or more different-looking keys for the identical filing (bare URL vs. `petition:`/`federal-suit:`-prefixed, or the same prefix keyed at two different, sometimes truncated, lengths), accounting for 100 of the file's 938 entries -- about 1 in 9 -- being a wasted re-research of a lead already handled under a different key. Added a new section above ("Check leads-handled.json by docket ID, not by exact key text") directing a docket-ID check across all existing keys before researching a federal-suit/ch11-petition lead, and standardizing new keys on the full, untruncated `petition:`/`federal-suit:` prefix form so future runs stop recreating the inconsistency. Watching news.metrics.leadsToMattersTotal/leadsReviewedTotal (baseline 70/938) at checkAfter 2026-12-17 (14 days, the same search-effort-allocation metric imp-041/imp-052 used for this shape of change) -- the more direct confirmation is simply checking whether a docket ID shows up under two different-looking keys again in ops/leads-handled.json.
 - 2026-11-15: Not a digest-guidance change -- a fix one level upstream, in scripts/pull_leads.py itself, so there is nothing new for the digest to do differently here. 4 SEC litigation leads in the last 4 days (2026-11-11 through -14) were exhibit attachments to a 10-Q/8-K (a loan/ground-lease document, two copies of one merger agreement) containing only standard representations-and-warranties/covenant boilerplate -- a solvency rep, a FIRPTA foreign-person rep, a lease-assignment-upon-foreclosure clause, a merger-agreement Interim Period covenant -- that happened to contain the SEC search's own litigation phrases as hypothetical/defined-term language, not a real event. All 4 were correctly read and skipped by the digest, same as every other false positive this file's existing sections address, but they should never have reached the lead files at all: scripts/pull_leads.py already has a CONTRACT_EXHIBIT filename filter and a BOILERPLATE excerpt filter built for exactly this category, with two confirmed, narrow gaps (a missing-hyphen filename case; merger-agreement rep/covenant phrasing the indenture-tuned BOILERPLATE regex didn't recognize). Fixed both (imp-076), verified against all 66 currently-saved leads in ops/sec-litigation-leads.json before committing (no network call) -- excludes exactly the 4 known-bad leads, zero of the other 62. Watching news.metrics.leadsToMattersRatio7 (baseline 0.0973) at checkAfter 2026-11-22; the more direct confirmation is simply this exact shape never recurring as a skip in ops/leads-handled.json. If a future SEC lead is skipped as "boilerplate contract language, not a litigation disclosure" despite this fix, check whether its filename/excerpt matches a shape neither of the two new BOILERPLATE phrases covers (the airc ground-lease clause was only caught by the filename fix in that one case) before assuming the fix failed.
 - 2026-11-09: News is "on track" (gap 0.0) and sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded already has an open watching entry (imp-052, until 2026-11-10), so this run worked leadsToMattersTotal/leadsReviewedTotal instead, same as 2026-10-29's imp-041. Tallied the last 3 days of ops/leads-handled.json (67 entries, 61 skips) and found 28 "other" skips beyond the three already-addressed shapes (bare-docket, residential-foreclosure, generic-financing-term) -- nearly all from this quarter's SEC 10-Q/10-K wave (Sept 30, 2026 quarter-end, filed 2026-11-06/07), correctly skipped the same day as "no new development this filing" or "not actually a litigation disclosure." Checked why pull_leads.py's own per-company caption dedup (the mechanism that already stops a repeated lawsuit caption from resurfacing) didn't catch any of them before they were even added as leads: of the 44 SEC leads currently on file, 36 (82%) have `captions: []` -- the CAPTION regex only matches a formal "Party v. Party" string, and most of these disclosures name the matter informally ("the Broadmark State Court Litigation," "the Frank Gardner Derivative Litigation") or aren't a lawsuit at all (a deed-in-lieu workout, an accounting note). Did not touch scripts/pull_leads.py itself -- a regex broad enough to catch these informal names risks suppressing a genuinely new, differently-named dispute at the same company, and the actual skip decision already happens correctly today; the only cost is re-deriving the same "no new development" conclusion from scratch next quarter. Added a lower-risk, text-only fix instead: a new ops/digest-playbook.md section directing the digest to record the company + informal case name in ops/leads-handled.json's skip text (the exact pattern imp-041's cluster guidance already uses) so a future quarter's re-appearance can be confirmed quickly instead of re-researched. Watching news.metrics.leadsToMattersTotal/leadsReviewedTotal at checkAfter 2026-11-23 (14 days, same search-effort-allocation metric imp-041 used) -- but flagging honestly that the real test is the *next* SEC quarterly filing wave (~90 days out, around February 2027), not this window; a 14-day read here is unlikely to show anything either way.
 - 2026-10-29: News already reads "on track" (gap 0.0: sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded 28/20/4.0), and imp-030 (2026-10-24) already has an open watching entry on all three of those metrics until 2026-10-31. goals.json's news section also scores leadsToMattersTotal/leadsReviewedTotal, which nothing is currently watching, so this run worked that metric instead of re-touching the three blocked ones. Tallied the last 10 days of ops/leads-handled.json's skip reasons (166 entries, 156 skips) and found the single biggest reason (34 of 156, plus related variants) is still the already-addressed "no coverage found" bare-docket shape from G16/the "Bare court-docket leads" section above -- but a second, narrower pattern stood out: the "5 Star Tech I/II PropCo/HoldCo/L5" cluster (7 related Chapter 11 debtors in one jointly-administered case) was independently researched and skipped on 2026-10-25, 2026-10-26 and 2026-10-27 -- three full passes reaching the same "no new story, additional debtor in an existing case" conclusion, 21 lookups total for one underlying fact. Added a new section ("Related-entity bankruptcy clusters: research once, remember the case") directing one search per cluster instead of one per debtor, and recording the shared case number in ops/leads-handled.json's action text so a future run recognizes a resurfacing cluster by case number rather than re-researching it. Watching news.metrics.leadsToMattersTotal/leadsReviewedTotal (baseline 31/297) at checkAfter 2026-11-05 (14 days, since this is about search-effort allocation across many runs, not a single day's output) -- a real move would be leadsReviewedTotal growing more slowly relative to leadsToMattersTotal than it has been, i.e. less review effort spent per matter produced; if it doesn't move, the cluster shape may simply be too rare (one 7-debtor cluster in 10 days) to show up in an aggregate count, which wouldn't mean the guidance is wrong.
