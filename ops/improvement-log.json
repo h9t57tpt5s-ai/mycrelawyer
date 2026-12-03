@@ -2615,6 +2615,23 @@
       ],
       "commit": "7d4081f131f5d08b1723f5b51bac4c1b8e4577cd",
       "status": "no-op"
+    },
+    {
+      "id": "imp-109",
+      "date": "2026-12-03",
+      "track": "traffic",
+      "title": "Refresh LinkedIn drafts for 5 new matters (backlog G5)",
+      "why": "Step 2: nothing to judge this run -- no watching entry has a checkAfter on or before today (imp-102 calculator until 2026-12-13, imp-104 news until 2026-12-07, imp-105 conversion until 2026-12-08, imp-107 subscription until 2026-12-09; earliest remaining is imp-088 traffic's 2026-12-05). Step 3: goal_scoreboard.py mostBehind calculator/conversion/traffic (gaps 0.606/0.433/0.138), news on track. Every one of the five tracks now has a legitimate open 'one open experiment per goal' watcher -- full five-way gridlock, including subscription for the first time (imp-107 shipped 2026-12-02) -- and no goal is over the 7-day no-change limit (subscription, the most recent, was 1 day ago; calculator/traffic, the oldest, were 4 days ago). Per the backlog's own fallback for this exact case ('If every goal has an open experiment, fix something from the audit or the backlog that is not measured by a goal metric'), and audit clean (1007 pages, missingDescription 3 already-explained, 0 broken links/orphans), checked ops/social-drafts/ against js/data.js's newest addedDate per G5's own standing instruction: 5 new eligible matters (live-469 through live-473, addedDate 2026-11-29 through 2026-12-02) had piled up since imp-103's 2026-11-29 refresh. Drafted all 5 in ops/social-drafts/2026-12-03.md (none left out for diversity; screened each for a case-caption individual first -- none found, per CLAUDE.md).",
+      "files": [
+        "ops/social-drafts/2026-12-03.md",
+        "ops/improvement-playbook.md"
+      ],
+      "commit": "12b526da7bb48b5aa23dac45f0a2232821ae36f4",
+      "metric": "none (backlog item not measured by a goal metric)",
+      "window": "n/a",
+      "baseline": "n/a",
+      "checkAfter": "2026-12-03",
+      "status": "helped"
     }
   ]
 }
