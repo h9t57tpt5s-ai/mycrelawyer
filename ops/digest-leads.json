@@ -1,4 +1,14 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": true,
+      "title": "DFI BE LLC v. Brad Cimaglio — downtown Fargo, ND landlord sues restaurant tenant for $190K+ in unpaid rent (geographic-diversity pick: North Dakota currently has zero tracked matters)",
+      "urls": [
+        "https://www.valleynewslive.com/2026/09/04/downtown-fargo-landlord-sues-black-coffee-waffle-bar-owner-over-unpaid-rent/"
+      ],
+      "why": "Found via this run's required geographic-diversity search (checked js/data.js's state distribution today: North Dakota and Vermont are the only two states with zero tracked matters, out of 50). North Dakota has been specifically targeted by several earlier runs this week (2026-11-30, 2026-12-01) without a fresh, verifiable result -- those runs looked at the EPIC Companies Midwest/EOLA Capital bankruptcy adversary proceeding (Fargo) but found no verdict after its October 2026 trial start, and at least one earlier run's general beat sweep (2026-11-29) passed over this same Fargo landlord story in a list of items it judged 'stale' without evaluating it specifically as an ND diversity candidate. Re-surfacing it here with full detail: Valley News Live reports landlord DFI BE LLC sued Brad Cimaglio, who operates a restaurant at 550 2nd Ave. N. in downtown Fargo, in Cass County District Court, seeking more than $190,000. The complaint alleges unpaid rent and common-area maintenance charges reached $126,658.55 through June 30, 2026; the property was sold in June 2026 and the landlord says it had to credit the buyer $63,688.56 on account of the unpaid rent. This is a smaller-dollar commercial landlord-tenant dispute and the only coverage found is a single local-TV brief dated September 4, 2026 (several months outside the usual freshness window) -- flagging for the newsroom's judgment on whether it's substantial enough to run given how persistently North Dakota has resisted a fresher candidate, consistent with the ongoing instruction (CLAUDE.md / digest-playbook.md) to correct this tracker's confirmed NY/NJ/FL/CA skew.",
+      "eventDate": "2026-09-04"
+    }
+  ]
 }

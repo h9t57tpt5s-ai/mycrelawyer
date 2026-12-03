@@ -141,7 +141,8 @@ const RELAW_DATA = {
       timeline: [
         { when: "June 6, 2026", label: "First loan payment comes due and is missed, according to the trustee" },
         { when: "July 15, 2026", label: "Lender sends an acceleration letter, according to the complaint" },
-        { when: "July 28, 2026", label: "CMBS trustee sues in the Southern District of New York to foreclose and seeks a receiver", current: true }
+        { when: "July 28, 2026", label: "CMBS trustee sues in the Southern District of New York to foreclose and seeks a receiver" },
+        { when: "December 2, 2026", label: "Parties file a letter and a proposed case management plan (docket entries 21-22)", current: true }
       ],
       tags: ["CMBS", "foreclosure", "first-payment default", "receivership", "guarantor bankruptcy"],
       docketUrl: "https://www.courtlistener.com/docket/73684397/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
@@ -478,7 +479,8 @@ const RELAW_DATA = {
         { when: "November 7, 2024", label: "Investors file suit in the U.S. District Court for the District of New Jersey" },
         { when: "August 5, 2026", label: "Judge Shipp rules the claims may proceed on all four counts" },
         { when: "October 9, 2026", label: "Plaintiffs move to strike defendants' affirmative defenses and for joinder" },
-        { when: "November 2026", label: "Initial scheduling conference before Magistrate Judge Tonianne J. Bongiovanni", current: true }
+        { when: "November 2026", label: "Initial scheduling conference before Magistrate Judge Tonianne J. Bongiovanni" },
+        { when: "December 2, 2026", label: "Parties file a proposed order and responses in support of a pending motion (docket entries 54-56)", current: true }
       ],
       tags: ["REIT", "proxy disclosure", "fiduciary duty", "charter amendment", "securities class action"],
       docketUrl: "https://www.courtlistener.com/docket/69353264/ayer-v-lightstone-value-plus-reit-i-inc/",
@@ -1796,7 +1798,8 @@ const RELAW_DATA = {
         { when: "June 18, 2026", label: "North Carolina's attorney general announces the $7 million state settlement; joint motion filed" },
         { when: "June 26, 2026", label: "Judge Osteen enters the nine states' final consent judgment" },
         { when: "September 30, 2026", label: "Judge Osteen denies motions to dismiss by RealPage, Camden, Pinnacle and Willow Bridge" },
-        { when: "November 11, 2026", label: "RealPage, Camden, Pinnacle and Willow Bridge answer the amended complaint", current: true }
+        { when: "November 11, 2026", label: "RealPage, Camden, Pinnacle and Willow Bridge answer the amended complaint" },
+        { when: "December 2, 2026", label: "Notice of special appearance filed in the case (docket entry 235)", current: true }
       ],
       judge: "William Lindsay Osteen Jr.",
       tags: ["algorithmic pricing", "RealPage", "antitrust", "multistate settlement", "consent decree"],

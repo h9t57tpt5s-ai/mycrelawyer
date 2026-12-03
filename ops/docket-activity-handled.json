@@ -274,6 +274,36 @@
    "caseId": "live-380",
    "at": "2026-12-03",
    "action": "docket text only -- WebSearch found no secondary reporting on the Eighth Circuit's Dec. 2, 2026 mandate/judgment (entry 126) formally closing the already-reported Nov. 6, 2026 affirmance; added a timeline entry restating the docket text, status left as \"ruling\""
+  },
+  "69074245:235:2026-12-02:notice of special appearance": {
+   "caseId": "live-062",
+   "at": "2026-12-03",
+   "action": "docket text only -- a procedural notice of special appearance (entry 235) in United States v. LivCor/RealPage; added a timeline entry restating the docket text without changing status or summary"
+  },
+  "69353264:56:2026-12-02:response in support of motion": {
+   "caseId": "live-013",
+   "at": "2026-12-03",
+   "action": "docket text only -- combined with entries 54-55 (same date) into one timeline entry restating the docket text in Ayer v. Lightstone Value Plus REIT; no source states which motion or how it was decided, so status/summary unchanged"
+  },
+  "69353264:55:2026-12-02:proposed order": {
+   "caseId": "live-013",
+   "at": "2026-12-03",
+   "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
+  },
+  "69353264:54:2026-12-02:response in support of motion": {
+   "caseId": "live-013",
+   "at": "2026-12-03",
+   "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
+  },
+  "73684397:22:2026-12-02:proposed case management plan": {
+   "caseId": "live-003",
+   "at": "2026-12-03",
+   "action": "docket text only -- combined with entry 21 (same date) into one timeline entry restating the docket text in Wilmington Savings Fund Society v. Milton 90 Pleasant Valley Street; no secondary reporting found, status/summary unchanged"
+  },
+  "73684397:21:2026-12-02:letter": {
+   "caseId": "live-003",
+   "at": "2026-12-03",
+   "action": "docket text only -- same combined timeline entry covering entries 21-22, see entry 22 above"
   }
  }
 }
