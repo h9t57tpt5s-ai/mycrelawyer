@@ -1071,6 +1071,38 @@
      "https://www.yahoo.com/news/us/articles/residents-sue-over-150-million-163629310.html"
     ]
    }
+  },
+  "live-474": {
+   "verifiedOn": "2026-12-03",
+   "sourceUrl": "https://www.illinoiscourts.gov/resources/5f01d026-3dbd-4d2d-a02d-e073bb86936d/file",
+   "urls": [
+    "https://www.illinoiscourts.gov/resources/5f01d026-3dbd-4d2d-a02d-e073bb86936d/file"
+   ],
+   "quotes": 24,
+   "confirmedByChecker": 24,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.illinoiscourts.gov/resources/5f01d026-3dbd-4d2d-a02d-e073bb86936d/file"
+    ]
+   }
+  },
+  "live-475": {
+   "verifiedOn": "2026-12-03",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07109.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07109.shtml"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 14,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07109.shtml"
+    ]
+   }
   }
  }
 }

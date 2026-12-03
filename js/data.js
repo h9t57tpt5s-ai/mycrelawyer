@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-02",
+  lastUpdatedDate: "2026-12-03",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -15744,6 +15744,81 @@ const RELAW_DATA = {
       amountUsd: null,
       timeline: [
         { when: "December 2, 2026", label: "Suit filed in Jefferson County Circuit Court, Bessemer Division, per AL.com", current: true }
+      ]
+    },
+    {
+      id: "live-474",
+      seoTitle: "808 S. Route 59 Naperville: Court Reverses Eviction Judgment",
+      seoDescription: "Illinois Appellate Court reverses a possession judgment for Project Naperville 808 against tenant KPW Investments at 808 S. Route 59 in Naperville.",
+      property: {"name": null, "address": "808 S. Route 59", "city": "Naperville", "state": "IL"},
+      addedDate: "2026-12-03",
+      title: "Project Naperville 808, LLC v. KPW Investments, LLC: Illinois Appellate Court Reverses Possession Judgment Against Naperville Entertainment Venue Tenant",
+      brief: "An Illinois appeals court reversed a possession judgment for landlord Project Naperville 808 against KPW Investments over a former Sam's Club building in Naperville. The landlord's complaint claims $1,051,419 in rent, service charges and interest.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-02",
+      jurisdiction: "Appellate Court of Illinois, Third District (appeal from the Circuit Court of Du Page County)",
+      state: "IL",
+      amount: "$1,051,419 claimed in past-due rent, service charges and interest",
+      source: "live",
+      sourceUrl: "https://www.illinoiscourts.gov/resources/5f01d026-3dbd-4d2d-a02d-e073bb86936d/file",
+      summary: "On December 2, 2026, the Appellate Court of Illinois, Third District, reversed a Du Page County judgment on the pleadings that gave landlord Project Naperville 808, LLC possession of 808 S. Route 59 in Naperville, and remanded the case. The court held that the trial court abused its discretion when it denied tenant KPW Investments, LLC a seven-day continuance, which denied KPW a meaningful chance to be heard. The landlord's monetary claims remain pending in the trial court.",
+      significance: "The court was not persuaded that the landlord's regaining possession by itself made the tenant's appeal moot, and it said unpublished decisions that read an earlier case that way do so in error. It also said that, even if KPW can no longer be returned to possession because the lease has expired, its finding that the judgment was improper must be taken into consideration in the rest of the case, where the landlord's monetary claims are pending.",
+      body: [
+        "According to the opinion, Project Naperville 808, LLC filed a verified eviction complaint on March 18, 2025 against KPW Investments, LLC and affiliates occupying 808 S. Route 59 in Naperville, a former Sam's Club building that KPW renovated into an entertainment venue. The complaint alleged that, as of January 1, 2025, past-due rent had accrued to $713,887, plus $269,528 in service charges and $68,003 in interest, for a total of $1,051,419. KPW alleged that the landlord sought common area maintenance expenses far over a $60,000 annual cap in the lease and that this, along with what it called unsubstantiated requests for real estate taxes and insurance, led to an overcharge of approximately $600,000.",
+        "The landlord moved for judgment on the pleadings as to possession only, arguing that KPW had answered a verified complaint with unverified pleadings. On December 16, 2025, the trial court told KPW's attorney that he was unauthorized to practice law because he had not completed continuing legal education requirements, denied his request for a seven-day continuance, struck KPW's motion for leave to file verified pleadings, and granted the landlord's motion as to possession only. The landlord had objected to a continuance, arguing that eviction proceedings were summary in nature and the case had been going on for eight months. The appellate court denied KPW's motion for a stay on February 11, 2026.",
+        "Justice Brennan wrote the opinion. The court found that the record does not support that KPW caused \"delays and delays\" or three times flouted an order to answer, while also saying that the late, unverified answer was a mistake of KPW's own making and that KPW is not without fault. It held that the trial court abused its discretion in denying the continuance and deprived KPW of a property interest without honoring its due process right to be heard. The court noted that the lease's five-year term expired on October 31, 2026, and said that even if KPW can no longer be returned to possession, the determination that the judgment was improper must be taken into consideration in the remaining proceedings. The judgment was reversed and the case remanded."
+      ],
+      tags: ["commercial eviction", "commercial lease", "cam charges", "illinois", "appellate ruling"],
+      parties: [
+        { name: "Project Naperville 808, LLC", role: "Plaintiff-Appellee (Landlord)" },
+        { name: "KPW Investments, LLC", role: "Defendant-Appellant (Tenant)" }
+      ],
+      judge: "Brennan",
+      amountUsd: 1051419,
+      amountBasis: "claim",
+      timeline: [
+        { when: "March 18, 2025", label: "Project Naperville files a verified eviction complaint against KPW and its affiliates in Du Page County" },
+        { when: "December 16, 2025", label: "Trial court denies KPW a seven-day continuance, strikes its motion for leave to file verified pleadings and grants the landlord judgment on the pleadings as to possession only" },
+        { when: "February 11, 2026", label: "Appellate court denies KPW's motion for a stay and to set bond" },
+        { when: "December 2, 2026", label: "Appellate Court of Illinois, Third District, reverses the possession judgment and remands", current: true }
+      ]
+    },
+    {
+      id: "live-475",
+      seoTitle: "63-37 Metropolitan Avenue Queens: Appeals Court Rules in Lease Suit",
+      seoDescription: "New York's Second Department upholds denial of summary judgment in 63-37 MET Ave. Corp.'s rent suit against MAT-Rex General Contracting and dismisses defenses.",
+      property: {"name": null, "address": "63-37 Metropolitan Avenue", "city": "Queens", "state": "NY"},
+      addedDate: "2026-12-03",
+      title: "63-37 MET Ave. Corp. v. MAT-Rex General Contracting, Inc.: Second Department Upholds Denial of Summary Judgment to Queens Landlord on Rent Claim but Dismisses Defendants' Affirmative Defenses",
+      brief: "New York's Second Department upheld the denial of summary judgment to a Queens landlord suing MAT-Rex General Contracting for unpaid rent and taxes, citing a fact issue over a claimed October 2017 surrender, and dismissed the defendants' affirmative defenses.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-02",
+      jurisdiction: "New York Appellate Division, Second Department (appeal from New York Supreme Court, Queens County)",
+      state: "NY",
+      amount: "Unpaid rent and tax payments (amount not stated)",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07109.shtml",
+      summary: "On December 2, 2026, the Appellate Division, Second Department, modified a Queens County order in 63-37 MET Ave. Corp.'s suit over a commercial lease of premises at 63-37 Metropolitan Avenue in Queens. It upheld the denial of summary judgment because the defendants raised a triable issue of fact as to whether they surrendered the premises in October 2017 and never exercised the first renewal option. It held that the trial court should have granted the landlord's motion to dismiss the defendants' affirmative defenses.",
+      significance: "The landlord's claim for unpaid rent and tax payments continues in Queens County without summary judgment, on a factual dispute over whether the tenant renewed the lease and stayed until September 2021 or surrendered the premises in October 2017. The defendants' eight affirmative defenses are dismissed.",
+      body: [
+        "According to the decision, 63-37 MET Ave. Corp. signed a commercial lease with MAT-Rex General Contracting, Inc. in August 2015 for premises at 63-37 Metropolitan Avenue in Queens. The lease was scheduled to expire on January 31, 2018, with options to renew for two consecutive five-year periods, and an individual signed a guaranty of the tenant's obligations. The landlord sued in March 2023 to recover unpaid rental and tax payments under the lease and guaranty, and the defendants asserted eight affirmative defenses.",
+        "The court said the landlord made its initial showing with evidence that the tenant exercised the first renewal option, vacated the premises in September 2021, and that the defendants failed to make monthly rent balance payments and certain annual tax payments due between December 2020 and January 2023. In opposition, the defendants submitted evidence that they surrendered the premises in October 2017 and never exercised the first option to renew. The court held that this raised a triable issue of fact and that summary judgment was properly denied.",
+        "The Second Department modified the Queens County order, entered November 12, 2024, by granting the branch of the landlord's motion that sought dismissal of the affirmative defenses. It found the first and second defenses without merit as a matter of law, said the third through seventh merely pleaded conclusions of law without supporting facts, and said the eighth did not state a defense. The order was otherwise affirmed insofar as appealed from."
+      ],
+      tags: ["commercial lease", "guaranty", "rent default", "new york", "appellate ruling"],
+      parties: [
+        { name: "63-37 MET Ave. Corp.", role: "Plaintiff-Appellant (Landlord)" },
+        { name: "MAT-Rex General Contracting, Inc.", role: "Defendant-Respondent (Tenant)" }
+      ],
+      judge: "Angela G. Iannacci (presiding justice of the panel)",
+      amountUsd: null,
+      timeline: [
+        { when: "August 2015", label: "63-37 MET Ave. Corp. and MAT-Rex General Contracting sign a commercial lease for 63-37 Metropolitan Avenue" },
+        { when: "March 2023", label: "Landlord sues to recover unpaid rental and tax payments under the lease and guaranty" },
+        { when: "November 12, 2024", label: "Queens County Supreme Court order denies the landlord summary judgment and dismissal of the affirmative defenses" },
+        { when: "December 2, 2026", label: "Second Department modifies the order to dismiss the affirmative defenses and otherwise affirms", current: true }
       ]
     }
   ],
