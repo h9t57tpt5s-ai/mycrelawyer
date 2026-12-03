@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:52:49+00:00",
+ "updatedAt": "2026-12-03T13:50:36+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
   {
@@ -42,6 +42,25 @@
    "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-01",
    "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261201.csv",
    "slug": "e-m-corrigan-llc-and-h-corrigan-llc-v-sindbad-llc-fl-hillsborough-26-cc-059608"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "265100531308",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-01",
+   "caseName": "CARL'S JR. RESTAURANTS LLC v. DHAMIR INVESTMENTS, LLC",
+   "plaintiffs": [
+    "CARL'S JR. RESTAURANTS LLC"
+   ],
+   "defendants": [
+    "DHAMIR INVESTMENTS, LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "carl-s-jr-restaurants-llc-v-dhamir-investments-llc-tx-harris-265100531308"
   },
   {
    "source": "hillsborough_fl",

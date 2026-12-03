@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:51:50+00:00",
+ "updatedAt": "2026-12-03T13:49:45+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -16,6 +16,19 @@
    "type": "Federal civil case"
   },
   {
+   "caseName": "O'Reilly Automotive Stores, Inc. v. Kortside AL, LLC",
+   "court": "District Court, M.D. Alabama",
+   "courtId": "almd",
+   "docketNumber": "1:26-cv-01001",
+   "dateFiled": "2026-12-02",
+   "docketUrl": "https://www.courtlistener.com/docket/75290003/oreilly-automotive-stores-inc-v-kortside-al-llc/",
+   "docketId": 75290003,
+   "suitNature": "290 Real Property: Other",
+   "cause": "28:1332 Diversity-Breach of Contract",
+   "slug": "o-reilly-automotive-stores-inc-v-kortside-al-llc-almd-1-26-cv-01001",
+   "type": "Federal civil case"
+  },
+  {
    "caseName": "J Mike Riley Ranch Properties, LLC v. Canopius US Insurance, Inc.",
    "court": "District Court, E.D. Texas",
    "courtId": "txed",
@@ -26,6 +39,32 @@
    "suitNature": "",
    "cause": "",
    "slug": "j-mike-riley-ranch-properties-llc-v-canopius-us-insurance-inc-txed-4-26-cv-01818",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Aberdeen Developers LLC v. Principal Financial Group, Inc.",
+   "court": "District Court, S.D. Iowa",
+   "courtId": "iasd",
+   "docketNumber": "4:26-mc-00046",
+   "dateFiled": "2026-12-02",
+   "docketUrl": "https://www.courtlistener.com/docket/75292327/aberdeen-developers-llc-v-principal-financial-group-inc/",
+   "docketId": 75292327,
+   "suitNature": "",
+   "cause": "",
+   "slug": "aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-mc-00046",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Aberdeen Developers LLC v. Principal Financial Group, Inc.",
+   "court": "District Court, S.D. Iowa",
+   "courtId": "iasd",
+   "docketNumber": "4:26-cv-00520",
+   "dateFiled": "2026-12-02",
+   "docketUrl": "https://www.courtlistener.com/docket/75291154/aberdeen-developers-llc-v-principal-financial-group-inc/",
+   "docketId": 75291154,
+   "suitNature": "",
+   "cause": "",
+   "slug": "aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-cv-00520",
    "type": "Federal civil case"
   },
   {
@@ -55,7 +94,7 @@
    "type": "Federal civil case"
   },
   {
-   "caseName": "The Trustees of the Line Construction Benefit Fund v. Cinnovas Development Group, a limited liability company",
+   "caseName": "The Trustees of the Line Construction Benefit Fund v. Cinnovas Development Group",
    "court": "District Court, N.D. Illinois",
    "courtId": "ilnd",
    "docketNumber": "1:26-cv-14955",
