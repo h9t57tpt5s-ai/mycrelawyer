@@ -2667,6 +2667,14 @@
       },
       "checkAfter": "2026-12-11",
       "status": "watching"
+    },
+    {
+      "id": "imp-112",
+      "date": "2026-12-04",
+      "track": "audit",
+      "title": "No change",
+      "why": "Second run today. Step 2: nothing to judge (earliest watching checkAfter is imp-088's 2026-12-05, unchanged since this morning's imp-111). Step 3: goal_scoreboard.py mostBehind calculator/conversion/traffic (gaps 0.586/0.25/0.047), news on track. Every scored goal already has a legitimate open 'one open experiment per goal' watcher (imp-102 calculator until 2026-12-13, imp-105 conversion until 2026-12-08, imp-088 traffic until 2026-12-05, imp-104/imp-110 news until 2026-12-07/17, imp-107 subscription until 2026-12-09) -- full gridlock, same pattern as the last several runs. Re-ran every standard fallback check rather than skip them as already done this morning: (1) git log on .github/workflows/court-filings-ingest.yml, prerender.yml, scripts/ingest_court_filings.py since 2026-12-01 -- no repo-write-session commit, G32 (Texas foreclosures dead since 2026-11-12, now 22 days) and G33 (Harris JP crash) both still open and un-fixable from this routine (.github/ off-limits, fix is outside 'the name lists' scope); ops/cmbs-distress.json is fresh again today (G33's cascade didn't recur), ops/tx-foreclosures.json is still stuck at 2026-11-12. (2) Diffed .github/workflows/ against scripts/health_check.py's WORKFLOWS dict -- no new gap, everything scheduled is covered. (3) grep for user_metadata across js/*.js and supabase/functions -- still only the two already-disclosed fields. (4) G5 fallback: only 2 new matters since imp-109's 2026-12-03 refresh, too thin on its own (same count imp-111 already found this morning). (5) case_valuation_project/backtest/results-v4.4/ and results-v4.4-si/ still 1 scored case each, too few to analyze. (6) check_case_fields.py and site_audit.py both re-run clean (1020 pages, missingDescription 3 already-explained, 385 matters) -- no count regressed. Nothing safe, new and substantial was available on any track; not re-flagging G20/G32/G33 to Jeff again since nothing material changed since they were last reported.",
+      "status": "no-op"
     }
   ]
 }
