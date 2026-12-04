@@ -3911,6 +3911,50 @@
     "beat:2026-12-04-17utc": {
       "at": "2026-12-04",
       "action": "17:00 UTC leasing-and-development beat (PM run). CLAUDE.md's 2026-11-16 rule overrides the digest prompt's Steps 2-4/4A-4C/4E -- this run only reviews leads and records them here; it does not publish matters, articles, profile pages or Market Signals. Step 0 freshness check: max(date) in js/data.js is still 2026-12-02 (unchanged from the AM runs) -- two weekdays old (Wed to Fri), borderline-OK per digest-playbook.md, no fire-drill triggered. Step 1C: all 24 ops/docket-activity.json ruling/closed events already in ops/docket-activity-handled.json -- nothing to do. Step 1A: all 20 ops/fresh-filings.json petitions (filed 2026-11-30 through 2026-12-03) already handled by the AM runs (confirmed by docket-ID cross-check). Step 1D: all 12 ops/federal-suits.json filings from the last 3 days already handled (docket-ID cross-check); ops/sec-litigation-leads.json's newest firstSeen is still 2026-11-24 (outside the 3-day window, nothing new); ops/securities-suit-leads.json's 6 entries are all already-logged duplicate deadline-reminder notices for Millrose/Arbor Realty/Realty Income, nothing new. ops/opinion-leads.json: of 36 current leads, 32 already handled; the 4 new ones (all filed 2026-12-03) were opinion:11225574 (duplicate of the already-queued Peerless v. Tilma lead, same consolidated 4th Cir. decision, see entry above), opinion:11218555 (Kleinstub v. Cleveland, individual airport slip-and-fall, not CRE), opinion:11218116 (Lopez v. Lopez, individual family real-property dispute, not CRE) and opinion:11216143 (Barahona Lopez v. Mybar Services, workplace injury, not CRE) -- see individual skip entries above. Beat research (leasing and development: landlord-tenant fights with businesses, ground leases, data center/warehouse zoning and moratoria, eminent domain, construction/mechanics'-lien suits): ~13 WebSearch rounds across commercial landlord-tenant, data center zoning, ground lease, mechanics'-lien, eminent domain, and retail/shopping-center angles dated to this week surfaced only stale items (months to years old) or matters already tracked -- Hexa Builders LLC v. Monroe Township's $300M data center zoning suit (already live-257) and the Simon/Zaytinya Stanford Shopping Center eviction dispute (filed Nov. 17, already tracked in js/data.js) both came up again as confirmed duplicates, nothing new. Step 1B geographic diversity: js/data.js state counts confirm North Dakota and Vermont remain the only zero-count states (both recently re-tried by the AM runs without a fresh result); ran a targeted search across Rhode Island, Montana, Alaska, Wyoming and South Dakota (all at exactly 1 tracked matter) and found no genuine, dated, sourceable commercial real estate dispute in any of them -- only thin aggregator snippets and undated case summaries. No matter cleared the verification bar for a new ops/digest-leads.json entry this run; queued 0 new leads -- an honest quiet run, consistent with 'adding nothing beats adding a thin entry.'"
+    },
+    "opinion:11239201": {
+      "at": "2026-12-04",
+      "action": "skipped: not commercial real estate -- Feng Chu & Xilin American Corporation v. Evoghli (Ill. App. Ct. 1st Dist., 2026 IL App (1st) 252424-U, 2026-12-04) is a breach-of-oral-contract suit between a woman and her former romantic partner/business associate over ownership of their jointly run business; matchedTerms industrial/warehouse are incidental to the underlying business, not a real estate dispute"
+    },
+    "opinion:11239200": {
+      "at": "2026-12-04",
+      "action": "skipped: not real estate -- Hamilton v. Illinois Department of Employment Security (Ill. App. Ct., 2026-12-04) is an unemployment-benefits eligibility appeal; matchedTerms foreclos/industrial not applicable to any real estate fact"
+    },
+    "opinion:11239187": {
+      "at": "2026-12-04",
+      "action": "lead queued in ops/digest-leads.json (RSCK Holdings, LLC v. City of Elmhurst -- Illinois appellate court affirms summary judgment for the City on developer's takings/due-process suit over a denied 109-ft downtown conditional-use permit, 2026-12-04)"
+    },
+    "opinion:11238997": {
+      "at": "2026-12-04",
+      "action": "skipped: not commercial real estate -- Beatty v. Trump (D.D.C., Case No. 25-cv-4480, 2026-12-04) is a governance dispute over the Kennedy Center Board of Trustees' vote to close the Center for renovations; a cultural-institution governance/APA matter, not a CRE ownership, financing, leasing or development dispute"
+    },
+    "opinion:11236986": {
+      "at": "2026-12-04",
+      "action": "lead queued in ops/digest-leads.json (In re Simon Property Group, L.P. -- Texas Supreme Court grants mandamus, orders dismissal of all premises-liability claims against Simon Property Group entities over the 2023 Allen Premium Outlets mass shooting, No. 26-0023, 2026-12-04)"
+    },
+    "opinion:11236956": {
+      "at": "2026-12-04",
+      "action": "skipped: not commercial real estate on its face -- William R. Canada, Jr. v. Daniel J. Sherman (Tex. Sup. Ct., No. 26-0127, 2026-12-04) answers a certified question from the Fifth Circuit on whether Texas Business Organizations Code Sec. 101.112's charging-order remedy is exclusive for a judgment creditor reaching an LLC membership interest; a general LLC-law question between two individuals, no real property or CRE business fact in the opinion's own framing"
+    },
+    "opinion:11236761": {
+      "at": "2026-12-04",
+      "action": "skipped: not real estate -- Lori Morris and Ford Motor Company v. Leadec Corp. (Ky. Ct. App., No. 2025-CA-0644-MR, 2026-12-04) is a workplace-injury negligence suit against a cleaning contractor at Ford's Kentucky truck plant; matchedTerms foreclos/industrial incidental, not a CRE ownership/leasing dispute"
+    },
+    "opinion:11236760": {
+      "at": "2026-12-04",
+      "action": "skipped: residential/individual, small personal loan -- Richard H. Ford v. US Bank National Association (Ky. Ct. App., No. 2025-CA-0110-MR, 2026-12-04) affirms denial of a CR 60.02 motion to vacate a 2013 foreclosure judgment on a 1994 promissory note for $35,453; an individual borrower's personal loan, not commercial real estate"
+    },
+    "opinion:11239308": {
+      "at": "2026-12-04",
+      "action": "skipped: not clearly commercial real estate -- Skyline Holdings Group LLC v. Payan (Utah Ct. App., 2026 UT App 181, 2026-12-03) is a quiet-title dispute over real property in Provo, Utah between a judgment-creditor title holder and individual purchasers (Payan, Alonso) and their residential lender (Security Home Mortgage LLC); no indication in the opinion of a commercial property type or CRE business dispute, defendants are individual homeowners and a home-mortgage lender"
+    },
+    "petition:https://www.courtlistener.com/docket/75330230/beach-property-ventures-llc/": {
+      "at": "2026-12-04",
+      "action": "skipped: no coverage found explaining the filing -- Beach Property Ventures LLC Chapter 11 petition (M.D. Fla., 8:26-bk-11048, filed 2026-12-04); WebSearch for the exact entity name found no secondary reporting, only unrelated Florida CRE bankruptcy stories"
+    },
+    "petition:https://www.courtlistener.com/docket/75331484/10-west-122nd-street-ma-llc/": {
+      "at": "2026-12-04",
+      "action": "skipped: no coverage found explaining the filing -- 10 West 122nd Street MA LLC Chapter 11 petition (S.D.N.Y., 26-12857, filed 2026-12-04), an apparent single-asset Harlem apartment-building entity; WebSearch found no reporting naming this specific entity"
     }
   }
 }

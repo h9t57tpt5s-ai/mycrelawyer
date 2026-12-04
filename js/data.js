@@ -897,7 +897,8 @@ const RELAW_DATA = {
         { when: "August 12, 2026", label: "U.S. Bank, as trustee, sues to foreclose and seeks a receiver" },
         { when: "October 8, 2026", label: "Clerk enters default after the plaintiff's request (docket entry 6)" },
         { when: "October 29, 2026", label: "Plaintiff files an amended complaint (docket entry 10)" },
-        { when: "November 6, 2026", label: "Docket records an \"Appoint Receiver\" entry (docket entry 11)", current: true }
+        { when: "November 6, 2026", label: "Docket records an \"Appoint Receiver\" entry (docket entry 11)" },
+        { when: "December 4, 2026", label: "Docket records a \"Request for Default Judgment by Clerk\" entry (docket entry 15)", current: true }
       ],
       tags: ["cmbs", "foreclosure", "receivership", "office", "maturity default"],
       docketUrl: "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",

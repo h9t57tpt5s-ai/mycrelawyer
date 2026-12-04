@@ -1,309 +1,314 @@
 {
- "handled": {
-  "74927117:93:2026-11-19:order on motion to use cash collateral": {
-   "caseId": "live-265",
-   "at": "2026-11-22",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion to use cash collateral (entry 93); added a timeline entry restating the docket text without changing status"
-  },
-  "74927117:95:2026-11-19:order on motion to sell": {
-   "caseId": "live-265",
-   "at": "2026-11-22",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion to sell (entry 95); the docket does not show whether the $5M sale to Lundgren Equity was approved, so added a timeline entry restating the docket text only, without changing status or summary"
-  },
-  "74922581:56:2026-11-17:dismiss case": {
-   "caseId": "live-266",
-   "at": "2026-11-22",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov 17, 2026 docket entry captioned \"Dismiss case\" (entry 56); CourtListener's docket metadata still shows no dateTerminated, and the docket text alone does not say whether this dismisses the whole Chapter 11 case, an adversary proceeding, or a motion, so added a timeline entry restating the docket text only, without changing status or summary"
-  },
-  "73480976:71:2026-09-24:order on motion to dismiss and order on motion to dismiss and order on motion to set a briefing schedule": {
-   "caseId": "live-004",
-   "at": "2026-09-29",
-   "action": "docket text only"
-  },
-  "72081019:56:2026-09-22:order on motion to dismiss case and order on motion to stay and order on motion to stay": {
-   "caseId": "live-093",
-   "at": "2026-09-29",
-   "action": "docket text only"
-  },
-  "71964352:52:2026-09-29:memorandum & opinion and ~util - set deadlines/hearings": {
-   "caseId": "live-022",
-   "at": "2026-09-30",
-   "action": "outcome from pymnts.com / mlex.com / law360.com"
-  },
-  "69074245:223:2026-09-30:memorandum opinion and order": {
-   "caseId": "live-062",
-   "at": "2026-10-01",
-   "action": "outcome from mlex.com / law360.com / carolinajournal.com"
-  },
-  "74638795:6:2026-10-08:request for default judgment by clerk": {
-   "caseId": "live-031",
-   "at": "2026-10-09",
-   "action": "docket text only"
-  },
-  "74941502:null:2026-10-09:notice of dismissal of case if required documents are not filed within 72 hours (van-197)": {
-   "caseId": "live-244",
-   "at": "2026-10-09",
-   "action": "skipped: routine administrative deficiency notice, not a substantive ruling or outcome"
-  },
-  "74941502::2026-10-09:notice of dismissal of case if required documents are not filed within 72 hours (van-197)": {
-   "caseId": "live-244",
-   "at": "2026-10-10",
-   "action": "skipped: same event as above under the current key format (entry number now serializes as empty, not \"null\"); routine administrative deficiency notice, not a substantive ruling or outcome"
-  },
-  "67174489:1587:2026-10-09:memorandum opinion of the court": {
-   "caseId": "live-069",
-   "at": "2026-10-10",
-   "action": "docket text only"
-  },
-  "70189262:54:2026-10-13:amended judgment": {
-   "caseId": "live-137",
-   "at": "2026-10-14",
-   "action": "docket text only"
-  },
-  "67174489:1620:2026-10-15:entry of judgment re: doc. no. 1619 in 3:23-md-03071. associated cases: 3:23-md-03071, 3:22-cv-01082, 3:23-cv-00332, 3:23-cv-00357, 3:23-cv-00378, 3:23-cv-00413": {
-   "caseId": "live-069",
-   "at": "2026-10-17",
-   "action": "outcome from law360.com / news.bloomberglaw.com"
-  },
-  "73687065:21:2026-10-23:approve consent judgment": {
-   "caseId": "live-005",
-   "at": "2026-10-24",
-   "action": "docket text only -- WebSearch found no secondary reporting on a settlement/consent judgment in SEC v. RAD Diversified REIT; added a timeline entry restating the docket text (court entered an order approving a consent judgment, entry 21) without changing status, since no source states the judgment's terms or confirms the case as fully resolved"
-  },
-  "73687065:21:2026-10-23:exhibit 3. proposed judgment as to rad diversified reit, inc.": {
-   "caseId": "live-005",
-   "at": "2026-10-26",
-   "action": "docket text only -- WebSearch found no new reporting; this exhibit text is part of the same already-handled entry 21 order, no separate timeline entry added"
-  },
-  "73687065:21:2026-10-23:exhibit 1. order approving partial settlement with sec": {
-   "caseId": "live-005",
-   "at": "2026-10-26",
-   "action": "docket text only -- WebSearch found no secondary reporting on settlement terms; added a timeline entry restating that the docket exhibits describe the approved settlement as partial, without changing status, since no source confirms the case as fully resolved"
-  },
-  "74927117:73:2026-10-29:order on motion for relief from stay/co-debtor stay": {
-   "caseId": "live-265",
-   "at": "2026-10-30",
-   "action": "docket text only -- WebSearch found no secondary reporting on this October 29, 2026 ruling on the motion for relief from stay/co-debtor stay; added a timeline entry restating the docket text without changing status, since no source states whether the motion was granted or denied"
-  },
-  "70689952:closed:2026-08-06": {
-   "caseId": "live-028",
-   "at": "2026-10-28",
-   "action": "skipped: termination date reflects the Fourth Circuit's Aug. 6, 2026 ruling already captured in the matter's status/date/summary; no new information"
-  },
-  "63107484:closed:2025-11-26": {
-   "caseId": "live-104",
-   "at": "2026-10-28",
-   "action": "skipped: termination date matches the settlement already reflected in the matter's settled status, date, and summary; no new information"
-  },
-  "67940311:closed:2025-08-04": {
-   "caseId": "live-058",
-   "at": "2026-10-28",
-   "action": "skipped: termination date post-dates the foreclosure sale already reflected in the matter's settled status and summary; no new information"
-  },
-  "68078274:closed:2025-06-27": {
-   "caseId": "live-056",
-   "at": "2026-10-29",
-   "action": "skipped: termination date post-dates the $5M credit bid/title transfer already reflected in the matter's settled status, date (2024-08-21), and timeline; no new information"
-  },
-  "67356054:closed:2024-09-30": {
-   "caseId": "live-220",
-   "at": "2026-10-29",
-   "action": "skipped: termination date matches the district court's September 30, 2024 dismissal with prejudice already reflected in the matter's own timeline, superseded since by the Third Circuit's 2026 reversal and en banc denial; no new information"
-  },
-  "69074245:229:2026-11-05:exhibit 2 - public comment regarding the proposed final judgment [200-1] submitt": {
-   "caseId": "live-062",
-   "at": "2026-11-05",
-   "action": "docket text only -- WebSearch found no reporting on a November 2026 RealPage DOJ comment-period deadline; these are third-party public comments on a proposed final judgment for a settling defendant, not a ruling, so added one combined timeline entry for entries 228-229 restating the docket text without changing status"
-  },
-  "69074245:229:2026-11-05:exhibit 1 - public comment regarding the proposed final judgment [200-1] submitt": {
-   "caseId": "live-062",
-   "at": "2026-11-05",
-   "action": "docket text only -- same combined timeline entry as entry 229's other exhibit, see above"
-  },
-  "69074245:228:2026-11-04:exhibit 2 - public comment regarding the proposed final judgment [200-1] submitt": {
-   "caseId": "live-062",
-   "at": "2026-11-05",
-   "action": "docket text only -- same combined timeline entry covering entries 228-229, see entry 229 above"
-  },
-  "69074245:228:2026-11-04:exhibit 1 - public comment regarding the proposed final judgment [200-1] submitt": {
-   "caseId": "live-062",
-   "at": "2026-11-05",
-   "action": "docket text only -- same combined timeline entry covering entries 228-229, see entry 229 above"
-  },
-  "69353264:49:2026-11-04:judgment on the pleadings": {
-   "caseId": "live-013",
-   "at": "2026-11-05",
-   "action": "docket text only -- WebSearch (Law360 case page, Bloomberg Law) found no November 2026 reporting on this entry; added a timeline entry restating the docket text without changing status, since no source states who moved or how the court ruled"
-  },
-  "74638795:11:2026-11-06:appoint receiver": {
-   "caseId": "live-031",
-   "at": "2026-11-08",
-   "action": "docket text only -- WebSearch found no reporting on a receiver for Princeton Pike Corporate Center/Lenox Drive Office Park LLC (only a CoStar item on the loan entering special servicing); added a timeline entry restating the docket text without asserting whether the receiver motion was granted"
-  },
-  "71746386:37:2026-11-02:dismiss": {
-   "caseId": "live-125",
-   "at": "2026-11-08",
-   "action": "docket text only -- WebSearch found no November 2026 reporting on The Mission LLC's federal SB 158 case beyond mid-2026 coverage of the June dismissal; added a timeline entry restating the docket text without changing status"
-  },
-  "73578741:18:2026-11-02:dismiss for failure to state a claim": {
-   "caseId": "live-014",
-   "at": "2026-11-08",
-   "action": "docket text only -- WebSearch found no reporting on this entry in Keller v. UDR, Inc.; added a timeline entry restating the docket text (a motion to dismiss filing, not a ruling) without changing status"
-  },
-  "73568530:6:2026-11-12:order on motion to approve consent judgment": {
-   "caseId": "live-019",
-   "at": "2026-11-13",
-   "action": "docket text only (consent judgment entered Nov 12, 2026; no separate press coverage found of the entry itself)"
-  },
-  "73568530:7:2026-11-12:judgment - consent": {
-   "caseId": "live-019",
-   "at": "2026-11-13",
-   "action": "docket text only (consent judgment entered Nov 12, 2026; no separate press coverage found of the entry itself)"
-  },
-  "14669317:closed:2021-11-17": {
-   "caseId": "live-380",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "63600354:closed:2024-07-26": {
-   "caseId": "live-333",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "67279084:closed:2025-08-01": {
-   "caseId": "live-147",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "70867976:closed:2026-04-14": {
-   "caseId": "live-224",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "73178455:closed:2026-08-17": {
-   "caseId": "live-250",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "73568530:closed:2026-11-12": {
-   "caseId": "live-019",
-   "at": "2026-11-19",
-   "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
-  },
-  "74914151:194:2026-11-18:order on motion to dismiss case": {
-   "caseId": "live-222",
-   "at": "2026-11-19",
-   "action": "docket text only -- cloud routine cannot open web pages to source an outcome per CLAUDE.md; added a timeline entry restating the docket text (order on a motion to dismiss the case, docket entry 194) without asserting whether the motion was granted or denied"
-  },
-  "74927117:92:2026-11-19:order on motion for relief from stay/co-debtor stay": {
-   "caseId": "live-265",
-   "at": "2026-11-20",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion for relief from stay/co-debtor stay (entry 92); added a timeline entry restating the docket text without changing status, since no source states whether the motion was granted or denied"
-  },
-  "66581116:186:2026-11-20:memorandum opinion and order": {
-   "caseId": "live-101",
-   "at": "2026-11-21",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov 20, 2026 memorandum opinion and order (entry 186) in Dillard Store Services v. Winrock Partners LLC; added a timeline entry restating the docket text without changing status, since no source states what the opinion held"
-  },
-  "73687065:31:2026-11-24:answer to complaint": {
-   "caseId": "live-005",
-   "at": "2026-11-24",
-   "action": "docket text only -- WebSearch found no secondary reporting on a November 24, 2026 answer to the complaint or notice of lead counsel designation in SEC v. RAD Diversified REIT (entries 31-32); added one combined timeline entry restating the docket text, without changing status or summary"
-  },
-  "73687065:32:2026-11-24:notice of lead counsel designation": {
-   "caseId": "live-005",
-   "at": "2026-11-24",
-   "action": "docket text only -- same combined timeline entry covering entries 31-32, see entry 31 above"
-  },
-  "72309125:19:2026-11-24:2 - minute order": {
-   "caseId": "live-260",
-   "at": "2026-11-24",
-   "action": "docket text only -- WebSearch found no secondary reporting (Law360's case page for Port of Tacoma v. PQ LLC shows no coverage past the March 2026 counterclaim); added a timeline entry restating the docket text (minute order, entry 19) without changing status"
-  },
-  "70867976::2026-11-24:order on motion for extension of time to file response/reply to motion": {
-   "caseId": "live-224",
-   "at": "2026-11-24",
-   "action": "docket text only -- WebSearch found no November 2026 coverage of Reserve Square past the spring 2026 auction reporting; added a timeline entry restating the docket text (order granting an extension of time to respond to the motion to intervene) without changing status"
-  },
-  "63600354:136:2026-11-17:usca mandate": {
-   "caseId": "live-333",
-   "at": "2026-11-27",
-   "action": "outcome from mlex.com -- the mandate itself is purely procedural (formally returns the case to the district court after the Ninth Circuit's already-reported Oct 16, 2026 remand); added a timeline entry noting the case is now back at the district court, without changing status or summary since no new substantive ruling occurred"
-  },
-  "71959712:102:2026-11-23:dismiss case": {
-   "caseId": "live-175",
-   "at": "2026-11-27",
-   "action": "docket text only -- WebSearch found coverage of an earlier Sept. 8, 2026 dismissal (already reflected in the matter) but no source explains this Nov. 23 entry following the Oct. 15 amended complaint; added a timeline entry restating the docket text (entries 102-103) without asserting who filed or any outcome"
-  },
-  "71959712:103:2026-11-23:for judicial notice": {
-   "caseId": "live-175",
-   "at": "2026-11-27",
-   "action": "docket text only -- same combined timeline entry covering entries 102-103, see entry 102 above"
-  },
-  "73480976:77:2026-11-20:dismiss for failure to state a claim": {
-   "caseId": "live-004",
-   "at": "2026-11-27",
-   "action": "docket text only -- WebSearch found only background coverage of the June 2026 filing and an Oct. 2026 amended complaint, no coverage of a Nov. 20, 2026 ruling; these entries plus same-day exhibits look like a motion filing/briefing, not a decided ruling, so added a timeline entry restating the docket text (entries 77-78) without asserting a ruling"
-  },
-  "73480976:78:2026-11-20:dismiss": {
-   "caseId": "live-004",
-   "at": "2026-11-27",
-   "action": "docket text only -- same combined timeline entry covering entries 77-78, see entry 77 above"
-  },
-  "75047315:104:2026-11-25:order (generic)": {
-   "caseId": "live-379",
-   "at": "2026-11-29",
-   "action": "docket text only -- WebSearch (Bondoro, Law360) found reporting on the Oct. 30, 2026 ZOM Holding Chapter 11 filing but no secondary reporting on this Nov. 25, 2026 order (entry 104); added a combined timeline entry with entry 105 restating the docket text without asserting any ruling"
-  },
-  "75047315:105:2026-11-25:motion to dismiss case": {
-   "caseId": "live-379",
-   "at": "2026-11-29",
-   "action": "docket text only -- same combined timeline entry covering entries 104-105, see entry 104 above; WebSearch found no secondary reporting on who moved to dismiss the case or why"
-  },
-  "74927117:94:2026-11-19:order on motion to strike": {
-   "caseId": "live-265",
-   "at": "2026-11-29",
-   "action": "docket text only -- WebSearch found no secondary reporting on this Nov. 19, 2026 order on the motion to strike (entry 94), a separate same-day entry from the already-handled relief-from-stay, cash-collateral and sale orders (entries 92/93/95); added a timeline entry restating the docket text without changing status"
-  },
-  "74781923:13:2026-11-17:order on motion to stay": {
-   "caseId": "live-146",
-   "at": "2026-11-29",
-   "action": "docket text only -- WebSearch (Wireless Estimator) found coverage of the original September 2026 filing but no reporting on this Nov. 17, 2026 order on the motion to stay (entry 13); added a timeline entry restating the docket text without asserting who moved or how the court ruled"
-  },
-  "14669317:126:2026-12-02:mandate/judgment": {
-   "caseId": "live-380",
-   "at": "2026-12-03",
-   "action": "docket text only -- WebSearch found no secondary reporting on the Eighth Circuit's Dec. 2, 2026 mandate/judgment (entry 126) formally closing the already-reported Nov. 6, 2026 affirmance; added a timeline entry restating the docket text, status left as \"ruling\""
-  },
-  "69074245:235:2026-12-02:notice of special appearance": {
-   "caseId": "live-062",
-   "at": "2026-12-03",
-   "action": "docket text only -- a procedural notice of special appearance (entry 235) in United States v. LivCor/RealPage; added a timeline entry restating the docket text without changing status or summary"
-  },
-  "69353264:56:2026-12-02:response in support of motion": {
-   "caseId": "live-013",
-   "at": "2026-12-03",
-   "action": "docket text only -- combined with entries 54-55 (same date) into one timeline entry restating the docket text in Ayer v. Lightstone Value Plus REIT; no source states which motion or how it was decided, so status/summary unchanged"
-  },
-  "69353264:55:2026-12-02:proposed order": {
-   "caseId": "live-013",
-   "at": "2026-12-03",
-   "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
-  },
-  "69353264:54:2026-12-02:response in support of motion": {
-   "caseId": "live-013",
-   "at": "2026-12-03",
-   "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
-  },
-  "73684397:22:2026-12-02:proposed case management plan": {
-   "caseId": "live-003",
-   "at": "2026-12-03",
-   "action": "docket text only -- combined with entry 21 (same date) into one timeline entry restating the docket text in Wilmington Savings Fund Society v. Milton 90 Pleasant Valley Street; no secondary reporting found, status/summary unchanged"
-  },
-  "73684397:21:2026-12-02:letter": {
-   "caseId": "live-003",
-   "at": "2026-12-03",
-   "action": "docket text only -- same combined timeline entry covering entries 21-22, see entry 22 above"
+  "handled": {
+    "74927117:93:2026-11-19:order on motion to use cash collateral": {
+      "caseId": "live-265",
+      "at": "2026-11-22",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion to use cash collateral (entry 93); added a timeline entry restating the docket text without changing status"
+    },
+    "74927117:95:2026-11-19:order on motion to sell": {
+      "caseId": "live-265",
+      "at": "2026-11-22",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion to sell (entry 95); the docket does not show whether the $5M sale to Lundgren Equity was approved, so added a timeline entry restating the docket text only, without changing status or summary"
+    },
+    "74922581:56:2026-11-17:dismiss case": {
+      "caseId": "live-266",
+      "at": "2026-11-22",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov 17, 2026 docket entry captioned \"Dismiss case\" (entry 56); CourtListener's docket metadata still shows no dateTerminated, and the docket text alone does not say whether this dismisses the whole Chapter 11 case, an adversary proceeding, or a motion, so added a timeline entry restating the docket text only, without changing status or summary"
+    },
+    "73480976:71:2026-09-24:order on motion to dismiss and order on motion to dismiss and order on motion to set a briefing schedule": {
+      "caseId": "live-004",
+      "at": "2026-09-29",
+      "action": "docket text only"
+    },
+    "72081019:56:2026-09-22:order on motion to dismiss case and order on motion to stay and order on motion to stay": {
+      "caseId": "live-093",
+      "at": "2026-09-29",
+      "action": "docket text only"
+    },
+    "71964352:52:2026-09-29:memorandum & opinion and ~util - set deadlines/hearings": {
+      "caseId": "live-022",
+      "at": "2026-09-30",
+      "action": "outcome from pymnts.com / mlex.com / law360.com"
+    },
+    "69074245:223:2026-09-30:memorandum opinion and order": {
+      "caseId": "live-062",
+      "at": "2026-10-01",
+      "action": "outcome from mlex.com / law360.com / carolinajournal.com"
+    },
+    "74638795:6:2026-10-08:request for default judgment by clerk": {
+      "caseId": "live-031",
+      "at": "2026-10-09",
+      "action": "docket text only"
+    },
+    "74941502:null:2026-10-09:notice of dismissal of case if required documents are not filed within 72 hours (van-197)": {
+      "caseId": "live-244",
+      "at": "2026-10-09",
+      "action": "skipped: routine administrative deficiency notice, not a substantive ruling or outcome"
+    },
+    "74941502::2026-10-09:notice of dismissal of case if required documents are not filed within 72 hours (van-197)": {
+      "caseId": "live-244",
+      "at": "2026-10-10",
+      "action": "skipped: same event as above under the current key format (entry number now serializes as empty, not \"null\"); routine administrative deficiency notice, not a substantive ruling or outcome"
+    },
+    "67174489:1587:2026-10-09:memorandum opinion of the court": {
+      "caseId": "live-069",
+      "at": "2026-10-10",
+      "action": "docket text only"
+    },
+    "70189262:54:2026-10-13:amended judgment": {
+      "caseId": "live-137",
+      "at": "2026-10-14",
+      "action": "docket text only"
+    },
+    "67174489:1620:2026-10-15:entry of judgment re: doc. no. 1619 in 3:23-md-03071. associated cases: 3:23-md-03071, 3:22-cv-01082, 3:23-cv-00332, 3:23-cv-00357, 3:23-cv-00378, 3:23-cv-00413": {
+      "caseId": "live-069",
+      "at": "2026-10-17",
+      "action": "outcome from law360.com / news.bloomberglaw.com"
+    },
+    "73687065:21:2026-10-23:approve consent judgment": {
+      "caseId": "live-005",
+      "at": "2026-10-24",
+      "action": "docket text only -- WebSearch found no secondary reporting on a settlement/consent judgment in SEC v. RAD Diversified REIT; added a timeline entry restating the docket text (court entered an order approving a consent judgment, entry 21) without changing status, since no source states the judgment's terms or confirms the case as fully resolved"
+    },
+    "73687065:21:2026-10-23:exhibit 3. proposed judgment as to rad diversified reit, inc.": {
+      "caseId": "live-005",
+      "at": "2026-10-26",
+      "action": "docket text only -- WebSearch found no new reporting; this exhibit text is part of the same already-handled entry 21 order, no separate timeline entry added"
+    },
+    "73687065:21:2026-10-23:exhibit 1. order approving partial settlement with sec": {
+      "caseId": "live-005",
+      "at": "2026-10-26",
+      "action": "docket text only -- WebSearch found no secondary reporting on settlement terms; added a timeline entry restating that the docket exhibits describe the approved settlement as partial, without changing status, since no source confirms the case as fully resolved"
+    },
+    "74927117:73:2026-10-29:order on motion for relief from stay/co-debtor stay": {
+      "caseId": "live-265",
+      "at": "2026-10-30",
+      "action": "docket text only -- WebSearch found no secondary reporting on this October 29, 2026 ruling on the motion for relief from stay/co-debtor stay; added a timeline entry restating the docket text without changing status, since no source states whether the motion was granted or denied"
+    },
+    "70689952:closed:2026-08-06": {
+      "caseId": "live-028",
+      "at": "2026-10-28",
+      "action": "skipped: termination date reflects the Fourth Circuit's Aug. 6, 2026 ruling already captured in the matter's status/date/summary; no new information"
+    },
+    "63107484:closed:2025-11-26": {
+      "caseId": "live-104",
+      "at": "2026-10-28",
+      "action": "skipped: termination date matches the settlement already reflected in the matter's settled status, date, and summary; no new information"
+    },
+    "67940311:closed:2025-08-04": {
+      "caseId": "live-058",
+      "at": "2026-10-28",
+      "action": "skipped: termination date post-dates the foreclosure sale already reflected in the matter's settled status and summary; no new information"
+    },
+    "68078274:closed:2025-06-27": {
+      "caseId": "live-056",
+      "at": "2026-10-29",
+      "action": "skipped: termination date post-dates the $5M credit bid/title transfer already reflected in the matter's settled status, date (2024-08-21), and timeline; no new information"
+    },
+    "67356054:closed:2024-09-30": {
+      "caseId": "live-220",
+      "at": "2026-10-29",
+      "action": "skipped: termination date matches the district court's September 30, 2024 dismissal with prejudice already reflected in the matter's own timeline, superseded since by the Third Circuit's 2026 reversal and en banc denial; no new information"
+    },
+    "69074245:229:2026-11-05:exhibit 2 - public comment regarding the proposed final judgment [200-1] submitt": {
+      "caseId": "live-062",
+      "at": "2026-11-05",
+      "action": "docket text only -- WebSearch found no reporting on a November 2026 RealPage DOJ comment-period deadline; these are third-party public comments on a proposed final judgment for a settling defendant, not a ruling, so added one combined timeline entry for entries 228-229 restating the docket text without changing status"
+    },
+    "69074245:229:2026-11-05:exhibit 1 - public comment regarding the proposed final judgment [200-1] submitt": {
+      "caseId": "live-062",
+      "at": "2026-11-05",
+      "action": "docket text only -- same combined timeline entry as entry 229's other exhibit, see above"
+    },
+    "69074245:228:2026-11-04:exhibit 2 - public comment regarding the proposed final judgment [200-1] submitt": {
+      "caseId": "live-062",
+      "at": "2026-11-05",
+      "action": "docket text only -- same combined timeline entry covering entries 228-229, see entry 229 above"
+    },
+    "69074245:228:2026-11-04:exhibit 1 - public comment regarding the proposed final judgment [200-1] submitt": {
+      "caseId": "live-062",
+      "at": "2026-11-05",
+      "action": "docket text only -- same combined timeline entry covering entries 228-229, see entry 229 above"
+    },
+    "69353264:49:2026-11-04:judgment on the pleadings": {
+      "caseId": "live-013",
+      "at": "2026-11-05",
+      "action": "docket text only -- WebSearch (Law360 case page, Bloomberg Law) found no November 2026 reporting on this entry; added a timeline entry restating the docket text without changing status, since no source states who moved or how the court ruled"
+    },
+    "74638795:11:2026-11-06:appoint receiver": {
+      "caseId": "live-031",
+      "at": "2026-11-08",
+      "action": "docket text only -- WebSearch found no reporting on a receiver for Princeton Pike Corporate Center/Lenox Drive Office Park LLC (only a CoStar item on the loan entering special servicing); added a timeline entry restating the docket text without asserting whether the receiver motion was granted"
+    },
+    "71746386:37:2026-11-02:dismiss": {
+      "caseId": "live-125",
+      "at": "2026-11-08",
+      "action": "docket text only -- WebSearch found no November 2026 reporting on The Mission LLC's federal SB 158 case beyond mid-2026 coverage of the June dismissal; added a timeline entry restating the docket text without changing status"
+    },
+    "73578741:18:2026-11-02:dismiss for failure to state a claim": {
+      "caseId": "live-014",
+      "at": "2026-11-08",
+      "action": "docket text only -- WebSearch found no reporting on this entry in Keller v. UDR, Inc.; added a timeline entry restating the docket text (a motion to dismiss filing, not a ruling) without changing status"
+    },
+    "73568530:6:2026-11-12:order on motion to approve consent judgment": {
+      "caseId": "live-019",
+      "at": "2026-11-13",
+      "action": "docket text only (consent judgment entered Nov 12, 2026; no separate press coverage found of the entry itself)"
+    },
+    "73568530:7:2026-11-12:judgment - consent": {
+      "caseId": "live-019",
+      "at": "2026-11-13",
+      "action": "docket text only (consent judgment entered Nov 12, 2026; no separate press coverage found of the entry itself)"
+    },
+    "14669317:closed:2021-11-17": {
+      "caseId": "live-380",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "63600354:closed:2024-07-26": {
+      "caseId": "live-333",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "67279084:closed:2025-08-01": {
+      "caseId": "live-147",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "70867976:closed:2026-04-14": {
+      "caseId": "live-224",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "73178455:closed:2026-08-17": {
+      "caseId": "live-250",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "73568530:closed:2026-11-12": {
+      "caseId": "live-019",
+      "at": "2026-11-19",
+      "action": "skipped: termination date already reflected in the matter's own status/date/summary (no new docket entries beyond the already-handled ruling); no new information"
+    },
+    "74914151:194:2026-11-18:order on motion to dismiss case": {
+      "caseId": "live-222",
+      "at": "2026-11-19",
+      "action": "docket text only -- cloud routine cannot open web pages to source an outcome per CLAUDE.md; added a timeline entry restating the docket text (order on a motion to dismiss the case, docket entry 194) without asserting whether the motion was granted or denied"
+    },
+    "74927117:92:2026-11-19:order on motion for relief from stay/co-debtor stay": {
+      "caseId": "live-265",
+      "at": "2026-11-20",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov 19, 2026 order on the motion for relief from stay/co-debtor stay (entry 92); added a timeline entry restating the docket text without changing status, since no source states whether the motion was granted or denied"
+    },
+    "66581116:186:2026-11-20:memorandum opinion and order": {
+      "caseId": "live-101",
+      "at": "2026-11-21",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov 20, 2026 memorandum opinion and order (entry 186) in Dillard Store Services v. Winrock Partners LLC; added a timeline entry restating the docket text without changing status, since no source states what the opinion held"
+    },
+    "73687065:31:2026-11-24:answer to complaint": {
+      "caseId": "live-005",
+      "at": "2026-11-24",
+      "action": "docket text only -- WebSearch found no secondary reporting on a November 24, 2026 answer to the complaint or notice of lead counsel designation in SEC v. RAD Diversified REIT (entries 31-32); added one combined timeline entry restating the docket text, without changing status or summary"
+    },
+    "73687065:32:2026-11-24:notice of lead counsel designation": {
+      "caseId": "live-005",
+      "at": "2026-11-24",
+      "action": "docket text only -- same combined timeline entry covering entries 31-32, see entry 31 above"
+    },
+    "72309125:19:2026-11-24:2 - minute order": {
+      "caseId": "live-260",
+      "at": "2026-11-24",
+      "action": "docket text only -- WebSearch found no secondary reporting (Law360's case page for Port of Tacoma v. PQ LLC shows no coverage past the March 2026 counterclaim); added a timeline entry restating the docket text (minute order, entry 19) without changing status"
+    },
+    "70867976::2026-11-24:order on motion for extension of time to file response/reply to motion": {
+      "caseId": "live-224",
+      "at": "2026-11-24",
+      "action": "docket text only -- WebSearch found no November 2026 coverage of Reserve Square past the spring 2026 auction reporting; added a timeline entry restating the docket text (order granting an extension of time to respond to the motion to intervene) without changing status"
+    },
+    "63600354:136:2026-11-17:usca mandate": {
+      "caseId": "live-333",
+      "at": "2026-11-27",
+      "action": "outcome from mlex.com -- the mandate itself is purely procedural (formally returns the case to the district court after the Ninth Circuit's already-reported Oct 16, 2026 remand); added a timeline entry noting the case is now back at the district court, without changing status or summary since no new substantive ruling occurred"
+    },
+    "71959712:102:2026-11-23:dismiss case": {
+      "caseId": "live-175",
+      "at": "2026-11-27",
+      "action": "docket text only -- WebSearch found coverage of an earlier Sept. 8, 2026 dismissal (already reflected in the matter) but no source explains this Nov. 23 entry following the Oct. 15 amended complaint; added a timeline entry restating the docket text (entries 102-103) without asserting who filed or any outcome"
+    },
+    "71959712:103:2026-11-23:for judicial notice": {
+      "caseId": "live-175",
+      "at": "2026-11-27",
+      "action": "docket text only -- same combined timeline entry covering entries 102-103, see entry 102 above"
+    },
+    "73480976:77:2026-11-20:dismiss for failure to state a claim": {
+      "caseId": "live-004",
+      "at": "2026-11-27",
+      "action": "docket text only -- WebSearch found only background coverage of the June 2026 filing and an Oct. 2026 amended complaint, no coverage of a Nov. 20, 2026 ruling; these entries plus same-day exhibits look like a motion filing/briefing, not a decided ruling, so added a timeline entry restating the docket text (entries 77-78) without asserting a ruling"
+    },
+    "73480976:78:2026-11-20:dismiss": {
+      "caseId": "live-004",
+      "at": "2026-11-27",
+      "action": "docket text only -- same combined timeline entry covering entries 77-78, see entry 77 above"
+    },
+    "75047315:104:2026-11-25:order (generic)": {
+      "caseId": "live-379",
+      "at": "2026-11-29",
+      "action": "docket text only -- WebSearch (Bondoro, Law360) found reporting on the Oct. 30, 2026 ZOM Holding Chapter 11 filing but no secondary reporting on this Nov. 25, 2026 order (entry 104); added a combined timeline entry with entry 105 restating the docket text without asserting any ruling"
+    },
+    "75047315:105:2026-11-25:motion to dismiss case": {
+      "caseId": "live-379",
+      "at": "2026-11-29",
+      "action": "docket text only -- same combined timeline entry covering entries 104-105, see entry 104 above; WebSearch found no secondary reporting on who moved to dismiss the case or why"
+    },
+    "74927117:94:2026-11-19:order on motion to strike": {
+      "caseId": "live-265",
+      "at": "2026-11-29",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Nov. 19, 2026 order on the motion to strike (entry 94), a separate same-day entry from the already-handled relief-from-stay, cash-collateral and sale orders (entries 92/93/95); added a timeline entry restating the docket text without changing status"
+    },
+    "74781923:13:2026-11-17:order on motion to stay": {
+      "caseId": "live-146",
+      "at": "2026-11-29",
+      "action": "docket text only -- WebSearch (Wireless Estimator) found coverage of the original September 2026 filing but no reporting on this Nov. 17, 2026 order on the motion to stay (entry 13); added a timeline entry restating the docket text without asserting who moved or how the court ruled"
+    },
+    "14669317:126:2026-12-02:mandate/judgment": {
+      "caseId": "live-380",
+      "at": "2026-12-03",
+      "action": "docket text only -- WebSearch found no secondary reporting on the Eighth Circuit's Dec. 2, 2026 mandate/judgment (entry 126) formally closing the already-reported Nov. 6, 2026 affirmance; added a timeline entry restating the docket text, status left as \"ruling\""
+    },
+    "69074245:235:2026-12-02:notice of special appearance": {
+      "caseId": "live-062",
+      "at": "2026-12-03",
+      "action": "docket text only -- a procedural notice of special appearance (entry 235) in United States v. LivCor/RealPage; added a timeline entry restating the docket text without changing status or summary"
+    },
+    "69353264:56:2026-12-02:response in support of motion": {
+      "caseId": "live-013",
+      "at": "2026-12-03",
+      "action": "docket text only -- combined with entries 54-55 (same date) into one timeline entry restating the docket text in Ayer v. Lightstone Value Plus REIT; no source states which motion or how it was decided, so status/summary unchanged"
+    },
+    "69353264:55:2026-12-02:proposed order": {
+      "caseId": "live-013",
+      "at": "2026-12-03",
+      "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
+    },
+    "69353264:54:2026-12-02:response in support of motion": {
+      "caseId": "live-013",
+      "at": "2026-12-03",
+      "action": "docket text only -- same combined timeline entry covering entries 54-56, see entry 56 above"
+    },
+    "73684397:22:2026-12-02:proposed case management plan": {
+      "caseId": "live-003",
+      "at": "2026-12-03",
+      "action": "docket text only -- combined with entry 21 (same date) into one timeline entry restating the docket text in Wilmington Savings Fund Society v. Milton 90 Pleasant Valley Street; no secondary reporting found, status/summary unchanged"
+    },
+    "73684397:21:2026-12-02:letter": {
+      "caseId": "live-003",
+      "at": "2026-12-03",
+      "action": "docket text only -- same combined timeline entry covering entries 21-22, see entry 22 above"
+    },
+    "74638795:15:2026-12-04:request for default judgment by clerk": {
+      "caseId": "live-031",
+      "at": "2026-12-04",
+      "action": "docket text only"
+    }
   }
- }
 }
