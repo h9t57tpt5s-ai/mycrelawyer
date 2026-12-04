@@ -3817,20 +3817,20 @@
       "action": "skipped: residential mortgage foreclosure (caseName pattern -- matchedTerms exactly foreclos/mortgage, individual defendant Serwaah, no business-entity suffix), not read"
     },
     "petition:https://www.courtlistener.com/docket/75301254/railroad-property-development-corp/": {
-      "at": "2026-12-03",
-      "action": "skipped: no coverage found explaining the filing (Railroad Property Development Corp, E.D.N.Y. Ch. 11, filed 2026-12-02; WebSearch found only unrelated railroad bankruptcies, nothing for this debtor)"
+      "at": "2026-12-04",
+      "action": "skipped: no coverage found explaining the filing (Railroad Property Development Corp, E.D.N.Y. Ch. 11, 1-26-45597, filed 2026-12-02; WebSearch found no news or trade-press coverage of this specific debtor -- only unrelated railroad-company bankruptcies -- no property, lender or debt figure identified)"
     },
     "petition:https://www.courtlistener.com/docket/75297649/healthy-oceans-property-company-llc/": {
-      "at": "2026-12-03",
-      "action": "skipped: WebSearch found coverage (Lookout Santa Cruz) tying this debtor to Healthy Oceans Seafood/Pescavore, evicted from a Santa Cruz Harbor office for nonpayment of rent -- but this is a small operating company's holding entity evicted as a tenant, not an owner/developer of commercial property, and the debtor identity match (Property Company LLC vs. Seafood parent) is only an inference in the reporting, not confirmed; does not clear the bar for a CRE owner/developer matter"
+      "at": "2026-12-04",
+      "action": "skipped: coverage found is ambiguous/insufficient (Healthy Oceans Property Company, LLC, N.D. Cal. Ch. 11, 26-51845, filed 2026-12-02; WebSearch surfaced reporting on a same-named 'Healthy Oceans Seafood' (Pescavore jerky) business bankruptcy and a 2025 Santa Cruz office eviction, but no source confirms the corporate relationship to this exact debtor entity or describes a commercial-real-estate-specific dispute for it -- not written up per no-fabrication rule)"
     },
     "petition:https://www.courtlistener.com/docket/75292586/equity-and-trust-realty-inc/": {
       "at": "2026-12-03",
       "action": "skipped: no coverage found explaining the filing (Equity & Trust Realty, Inc., filed 2026-12-02; WebSearch found only an unrelated similarly-named entity, EQ Realty LLC, different case/date)"
     },
     "petition:https://www.courtlistener.com/docket/75290743/927-utica-owner-llc/": {
-      "at": "2026-12-03",
-      "action": "skipped: no coverage found explaining the filing (927 Utica Owner LLC, single-asset NY entity, filed 2026-12-02; WebSearch found no matching debtor by this name)"
+      "at": "2026-12-04",
+      "action": "skipped: no coverage found explaining the filing (927 Utica Owner LLC, E.D.N.Y. Ch. 11, 1-26-45579, filed 2026-12-02; WebSearch found no coverage of this address/entity -- only an unrelated 162 Utica Ave, Inc. Brooklyn Ch. 11 case -- no property, lender or debt figure identified)"
     },
     "federal-suit:https://www.courtlistener.com/docket/75290003/oreilly-automotive-stores-inc-v-kortside-al-llc/": {
       "at": "2026-12-03",
@@ -3843,6 +3843,14 @@
     "federal-suit:https://www.courtlistener.com/docket/75291154/aberdeen-developers-llc-v-principal-financial-group-inc/": {
       "at": "2026-12-03",
       "action": "skipped: duplicate docket for Aberdeen Developers LLC v. Principal Financial Group, Inc. (same case name/filing date as docket 75292327 above, same skip reason -- no coverage found)"
+    },
+    "petition:https://www.courtlistener.com/docket/75292586/equity-trust-realty-inc/": {
+      "at": "2026-12-04",
+      "action": "skipped: no coverage found explaining the filing (Equity & Trust Realty, Inc., N.D. Fla. Ch. 11, 26-31251, filed 2026-12-02; WebSearch found no matching news or docket coverage under this name -- closest results were differently-named entities (EquiTecs, RAD Diversified REIT) that do not confirm a match)"
+    },
+    "beat:2026-12-04-06utc": {
+      "at": "2026-12-04",
+      "action": "06:00 UTC lending-and-distress beat (AM run). Step 0: confirmed max(date) in js/data.js is 2026-12-02, two weekdays old (Wed to Fri) -- freshness floor borderline-OK, no fire-drill required, but no fresher event was found to push it forward either. Step 1C: all 24 ops/docket-activity.json events already in ops/docket-activity-handled.json -- nothing to do. Step 1D: all ops/federal-suits.json candidates filed in the last 3 days (O'Reilly Automotive/Kortside AL, J Mike Riley Ranch/Canopius, Aberdeen Developers/Principal Financial x2, US v. W And M Development x2, RRR Hotel/Landmark American) were already handled by the prior 2026-12-03 22:00 UTC run (confirmed by docket-ID cross-check); ops/sec-litigation-leads.json newest firstSeen is 2026-11-24 (outside 3-day window, nothing to review); ops/securities-suit-leads.json's 6 entries (Millrose x3, Arbor Realty Trust, Realty Income, Millrose investigation) are all already-logged duplicate deadline-reminder notices, confirmed again, nothing new. ops/opinion-leads.json: all 31 current leads already handled by prior runs (docket-ID cross-check). Step 1A: of 20 ops/fresh-filings.json petitions, 16 already handled; checked the 4 new ones (all filed 2026-12-02) individually -- see the four petition: skip entries above -- none had coverage sufficient to describe the case, consistent with the established bare-docket-lead pattern. Step 1B geographic-diversity: js/data.js state counts confirm North Dakota and Vermont remain the only zero-count states; ran a fresh, differently-worded Vermont search (commercial real estate lawsuit/foreclosure/landlord/developer angles) and found only a stale (September 2020) Burlington/CityPlace suit and non-commercial residential foreclosures -- no genuine new VT story this run. Step 1 general beat sweep (CMBS/bank foreclosures, receiverships, guaranty suits, special servicers, bankruptcies): ~10 additional WebSearch rounds across CMBS special-servicing, foreclosure-filed, receiver-appointed, REIT-sues, eminent-domain and nursing-home-loan angles surfaced only stale (months to years old, several paywalled-teaser-only) or non-CRE items -- Bridgewater Commons, NJ mall ($235M CMBS loan in special servicing, Commercial Observer, Nov. 2026) is a genuine market-wide distress item worth flagging for a Market Signal (not drafted here per CLAUDE.md/playbook -- local newsroom/Market Signal session should consider it), but is not itself a litigation filing. No matter cleared the verification bar for a new ops/digest-leads.json entry this run -- an honest quiet run, consistent with 'adding nothing beats adding a thin entry.'"
     }
   }
 }
