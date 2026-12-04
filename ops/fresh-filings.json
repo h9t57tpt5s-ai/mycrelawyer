@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-04T11:14:33+00:00",
+ "updatedAt": "2026-12-04T19:55:43+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Beach Property Ventures LLC",
+   "court": "United States Bankruptcy Court, M.D. Florida",
+   "courtId": "flmb",
+   "docketNumber": "8:26-bk-11048",
+   "dateFiled": "2026-12-04",
+   "docketUrl": "https://www.courtlistener.com/docket/75330230/beach-property-ventures-llc/",
+   "docketId": 75330230,
+   "slug": "beach-property-ventures-llc-flmb-8-26-bk-11048",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "10 West 122nd Street MA LLC",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-12857",
+   "dateFiled": "2026-12-04",
+   "docketUrl": "https://www.courtlistener.com/docket/75331484/10-west-122nd-street-ma-llc/",
+   "docketId": 75331484,
+   "slug": "10-west-122nd-street-ma-llc-nysb-26-12857",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Duwamish Development LLC",
    "court": "United States Bankruptcy Court, W.D. Washington",
