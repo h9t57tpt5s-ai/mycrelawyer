@@ -2245,7 +2245,15 @@
         "date": "2026-11-21"
       },
       "checkAfter": "2026-12-05",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-05",
+        "value": {
+          "visits7": 549,
+          "googleLandings7": 205
+        },
+        "note": "visits7 463 -> 549 (+18.6%) and googleLandings7 227 -> 205 (-9.7%); neither clears the playbook's 25% threshold in either direction, so no 28-day-trend check is even needed to call this. visits28 fell 2696 -> 1679 over the same window (a real site-wide dip and recovery documented in the 2026-11-25/29/12-01/12-03/12-04 log entries, driven by other factors, not this one page) before climbing back to 1679 by today -- still well below the 11-21 baseline, so the 28-day trend does not confirm an upward move either. Not reverted (nothing about the page is clutter or wrong). This is the fourth G12 state/category page in a row (after imp-053, imp-068, imp-074) to come back \"no clear effect\" or contamination-caveated, this time even with the longer 14-day Google-dependent window imp-088 deliberately chose to test. traffic as a whole is 'on track' today for the first time (visits7 549 vs target 350, googleLandings7 205 vs target 200) -- a real milestone, but the goal_scoreboard numbers don't single out this one page as the cause any more than imp-012/imp-009's verdicts could."
+      }
     },
     {
       "id": "imp-089",
@@ -2675,6 +2683,44 @@
       "title": "No change",
       "why": "Second run today. Step 2: nothing to judge (earliest watching checkAfter is imp-088's 2026-12-05, unchanged since this morning's imp-111). Step 3: goal_scoreboard.py mostBehind calculator/conversion/traffic (gaps 0.586/0.25/0.047), news on track. Every scored goal already has a legitimate open 'one open experiment per goal' watcher (imp-102 calculator until 2026-12-13, imp-105 conversion until 2026-12-08, imp-088 traffic until 2026-12-05, imp-104/imp-110 news until 2026-12-07/17, imp-107 subscription until 2026-12-09) -- full gridlock, same pattern as the last several runs. Re-ran every standard fallback check rather than skip them as already done this morning: (1) git log on .github/workflows/court-filings-ingest.yml, prerender.yml, scripts/ingest_court_filings.py since 2026-12-01 -- no repo-write-session commit, G32 (Texas foreclosures dead since 2026-11-12, now 22 days) and G33 (Harris JP crash) both still open and un-fixable from this routine (.github/ off-limits, fix is outside 'the name lists' scope); ops/cmbs-distress.json is fresh again today (G33's cascade didn't recur), ops/tx-foreclosures.json is still stuck at 2026-11-12. (2) Diffed .github/workflows/ against scripts/health_check.py's WORKFLOWS dict -- no new gap, everything scheduled is covered. (3) grep for user_metadata across js/*.js and supabase/functions -- still only the two already-disclosed fields. (4) G5 fallback: only 2 new matters since imp-109's 2026-12-03 refresh, too thin on its own (same count imp-111 already found this morning). (5) case_valuation_project/backtest/results-v4.4/ and results-v4.4-si/ still 1 scored case each, too few to analyze. (6) check_case_fields.py and site_audit.py both re-run clean (1020 pages, missingDescription 3 already-explained, 385 matters) -- no count regressed. Nothing safe, new and substantial was available on any track; not re-flagging G20/G32/G33 to Jeff again since nothing material changed since they were last reported.",
       "status": "no-op"
+    },
+    {
+      "id": "imp-113",
+      "date": "2026-12-05",
+      "track": "traffic",
+      "title": "Add Article+BreadcrumbList JSON-LD to all 19 state/category deep-dive guide pages (G12)",
+      "why": "Step 2 (judging): imp-088 (checkAfter today, traffic, baseline visits7=463/googleLandings7=227) -- no clear effect: today's visits7 is 549 (+18.6%) and googleLandings7 is 205 (-9.7%), neither clearing the 25% threshold; visits28 (1679) is still well below the 11-21 baseline (2696) despite the recent recovery, so the 28-day trend doesn't confirm an upward move either. Not reverted. See the verdict recorded directly on imp-088 and today's playbook entry for the full numbers. Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news], gaps calculator 0.586 / conversion 0.25 / traffic 0.0 (on track for the first time -- visits7 549 >= target 350, googleLandings7 205 >= target 200) / news 0.0. Last 2 log entries (imp-112 audit, imp-111 calculator) excluded calculator from the 'last 2 runs' tiebreak; conversion is next in mostBehind order but its one behind metric, follows7, is G17's structural NEEDS JEFF block (js/auth.js off-limits) and its other metrics already sit inside imp-105's open watcher (until 2026-12-08) -- no safe new conversion experiment available. Traffic had no open watcher once imp-088 was judged above and wasn't touched by the last 2 runs, so it took this run. G12's own established lever (build the next-largest uncovered state+category page) has now come back 'no clear effect' or contamination-caveated four times running (imp-053, imp-068, imp-074, imp-088) even on longer windows, so rather than build a fifth page on the same lever, looked for a different, previously-untried traffic angle on the same page family. Found one directly: grepped all 19 of these hand-built state/category pages (the full GUIDES array in state-guides.html) for application/ld+json and found zero -- every other comparable page family on the site (134 of 238 root pages, including the 4 calculator explainer pages imp-102 added schema to and the Litigation Index/tracker pages) carries Article+BreadcrumbList structured data; these 19 pages, built by this routine itself across six weeks (imp-038/053/059/068/074/088), never got it. This matters more than usual right now: last7Days.landingReferrers shows utm:chatgpt.com at 73 of 549 visits (13%), a real and growing AI-answer-engine referral channel this site did not have a few weeks ago, and structured data is exactly what helps that channel attribute and cite a page correctly. Added the identical Article+BreadcrumbList shape already live on case-valuation-methodology.html etc. to all 19 pages (imp-113), reusing each page's own existing, real <title>/<meta description> verbatim (no new copy, no new figures) -- headline is the title minus the ' — CREdocket' suffix, description is the existing meta description unescaped, url is the page's own canonical link, and the breadcrumb's parent node is 'State-by-State Litigation Guides' / state-guides.html (the same hub-page breadcrumb pattern the site uses for every other page family, e.g. 'Litigation Tracker' for the *-tracker.html pages). Verified before committing: all 19 inserted JSON blocks parse with json.loads; HTML tag-balance check (Python html.parser, void-element-aware) clean on all 19 files; check_case_fields.py clean (385 matters, OK); site_audit.py clean and no count regressed (1022 pages, missingDescription still the same 3 pre-known noindex pages, brokenLinks/orphanPages/duplicateTitles all 0); git status --short showed exactly the 19 intended files staged, nothing under case_valuation_project/data/; reverted this run's own goal_scoreboard.py regeneration of ops/metrics/goals.json before committing.",
+      "files": [
+        "california-landlord-tenant.html",
+        "california-lease-disputes.html",
+        "california-lending-foreclosure.html",
+        "california-zoning-land-use.html",
+        "florida-lending-foreclosure.html",
+        "florida-reit-securities.html",
+        "illinois-lease-disputes.html",
+        "illinois-lending-foreclosure.html",
+        "massachusetts-zoning-land-use.html",
+        "minnesota-lending-foreclosure.html",
+        "new-jersey-eminent-domain.html",
+        "new-jersey-reit-securities.html",
+        "new-york-landlord-tenant.html",
+        "new-york-lease-disputes.html",
+        "new-york-lending-foreclosure.html",
+        "pennsylvania-landlord-tenant.html",
+        "pennsylvania-zoning-land-use.html",
+        "rhode-island-eminent-domain.html",
+        "texas-lending-foreclosure.html"
+      ],
+      "commit": "5c962ee",
+      "metric": "ops/metrics/goals.json goals.traffic.metrics.visits7 / googleLandings7 (weak proxy: this is a structured-data/indexing change across 19 lower-traffic pages, not a visible on-page CTA, so a site-wide 7-day number is a noisy way to read it -- the more direct check next time is whether any of these 19 pages' URLs start appearing in last7Days.topPages or landingReferrers at all, and whether Google Search Console-style rich-result eligibility would show it, neither of which this routine can check directly)",
+      "window": "14 days (Google-dependent, per \"How to judge a change\")",
+      "baseline": {
+        "visits7": 549,
+        "googleLandings7": 205,
+        "date": "2026-12-05"
+      },
+      "checkAfter": "2026-12-19",
+      "status": "watching"
     }
   ]
 }
