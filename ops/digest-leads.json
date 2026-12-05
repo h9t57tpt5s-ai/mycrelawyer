@@ -3,7 +3,7 @@
   "leads": [
     {
       "found": true,
-      "title": "DFI BE LLC v. Brad Cimaglio — downtown Fargo, ND landlord sues restaurant tenant for $190K+ in unpaid rent (geographic-diversity pick: North Dakota currently has zero tracked matters)",
+      "title": "DFI BE LLC v. Brad Cimaglio \u2014 downtown Fargo, ND landlord sues restaurant tenant for $190K+ in unpaid rent (geographic-diversity pick: North Dakota currently has zero tracked matters)",
       "urls": [
         "https://www.valleynewslive.com/2026/09/04/downtown-fargo-landlord-sues-black-coffee-waffle-bar-owner-over-unpaid-rent/"
       ],
@@ -12,7 +12,7 @@
     },
     {
       "found": true,
-      "title": "Apple Cinemas Riverview Plaza, Inc. v. Riverview III, LLC — tenant sues South Philadelphia landlord (Bart Blatstein/Tower Investments entity) over Riverview Plaza mold remediation and lease termination",
+      "title": "Apple Cinemas Riverview Plaza, Inc. v. Riverview III, LLC \u2014 tenant sues South Philadelphia landlord (Bart Blatstein/Tower Investments entity) over Riverview Plaza mold remediation and lease termination",
       "urls": [
         "https://www.phillyvoice.com/south-philly-movie-theater-riverview-plaza-apple-cinemas-lease/",
         "https://www.bisnow.com/news/philadelphia/retail/imax-riverview-plaza-apple-cinemas-tower-investments-130472",
@@ -23,7 +23,7 @@
     },
     {
       "found": true,
-      "title": "Peerless Indemnity Insurance Co. v. Tilma, Inc. — Fourth Circuit affirms duty to defend, vacates duty to indemnify Chesapeake, VA hotel operator in sex-trafficking insurance coverage suit",
+      "title": "Peerless Indemnity Insurance Co. v. Tilma, Inc. \u2014 Fourth Circuit affirms duty to defend, vacates duty to indemnify Chesapeake, VA hotel operator in sex-trafficking insurance coverage suit",
       "urls": [
         "https://www.courtlistener.com/opinion/11218600/",
         "https://valawyersweekly.com/2025/08/04/insurance-carriers-must-defend-hotel-against-suit-alleging-it-aided-sex-trafficking/",
@@ -34,7 +34,7 @@
     },
     {
       "found": true,
-      "title": "RSCK Holdings, LLC v. City of Elmhurst — Illinois appellate court affirms summary judgment for Elmhurst, ending developer's takings/due-process suit over denied 109-foot downtown condo/retail permit",
+      "title": "RSCK Holdings, LLC v. City of Elmhurst \u2014 Illinois appellate court affirms summary judgment for Elmhurst, ending developer's takings/due-process suit over denied 109-foot downtown condo/retail permit",
       "urls": [
         "https://www.courtlistener.com/opinion/11239187/rsck-holdings-llc-v-city-of-elmhurst/",
         "https://storage.courtlistener.com/pdf/2026/12/04/rsck_holdings_llc_v._city_of_elmhurst.pdf",
@@ -47,7 +47,7 @@
     },
     {
       "found": true,
-      "title": "In re Simon Property Group, L.P. — Texas Supreme Court grants mandamus, orders dismissal of all premises-liability claims against Simon Property Group entities over 2023 Allen Premium Outlets mass shooting",
+      "title": "In re Simon Property Group, L.P. \u2014 Texas Supreme Court grants mandamus, orders dismissal of all premises-liability claims against Simon Property Group entities over 2023 Allen Premium Outlets mass shooting",
       "urls": [
         "https://www.courtlistener.com/opinion/11236986/in-re-simon-property-group-lp-simon-property-group-texas-lp-and/",
         "https://storage.courtlistener.com/pdf/2026/12/04/in_re_simon_property_group_l.p._simon_property_group_texas_l.p._and.pdf",
@@ -55,6 +55,28 @@
         "https://www.courthousenews.com/articles/outlet-mall-owners-ask-texas-supreme-court-to-axe-mass-shooting-lawsuit"
       ],
       "why": "Found via ops/opinion-leads.json (key 11236986) -- a Texas Supreme Court opinion filed December 4, 2026 (No. 26-0023, Justice Hawkins writing for the majority, with separate concurrences from Justice Lehrmann and Justice Bland), on a petition for writ of mandamus brought by Simon Property Group, L.P., Simon Property Group (Texas), L.P. and Allen Premium Outlets, L.P. Per the opinion: the case arises from the May 6, 2023 mass shooting at the Allen Premium Outlets in Allen, Texas, where a gunman killed eight people and wounded seven before an off-duty police officer killed him; victims' families sued the mall's owner/operator entities (the relators here, which the opinion says 'own[], operate[], control[], and manage[]' the Outlets) for negligence, gross negligence, premises liability and negligent hiring/training/supervision/retention. The relators moved to dismiss under Texas Rule of Civil Procedure 91a (a motion testing whether the pleaded facts, taken as true, entitle the plaintiffs to relief); the trial court denied the motion and the court of appeals denied mandamus relief without explanation. The Supreme Court held that, as a matter of law, the relators owed no duty to protect the plaintiffs from this criminal act, conditionally granted mandamus relief, and directed dismissal of all claims against Simon Property Group, L.P., Simon Property Group (Texas), L.P. and Allen Premium Outlets, L.P. WebSearch found substantial background coverage of the case's path to the Supreme Court (KERA News, Courthouse News, amicus briefs from the U.S. Chamber of Commerce/American Property Casualty Insurance Association and the Retail Litigation Center) through the September 16, 2026 oral argument, but no outlet has yet reported today's decision -- this is a same-day primary-source opinion. No duplicate found in js/data.js (searched for 'Simon Property Group' and 'Allen Premium Outlets'; existing entries cover other Simon Property Group malls/litigation -- Roosevelt Field, Greenwood Park Mall, the Galleria, the Herb Simon/SFG Co. family dispute, the Penn Square Mall antitrust suit, and Southridge Mall -- none involve Allen Premium Outlets). This is a major mall-security/premises-liability ruling from a state's highest court bearing directly on commercial landlords' and mall operators' duty-of-care exposure for third-party criminal acts; recommend as a strong flagship candidate given the court, the REIT involved and the significance of the holding. Stored opinion text truncated at 12,000 of 61,034 chars; newsroom should pull the full opinion for the complete reasoning before publishing.",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "found": true,
+      "title": "Paulin v. City of Phoenix / 6th & Garfield Owner, LLC \u2014 Arizona Court of Appeals vacates summary judgment on Gift Clause claim, reverses laches/Evasion Clause ruling over GPLET tax abatement for downtown Phoenix 26-story mixed-use tower",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/",
+        "https://coa1.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/Paulin%20v.%20Garfield%20CV24-0086%20-%20final%20for%20posting.pdf?ver=woyNfC7wFFQ%253d",
+        "https://www.goldwaterinstitute.org/case/paulin-v-city-of-phoenix/"
+      ],
+      "why": "Found via ops/opinion-leads.json (key 11239413) -- an Arizona Court of Appeals, Division One opinion filed December 4, 2026 (No. 1 CA-CV 24-0086, Judge Anni Hill Foster writing, Presiding Judge Cynthia J. Bailey and Judge Angela K. Paton joining), on appeal from Maricopa County Superior Court No. CV2022-005658 (Judge Dewain D. Fox). Per the opinion: in 2019, 6th & Garfield Owner, LLC (associated with Hubbard Street Group) proposed a 26-story mixed-use project on a vacant downtown Phoenix lot and sought Government Property Lease Excise Tax (GPLET) treatment under A.R.S. SS 42-6201 to -6210; in 2021 the City of Phoenix and Garfield signed an agreement under which Garfield would convey the completed project to the City, which would lease it back to Garfield for 8 years with GPLET treatment abating Garfield's ad valorem property taxes by $6.6-$7.3 million, in exchange for $525,000 in lease payments plus workforce-housing and school-district payments. Two Phoenix taxpayers and three of their businesses (represented by the Goldwater Institute) sued in 2022 alleging the deal violated the Arizona Constitution's Gift Clause and Evasion Clause. The superior court granted summary judgment to the City/Garfield on the Gift Clause claim and later on the Evasion Clause claim (on laches and the merits). The Court of Appeals affirmed the statute-of-limitations ruling but VACATED the Gift Clause summary judgment (holding the agreement does implicate the Gift Clause) and REVERSED the laches finding and the Evasion Clause summary judgment, remanding for further proceedings. WebSearch found no outlet has yet reported this specific Dec. 4, 2026 appellate ruling, but the Goldwater Institute's own case page (which represents the taxpayer-plaintiffs) independently corroborates the case caption, parties, claims, and procedural history through the November 20, 2024 oral argument, confirming this is a real, pending case reaching its appellate decision. This is a significant ruling for Arizona commercial developers that rely on GPLET tax abatement deals -- it revives a constitutional challenge that had been dismissed, with potential to unwind or jeopardize a completed 26-story development's tax treatment. Newsroom should pull the full opinion (stored text truncated at 12,000 of a longer original) for the complete Gift Clause/Evasion Clause reasoning before publishing, and should name the correct category (likely zoning-land-use or lending-foreclosure given the tax-abatement financing structure).",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "found": true,
+      "title": "Laurel Investment, LLC v. Holiday Hospitality Franchising, LLC \u2014 Sixth Circuit affirms dismissal of Holiday Inn franchisee's encroachment/illusory-contract suit against franchisor over nearby Holiday Inn Express hotels",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11239435/laurel-investment-llc-v-holiday-hospitality/",
+        "https://storage.courtlistener.com/pdf/2026/12/04/laurel_investment_llc_v._holiday_hospitality.pdf",
+        "https://www.buchalter.com/blogs/laurel-investments-llc-v-holiday-hospitality-franchising-llc-federal-court-dismisses-encroachment-and-illusory-contract-claims-against-hotel-franchisor/"
+      ],
+      "why": "Found via ops/opinion-leads.json (key 11239435) -- an unpublished Sixth Circuit opinion filed December 4, 2026 (No. 26-1093, Judge Larsen writing, Judges Moore and Gibbons on the panel), on appeal from the U.S. District Court for the Eastern District of Michigan. Per the opinion: Laurel Investment, LLC and several individuals associated with it operate a Holiday Inn hotel in Livonia, Michigan under a 2014 license agreement with Holiday Hospitality Franchising, LLC (Holiday). Laurel sued in Michigan state court alleging Holiday's conduct in licensing nearby Holiday Inn Express hotels (in Northville and Canton, Michigan, plus a later one) impermissibly let Holiday's own brand compete with Laurel's hotel, asserting the license agreement's non-exclusive-territory terms were illusory; Holiday removed to federal court and won a motion to dismiss (confirmed independently by a Buchalter law-firm blog post describing the Eastern District of Michigan's December 2025 dismissal of the same encroachment and illusory-contract claims). On appeal, Laurel sought remand to state court for lack of subject-matter jurisdiction, reversal on the merits, or leave to amend; the Sixth Circuit rejected all three and affirmed. FLAGGING FOR NEWSROOM SCOPE JUDGMENT: this is a hotel franchise/brand-encroachment dispute between a franchisee and franchisor, not a property ownership, financing, leasing-to-tenants, or development dispute -- it sits at or past the edge of CLAUDE.md's 'commercial real estate on its face' test even though the outcome bears directly on a hotel owner's investment viability (franchise territorial protection affects the asset's competitive position and value). If the newsroom judges it in scope, category would likely be lease-disputes or an uncategorized franchise type; no dollar figure is stated in the opinion for damages, so amountUsd would be null.",
       "eventDate": "2026-12-04"
     }
   ]

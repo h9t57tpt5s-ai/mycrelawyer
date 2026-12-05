@@ -3955,6 +3955,26 @@
     "petition:https://www.courtlistener.com/docket/75331484/10-west-122nd-street-ma-llc/": {
       "at": "2026-12-04",
       "action": "skipped: no coverage found explaining the filing -- 10 West 122nd Street MA LLC Chapter 11 petition (S.D.N.Y., 26-12857, filed 2026-12-04), an apparent single-asset Harlem apartment-building entity; WebSearch found no reporting naming this specific entity"
+    },
+    "opinion:11239413": {
+      "at": "2026-12-05",
+      "action": "lead queued in ops/digest-leads.json (Paulin v. City of Phoenix / 6th & Garfield Owner, LLC -- Arizona Court of Appeals vacates Gift Clause summary judgment, reverses Evasion Clause ruling over GPLET tax abatement for a 26-story downtown Phoenix mixed-use tower, No. 1 CA-CV 24-0086, 2026-12-04)"
+    },
+    "opinion:11239435": {
+      "at": "2026-12-05",
+      "action": "lead queued in ops/digest-leads.json (Laurel Investment, LLC v. Holiday Hospitality Franchising, LLC -- Sixth Circuit affirms dismissal of Holiday Inn franchisee's encroachment suit, No. 26-1093, 2026-12-04; flagged for newsroom scope judgment, hotel franchise dispute not clearly CRE ownership/financing/leasing on its face)"
+    },
+    "petition:https://www.courtlistener.com/docket/75333455/5353-round-meadow-road-llc/": {
+      "at": "2026-12-05",
+      "action": "skipped: no coverage found explaining the filing -- 5353 Round Meadow Road, LLC Chapter 11 petition (C.D. Cal., filed 2026-12-04); WebSearch for the exact address/entity found no secondary reporting"
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75333586/keystone-properties-llc-v-city-of-jacksonville/": {
+      "at": "2026-12-05",
+      "action": "skipped: no coverage found explaining the filing -- Keystone Properties L.L.C. v. City of Jacksonville (filed 2026-12-04); WebSearch found only unrelated historical Keystone Coal Co./Jacksonville Port Authority litigation, nothing matching this caption"
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75334034/eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-trust/": {
+      "at": "2026-12-05",
+      "action": "skipped: no coverage found explaining the filing, and likely not commercial real estate on its face -- EIXO 210 Series LLC as Trustee of the 26JUL - Branch Post 10530 Land Trust v. HUD (filed 2026-12-04); WebSearch found no matching secondary coverage, closest HUD litigation results were unrelated multifamily/fair-housing matters"
     }
   }
 }
