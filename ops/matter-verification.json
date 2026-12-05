@@ -1103,6 +1103,55 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07109.shtml"
     ]
    }
+  },
+  "live-476": {
+   "verifiedOn": "2026-12-05",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11236986/in-re-simon-property-group-lp-simon-property-group-texas-lp-and/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11236986/in-re-simon-property-group-lp-simon-property-group-texas-lp-and/"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11236986/in-re-simon-property-group-lp-simon-property-group-texas-lp-and/"
+    ]
+   }
+  },
+  "live-477": {
+   "verifiedOn": "2026-12-05",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/"
+   ],
+   "quotes": 31,
+   "confirmedByChecker": 31,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/",
+     "https://coa1.azcourts.gov/Portals/1/OpinionFiles/Div1/2026/Paulin%20v.%20Garfield%20CV24-0086%20-%20final%20for%20posting.pdf"
+    ]
+   }
+  },
+  "live-478": {
+   "verifiedOn": "2026-12-05",
+   "sourceUrl": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698",
+   "urls": [
+    "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698"
+    ]
+   }
   }
  }
 }

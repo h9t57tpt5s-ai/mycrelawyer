@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-03",
+  lastUpdatedDate: "2026-12-05",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -15823,6 +15823,118 @@ const RELAW_DATA = {
         { when: "March 2023", label: "Landlord sues to recover unpaid rental and tax payments under the lease and guaranty" },
         { when: "November 12, 2024", label: "Queens County Supreme Court order denies the landlord summary judgment and dismissal of the affirmative defenses" },
         { when: "December 2, 2026", label: "Second Department modifies the order to dismiss the affirmative defenses and otherwise affirms", current: true }
+      ]
+    },
+    {
+      id: "live-476",
+      seoTitle: "Allen Premium Outlets Shooting: Texas Supreme Court Clears Simon",
+      seoDescription: "Texas Supreme Court orders dismissal of all claims against Simon Property Group, L.P. and two other mall owners over the Allen Premium Outlets shooting.",
+      property: {"name": "Allen Premium Outlets", "address": null, "city": "Allen", "state": "TX"},
+      addedDate: "2026-12-05",
+      title: "In re Simon Property Group, L.P.: Texas Supreme Court Orders Dismissal of Allen Premium Outlets Mass-Shooting Claims Against Mall Owners",
+      brief: "The Texas Supreme Court held on Dec. 4 that the owners and operators of Allen Premium Outlets, including Simon Property Group, L.P., owed no duty to protect the plaintiffs from the 2023 mass shooting and directed dismissal of all claims against them.",
+      category: "premises-liability",
+      status: "ruling",
+      date: "2026-12-04",
+      jurisdiction: "Supreme Court of Texas",
+      state: "TX",
+      amount: "Dismissal of all claims against the mall's owners",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11236986/in-re-simon-property-group-lp-simon-property-group-texas-lp-and/",
+      propertyType: "Retail",
+      summary: "On December 4, 2026, the Supreme Court of Texas conditionally granted mandamus relief to Simon Property Group, L.P., Simon Property Group (Texas), L.P. and Allen Premium Outlets, L.P., the owners and operators of the Allen Premium Outlets in Allen, Texas. Victims of the May 6, 2023 shooting at the outdoor shopping center and their families had sued the three entities, alleging the attack would have been prevented or blunted with more security. The Court held that, as a matter of law, the three entities owed no duty to protect the plaintiffs from the crime, and it directed the trial court to dismiss all claims against them.",
+      significance: "The Court restated the Texas rule that property owners have no legal duty to protect people from third-party criminal acts unless the risk is both unreasonable and foreseeable, and it found neither on the facts pleaded. It also held that the security steps the owners did take did not create a negligent-undertaking duty, because the plaintiffs pleaded no facts showing those steps increased the risk of harm. The Court noted that the plaintiffs cited no decision of the Court or of any Texas court of appeals affirming liability against a premises owner in connection with a mass shooting.",
+      body: [
+        "The Supreme Court of Texas ruled on December 4, 2026 that all claims against the owners and operators of the Allen Premium Outlets over the mass shooting there on May 6, 2023 must be dismissed. According to the opinion, which accepts the plaintiffs' pleaded facts as true at this stage, a gunman killed eight people and wounded seven others in under five minutes at the outdoor shopping center in Allen, Texas. The victims and their estates and families sued several defendants, including Simon Property Group, L.P., Simon Property Group (Texas), L.P. and Allen Premium Outlets, L.P.",
+        "The plaintiffs' petition asserted claims of negligence, gross negligence, premises liability, negligent hiring, training and supervision, and negligent undertaking. Among other things, they alleged that the Allen Police Department received 3,066 calls pertaining to the Outlets between 2020 and 2023. The three entities moved to dismiss under Texas Rule of Civil Procedure 91a, which tests whether the facts alleged, taken as true, entitle a plaintiff to relief. The trial court denied the motion, and the entities unsuccessfully sought mandamus relief in the court of appeals before turning to the Supreme Court, which heard argument on September 16, 2026.",
+        "Justice Hawkins, writing for the Court, started from the rule that property owners have no legal duty to protect persons from third-party criminal acts, and concluded the plaintiffs could not use the exception for an unreasonable and foreseeable risk. The Court said the risk at issue was neither foreseeable nor unreasonable, noting that the petition does not allege that any specific incidents of violent crime occurred at the Outlets. On the negligent-undertaking claim, the Court said the plaintiffs pleaded no facts demonstrating that the entities' conduct increased the risk of physical harm to them.",
+        "The Court conditionally granted the writ and directed dismissal of all claims against the three entities. It limited its discussion to their motion and said it offers no view on other claims brought against other defendants. Two justices filed concurring opinions."
+      ],
+      tags: ["premises liability", "retail", "mall security", "mandamus", "texas supreme court"],
+      parties: [
+        { name: "Simon Property Group, L.P.", role: "Relator (defendant)" },
+        { name: "Simon Property Group (Texas), L.P.", role: "Relator (defendant)" },
+        { name: "Allen Premium Outlets, L.P.", role: "Relator (defendant)" }
+      ],
+      judge: "Kyle D. Hawkins",
+      amountUsd: null,
+      timeline: [
+        { when: "May 6, 2023", label: "Mass shooting at the Allen Premium Outlets in Allen, Texas" },
+        { when: "September 16, 2026", label: "Supreme Court of Texas hears argument on the owners' mandamus petition" },
+        { when: "December 4, 2026", label: "Supreme Court of Texas conditionally grants mandamus and directs dismissal of all claims against the three relator entities", current: true }
+      ]
+    },
+    {
+      id: "live-477",
+      seoTitle: "Phoenix GPLET Deal: Court Revives 6th & Garfield Tax Challenge",
+      seoDescription: "Arizona Court of Appeals revives taxpayers' Gift Clause and Evasion Clause claims against Phoenix's GPLET lease with 6th & Garfield Owner, LLC.",
+      property: {"name": null, "address": null, "city": "Phoenix", "state": "AZ"},
+      addedDate: "2026-12-05",
+      title: "Arizona Court of Appeals Revives Taxpayer Challenge to Phoenix GPLET Deal for 26-Story Downtown Complex",
+      brief: "Appeals court vacated summary judgment for the City of Phoenix and 6th & Garfield Owner, LLC on a Gift Clause claim and reversed on the Evasion Clause over a GPLET deal abating between $6.6 and $7.3 million in taxes.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-04",
+      jurisdiction: "Arizona Court of Appeals, Division One",
+      state: "AZ",
+      amount: "GPLET abatement of property taxes between $6.6 and $7.3 million",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/",
+      propertyType: "Mixed-Use",
+      summary: "On December 4, 2026, the Arizona Court of Appeals, Division One, revived taxpayers' constitutional challenge to the City of Phoenix's Government Property Lease Excise Tax (GPLET) agreement with 6th & Garfield Owner, LLC for a 26-story downtown mixed-use complex. It affirmed the superior court's ruling that the suit was timely. It vacated summary judgment on the Gift Clause claim and reversed the laches ruling and the summary judgment on the Evasion Clause claim. The case is remanded for further proceedings.",
+      significance: "The court held that the City and the developer could not avoid Gift Clause review by calling the GPLET benefit a prospective tax break, because that argument misrepresents the agreement as a whole. It also held that the Evasion Clause has no element of intent. Neither holding decides whether this agreement is unconstitutional. The superior court has not yet decided public purpose and adequate consideration, and on remand it must calculate the consideration both with and without the tax abatement.",
+      body: [
+        "The Arizona Court of Appeals, Division One, ruled on December 4, 2026 in a taxpayer challenge to a Government Property Lease Excise Tax (GPLET) agreement between the City of Phoenix and 6th & Garfield Owner, LLC for a 26-story downtown mixed-use complex. Under the agreement, which the parties executed in May 2021, the City would lease the project to the developer for eight years. The opinion says the GPLET treatment would abate the developer's property taxes between $6.6 and $7.3 million. In exchange, the developer would make lease payments totaling $525,000 over eight years, provide 10% of the units as workforce housing, pay $2,000 a year to each of two local school districts and donate $100,000 to the Affordable Housing Trust.",
+        "The taxpayers sued on May 4, 2022, claiming the agreement violated the Arizona Constitution's Gift Clause and Evasion Clause. The superior court granted judgment to the City and the developer on the Gift Clause claim, finding that the City is forgoing only future taxes that it does not yet own. It granted summary judgment against the taxpayers on the Evasion Clause claim, ruling that laches barred the claim and that it failed on the merits. The superior court rejected the City's argument that the statute of limitations barred the claims.",
+        "The court of appeals affirmed the statute of limitations ruling and reversed the laches ruling as to both the City and the developer. It said the evidence, viewed in the taxpayers' favor, could support a finding that the City repeatedly assured them a response was forthcoming, and that the record presents a question of fact on whether the delay prejudiced the developer, which submitted a declaration that it had spent over $32 million on construction by the time the suit was filed. The court said the City provided no evidence of prejudice. On the Gift Clause, the City and the developer argued that the City provided only a prospective tax benefit; the court said that argument misrepresents the agreement as a whole. It noted that the agreement guaranteed the City $9,000,000 in direct benefits, while the taxpayers allege the rent payments are grossly disproportionate to the benefits conferred on the developer.",
+        "On the Evasion Clause, the court held that the superior court erred by reading words into the provision, and that the taxpayers presented evidence from which a reasonable factfinder could conclude that the purpose of the conveyance to the City was to evade taxes. The court declined the taxpayers' request for attorneys' fees without prejudice to their renewing it in the superior court should they prevail."
+      ],
+      tags: ["gplet", "gift clause", "tax abatement", "phoenix", "public-private development"],
+      parties: [
+        { name: "City of Phoenix", role: "Defendant/Appellee" },
+        { name: "6th & Garfield Owner, LLC", role: "Intervenor/Appellee (developer)" }
+      ],
+      judge: "Anni Hill Foster",
+      amountUsd: null,
+      timeline: [
+        { when: "September 2020", label: "City and developer sign a letter of intent" },
+        { when: "May 2021", label: "City and developer execute the agreement" },
+        { when: "May 4, 2022", label: "Taxpayers sue under the Gift Clause and Evasion Clause" },
+        { when: "December 4, 2026", label: "Court of appeals affirms the limitations ruling, vacates the Gift Clause judgment, reverses on laches and the Evasion Clause, and remands", current: true }
+      ]
+    },
+    {
+      id: "live-478",
+      seoTitle: "SEC Sues Austin Sponsor American Ventures Over $45.2M Offerings",
+      seoDescription: "SEC complaint in the Western District of Texas alleges American Ventures and its founder received about $14 million in undisclosed compensation.",
+      addedDate: "2026-12-05",
+      title: "SEC Sues Austin-Based American Ventures Over Alleged Undisclosed Double-Close Deals in Multifamily and Land Offerings",
+      brief: "The SEC charged Austin-based American Ventures, LLC and its founder on Dec. 1, 2026 with an alleged securities fraud in eight multifamily and land offerings that the agency says raised at least $45.2 million from investors.",
+      category: "reit-securities",
+      status: "filed",
+      date: "2026-12-01",
+      jurisdiction: "U.S. District Court, Western District of Texas",
+      state: "TX",
+      amount: "At least $45.2 million raised; approximately $14 million in alleged undisclosed compensation",
+      source: "live",
+      sourceUrl: "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698",
+      summary: "On December 1, 2026, the Securities and Exchange Commission charged American Ventures, LLC, based in Austin, Texas, and its founder and sole owner with operating an alleged securities fraud. According to the SEC's litigation release, the case involves eight offerings to acquire, develop and sell multifamily properties or tracts of undeveloped land in and around the Austin and Dallas metro areas, which allegedly raised at least $45.2 million from approximately 254 investors between March 2021 and April 2025. The complaint was filed in the U.S. District Court for the Western District of Texas.",
+      significance: "The SEC alleges that in three of the offerings, entities controlled by the founder purchased properties from third-party sellers and simultaneously sold them to American Ventures' investors at significantly inflated prices, in transactions the defendants did not disclose to investors. These are the SEC's allegations in a newly filed complaint. The SEC seeks permanent injunctions, disgorgement plus prejudgment interest, and civil penalties.",
+      body: [
+        "The Securities and Exchange Commission said in a litigation release that on December 1, 2026 it charged American Ventures, LLC, an Austin, Texas-based company, and its founder and sole owner with operating an alleged securities fraud. The release says the case involves eight offerings to acquire, develop and sell multifamily properties or tracts of undeveloped land in and around the Austin and Dallas metro areas, and that the offerings allegedly raised at least $45.2 million from approximately 254 investors between March 2021 and April 2025.",
+        "According to the SEC, its complaint, filed in the U.S. District Court for the Western District of Texas, alleges that in three of the offerings the defendants used double-close real estate transactions to purchase the investment properties. The complaint alleges that entities controlled by the founder simultaneously purchased properties from third-party sellers and then sold them to American Ventures' investors at significantly inflated prices, and that the defendants did not disclose the transactions to investors.",
+        "The complaint also alleges that the defendants received approximately $14 million in undisclosed compensation from the double-close transactions and from other fees, commissions and misappropriations that they hid from investors. The SEC says only one of the offerings has paid any returns to investors. The complaint charges both defendants with violating antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934, and the SEC seeks permanent injunctions, disgorgement plus prejudgment interest, and civil penalties against both."
+      ],
+      tags: ["sec enforcement", "real estate offerings", "multifamily", "austin", "securities fraud"],
+      parties: [
+        { name: "Securities and Exchange Commission", role: "Plaintiff" },
+        { name: "American Ventures, LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "March 2021 to April 2025", label: "Period in which the SEC says the offerings raised at least $45.2 million from approximately 254 investors" },
+        { when: "December 1, 2026", label: "SEC charges American Ventures, LLC and its founder in a complaint filed in the Western District of Texas", current: true }
       ]
     }
   ],
