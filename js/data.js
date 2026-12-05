@@ -1800,7 +1800,8 @@ const RELAW_DATA = {
         { when: "June 26, 2026", label: "Judge Osteen enters the nine states' final consent judgment" },
         { when: "September 30, 2026", label: "Judge Osteen denies motions to dismiss by RealPage, Camden, Pinnacle and Willow Bridge" },
         { when: "November 11, 2026", label: "RealPage, Camden, Pinnacle and Willow Bridge answer the amended complaint" },
-        { when: "December 2, 2026", label: "Notice of special appearance filed in the case (docket entry 235)", current: true }
+        { when: "December 2, 2026", label: "Notice of special appearance filed in the case (docket entry 235)" },
+        { when: "December 4, 2026", label: "Motion for entry of consent decree and proposed final judgment re Willow Bridge Property Company, LLC filed (docket entry 236)", current: true }
       ],
       judge: "William Lindsay Osteen Jr.",
       tags: ["algorithmic pricing", "RealPage", "antitrust", "multistate settlement", "consent decree"],

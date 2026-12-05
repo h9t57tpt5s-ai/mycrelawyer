@@ -309,6 +309,16 @@
       "caseId": "live-031",
       "at": "2026-12-04",
       "action": "docket text only"
+    },
+    "69074245:236:2026-12-04:exhibit a - proposed final judgment re willow bridge property company, llc": {
+      "caseId": "live-062",
+      "at": "2026-12-05",
+      "action": "docket text only -- combined with the same-entry \"motion for entry of consent decree\" (entry 236, same date) into one timeline entry in United States v. RealPage, Inc.; no secondary reporting sought, status/summary unchanged"
+    },
+    "69074245:236:2026-12-04:motion for entry of consent decree": {
+      "caseId": "live-062",
+      "at": "2026-12-05",
+      "action": "docket text only -- same combined timeline entry covering entry 236, see the exhibit entry above"
     }
   }
 }
