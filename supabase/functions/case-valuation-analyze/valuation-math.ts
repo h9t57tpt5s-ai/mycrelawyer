@@ -135,3 +135,18 @@ export function issueRange(figures: VerifiedFigure[], basis: string, claimant: s
   }
   return claimant === "opposing" ? [-r[1], -r[0]] : r;
 }
+
+// v4.4.2 (2026-12-05, Jeff: "an unopposed msj should get scored at 100% for
+// any unopposed claims"): a summary-judgment motion the other side did not
+// oppose counts only when the model quotes the record saying so. The quote
+// must be found word for word, name the motion, and say it went unopposed
+// (GSL: "Defendants did not respond to GSL Investments' motion for summary
+// judgment.").
+export function verifyUnopposedMotion(it: Record<string, unknown> | null | undefined, caseTextKey: string): boolean {
+  if (!it || typeof it !== "object" || it.unopposed !== true || typeof it.quote !== "string") return false;
+  const q = it.quote;
+  const k = alnumKey(q);
+  if (k.length < 8 || !caseTextKey.includes(k)) return false;
+  if (!/summary\s+judgment|summary\s+disposition|dispositive\s+motion/i.test(q)) return false;
+  return /\bunopposed\b|without\s+opposition|\b(not|never|no|failed\s+to|neglected\s+to)\b[^.]{0,40}\b(oppos|respon)/i.test(q);
+}

@@ -95,3 +95,14 @@ Deno.test("a lone disputed 'competing' figure can be lost entirely (Packard Squa
   const r = issueRange([fig(54000000, true)], "competing", "represented");
   assert(r && r[0] === 0 && r[1] === 54000000, `got ${r}`);
 });
+
+import { verifyUnopposedMotion } from "./valuation-math.ts";
+
+Deno.test("v4.4.2: an unopposed summary-judgment motion counts only with a verified quote saying so", () => {
+  const t = alnumKey("Defendants did not respond to GSL Investments' motion for summary judgment. The tenant opposed the motion to dismiss.");
+  assert(verifyUnopposedMotion({ unopposed: true, quote: "Defendants did not respond to GSL Investments' motion for summary judgment." }, t), "GSL");
+  assert(!verifyUnopposedMotion({ unopposed: true, quote: "Defendants did not respond to the motion for summary judgment." }, t), "paraphrase");
+  assert(!verifyUnopposedMotion({ unopposed: true, quote: "The tenant opposed the motion to dismiss." }, t), "not summary judgment, and opposed");
+  assert(!verifyUnopposedMotion({ unopposed: false, quote: "Defendants did not respond to GSL Investments' motion for summary judgment." }, t), "flag false");
+  assert(!verifyUnopposedMotion(null, t), "missing");
+});

@@ -134,6 +134,8 @@ def summarize(analysis):
         # includes interest (which limits the interest line).
         "requestedReliefCeiling": analysis.get("requestedReliefCeiling"),
         "requestIncludesInterest": analysis.get("requestIncludesInterest"),
+        # v4.4.2: a verified unopposed summary-judgment motion (its claims at 100%).
+        "unopposedMotion": analysis.get("unopposedMotion"),
     }
 
 

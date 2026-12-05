@@ -1,5 +1,5 @@
 // =========================================================
-import { alnumKey, dedupeRepresentedFigures, issueRange, STRENGTH_BANDS, verifyFigure, type VerifiedFigure } from "./valuation-math.ts";
+import { alnumKey, dedupeRepresentedFigures, issueRange, STRENGTH_BANDS, verifyFigure, type VerifiedFigure, verifyUnopposedMotion } from "./valuation-math.ts";
 import { jurisdictionRules, stateCode } from "./state-rules.ts";
 import { ACCRUAL_CLAIM_TYPES, capLineToRequest, type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled, verifyRequestIncludesInterest } from "./statutory-interest.ts";
 import { dropLargeTotals, FIGURE_ROLES, type FigureRole, RENT_END_EVENTS, rentDue, type RoleFigure, seedFrom, simulateOutcomes, v6IssueRange, v6Spread, verifyInterest, verifyRentTerms } from "./valuation-v6.ts";
@@ -108,7 +108,9 @@ const NARRATIVE_MODEL = "claude-sonnet-5";
 // an issue the model marks as not pursued carries no value, and when the
 // amount requested already includes interest (verified quote) the value
 // plus the statutory-interest line stays within that amount.
-const ANALYSIS_VERSION = "v4.4.1";
+// v4.4.2 (2026-12-05, Jeff): a claim covered by a summary-judgment motion the
+// other side did not oppose (verified quote) is carried at 100%.
+const ANALYSIS_VERSION = "v4.4.2";
 
 // v4.5 candidate (2026-10-17, Jeff approved testing): three instructions from
 // the miss analysis in ops/calculator-proposals.md. Until the backtest shows
@@ -2404,6 +2406,16 @@ async function handle(req: Request): Promise<Response> {
         damagesRange: nullableRangeSchema("Your own net exposure/recovery range for the filing party, in dollars (low/high) -- the system computes this in code from each issue's strength band and quoted figures and uses that recomputed value instead of whatever you put here, so treat this field as your own check on that arithmetic, not a separate 'holistic' judgment call -- a top-line number that diverges from the sum of your own per-issue math (e.g. because it 'feels like the case should be worth more' given how strong liability looks) is exactly the kind of unsupported number the NO-INVENTED-NUMBERS requirement below exists to prevent, just moved up a level from a single claim to the whole case. Never a single point estimate. MUST be null -- not a placeholder or illustrative range -- if the case materials contain NO actual economic anchor at all (no rent/lease-value figure, no stated damages amount, no dollar figure of any kind tied to the specific dispute). If the case materials show a specific dollar amount actually requested from the court by that side, this range's high end must never exceed that amount -- see the REQUESTED-RELIEF CEILING instruction and the requestedReliefCeiling field below, which the system also enforces in code."),
         bestGuessValue: { anyOf: [{ type: "number" }, { type: "null" }], description: "A single best-guess point estimate of net case value in dollars, positioned inside damagesRange above (the system will clamp it into range regardless, so it is not fatal if this drifts slightly, but reason carefully). This is NOT simply the midpoint of the range -- weight it toward whichever end the actual balance of probabilities and damages evidence favors, the same way you'd give a client one number to plan around after already giving them the honest range. Reason from the same per-issue probability x damages assessment you use in `issues` below -- this should read as a specific point within the distribution those per-issue numbers actually describe, not an independently-chosen number that happens to fall in the range. MUST be null whenever damagesRange above is null -- there is no such thing as a best guess at a number that doesn't exist yet." },
         requestedReliefCeiling: { anyOf: [{ type: "number" }, { type: "null" }], description: "If the case materials show the filing party has actually requested a specific, stated dollar amount from the court in a live motion, demand, or pleading (e.g. a motion for summary judgment's prayer, a demand letter's stated figure) -- as opposed to unliquidated damages 'to be proven at trial' with no number attached -- put that exact total amount here (sum multiple stated components, e.g. damages plus fees, into one ceiling figure if the same motion requests both). The system will not let damagesRange or bestGuessValue exceed this number, regardless of what your own math would otherwise support; note any larger, legally-defensible amount in the narrative prose instead. Null if no such specific request exists in the record." },
+        unopposedMotion: {
+          type: "object",
+          properties: {
+            unopposed: { type: "boolean", description: "True when the record states that a summary-judgment motion (or summary disposition) was not opposed or not responded to by the side it was filed against. False otherwise." },
+            quote: { type: "string", description: "When unopposed is true: a VERBATIM passage from the case materials stating the motion went unopposed (e.g. 'Defendants did not respond to the motion for summary judgment'). Empty string otherwise. The system checks it word for word." },
+          },
+          required: ["unopposed", "quote"],
+          additionalProperties: false,
+          description: "Whether a summary-judgment motion went unopposed. Claims in that motion get liabilityStatus 'unopposed'.",
+        },
         requestedReliefInterest: {
           type: "object",
           properties: {
@@ -2470,7 +2482,7 @@ async function handle(req: Request): Promise<Response> {
               },
               citedCaseNames: { type: "array", items: { type: "string" }, description: "Exact case name(s) from the reference list below that support this issue -- ONLY names copied exactly from that list, or an empty array if none apply." },
               claimant: { type: "string", enum: ["represented", "opposing"], description: "Whose money this issue is about. 'represented': a claim, counterclaim or affirmative recovery of the side being valued (the filing party), or a defense that protects that side's recovery. 'opposing': a claim, counterclaim or fee/interest exposure that the OTHER side would recover from the represented side. Every issue with a damagesRange must say which." },
-              liabilityStatus: { type: "string", enum: ["contested", "conceded", "defaulted", "unknown"], description: "'conceded' when the record shows liability admitted, stipulated, undisputed or established by an order; 'defaulted' when the other side has not answered or responded; 'contested' when it is actually disputed on the record; 'unknown' when the materials do not say." },
+              liabilityStatus: { type: "string", enum: ["contested", "conceded", "defaulted", "unopposed", "unknown"], description: "'unopposed' when this claim is part of a summary-judgment motion the other side did not oppose or respond to (see unopposedMotion; the system carries it at 100%). 'conceded' when the record shows liability admitted, stipulated, undisputed or established by an order; 'defaulted' when the other side has not answered or responded; 'contested' when it is actually disputed on the record; 'unknown' when the materials do not say." },
               pursued: { type: "boolean", description: "False when the record shows this claim or count is not being pursued now: abandoned, withdrawn, dismissed, waived, or outside the motion, demand or pleading actually pending (e.g. future rent the claimant has not asked the court for). True otherwise. An issue that is not pursued carries no value in the range; list it only if it matters to the analysis." },
               kind: { type: "string", enum: ["claim", "defense"], description: "'claim': an affirmative claim, counterclaim or setoff that seeks money or property for its claimant. 'defense': a defense, argument or procedural issue that only reduces or defeats the other side's recovery and seeks no money of its own." },
               // Statutory interest dates (2026-12-02). Empty strings, not
@@ -2500,7 +2512,7 @@ async function handle(req: Request): Promise<Response> {
           },
         },
       },
-      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "filed", "issues", "requestedReliefCeiling", "requestedReliefInterest"],
+      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "filed", "issues", "requestedReliefCeiling", "requestedReliefInterest", "unopposedMotion"],
       additionalProperties: false,
     };
     // v6: each figure gets a role and each issue may carry interest terms.
@@ -2682,6 +2694,8 @@ async function handle(req: Request): Promise<Response> {
     // the model quotes verbatim from the materials, each checked against
     // the text before it counts. See STRENGTH_BANDS and verifyFigure().
     const caseTextKey = alnumKey(combinedCaseText);
+    // v4.4.2: an unopposed summary-judgment motion, verified by quote.
+    const unopposedMotion = verifyUnopposedMotion(analysisParsed.unopposedMotion as Record<string, unknown> | null, caseTextKey);
     const issuesRaw = Array.isArray(analysisParsed.issues) ? analysisParsed.issues.map((iss: Record<string, unknown>) => {
       const claimant: "represented" | "opposing" = iss.claimant === "opposing" ? "opposing" : "represented";
       // v4.4.1: a claim the model itself marks as not pursued (abandoned,
@@ -2690,14 +2704,19 @@ async function handle(req: Request): Promise<Response> {
       // de-duplication (GSL: "Future Rent Beyond the Pending Motion
       // (Unpursued)" had been priced up to $333,310).
       const pursued = iss.pursued !== false;
-      const liabilityStatus = typeof iss.liabilityStatus === "string" ? iss.liabilityStatus : "unknown";
+      // An "unopposed" claim without a verified unopposed motion is treated
+      // as defaulted (the 95% floor), as before this change.
+      const statusRaw = typeof iss.liabilityStatus === "string" ? iss.liabilityStatus : "unknown";
+      const liabilityStatus = statusRaw === "unopposed" && !unopposedMotion ? "defaulted" : statusRaw;
       // LIABILITY FLOOR, enforced in code: a conceded or defaulted issue is
       // carried in the 'conceded' band whatever band the model chose.
-      const band = (liabilityStatus === "conceded" || liabilityStatus === "defaulted")
+      const band = (liabilityStatus === "conceded" || liabilityStatus === "defaulted" || liabilityStatus === "unopposed")
         ? "conceded"
         : (typeof iss.strength === "string" && iss.strength in STRENGTH_BANDS ? iss.strength : "even");
       const [pBandLo, pBandHi] = STRENGTH_BANDS[band as keyof typeof STRENGTH_BANDS];
-      const probabilityRange: [number, number] = [pBandLo, pBandHi];
+      // UNOPPOSED MOTION (v4.4.2, Jeff): a claim in a summary-judgment motion
+      // the other side did not oppose is carried at 100%.
+      const probabilityRange: [number, number] = liabilityStatus === "unopposed" ? [1, 1] : [pBandLo, pBandHi];
       const amt = iss.amount && typeof iss.amount === "object" ? iss.amount as { basis?: unknown; items?: unknown } : null;
       const rawItems = amt && Array.isArray(amt.items) ? amt.items as Record<string, unknown>[] : [];
       const figures = rawItems.map((it) => {
@@ -3040,6 +3059,7 @@ async function handle(req: Request): Promise<Response> {
         // v4.4.1: saved with backtest results so the interest cap can be replayed.
         requestedReliefCeiling,
         requestIncludesInterest,
+        unopposedMotion,
         statutoryInterestNote,
         // Backtest callers get the run's estimated API cost so spending is
         // measured per run (Jeff, 2026-09-25, on API cost).
