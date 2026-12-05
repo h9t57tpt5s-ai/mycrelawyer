@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-478.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>SEC Sues Austin-Based American Ventures Over Alleged Undisclosed Double-Close Deals in Multifamily and Land Offerings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-477.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Arizona Court of Appeals Revives Taxpayer Challenge to Phoenix GPLET Deal for 26-Story Downtown Complex</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-476.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>In re Simon Property Group, L.P.: Texas Supreme Court Orders Dismissal of Allen Premium Outlets Mass-Shooting Claims Against Mall Owners</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-475.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>

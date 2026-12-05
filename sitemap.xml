@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://credocket.com/cmbs-litigation-tracker.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://credocket.com/commercial-premises-liability-damages.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -352,7 +352,7 @@
   </url>
   <url>
     <loc>https://credocket.com/company-simon-property-group.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -447,7 +447,7 @@
   </url>
   <url>
     <loc>https://credocket.com/data-center-litigation-tracker.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -872,7 +872,7 @@
   </url>
   <url>
     <loc>https://credocket.com/land-use-litigation-damages.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -902,17 +902,17 @@
   </url>
   <url>
     <loc>https://credocket.com/litigation-index-2026-09.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/litigation-index-2026-10.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/litigation-index-2026-11.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1012,7 +1012,7 @@
   </url>
   <url>
     <loc>https://credocket.com/office-foreclosure-tracker.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1072,7 +1072,7 @@
   </url>
   <url>
     <loc>https://credocket.com/reit-securities-claim-value.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3078,6 +3078,21 @@
   <url>
     <loc>https://credocket.com/matters/live-475.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-476.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-477.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-478.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -5812,7 +5827,7 @@
   </url>
   <url>
     <loc>https://credocket.com/parties/city-of-phoenix.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -5828,6 +5843,11 @@
   <url>
     <loc>https://credocket.com/parties/keybank-national-association.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/parties/securities-and-exchange-commission.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
