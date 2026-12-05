@@ -1152,6 +1152,23 @@
      "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698"
     ]
    }
+  },
+  "live-479": {
+   "verifiedOn": "2026-12-05",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11239187/rsck-holdings-llc-v-city-of-elmhurst/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11239187/rsck-holdings-llc-v-city-of-elmhurst/"
+   ],
+   "quotes": 26,
+   "confirmedByChecker": 26,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11239187/rsck-holdings-llc-v-city-of-elmhurst/",
+     "https://storage.courtlistener.com/pdf/2026/12/04/rsck_holdings_llc_v._city_of_elmhurst.pdf"
+    ]
+   }
   }
  }
 }

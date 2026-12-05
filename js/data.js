@@ -15936,6 +15936,45 @@ const RELAW_DATA = {
         { when: "March 2021 to April 2025", label: "Period in which the SEC says the offerings raised at least $45.2 million from approximately 254 investors" },
         { when: "December 1, 2026", label: "SEC charges American Ventures, LLC and its founder in a complaint filed in the Western District of Texas", current: true }
       ]
+    },
+    {
+      id: "live-479",
+      seoTitle: "Elmhurst 109-Foot Building Denial Upheld: RSCK Holdings Appeal",
+      seoDescription: "Illinois Appellate Court affirms summary judgment for the City of Elmhurst on RSCK Holdings' challenge to the denial of its 109-foot downtown building.",
+      property: {"name": null, "address": null, "city": "Elmhurst", "state": "IL"},
+      addedDate: "2026-12-05",
+      title: "RSCK Holdings, LLC v. City of Elmhurst: Illinois Appellate Court Upholds Denial of 109-Foot Downtown Building",
+      brief: "The Illinois Appellate Court affirmed summary judgment for the City of Elmhurst on RSCK Holdings, LLC's due process and taking claims over the denial of a conditional use permit for a 109-foot downtown building.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-04",
+      jurisdiction: "Appellate Court of Illinois, Third District",
+      state: "IL",
+      amount: "Conditional use permit for building height",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11239187/rsck-holdings-llc-v-city-of-elmhurst/",
+      propertyType: "Mixed-Use",
+      summary: "RSCK Holdings, LLC applied to the City of Elmhurst for a conditional use permit to build a 109-foot, 9-story mixed-use building downtown. A city ordinance denied the permit for height and granted a planned unit development at a reduced height of 77 feet and 6 stories. The Du Page County circuit court granted the City summary judgment on all counts of RSCK's complaint, which alleged due process violations and an unconstitutional taking. In a non-precedential order filed December 4, 2026, the Appellate Court of Illinois affirmed.",
+      significance: "The court reviewed the permit denial as a legislative action under the deferential rational basis test and said RSCK's difference of opinion with the City's reasons, without more, does not make the decision arbitrary. RSCK argued that zoning amendments conditionally permitting buildings up to 125 feet were a legislative declaration that such heights were compatible with the district; the court answered that the City issued site-specific findings and that accepting RSCK's rationale would render the distinction between as-of-right and conditional uses meaningless. The order was filed under Illinois Supreme Court Rule 23 and is not precedential except in limited circumstances.",
+      body: [
+        "According to the order, RSCK Holdings, LLC purchased property in downtown Elmhurst in 2021 and intended to develop it into a single mixed-use residential and retail structure. The property was zoned to permit structures up to 77 feet as of right and up to 125 feet by conditional use. On September 9, 2022, RSCK filed a conditional use application to construct a building in excess of 77 feet but less than 125 feet, along with a planned unit development application. Its Option A was 109 feet tall and 9 stories. The zoning and planning commission recommended denial of the conditional use permit for height. On March 20, 2023, a city ordinance denied the height permit and granted a conditional use permit for a planned unit development at a reduced height of 77 feet and 6 stories. The city council adopted the commission's findings, which included that the structure would be the tallest building in the immediate vicinity and out of scale compared to other structures along York Street.",
+        "RSCK filed a complaint against the City on June 15, 2023, and later an operative four-count second amended complaint; the order says RSCK alleged substantive and procedural due process violations and an unconstitutional taking of its property. The City argued it had demonstrated a rational basis for the denial. On May 23, 2025, the circuit court denied RSCK's motion for partial summary judgment on count I and granted the City's motion for summary judgment on all counts.",
+        "The Appellate Court, Third District, in an order delivered by Justice Brennan, affirmed. It applied the deferential rational basis test, said RSCK set forth only cursory arguments on the La Salle/Sinclair factors, and said a difference of opinion, without more, does not amount to an irrational or arbitrary decision. On RSCK's argument from the zoning amendments, the court said the City issued site-specific findings about the proposed structure at that location and based its decision on them."
+      ],
+      tags: ["zoning", "conditional use", "building height", "due process", "takings"],
+      parties: [
+        { name: "RSCK Holdings, LLC", role: "Plaintiff-Appellant" },
+        { name: "City of Elmhurst", role: "Defendant-Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "September 9, 2022", label: "RSCK files conditional use (height) and planned unit development applications" },
+        { when: "March 20, 2023", label: "City ordinance denies the height permit and grants a planned unit development at 77 feet and 6 stories" },
+        { when: "June 15, 2023", label: "RSCK files its complaint against the City" },
+        { when: "May 23, 2025", label: "Circuit court grants the City summary judgment on all counts" },
+        { when: "December 4, 2026", label: "Appellate Court of Illinois, Third District, affirms", current: true }
+      ]
     }
   ],
 
