@@ -15975,6 +15975,46 @@ const RELAW_DATA = {
         { when: "May 23, 2025", label: "Circuit court grants the City summary judgment on all counts" },
         { when: "December 4, 2026", label: "Appellate Court of Illinois, Third District, affirms", current: true }
       ]
+    },
+    {
+      id: "live-480",
+      seoTitle: "WLAJ Tower Lease, Rives Junction: Landlord Tompkins Loses Suit",
+      seoDescription: "A federal judge in Michigan granted summary judgment against landlord Tompkins, Inc. in its $1.713 million lease suit over the former WLAJ tower site.",
+      property: {"name": null, "address": null, "city": "Rives Junction", "state": "MI"},
+      addedDate: "2026-12-05",
+      title: "Tompkins, Inc. v. WLAJ-TV, LLC: Federal Judge Rejects Landlord's $1.713 Million Suit Over a 1,007-Foot TV Tower Site in Rives Junction, Michigan",
+      brief: "A federal judge granted summary judgment against landlord Tompkins, Inc. in its suit over a broadcast tower site in Rives Junction, Mich., that station WLAJ left in 2022. The Desk reported the landlord sought $1.713 million.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-11-25",
+      jurisdiction: "U.S. District Court, Eastern District of Michigan",
+      state: "MI",
+      amount: "$1.713 million sought",
+      source: "live",
+      sourceUrl: "https://wirelessestimator.com/articles/2026/landlord-asked-for-wlajs-1007-foot-tower-then-sued-over-its-upkeep-federal-judge-tosses-the-case/",
+      docketUrl: "https://www.courtlistener.com/docket/68292730/tompkins-inc-v-wlaj-tv-llc/",
+      docketLabel: "CourtListener docket",
+      summary: "U.S. District Judge Brandy R. McMillion granted the defendants' motion for summary judgment in Tompkins, Inc. v. WLAJ-TV, LLC, a landlord's suit over a broadcast tower site in Rives Junction, Michigan. The docket and Wireless Estimator date the order November 25, 2026; The Desk and Inside Towers reported it as issued November 27. The Desk reported that Tompkins sought $1.713 million, arguing that a transmitter and generator the station removed should have stayed at the site and that the station failed to perform tower maintenance.",
+      significance: "As reported, the case turned on the lease's own terms. Wireless Estimator reported that the judge ruled the tower was not part of the leased premises during the lease term, that the lease imposed no obligation to make the repairs recommended in a 2014 inspection, and that the transmitter and generator fell within the lease's exception for the tenant's trade fixtures. The Desk reported it was not clear whether the plaintiffs intended to appeal.",
+      body: [
+        "A federal judge in the Eastern District of Michigan has ruled against a landlord that sued a television station after the station left a leased tower site. Wireless Estimator reported that on November 25, U.S. District Judge Brandy R. McMillion dismissed with prejudice every remaining claim Tompkins, Inc. brought against WLAJ-TV LLC and its guarantor, Sinclair Communications, LLC. The court's docket lists an opinion and order granting the defendants' motion for summary judgment filed that day. The Desk, and Inside Towers crediting The Desk, said the order was issued November 27 and described it as summary judgment for Mission Broadcasting; Wireless Estimator reported that Mission Broadcasting and Nexstar Media were originally named as defendants but were dismissed early in the case.",
+        "The dispute concerned a broadcast tower in Rives Junction, which The Desk described as a suburb of Lansing, along with a transmitter, communications equipment and a generator. Wireless Estimator, which describes the structure as a 1,007-foot guyed tower, reported that WLAJ notified Tompkins in November 2021 that it would not renew the lease, which expired at the end of 2022, and that by mid-2022 WLAJ had agreed to leave the tower standing and transfer it to the landlord when the lease expired. The Desk reported that Tompkins sought $1.713 million in a breach-of-contract suit, arguing that the removed equipment should have remained at the site, and that it also alleged WLAJ failed to perform maintenance recommended in a 2014 tower inspection. Wireless Estimator reported that the case began in Jackson County Circuit Court before it was removed to federal court in February 2024.",
+        "According to Wireless Estimator, the judge ruled that the tower was not part of the leased premises during the lease term, found that the lease imposed no obligation to make the repairs, and found that the transmitter and generator fell within the lease's exception for trade fixtures. With no breach by WLAJ, the outlet reported, the guaranty claim against Sinclair Communications fell with it. The Desk reported that it was not clear whether the plaintiffs intended to appeal."
+      ],
+      tags: ["commercial lease", "tower site", "trade fixtures", "summary judgment", "guaranty"],
+      parties: [
+        { name: "Tompkins, Inc.", role: "Plaintiff (landlord)" },
+        { name: "WLAJ-TV LLC", role: "Defendant (tenant)" },
+        { name: "Sinclair Communications, LLC", role: "Defendant (guarantor)" }
+      ],
+      judge: "Brandy R. McMillion",
+      amountUsd: 1713000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "November 2021", label: "WLAJ notifies Tompkins it will not renew the lease, per Wireless Estimator" },
+        { when: "February 2024", label: "Case removed from Jackson County Circuit Court to federal court, per Wireless Estimator" },
+        { when: "November 25, 2026", label: "Opinion and order granting the defendants' motion for summary judgment, per the docket and Wireless Estimator (The Desk and Inside Towers reported November 27)", current: true }
+      ]
     }
   ],
 

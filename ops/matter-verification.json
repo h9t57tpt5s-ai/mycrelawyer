@@ -1169,6 +1169,29 @@
      "https://storage.courtlistener.com/pdf/2026/12/04/rsck_holdings_llc_v._city_of_elmhurst.pdf"
     ]
    }
+  },
+  "live-480": {
+   "verifiedOn": "2026-12-05",
+   "sourceUrl": "https://wirelessestimator.com/articles/2026/landlord-asked-for-wlajs-1007-foot-tower-then-sued-over-its-upkeep-federal-judge-tosses-the-case/",
+   "urls": [
+    "https://insidetowers.com/federal-judge-rules-in-favor-of-mission-broadcasting-in-tower-dispute/",
+    "https://thedesk.net/2026/12/mission-prevails-lawsuit-lansing-tv-tower/",
+    "https://wirelessestimator.com/articles/2026/landlord-asked-for-wlajs-1007-foot-tower-then-sued-over-its-upkeep-federal-judge-tosses-the-case/",
+    "https://www.courtlistener.com/docket/68292730/65/tompkins-inc-v-wlaj-tv-llc/"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://wirelessestimator.com/articles/2026/landlord-asked-for-wlajs-1007-foot-tower-then-sued-over-its-upkeep-federal-judge-tosses-the-case/",
+     "https://thedesk.net/2026/12/mission-prevails-lawsuit-lansing-tv-tower/",
+     "https://insidetowers.com/federal-judge-rules-in-favor-of-mission-broadcasting-in-tower-dispute/",
+     "https://www.courtlistener.com/docket/68292730/65/tompkins-inc-v-wlaj-tv-llc/",
+     "https://www.courtlistener.com/docket/68292730/tompkins-inc-v-wlaj-tv-llc/"
+    ]
+   }
   }
  }
 }
