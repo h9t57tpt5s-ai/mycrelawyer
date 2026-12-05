@@ -126,6 +126,9 @@ export type StatutoryInterestLine = {
   range: [number, number]; best: number;
   issues: { label: string; claimant: string; from: string; years: number; interestBest: number }[];
   notComputed: { label: string; reason: string }[];
+  // v4.4.1: set when the amount requested already includes interest and
+  // the line was cut so the value plus the line stays within that amount.
+  cappedByRequest?: number;
 };
 
 // Interest on each eligible issue's contribution to the range, with the
@@ -175,4 +178,33 @@ export function statutoryInterest(
     valuationDate: asOf, filedDate: rule.fromFiling ? filedDate : null,
     range: [Math.round(lo), Math.round(hi)], best: Math.round(best), issues: out, notComputed,
   };
+}
+
+// v4.4.1 (2026-12-05, Jeff approved after the free replay): whether the
+// amount the represented side requested already includes prejudgment
+// interest. True only when the model says so with a verbatim passage that
+// is found in the materials and names interest (e.g. an affidavit itemizing
+// "$12,416.92 in prejudgment statutory interest" inside the sum requested).
+// A request for "$X plus interest" or "together with additional interest"
+// leaves interest on top, so the line is left alone (Globe, Howard).
+export function verifyRequestIncludesInterest(it: Record<string, unknown> | null | undefined, caseTextKey: string): boolean {
+  if (!it || typeof it !== "object" || it.includesInterest !== true) return false;
+  return quoteFound(it.quote, caseTextKey) && /interest/i.test(it.quote);
+}
+
+// When the request already includes interest, the value plus the line may
+// not exceed the request: each positive end of the line is cut to the room
+// left between that end of the value and the request (GSL: a $132,139.24
+// request, a value up to $119,722.32, so at most $12,416.92 of interest).
+// Returns null when no room is left.
+export function capLineToRequest(
+  line: StatutoryInterestLine, ceiling: number, value: { lo: number; hi: number; best: number },
+): StatutoryInterestLine | null {
+  const cut = (x: number, v: number) => x > 0 ? Math.min(x, Math.max(0, ceiling - v)) : x;
+  const hi = cut(line.range[1], value.hi);
+  const lo = Math.min(cut(line.range[0], value.lo), hi);
+  const best = Math.min(Math.max(cut(line.best, value.best), lo), hi);
+  if (lo === 0 && hi === 0 && best === 0) return null;
+  if (lo === line.range[0] && hi === line.range[1] && best === line.best) return line;
+  return { ...line, range: [Math.round(lo), Math.round(hi)], best: Math.round(best), cappedByRequest: ceiling };
 }

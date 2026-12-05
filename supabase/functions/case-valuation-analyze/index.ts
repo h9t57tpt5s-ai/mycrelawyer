@@ -1,7 +1,7 @@
 // =========================================================
 import { alnumKey, dedupeRepresentedFigures, issueRange, STRENGTH_BANDS, verifyFigure, type VerifiedFigure } from "./valuation-math.ts";
 import { jurisdictionRules, stateCode } from "./state-rules.ts";
-import { ACCRUAL_CLAIM_TYPES, type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled } from "./statutory-interest.ts";
+import { ACCRUAL_CLAIM_TYPES, capLineToRequest, type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled, verifyRequestIncludesInterest } from "./statutory-interest.ts";
 import { dropLargeTotals, FIGURE_ROLES, type FigureRole, RENT_END_EVENTS, rentDue, type RoleFigure, seedFrom, simulateOutcomes, v6IssueRange, v6Spread, verifyInterest, verifyRentTerms } from "./valuation-v6.ts";
 // CREdocket -- Case Value Calculator: AI document analysis
 //
@@ -104,7 +104,11 @@ const NARRATIVE_MODEL = "claude-sonnet-5";
 // supported ceiling as the range top, mitigation discount only on
 // evidence, represented party's own claims when valuing a defendant,
 // and opposing claims netted with an enforced negative sign.
-const ANALYSIS_VERSION = "v4.4";
+// v4.4.1 (2026-12-05, Jeff approved after a free replay of the saved runs):
+// an issue the model marks as not pursued carries no value, and when the
+// amount requested already includes interest (verified quote) the value
+// plus the statutory-interest line stays within that amount.
+const ANALYSIS_VERSION = "v4.4.1";
 
 // v4.5 candidate (2026-10-17, Jeff approved testing): three instructions from
 // the miss analysis in ops/calculator-proposals.md. Until the backtest shows
@@ -2400,6 +2404,16 @@ async function handle(req: Request): Promise<Response> {
         damagesRange: nullableRangeSchema("Your own net exposure/recovery range for the filing party, in dollars (low/high) -- the system computes this in code from each issue's strength band and quoted figures and uses that recomputed value instead of whatever you put here, so treat this field as your own check on that arithmetic, not a separate 'holistic' judgment call -- a top-line number that diverges from the sum of your own per-issue math (e.g. because it 'feels like the case should be worth more' given how strong liability looks) is exactly the kind of unsupported number the NO-INVENTED-NUMBERS requirement below exists to prevent, just moved up a level from a single claim to the whole case. Never a single point estimate. MUST be null -- not a placeholder or illustrative range -- if the case materials contain NO actual economic anchor at all (no rent/lease-value figure, no stated damages amount, no dollar figure of any kind tied to the specific dispute). If the case materials show a specific dollar amount actually requested from the court by that side, this range's high end must never exceed that amount -- see the REQUESTED-RELIEF CEILING instruction and the requestedReliefCeiling field below, which the system also enforces in code."),
         bestGuessValue: { anyOf: [{ type: "number" }, { type: "null" }], description: "A single best-guess point estimate of net case value in dollars, positioned inside damagesRange above (the system will clamp it into range regardless, so it is not fatal if this drifts slightly, but reason carefully). This is NOT simply the midpoint of the range -- weight it toward whichever end the actual balance of probabilities and damages evidence favors, the same way you'd give a client one number to plan around after already giving them the honest range. Reason from the same per-issue probability x damages assessment you use in `issues` below -- this should read as a specific point within the distribution those per-issue numbers actually describe, not an independently-chosen number that happens to fall in the range. MUST be null whenever damagesRange above is null -- there is no such thing as a best guess at a number that doesn't exist yet." },
         requestedReliefCeiling: { anyOf: [{ type: "number" }, { type: "null" }], description: "If the case materials show the filing party has actually requested a specific, stated dollar amount from the court in a live motion, demand, or pleading (e.g. a motion for summary judgment's prayer, a demand letter's stated figure) -- as opposed to unliquidated damages 'to be proven at trial' with no number attached -- put that exact total amount here (sum multiple stated components, e.g. damages plus fees, into one ceiling figure if the same motion requests both). The system will not let damagesRange or bestGuessValue exceed this number, regardless of what your own math would otherwise support; note any larger, legally-defensible amount in the narrative prose instead. Null if no such specific request exists in the record." },
+        requestedReliefInterest: {
+          type: "object",
+          properties: {
+            includesInterest: { type: "boolean", description: "True ONLY when the amount in requestedReliefCeiling itself contains prejudgment interest -- e.g. the motion or affidavit itemizes an interest figure inside the total requested. False when interest is asked for on top of the amount ('$X plus interest', 'together with additional interest', 'damages and prejudgment interest' with no interest figure in the total), when requestedReliefCeiling is null, or when the record does not say." },
+            quote: { type: "string", description: "When includesInterest is true: a VERBATIM passage from the case materials showing interest is part of the amount requested (it must name interest). Empty string otherwise. The system checks it word for word." },
+          },
+          required: ["includesInterest", "quote"],
+          additionalProperties: false,
+          description: "Whether the amount requested already includes interest, so the separate statutory-interest line is not counted twice.",
+        },
         whatIsNeededForEstimate: {
           anyOf: [{ type: "string" }, { type: "null" }],
           description: "REQUIRED (non-null) whenever damagesRange/bestGuessValue above are null; MUST be null when they aren't. A short, specific, plain-English list of exactly what facts are missing to compute a real dollar estimate -- e.g. 'the monthly rent amount and how much time remains on the lease' or 'the property's appraised value and the amount of the lender's claimed deficiency.' Name the actual missing inputs for THIS category and these facts, not a generic 'more information needed.' This is shown to the user as a direct, actionable prompt for what to add next -- write it that way, addressed to the user (\"the monthly rent...\" not \"the model requires...\").",
@@ -2457,6 +2471,7 @@ async function handle(req: Request): Promise<Response> {
               citedCaseNames: { type: "array", items: { type: "string" }, description: "Exact case name(s) from the reference list below that support this issue -- ONLY names copied exactly from that list, or an empty array if none apply." },
               claimant: { type: "string", enum: ["represented", "opposing"], description: "Whose money this issue is about. 'represented': a claim, counterclaim or affirmative recovery of the side being valued (the filing party), or a defense that protects that side's recovery. 'opposing': a claim, counterclaim or fee/interest exposure that the OTHER side would recover from the represented side. Every issue with a damagesRange must say which." },
               liabilityStatus: { type: "string", enum: ["contested", "conceded", "defaulted", "unknown"], description: "'conceded' when the record shows liability admitted, stipulated, undisputed or established by an order; 'defaulted' when the other side has not answered or responded; 'contested' when it is actually disputed on the record; 'unknown' when the materials do not say." },
+              pursued: { type: "boolean", description: "False when the record shows this claim or count is not being pursued now: abandoned, withdrawn, dismissed, waived, or outside the motion, demand or pleading actually pending (e.g. future rent the claimant has not asked the court for). True otherwise. An issue that is not pursued carries no value in the range; list it only if it matters to the analysis." },
               kind: { type: "string", enum: ["claim", "defense"], description: "'claim': an affirmative claim, counterclaim or setoff that seeks money or property for its claimant. 'defense': a defense, argument or procedural issue that only reduces or defeats the other side's recovery and seeks no money of its own." },
               // Statutory interest dates (2026-12-02). Empty strings, not
               // nulls: the API caps a schema's nullable fields at 16.
@@ -2480,12 +2495,12 @@ async function handle(req: Request): Promise<Response> {
             // semantics) plus additionalProperties:false on every object,
             // same as the top-level schema below -- both were missing
             // here, which the API rejects.
-            required: ["label", "analysis", "claimType", "strength", "amount", "citedCaseNames", "claimant", "liabilityStatus", "kind", "accrual"],
+            required: ["label", "analysis", "claimType", "strength", "amount", "citedCaseNames", "claimant", "liabilityStatus", "kind", "pursued", "accrual"],
             additionalProperties: false,
           },
         },
       },
-      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "filed", "issues", "requestedReliefCeiling"],
+      required: ["narrativeSections", "likelyOutcome", "damagesRange", "bestGuessValue", "whatIsNeededForEstimate", "filed", "issues", "requestedReliefCeiling", "requestedReliefInterest"],
       additionalProperties: false,
     };
     // v6: each figure gets a role and each issue may carry interest terms.
@@ -2669,6 +2684,12 @@ async function handle(req: Request): Promise<Response> {
     const caseTextKey = alnumKey(combinedCaseText);
     const issuesRaw = Array.isArray(analysisParsed.issues) ? analysisParsed.issues.map((iss: Record<string, unknown>) => {
       const claimant: "represented" | "opposing" = iss.claimant === "opposing" ? "opposing" : "represented";
+      // v4.4.1: a claim the model itself marks as not pursued (abandoned,
+      // withdrawn, outside the pending motion) carries no value. Its figures
+      // are kept aside for the record but take no part in the range or the
+      // de-duplication (GSL: "Future Rent Beyond the Pending Motion
+      // (Unpursued)" had been priced up to $333,310).
+      const pursued = iss.pursued !== false;
       const liabilityStatus = typeof iss.liabilityStatus === "string" ? iss.liabilityStatus : "unknown";
       // LIABILITY FLOOR, enforced in code: a conceded or defaulted issue is
       // carried in the 'conceded' band whatever band the model chose.
@@ -2705,11 +2726,12 @@ async function handle(req: Request): Promise<Response> {
       }
       // The supported ceiling is the issue won outright: every verified
       // figure (or the higher competing figure).
+      if (!pursued) damagesRange = null;
       const supportedCeiling = damagesRange ? (claimant === "opposing" ? damagesRange[0] : damagesRange[1]) : null;
       // v6.2 RENT FORMULA: verified rent terms replace the issue's own rent
       // amounts with rent x months counted in code (v6IssueRange recomputes
       // the range from these figures).
-      const rentTerms = useV6 ? verifyRentTerms(iss.rentTerms as Record<string, unknown> | null, caseTextKey, asOf) : null;
+      const rentTerms = useV6 && pursued ? verifyRentTerms(iss.rentTerms as Record<string, unknown> | null, caseTextKey, asOf) : null;
       const rentFigure: RoleFigure | null = rentTerms ? (() => {
         const r = rentDue(rentTerms);
         return { label: "Rent (formula)", value: r.value, disputed: false, quote: String((iss.rentTerms as Record<string, unknown>).rentQuote), computed: r.computed, role: "amount" as const };
@@ -2728,7 +2750,9 @@ async function handle(req: Request): Promise<Response> {
         // Saved with each result so formula changes can be replayed from
         // stored runs without new API calls (Jeff, 2026-09-25, on cost).
         basis: rentFigure ? "itemized" : amt?.basis === "competing" ? "competing" : (figures.length ? "itemized" : null),
-        figures: rentFigure ? [...figures.filter((f) => (f as RoleFigure).role !== "amount"), rentFigure] : figures,
+        figures: !pursued ? [] : rentFigure ? [...figures.filter((f) => (f as RoleFigure).role !== "amount"), rentFigure] : figures,
+        pursued,
+        ...(pursued ? {} : { unpursuedFigures: figures }),
         droppedFigures,
         ...(useV6 ? { interest: verifyInterest(iss.interest as Record<string, unknown> | null, caseTextKey), rentTerms } : {}),
         accrual: verifyAccrual(iss.accrual as Record<string, unknown> | null, caseTextKey),
@@ -2831,11 +2855,11 @@ async function handle(req: Request): Promise<Response> {
     // $444,055 came out at -$52,620). Decline the figure instead and say
     // what is missing. A defense-only case (no represented claim) still
     // gets its negative exposure figure.
-    type IssueShape = { label: string; claimant: string; kind: string; damagesRange: [number, number] | null; probabilityRange: [number, number] | null };
+    type IssueShape = { label: string; claimant: string; kind: string; pursued?: boolean; damagesRange: [number, number] | null; probabilityRange: [number, number] | null };
     const pricedRepresented = issues.some((i: IssueShape) => i.claimant === "represented" && i.damagesRange);
     const pricedOpposing = issues.some((i: IssueShape) => i.claimant === "opposing" && i.damagesRange);
     const unpricedClaims: IssueShape[] = issues.filter((i: IssueShape) => i.claimant === "represented" && i.kind === "claim" && !i.damagesRange
-      && (!i.probabilityRange || i.probabilityRange[1] > 0.1));
+      && i.pursued !== false && (!i.probabilityRange || i.probabilityRange[1] > 0.1));
     const oneSided = !pricedRepresented && pricedOpposing && unpricedClaims.length > 0;
 
     // v6 MISSING DECIDING FACTS: some values turn on a fact the record must
@@ -2898,14 +2922,23 @@ async function handle(req: Request): Promise<Response> {
     // amounts as the range; each end shrinks by the share of its principal
     // the requested-relief ceiling kept. See statutory-interest.ts.
     const interestRule = statutoryRule(stateCode(str(extractedFacts, "state")));
-    const statutoryInterestLine = aiDamagesRange && mechanicalDamagesRange && "ratePct" in interestRule
+    const statutoryInterestLineRaw = aiDamagesRange && mechanicalDamagesRange && "ratePct" in interestRule
       ? statutoryInterest(pricedForInterest, interestRule, verifyFiled(analysisParsed.filed as Record<string, unknown> | null, caseTextKey), asOf, {
         lo: mechanicalDamagesRange[0] > 0 ? aiDamagesRange[0] / mechanicalDamagesRange[0] : 1,
         hi: mechanicalDamagesRange[1] > 0 ? aiDamagesRange[1] / mechanicalDamagesRange[1] : 1,
         best: rawBestGuess && rawBestGuess > 0 && bestGuessValue !== null ? bestGuessValue / rawBestGuess : 1,
       })
       : null;
-    const statutoryInterestNote = aiDamagesRange && mechanicalDamagesRange && !statutoryInterestLine
+    // v4.4.1: when the amount requested already includes interest (verified
+    // quote), the value plus the line may not exceed that amount.
+    const requestIncludesInterest = requestedReliefCeiling != null
+      && verifyRequestIncludesInterest(analysisParsed.requestedReliefInterest as Record<string, unknown> | null, caseTextKey);
+    const statutoryInterestLine = statutoryInterestLineRaw && requestIncludesInterest && aiDamagesRange && bestGuessValue !== null
+      ? capLineToRequest(statutoryInterestLineRaw, requestedReliefCeiling!, { lo: aiDamagesRange[0], hi: aiDamagesRange[1], best: bestGuessValue })
+      : statutoryInterestLineRaw;
+    const statutoryInterestNote = statutoryInterestLineRaw && !statutoryInterestLine
+      ? "Statutory interest is not added: the amount requested already includes interest, and the value above already reaches that amount."
+      : aiDamagesRange && mechanicalDamagesRange && !statutoryInterestLine
       ? ("reason" in interestRule ? `Statutory interest is not estimated: ${interestRule.reason}.` : "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.")
       : null;
 
@@ -3004,6 +3037,9 @@ async function handle(req: Request): Promise<Response> {
         // citations, shown beside the valuation (not folded into it).
         jurisdictionRules: jurisdictionRules(str(extractedFacts, "state"), category),
         statutoryInterest: statutoryInterestLine,
+        // v4.4.1: saved with backtest results so the interest cap can be replayed.
+        requestedReliefCeiling,
+        requestIncludesInterest,
         statutoryInterestNote,
         // Backtest callers get the run's estimated API cost so spending is
         // measured per run (Jeff, 2026-09-25, on API cost).

@@ -670,6 +670,7 @@
       si.formula ? "The rate is the statute's 2026 rate; earlier years may differ." : "",
       si.contractRateControls ? "A rate set in the lease or note usually controls instead." : "",
       si.filedDate ? `Runs from the filing date (${date(si.filedDate)}), as the statute provides.` : "",
+      typeof si.cappedByRequest === "number" ? `Limited so the value plus interest stays within the ${V.fmt(si.cappedByRequest)} requested, which already includes interest.` : "",
     ].filter(Boolean).join(" ");
     const skipped = (si.notComputed || []).length
       ? ` Not estimated for: ${si.notComputed.map((n) => `${e(n.label)} (${e(n.reason)})`).join("; ")}.`

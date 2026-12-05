@@ -102,3 +102,12 @@ One case in five was held out by a hash of its id before any run (`holdout: true
 2. **The scorer mirrors the requested-relief cap.** The live calculator caps what the user sees at the amount a party actually requested; the fees-excluded score now applies the same cap. That made IGCFCO a hit (capped exactly at the award) and Holcomb a miss (capped at the $130,000 requested, below the $133,900 awarded).
 
 Replayed on the saved runs: the 46 new cases go from 19 to 23 of 38 trial awards in range and 17 to 19 of 32 final outcomes (held-out 4 of 7); the original 25 are unchanged. Published scores stay tied to real runs; version 4.4's live results will be recorded on its next paid run.
+
+## Version 4.4.1 (2026-12-05): two fixes from the GSL interest-line run
+
+Jeff approved both after a free replay of the saved runs.
+
+1. **A claim not being pursued carries no value.** Each issue now carries `pursued`. The model sets it to false for a claim that is abandoned, withdrawn, dismissed, waived or outside the pending motion, and code gives that issue no range. It also takes no part in de-duplication or the one-sided check. The issue's figures are saved as `unpursuedFigures`. The second GSL run had priced "Future Rent Beyond the Pending Motion (Unpursued)" up to $333,310, and the requested-relief cap cut that back to $132,139. Only 3 saved runs priced such an issue. In the replay, GSL's best guess went back to the first run's level and 5th & Walnut's moved slightly toward the award.
+2. **Interest is not counted twice when the request already includes it.** The model states whether the amount requested includes interest, with a verbatim quote that must name interest. When the quote is verified, the value plus the statutory-interest line may not exceed the request. A request for "$X plus interest" leaves the line alone, as in Globe and Howard, where courts added interest on top. On GSL the line's top becomes $12,416.92, which is arithmetic on the itemized request, not a prediction.
+
+Scoring: from v4.4 on, a run's value is scored against the award minus the court's stated prejudgment interest when the award includes it, and the interest line against that interest (`interest` in the scored results). Earlier versions are scored as before.

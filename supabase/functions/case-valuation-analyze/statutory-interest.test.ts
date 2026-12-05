@@ -1,4 +1,4 @@
-import { type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled } from "./statutory-interest.ts";
+import { capLineToRequest, type PricedIssue, statutoryInterest, statutoryRule, verifyAccrual, verifyFiled, verifyRequestIncludesInterest } from "./statutory-interest.ts";
 import { alnumKey } from "./valuation-math.ts";
 
 function assert(cond: unknown, msg = "assertion failed"): asserts cond {
@@ -89,4 +89,24 @@ Deno.test("an opposing claim's interest is exposure, and the ceiling's cut carri
   assert(line.range[0] < 800000 * 0.18 && line.best < 850000 * 0.18, "opposing interest nets against");
   const capped = statutoryInterest([note()], ny, null, "2023-06-30", { lo: 500000 / 800000, hi: 0.5, best: 500000 / 850000 })!;
   assert(Math.abs(capped.range[1] - 1000000 * 0.09 * (730 / 365.25) * 0.5) < 2, `hi scaled ${capped.range}`);
+});
+
+Deno.test("a request includes interest only with a verified quote that names interest", () => {
+  const t = alnumKey("Smith averred that defendants owed $104,295.80 in overdue rent; $12,416.92 in prejudgment statutory interest; and $416.00 in court costs. The University requests judgment in the amount of $1,475,000, together with additional interest.");
+  assert(verifyRequestIncludesInterest({ includesInterest: true, quote: "$12,416.92 in prejudgment statutory interest" }, t), "itemized interest");
+  assert(!verifyRequestIncludesInterest({ includesInterest: true, quote: "$104,295.80 in overdue rent" }, t), "quote must name interest");
+  assert(!verifyRequestIncludesInterest({ includesInterest: true, quote: "$12,416.92 in prejudgment interest" }, t), "paraphrase");
+  assert(!verifyRequestIncludesInterest({ includesInterest: false, quote: "" }, t), "false");
+  assert(!verifyRequestIncludesInterest(null, t), "missing");
+});
+
+Deno.test("when the request includes interest, value plus line stays within it (GSL)", () => {
+  const ny = statutoryRule("NY");
+  assert("ratePct" in ny);
+  const line = { ...statutoryInterest([note()], ny, null, "2023-06-30")!, range: [14800, 19000] as [number, number], best: 15800 };
+  const capped = capLineToRequest(line, 132139.24, { lo: 90892.55, hi: 119722.32, best: 99064 })!;
+  assert(capped.range[1] === 12417 && capped.range[0] === 12417 && capped.best === 12417, `capped ${capped.range} ${capped.best}`);
+  assert(capped.cappedByRequest === 132139.24, "flagged");
+  assert(capLineToRequest(line, 400000, { lo: 90892.55, hi: 119722.32, best: 99064 }) === line, "room left: unchanged");
+  assert(capLineToRequest(line, 119722.32, { lo: 119722.32, hi: 119722.32, best: 119722.32 }) === null, "no room: no line");
 });

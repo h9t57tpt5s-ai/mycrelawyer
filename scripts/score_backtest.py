@@ -121,6 +121,19 @@ def score(record):
     p = record.get("prediction") or {}
     o = record["outcome"]
     main_award = o.get("amount")
+    final_amount = o.get("finalAmount")
+    # v4.4 on, the calculator shows statutory prejudgment interest as its own
+    # line beside the value. For those runs the value is scored against the
+    # award without the court's stated interest, and the line against that
+    # interest (2026-12-05, Jeff approved). Earlier runs are scored as before.
+    court_interest = o.get("interest") or {}
+    stated_pji = court_interest.get("prejudgment") if court_interest.get("status") == "stated" else None
+    separate_line = "statutoryInterest" in p
+    if separate_line and stated_pji is not None and court_interest.get("inAmount"):
+        if main_award is not None:
+            main_award = round(main_award - stated_pji, 2)
+        if final_amount is not None and (o.get("appellateChange") == "affirmed" or final_amount == o.get("amount")):
+            final_amount = round(final_amount - stated_pji, 2)
     fees = o.get("attorneysFeesAtTrial") or 0
     all_in_actual = (main_award or 0) + fees if main_award is not None else None
     top = p.get("damagesRange")
@@ -140,7 +153,6 @@ def score(record):
     def err(pred, x):
         return None if pred is None or not x else round((pred - x) / x, 3)
 
-    final_amount = o.get("finalAmount")
     version = p.get("analysisVersion") or "v1"
     best_ex = ex_fee_best(p.get("issues") or [], version) if exf else None
     final_hit = inside(exf, final_amount)
@@ -172,6 +184,14 @@ def score(record):
             "predictedRange": top, "bestGuess": best, "actual": all_in_actual,
             "hit": inside(top, all_in_actual), "bestGuessError": err(best, all_in_actual),
         },
+        # The statutory-interest line against the court's stated prejudgment
+        # interest (runs from v4.4 on; None when either side has no figure).
+        **({"interest": {"predictedRange": (p.get("statutoryInterest") or {}).get("range"),
+                      "bestGuess": (p.get("statutoryInterest") or {}).get("best"),
+                      "actual": stated_pji,
+                      "hit": inside((p.get("statutoryInterest") or {}).get("range"), stated_pji),
+                      "bestGuessError": err((p.get("statutoryInterest") or {}).get("best"), stated_pji),
+                      "note": p.get("statutoryInterestNote")}} if separate_line else {}),
         "outcomeDescription": scrub(o.get("description"), record["id"]),
         "appellateChange": o.get("appellateChange"),
     }

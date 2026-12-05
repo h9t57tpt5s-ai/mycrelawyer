@@ -112,7 +112,9 @@ def summarize(analysis):
              "claimant": i.get("claimant"), "liabilityStatus": i.get("liabilityStatus"), "supportedCeiling": i.get("supportedCeiling"),
              "kind": i.get("kind"), "claimType": i.get("claimType"), "strength": i.get("strength"),
              "figures": i.get("figures"), "droppedFigures": i.get("droppedFigures"), "basis": i.get("basis"),
-             "interest": i.get("interest"), "accrual": i.get("accrual")}
+             "interest": i.get("interest"), "accrual": i.get("accrual"),
+             # v4.4.1: claims the model marked as not pursued carry no value.
+             "pursued": i.get("pursued"), "unpursuedFigures": i.get("unpursuedFigures")}
             for i in analysis.get("issues", [])
         ],
         "citationCoverage": analysis.get("citationCoverage"),
@@ -128,6 +130,10 @@ def summarize(analysis):
         # saying why there is none), scored against outcome.interest.
         "statutoryInterest": analysis.get("statutoryInterest"),
         "statutoryInterestNote": analysis.get("statutoryInterestNote"),
+        # v4.4.1: the request the range is capped at, and whether it already
+        # includes interest (which limits the interest line).
+        "requestedReliefCeiling": analysis.get("requestedReliefCeiling"),
+        "requestIncludesInterest": analysis.get("requestIncludesInterest"),
     }
 
 
