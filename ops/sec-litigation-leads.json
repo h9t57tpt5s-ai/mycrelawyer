@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-04T21:28:20+00:00",
+ "updatedAt": "2026-12-05T21:15:58+00:00",
  "about": "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "0001628280-26-077489:freitxpantheracquisitionex.htm",
+   "company": "Nuveen Farmland REIT",
+   "cik": "2085428",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "periodEnding": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2085428/000162828026077489/freitxpantheracquisitionex.htm",
+   "phrases": [
+    "appointment of a receiver"
+   ],
+   "excerpts": [
+    "The consummation of the transaction contemplated by this Agreement will not render such Seller insolvent or constitute a fraudulent conveyance or fraudulent transfer under any applicable law; Seller has not made any general assignment for the benefit of Seller\u2019s creditors; no proceeding seeking (i) relief for Seller under any bankruptcy or insolvency law, (ii) 5 the rearrangement or readjustment of Seller\u2019s debt, (iii) the appointment of a receiver, custodian, liquidator or trustee to take possession of substantially all of the assets of Seller, or (iv) the liquidation of Seller has been commenced, is planned by Seller or has been threatened by any other person or entity. 9.1.5. Except to the extent disclosed in writing and either remediated or resolved to no further action, and which, in any case, would not cause a material adverse effect on the Property or its operation, to Seller\u2019s knowledge, Seller has received no written notice from any governmental authority that the Property is in violation of any federal, state or local law, ordinance or regulation (\u201c Applicable Laws \u201d) and to Seller\u2019s knowledge, neither the Seller nor the Property are in violation of any Applicable Laws."
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-05"
+  },
   {
    "key": "0000003545-26-000054:amendedandrestatedleaseagr.htm",
    "company": "ALICO, INC.  (ALCO)",
