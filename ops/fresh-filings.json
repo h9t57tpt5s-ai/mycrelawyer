@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:55:43+00:00",
+ "updatedAt": "2026-12-05T03:50:49+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -11,6 +11,17 @@
    "docketUrl": "https://www.courtlistener.com/docket/75330230/beach-property-ventures-llc/",
    "docketId": 75330230,
    "slug": "beach-property-ventures-llc-flmb-8-26-bk-11048",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "5353 Round Meadow Road, LLC",
+   "court": "United States Bankruptcy Court, C.D. California",
+   "courtId": "cacb",
+   "docketNumber": "1:26-bk-12648",
+   "dateFiled": "2026-12-04",
+   "docketUrl": "https://www.courtlistener.com/docket/75333455/5353-round-meadow-road-llc/",
+   "docketId": 75333455,
+   "slug": "5353-round-meadow-road-llc-cacb-1-26-bk-12648",
    "type": "Chapter 11 petition"
   },
   {
@@ -165,94 +176,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/",
    "docketId": 75281234,
    "slug": "127-lakes-rd-llc-nysb-26-36277",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Westpoint Village Shopping Center I, LLC",
-   "court": "United States Bankruptcy Court, D. South Carolina",
-   "courtId": "scb",
-   "docketNumber": "26-05582",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75243795/westpoint-village-shopping-center-i-llc/",
-   "docketId": 75243795,
-   "slug": "westpoint-village-shopping-center-i-llc-scb-26-05582",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "West End Hotel, LLC",
-   "court": "United States Bankruptcy Court, N.D. Texas",
-   "courtId": "txnb",
-   "docketNumber": "26-50475",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75244034/west-end-hotel-llc/",
-   "docketId": 75244034,
-   "slug": "west-end-hotel-llc-txnb-26-50475",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "G & K Covenant Properties, LLC",
-   "court": "United States Bankruptcy Court, N.D. Georgia",
-   "courtId": "ganb",
-   "docketNumber": "26-66165",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75251775/g-k-covenant-properties-llc/",
-   "docketId": 75251775,
-   "slug": "g-k-covenant-properties-llc-ganb-26-66165",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "G & K Covenant Properties II, LLC",
-   "court": "United States Bankruptcy Court, N.D. Georgia",
-   "courtId": "ganb",
-   "docketNumber": "26-66166",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75251997/g-k-covenant-properties-ii-llc/",
-   "docketId": 75251997,
-   "slug": "g-k-covenant-properties-ii-llc-ganb-26-66166",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Crown Property LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "1-26-45542",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75256437/crown-property-llc/",
-   "docketId": 75256437,
-   "slug": "crown-property-llc-nyeb-1-26-45542",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "A.J.M.D. Realty, LLC",
-   "court": "United States Bankruptcy Court, M.D. Georgia",
-   "courtId": "gamb",
-   "docketNumber": "26-11312",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75242078/ajmd-realty-llc/",
-   "docketId": 75242078,
-   "slug": "a-j-m-d-realty-llc-gamb-26-11312",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "5410 Springfield, LLC",
-   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
-   "courtId": "paeb",
-   "docketNumber": "26-15083",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75252848/5410-springfield-llc/",
-   "docketId": 75252848,
-   "slug": "5410-springfield-llc-paeb-26-15083",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "495 North Ave LLC",
-   "court": "United States Bankruptcy Court, N.D. Georgia",
-   "courtId": "ganb",
-   "docketNumber": "26-66126",
-   "dateFiled": "2026-11-30",
-   "docketUrl": "https://www.courtlistener.com/docket/75241601/495-north-ave-llc/",
-   "docketId": 75241601,
-   "slug": "495-north-ave-llc-ganb-26-66126",
    "type": "Chapter 11 petition"
   }
  ]

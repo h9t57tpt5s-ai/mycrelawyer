@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-05T03:46:26+00:00",
+  "window": [
+   "2026-12-02",
+   "2026-12-05"
+  ],
+  "sources": {
+   "courtlistener": 76,
+   "sec_edgar": 39,
+   "Hillsborough FL": 5,
+   "Harris County TX justice courts": 6
+  },
+  "stored": 126,
+  "newMatches": 0,
+  "emailsSent": 0,
+  "emailsFailed": 0,
+  "slackSent": 0,
+  "slackFailed": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
   "at": "2026-12-04T19:52:08+00:00",
   "window": [
    "2026-12-01",
@@ -1867,27 +1888,6 @@
    "Harris County TX justice courts": 2
   },
   "stored": 104,
-  "newMatches": 0,
-  "emailsSent": 0,
-  "emailsFailed": 0,
-  "slackSent": 0,
-  "slackFailed": 0,
-  "errors": [],
-  "ok": true
- },
- {
-  "at": "2026-10-21T00:48:46+00:00",
-  "window": [
-   "2026-10-18",
-   "2026-10-21"
-  ],
-  "sources": {
-   "courtlistener": 38,
-   "sec_edgar": 10,
-   "Hillsborough FL": 6,
-   "Harris County TX justice courts": 2
-  },
-  "stored": 56,
   "newMatches": 0,
   "emailsSent": 0,
   "emailsFailed": 0,

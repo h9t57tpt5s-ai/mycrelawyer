@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-04T19:56:38+00:00",
+ "updatedAt": "2026-12-05T03:51:36+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "264100535410",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-04",
+   "caseName": "Megacenter Willowbrook, LLC v. Willowbrook Padel Social Club, LLC",
+   "plaintiffs": [
+    "Megacenter Willowbrook, LLC"
+   ],
+   "defendants": [
+    "Willowbrook Padel Social Club, LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "megacenter-willowbrook-llc-v-willowbrook-padel-social-club-llc-tx-harris-264100535410"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",

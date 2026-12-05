@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-04T19:55:43+00:00",
+ "updatedAt": "2026-12-05T03:50:49+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Keystone Properties L.L.C. v. City of Jacksonville",
+   "court": "District Court, M.D. Florida",
+   "courtId": "flmd",
+   "docketNumber": "3:26-cv-03429",
+   "dateFiled": "2026-12-04",
+   "docketUrl": "https://www.courtlistener.com/docket/75333586/keystone-properties-llc-v-city-of-jacksonville/",
+   "docketId": 75333586,
+   "suitNature": "",
+   "cause": "",
+   "slug": "keystone-properties-l-l-c-v-city-of-jacksonville-flmd-3-26-cv-03429",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "EIXO 210 Series LLC as Trustee of the 26JUL - Branch Post 10530 Land Trust v. Department of Housing and Urban Development",
+   "court": "District Court, W.D. Texas",
+   "courtId": "txwd",
+   "docketNumber": "5:26-cv-07455",
+   "dateFiled": "2026-12-04",
+   "docketUrl": "https://www.courtlistener.com/docket/75334034/eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-trust/",
+   "docketId": 75334034,
+   "suitNature": "",
+   "cause": "",
+   "slug": "eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-tru-txwd-5-26-cv-07455",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "CLEMSON REALTY, INC. v. United States",
    "court": "United States Court of Federal Claims",
