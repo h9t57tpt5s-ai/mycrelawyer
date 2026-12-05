@@ -189,7 +189,9 @@ def score(record):
         **({"interest": {"predictedRange": (p.get("statutoryInterest") or {}).get("range"),
                       "bestGuess": (p.get("statutoryInterest") or {}).get("best"),
                       "actual": stated_pji,
-                      "hit": inside((p.get("statutoryInterest") or {}).get("range"), stated_pji),
+                      # The line is rounded to whole dollars; allow that rounding.
+                      "hit": inside([x + d for x, d in zip((p.get("statutoryInterest") or {}).get("range"), (-1, 1))]
+                                    if (p.get("statutoryInterest") or {}).get("range") else None, stated_pji),
                       "bestGuessError": err((p.get("statutoryInterest") or {}).get("best"), stated_pji),
                       "note": p.get("statutoryInterestNote")}} if separate_line else {}),
         "outcomeDescription": scrub(o.get("description"), record["id"]),
