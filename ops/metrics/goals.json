@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T15:40:39+00:00",
+ "generatedAt": "2026-12-05T21:59:34+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 549,
-    "googleLandings7": 205,
-    "visits28": 1679,
-    "visits7Adjusted": 511
+    "visits7": 555,
+    "googleLandings7": 229,
+    "visits28": 1685,
+    "visits7Adjusted": 510
    },
    "targets": {
     "visits7": 350,
@@ -30,12 +30,12 @@
    ],
    "gap": 0.25,
    "metrics": {
-    "signUps7": 7,
+    "signUps7": 8,
     "follows7": 0,
     "newsletterSignups7": 4,
-    "multiPageRate7": 0.1129,
+    "multiPageRate7": 0.1045,
     "contactSends7": 2,
-    "multiPageRate7Adjusted": 0.1096,
+    "multiPageRate7Adjusted": 0.1137,
     "botFlaggedDays7": []
    },
    "targets": {

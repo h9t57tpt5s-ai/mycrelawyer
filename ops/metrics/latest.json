@@ -1,74 +1,76 @@
 {
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T22:09:24+00:00",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T21:59:34+00:00",
  "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
  "last1Day": {
-  "visits": 74,
-  "pageViews": 84,
-  "multiPageVisits": 4,
-  "multiPageRate": 0.0541,
+  "visits": 44,
+  "pageViews": 59,
+  "multiPageVisits": 6,
+  "multiPageRate": 0.1364,
   "funnel": {
-   "viewedAMatter": 36,
+   "viewedAMatter": 15,
    "sawSignInPrompt": 0,
-   "openedSignIn": 0,
-   "signedUpOrIn": 0,
-   "readFullWriteUp": 36,
+   "openedSignIn": 2,
+   "signedUpOrIn": 1,
+   "readFullWriteUp": 15,
    "clickedWatchlist": 0,
    "shared": 0
   },
-  "signUps": 0,
+  "signUps": 1,
   "follows": 0,
   "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 3,
+  "sourceClicks": 5,
   "searches": 0,
   "byEvent": {
-   "page_view": 48,
-   "full_read": 37,
-   "matter_page_view": 36,
-   "source_click": 3,
-   "panel_open": 1
+   "page_view": 44,
+   "matter_page_view": 15,
+   "full_read": 15,
+   "source_click": 5,
+   "signin_open": 2,
+   "signup": 1,
+   "magic_link_sent": 1
   },
   "topPages": [
    [
-    "/matters/live-376.html",
-    11
+    "/markets/houston.html",
+    4
    ],
    [
     "/litigation.html",
-    6
+    4
+   ],
+   [
+    "/federal-cases/united-states-v-w-and-m-development-llc-mdd-8-26-po-04624.html",
+    4
+   ],
+   [
+    "/federal-cases/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc-paed-2-26-cv-09163.html",
+    4
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    3
+   ],
+   [
+    "/markets/los-angeles.html",
+    2
+   ],
+   [
+    "/matters/live-376.html",
+    2
+   ],
+   [
+    "/algorithmic-pricing-manager-guide.html",
+    2
+   ],
+   [
+    "/matters/live-222.html",
+    2
    ],
    [
     "/distress-radar.html",
-    4
-   ],
-   [
-    "/matters/live-357.html",
-    4
-   ],
-   [
-    "/cmbs-watch.html",
-    4
-   ],
-   [
-    "/texas-foreclosures.html",
-    3
-   ],
-   [
-    "/company-communityamerica-credit-union.html",
-    3
-   ],
-   [
-    "/",
-    3
-   ],
-   [
-    "/matters/live-109.html",
-    3
-   ],
-   [
-    "/properties/10440-south-dr-houston-tx.html",
-    3
+    2
    ]
   ],
   "toolViews": {
@@ -76,103 +78,107 @@
    "lease-clause-redline": 0,
    "settlement-benchmarks": 0,
    "litigation-index": 0,
-   "-tracker": 0
+   "-tracker": 3
   },
   "landingReferrers": [
    [
-    "direct or unknown",
-    40
-   ],
-   [
     "google.com",
-    23
+    28
    ],
    [
-    "bing.com",
-    7
-   ],
-   [
-    "search.yahoo.com",
-    3
+    "direct or unknown",
+    8
    ],
    [
     "utm:chatgpt.com",
+    5
+   ],
+   [
+    "search.yahoo.com",
+    1
+   ],
+   [
+    "duckduckgo.com",
+    1
+   ],
+   [
+    "bing.com",
     1
    ]
   ],
   "topMatters": [
    [
     "live-376",
-    11
+    2
    ],
    [
-    "live-357",
-    4
+    "live-222",
+    2
    ],
    [
-    "live-109",
-    3
+    "live-262",
+    1
+   ],
+   [
+    "live-448",
+    1
+   ],
+   [
+    "live-236",
+    1
+   ],
+   [
+    "live-429",
+    1
+   ],
+   [
+    "live-265",
+    1
+   ],
+   [
+    "live-129",
+    1
+   ],
+   [
+    "live-197",
+    1
    ],
    [
     "live-274",
-    2
-   ],
-   [
-    "live-004",
-    2
-   ],
-   [
-    "live-201",
-    2
-   ],
-   [
-    "live-436",
-    1
-   ],
-   [
-    "live-215",
-    1
-   ],
-   [
-    "live-055",
-    1
-   ],
-   [
-    "live-368",
     1
    ]
   ]
  },
  "last7Days": {
-  "visits": 549,
-  "pageViews": 698,
-  "multiPageVisits": 62,
-  "multiPageRate": 0.1129,
+  "visits": 555,
+  "pageViews": 709,
+  "multiPageVisits": 58,
+  "multiPageRate": 0.1045,
   "funnel": {
-   "viewedAMatter": 193,
+   "viewedAMatter": 205,
    "sawSignInPrompt": 0,
-   "openedSignIn": 5,
-   "signedUpOrIn": 7,
-   "readFullWriteUp": 193,
+   "openedSignIn": 7,
+   "signedUpOrIn": 8,
+   "readFullWriteUp": 205,
    "clickedWatchlist": 0,
    "shared": 2
   },
-  "signUps": 7,
+  "signUps": 8,
   "follows": 0,
   "newsletterSignups": 4,
   "contactSends": 2,
-  "sourceClicks": 43,
+  "sourceClicks": 46,
   "searches": 6,
   "byEvent": {
-   "page_view": 505,
-   "full_read": 213,
-   "matter_page_view": 193,
-   "source_click": 43,
+   "page_view": 504,
+   "full_read": 225,
+   "matter_page_view": 205,
+   "source_click": 46,
    "panel_open": 20,
-   "signup": 7,
+   "signup": 8,
+   "signin_open": 7,
    "search": 6,
-   "signin_open": 5,
-   "magic_link_sent": 3,
+   "magic_link_sent": 4,
    "contact_submit": 2,
    "share": 2,
    "signin": 1,
@@ -181,7 +187,7 @@
   "topPages": [
    [
     "/litigation.html",
-    92
+    82
    ],
    [
     "/distress-radar.html",
@@ -196,27 +202,27 @@
     18
    ],
    [
-    "/texas-foreclosures.html",
-    15
+    "/data-center-litigation-tracker.html",
+    16
    ],
    [
-    "/data-center-litigation-tracker.html",
-    13
+    "/texas-foreclosures.html",
+    14
    ],
    [
     "/matters/live-376.html",
-    11
+    13
    ],
    [
     "/matters/live-265.html",
-    10
+    11
    ],
    [
     "/cmbs-watch.html",
     9
    ],
    [
-    "/cmbs/the-wymore-360-altamonte-springs-fl-foreclosure-2026-09.html",
+    "/matters/live-109.html",
     7
    ]
   ],
@@ -225,20 +231,20 @@
    "lease-clause-redline": 2,
    "settlement-benchmarks": 0,
    "litigation-index": 4,
-   "-tracker": 14
+   "-tracker": 17
   },
   "landingReferrers": [
    [
-    "direct or unknown",
-    231
+    "google.com",
+    229
    ],
    [
-    "google.com",
-    205
+    "direct or unknown",
+    222
    ],
    [
     "utm:chatgpt.com",
-    73
+    63
    ],
    [
     "bing.com",
@@ -246,15 +252,11 @@
    ],
    [
     "search.yahoo.com",
-    5
+    6
    ],
    [
     "duckduckgo.com",
-    4
-   ],
-   [
-    "ecosia.org",
-    2
+    5
    ],
    [
     "hoteliertimes.com",
@@ -267,16 +269,20 @@
    [
     "perplexity.ai",
     1
+   ],
+   [
+    "safe.menlosecurity.com",
+    1
    ]
   ],
   "topMatters": [
    [
     "live-376",
-    11
+    13
    ],
    [
     "live-265",
-    10
+    11
    ],
    [
     "live-228",
@@ -299,50 +305,50 @@
     6
    ],
    [
+    "live-173",
+    6
+   ],
+   [
     "live-226",
     5
    ],
    [
-    "live-173",
-    5
-   ],
-   [
-    "live-471",
+    "live-448",
     5
    ]
   ]
  },
  "last28Days": {
-  "visits": 1679,
-  "pageViews": 2334,
-  "multiPageVisits": 206,
-  "multiPageRate": 0.1227,
+  "visits": 1685,
+  "pageViews": 2351,
+  "multiPageVisits": 209,
+  "multiPageRate": 0.124,
   "funnel": {
    "viewedAMatter": 776,
    "sawSignInPrompt": 29,
-   "openedSignIn": 19,
-   "signedUpOrIn": 20,
+   "openedSignIn": 21,
+   "signedUpOrIn": 21,
    "readFullWriteUp": 750,
    "clickedWatchlist": 0,
    "shared": 2
   },
-  "signUps": 16,
+  "signUps": 17,
   "follows": 0,
   "newsletterSignups": 9,
   "contactSends": 2,
-  "sourceClicks": 92,
+  "sourceClicks": 95,
   "searches": 22,
   "byEvent": {
-   "page_view": 1519,
-   "full_read": 958,
-   "matter_page_view": 815,
+   "page_view": 1537,
+   "full_read": 957,
+   "matter_page_view": 814,
    "panel_open": 174,
-   "source_click": 92,
+   "source_click": 95,
    "gate_shown": 29,
    "search": 22,
-   "signin_open": 20,
-   "signup": 16,
-   "magic_link_sent": 7,
+   "signin_open": 22,
+   "signup": 17,
+   "magic_link_sent": 8,
    "signin": 3,
    "contact_submit": 2,
    "share": 2,
@@ -351,23 +357,23 @@
   "topPages": [
    [
     "/litigation.html",
-    254
+    247
    ],
    [
     "/",
-    127
+    123
    ],
    [
     "/distress-radar.html",
-    87
+    89
    ],
    [
     "/matters/live-221.html",
-    68
+    66
    ],
    [
     "/matters/live-265.html",
-    50
+    51
    ],
    [
     "/data-center-litigation-tracker.html",
@@ -400,27 +406,27 @@
   "landingReferrers": [
    [
     "google.com",
-    731
+    745
    ],
    [
     "direct or unknown",
-    649
+    633
    ],
    [
     "utm:chatgpt.com",
-    195
+    200
    ],
    [
     "bing.com",
-    43
+    44
    ],
    [
     "duckduckgo.com",
-    13
+    14
    ],
    [
     "search.yahoo.com",
-    11
+    12
    ],
    [
     "utm:defebdxfg",
@@ -446,15 +452,15 @@
    ],
    [
     "live-221",
-    68
+    66
    ],
    [
     "live-265",
-    50
+    51
    ],
    [
     "live-266",
-    44
+    43
    ],
    [
     "live-208",
@@ -462,11 +468,11 @@
    ],
    [
     "live-376",
-    29
+    31
    ],
    [
     "live-205",
-    28
+    29
    ],
    [
     "live-137",
@@ -503,21 +509,21 @@
   "freshness": {
    "matters": 385,
    "newestMatterAdded": "2026-12-03",
-   "daysSinceNewestMatter": 1,
-   "ch11Petitions": 233,
+   "daysSinceNewestMatter": 2,
+   "ch11Petitions": 234,
    "newestCh11Petition": "2026-12-04",
-   "daysSinceNewestCh11": 0,
-   "federalSuits": 167,
-   "newestFederalSuit": "2026-12-03",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 169,
+   "newestFederalSuit": "2026-12-04",
    "daysSinceNewestSuit": 1
   },
-  "pagesChecked": 1022
+  "pagesChecked": 1025
  },
  "pipelines": {
-  "chapter11Petitions": 233,
-  "federalSuits": 167,
-  "secLeads": 73,
+  "chapter11Petitions": 234,
+  "federalSuits": 169,
+  "secLeads": 74,
   "wireLeads": 6,
-  "leadsHandled": 978
+  "leadsHandled": 995
  }
 }
