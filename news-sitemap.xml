@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-480.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Tompkins, Inc. v. WLAJ-TV, LLC: Federal Judge Rejects Landlord's $1.713 Million Suit Over a 1,007-Foot TV Tower Site in Rives Junction, Michigan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-479.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
