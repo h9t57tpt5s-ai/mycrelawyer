@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T18:22:07+00:00",
+ "updatedAt": "2026-12-05T18:20:27+00:00",
  "source": "CourtListener RECAP archive (federal courts only): orders, judgments, dismissals and closings on recent federal lawsuits over commercial real estate. Entries appear when CourtListener receives them, so some are late or missing.",
  "errors": [],
  "dockets": {
@@ -2549,6 +2549,20 @@
   "75076393": {
    "entries": [
     {
+     "date": "2026-12-04",
+     "number": 18,
+     "text": "Order Reassigning Case",
+     "url": "https://www.courtlistener.com/docket/75076393/18/mian-rental-properties-vii-llc-v-great-american-es-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-04",
+     "number": 16,
+     "text": "Order Setting Deadline/Hearing AND ~Util - Case Reopened",
+     "url": "https://www.courtlistener.com/docket/75076393/16/mian-rental-properties-vii-llc-v-great-american-es-insurance-company/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-02",
      "number": 14,
      "text": "Order Setting Deadline/Hearing",
@@ -2591,13 +2605,13 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "mian-rental-properties-vii-llc-v-great-american-e-s-insurance-company-txnd-4-26-cv-01417",
    "court": "N.D. Tex.",
    "docketNumber": "4:26-cv-01417",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75076393/mian-rental-properties-vii-llc-v-great-american-es-insurance-company/",
-   "lastEntryDate": "2026-12-02"
+   "lastEntryDate": "2026-12-04"
   },
   "75079246": {
    "entries": [
@@ -2623,7 +2637,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "house-plan-zone-llc-v-kobeck-properties-llc-almd-3-26-cv-00934",
    "court": "M.D. Ala.",
    "docketNumber": "3:26-cv-00934",
@@ -2633,7 +2647,7 @@
   },
   "75079328": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "watercress-hotel-associates-llc-v-uponor-inc-alnd-5-26-cv-02218",
    "court": "N.D. Ala.",
    "docketNumber": "5:26-cv-02218",
@@ -2643,7 +2657,7 @@
   },
   "75080489": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "state-farm-fire-and-casualty-company-v-762-properties-llc-mied-2-26-cv-14247",
    "court": "E.D. Mich.",
    "docketNumber": "2:26-cv-14247",
@@ -2703,7 +2717,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "ghost-hotels-llc-v-zurich-american-insurance-company-cod-1-26-cv-05898",
    "court": "D. Colo.",
    "docketNumber": "1:26-cv-05898",
@@ -2742,7 +2756,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "jcer-properties-llc-v-safeco-insurance-company-of-america-wawd-2-26-cv-04314",
    "court": "W.D. Wash.",
    "docketNumber": "2:26-cv-04314",
@@ -2752,7 +2766,7 @@
   },
   "75086313": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "bsd-capital-inc-v-la-plaza-hospitality-llc-wawd-2-26-cv-04317",
    "court": "W.D. Wash.",
    "docketNumber": "2:26-cv-04317",
@@ -2770,7 +2784,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "endeavor-real-estate-group-ltd-v-endeavor-group-real-estate-llc-txnd-4-26-cv-01432",
    "court": "N.D. Tex.",
    "docketNumber": "4:26-cv-01432",
@@ -2780,7 +2794,7 @@
   },
   "75092379": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "phoenix-associates-inc-v-smg-land-development-llc-wvsd-2-26-cv-00719",
    "court": "S.D.W. Va",
    "docketNumber": "2:26-cv-00719",
@@ -2805,7 +2819,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "rockefeller-photos-llc-v-selinsgrove-hotel-inc-pamd-4-26-cv-03315",
    "court": "M.D. Penn.",
    "docketNumber": "4:26-cv-03315",
@@ -2823,7 +2837,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "autozone-development-llc-v-frisco-station-llc-arwd-5-26-cv-05315",
    "court": "W.D. Ark.",
    "docketNumber": "5:26-cv-05315",
@@ -2855,7 +2869,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "calistoga-wine-llc-v-one-true-vine-llc-cand-3-26-cv-13460",
    "court": "N.D. Cal.",
    "docketNumber": "3:26-cv-13460",
@@ -2865,7 +2879,7 @@
   },
   "75097037": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "web-water-development-association-inc-v-agc-chemicals-americas-inc-scd-2-26-cv-05590",
    "court": "D.S.C.",
    "docketNumber": "2:26-cv-05590",
@@ -2875,7 +2889,7 @@
   },
   "75097390": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "the-property-maintenance-group-llc-v-township-of-maplewood-njd-2-26-cv-14547",
    "court": "D.N.J.",
    "docketNumber": "2:26-cv-14547",
@@ -2914,7 +2928,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "chisholm-properties-south-beach-inc-v-evanston-insurance-company-flsd-1-26-cv-28014",
    "court": "S.D. Fla.",
    "docketNumber": "1:26-cv-28014",
@@ -2924,7 +2938,7 @@
   },
   "75103401": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "turtle-hughes-inc-v-halo-development-llc-njd-2-26-cv-14602",
    "court": "D.N.J.",
    "docketNumber": "2:26-cv-14602",
@@ -2963,7 +2977,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "endeavor-real-estate-group-ltd-v-endeavor-group-real-estate-llc-txnd-4-26-cv-01449",
    "court": "N.D. Tex.",
    "docketNumber": "4:26-cv-01449",
@@ -3009,7 +3023,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "centaur-properties-llc-v-united-states-fire-insurance-co-nysd-1-26-cv-09900",
    "court": "S.D.N.Y.",
    "docketNumber": "1:26-cv-09900",
@@ -3027,7 +3041,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "dutch-plaza-properties-ltd-v-poggenpohl-u-s-inc-txsd-4-26-cv-09916",
    "court": "S.D. Tex.",
    "docketNumber": "4:26-cv-09916",
@@ -3045,7 +3059,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "norfolk-southern-railway-company-v-peco-energy-company-paed-2-26-cv-08680",
    "court": "E.D. Pa.",
    "docketNumber": "2:26-cv-08680",
@@ -3055,7 +3069,7 @@
   },
   "75113915": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "tomorrow-real-estate-llc-v-landair-transport-inc-pawd-2-26-cv-02443",
    "court": "W.D. Pa.",
    "docketNumber": "2:26-cv-02443",
@@ -3073,7 +3087,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "u-s-bank-trust-national-association-v-12th-street-equity-llc-paed-2-26-cv-08731",
    "court": "E.D. Pa.",
    "docketNumber": "2:26-cv-08731",
@@ -3091,7 +3105,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "dynamo-capital-reit-i-llc-v-gulfside-getaways-llc-flmd-8-26-cv-03488",
    "court": "M.D. Fla.",
    "docketNumber": "8:26-cv-03488",
@@ -3109,7 +3123,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "aldara-apartment-associates-llc-v-owners-insurance-company-utd-2-26-cv-01127",
    "court": "D. Utah",
    "docketNumber": "2:26-cv-01127",
@@ -3127,7 +3141,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "wilmington-trust-national-association-as-trustee-for-the-benefit-of-th-nysd-1-26-cv-10069",
    "court": "S.D.N.Y.",
    "docketNumber": "1:26-cv-10069",
@@ -3137,7 +3151,7 @@
   },
   "75131636": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "wingate-inns-international-inc-v-rizzk-lodging-llc-njd-2-26-cv-14816",
    "court": "D.N.J.",
    "docketNumber": "2:26-cv-14816",
@@ -3155,7 +3169,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "wilmington-trust-national-association-as-trustee-for-the-benefit-of-th-nysd-1-26-cv-10097",
    "court": "S.D.N.Y.",
    "docketNumber": "1:26-cv-10097",
@@ -3187,7 +3201,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "pavitt-family-vineyards-llc-v-one-true-vine-llc-cand-3-26-cv-13990",
    "court": "N.D. Cal.",
    "docketNumber": "3:26-cv-13990",
@@ -3197,7 +3211,7 @@
   },
   "75133589": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "greentree-hospitality-group-incorporated-v-south-central-realty-invest-azd-2-26-cv-10546",
    "court": "D. Ariz.",
    "docketNumber": "2:26-cv-10546",
@@ -3215,7 +3229,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "brookville-gardens-development-llc-v-nef-fre-affordable-housing-fund-l-msnd-3-26-cv-00371",
    "court": "N.D. Miss.",
    "docketNumber": "3:26-cv-00371",
@@ -3233,7 +3247,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "jcap-magellan-fund-llc-v-two-good-sons-inc-ned-7-26-cv-05022",
    "court": "D. Neb.",
    "docketNumber": "7:26-cv-05022",
@@ -3251,7 +3265,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "district-of-columbia-v-innercity-collaborative-community-development-c-dcd-1-26-cv-04153",
    "court": "D.D.C.",
    "docketNumber": "1:26-cv-04153",
@@ -3261,7 +3275,7 @@
   },
   "75163772": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "signature-associates-inc-v-westbelt-country-property-ltd-mied-2-26-cv-14443",
    "court": "E.D. Mich.",
    "docketNumber": "2:26-cv-14443",
@@ -3271,6 +3285,13 @@
   },
   "75168985": {
    "entries": [
+    {
+     "date": "2026-12-04",
+     "number": null,
+     "text": "Order on Letter Request",
+     "url": "https://www.courtlistener.com/docket/75168985/cooperstown-properties-llc-v-redbird-capital-partners-management-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-03",
      "number": null,
@@ -3300,17 +3321,17 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "cooperstown-properties-llc-v-redbird-capital-partners-management-llc-nynd-6-26-mc-00041",
    "court": "N.D.N.Y.",
    "docketNumber": "6:26-mc-00041",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75168985/cooperstown-properties-llc-v-redbird-capital-partners-management-llc/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-04"
   },
   "75169788": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "ot-p-real-estate-holdings-llc-v-ace-fire-underwriters-insurance-compan-txsd-4-26-cv-10257",
    "court": "S.D. Tex.",
    "docketNumber": "4:26-cv-10257",
@@ -3320,7 +3341,7 @@
   },
   "75170013": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "vl-development-llc-v-united-states-of-america-department-of-treasury-ilnd-1-26-cv-14686",
    "court": "N.D. Ill.",
    "docketNumber": "1:26-cv-14686",
@@ -3345,7 +3366,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "terra-enabling-developers-inc-v-garmin-international-inc-cand-3-26-cv-14725",
    "court": "N.D. Cal.",
    "docketNumber": "3:26-cv-14725",
@@ -3363,7 +3384,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "fisherville-properties-llc-v-united-states-liability-insurance-company-wied-1-26-cv-02188",
    "court": "E.D. Wis.",
    "docketNumber": "1:26-cv-02188",
@@ -3373,7 +3394,7 @@
   },
   "75238749": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "wells-fargo-bank-national-association-v-866-3rd-retail-owner-llc-nysd-1-26-cv-10486",
    "court": "S.D.N.Y.",
    "docketNumber": "1:26-cv-10486",
@@ -3383,7 +3404,7 @@
   },
   "75241709": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "pittsburg-tank-tower-group-inc-v-perc-development-llc-lawd-6-26-cv-05008",
    "court": "W.D. La.",
    "docketNumber": "6:26-cv-05008",
@@ -3393,7 +3414,7 @@
   },
   "75243551": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "p-r-properties-and-design-llc-v-ace-funding-source-llc-nysd-1-26-cv-10505",
    "court": "S.D.N.Y.",
    "docketNumber": "1:26-cv-10505",
@@ -3418,7 +3439,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "southern-charm-eatery-llc-v-nnn-reit-lp-ohnd-5-26-cv-03146",
    "court": "N.D. Ohio",
    "docketNumber": "5:26-cv-03146",
@@ -3428,7 +3449,7 @@
   },
   "75252106": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "jetall-croix-properties-lp-v-security-state-bank-trust-txsd-4-26-cv-10360",
    "court": "S.D. Tex.",
    "docketNumber": "4:26-cv-10360",
@@ -3438,7 +3459,7 @@
   },
   "75253467": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "schottenstein-realty-llc-v-jaguar-land-rover-north-america-llc-ohsd-2-26-cv-01752",
    "court": "S.D. Ohio",
    "docketNumber": "2:26-cv-01752",
@@ -3448,7 +3469,7 @@
   },
   "75259517": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "united-states-v-w-and-m-development-llc-mdd-8-26-po-04624",
    "court": "D. Maryland",
    "docketNumber": "8:26-po-04624",
@@ -3458,7 +3479,7 @@
   },
   "75259670": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "united-states-v-w-and-m-development-llc-mdd-8-26-po-04624",
    "court": "D. Maryland",
    "docketNumber": "8:26-po-04624",
@@ -3468,7 +3489,7 @@
   },
   "75277137": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "rrr-hotel-llc-v-landmark-american-insurance-company-paed-2-26-cv-09112",
    "court": "E.D. Pa.",
    "docketNumber": "2:26-cv-09112",
@@ -3478,7 +3499,7 @@
   },
   "75277324": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "byblos-development-inc-v-first-citizens-bank-trust-company-nced-5-26-cv-00970",
    "court": "E.D.N.C.",
    "docketNumber": "5:26-cv-00970",
@@ -3488,7 +3509,7 @@
   },
   "75278944": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "the-trustees-of-the-line-construction-benefit-fund-v-cinnovas-developm-ilnd-1-26-cv-14955",
    "court": "N.D. Ill.",
    "docketNumber": "1:26-cv-14955",
@@ -3498,7 +3519,7 @@
   },
   "75288988": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "j-mike-riley-ranch-properties-llc-v-canopius-us-insurance-inc-txed-4-26-cv-01818",
    "court": "E.D. Tex.",
    "docketNumber": "4:26-cv-01818",
@@ -3530,7 +3551,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "tower-semiconductor-ltd-v-globalfoundries-inc-txwd-7-26-cv-00469",
    "court": "W.D. Tex.",
    "docketNumber": "7:26-cv-00469",
@@ -3562,7 +3583,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "o-reilly-automotive-stores-inc-v-kortside-al-llc-almd-1-26-cv-01001",
    "court": "M.D. Ala.",
    "docketNumber": "1:26-cv-01001",
@@ -3572,7 +3593,7 @@
   },
   "75291154": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-cv-00520",
    "court": "S.D. Iowa",
    "docketNumber": "4:26-cv-00520",
@@ -3582,7 +3603,7 @@
   },
   "75292327": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-mc-00046",
    "court": "S.D. Iowa",
    "docketNumber": "4:26-mc-00046",
@@ -3600,7 +3621,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc-paed-2-26-cv-09163",
    "court": "E.D. Pa.",
    "docketNumber": "2:26-cv-09163",
@@ -3625,7 +3646,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "belair-real-estate-llc-v-liberty-mutual-insurance-company-gand-1-26-cv-07329",
    "court": "N.D. Ga.",
    "docketNumber": "1:26-cv-07329",
@@ -3635,12 +3656,32 @@
   },
   "75309589": {
    "entries": [],
-   "checkedAt": "2026-12-04",
+   "checkedAt": "2026-12-05",
    "slug": "clemson-realty-inc-v-united-states-uscfc-1-26-cv-01887",
    "court": "Fed. Cl.",
    "docketNumber": "1:26-cv-01887",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75309589/clemson-realty-inc-v-united-states/",
+   "lastEntryDate": null
+  },
+  "75333586": {
+   "entries": [],
+   "checkedAt": "2026-12-05",
+   "slug": "keystone-properties-l-l-c-v-city-of-jacksonville-flmd-3-26-cv-03429",
+   "court": "M.D. Fla.",
+   "docketNumber": "3:26-cv-03429",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75333586/keystone-properties-llc-v-city-of-jacksonville/",
+   "lastEntryDate": null
+  },
+  "75334034": {
+   "entries": [],
+   "checkedAt": "2026-12-05",
+   "slug": "eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-tru-txwd-5-26-cv-07455",
+   "court": "W.D. Tex.",
+   "docketNumber": "5:26-cv-07455",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75334034/eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-trust/",
    "lastEntryDate": null
   }
  },
