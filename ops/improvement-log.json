@@ -2728,13 +2728,33 @@
       "track": "traffic",
       "title": "Refresh LinkedIn drafts for 2 new matters (backlog G5)",
       "why": "Every scored goal was blocked by an already-open 'one open experiment per goal' watcher this run: calculator (imp-102 until 2026-12-13; finalRangeHitRate is G15's structural NEEDS JEFF), conversion (imp-105 until 2026-12-08; follows7 is G17's structural NEEDS JEFF), traffic (imp-113, shipped this morning, until 2026-12-19). News's own primary metrics (sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded) were free of a confound, so checked it first: sampled 112 ops/leads-handled.json entries since 2026-12-02 for a new skip-reason fingerprint and found one real but thin data point (docket 75292586 re-researched under a second key the day after imp-110's docket-ID dedup fix shipped) that is evidence about the exact mechanism imp-110 is already watching until 2026-12-17 -- shipping a change to it now would confound that reading, so it was recorded in the playbook instead of acted on. With every goal's lever blocked or too thin to act on, picked up G5's standing fallback: only 2 new matters (live-474, live-475) since imp-109's 2026-12-03 refresh, screened for case-caption individuals (none found) and drafted.",
-      "files": ["ops/social-drafts/2026-12-05.md", "ops/improvement-playbook.md"],
+      "files": [
+        "ops/social-drafts/2026-12-05.md",
+        "ops/improvement-playbook.md"
+      ],
       "commit": "94417e7",
       "metric": "none (backlog item not measured by a goal metric)",
       "window": "n/a",
       "baseline": "n/a",
       "checkAfter": "2026-12-05",
       "status": "helped"
+    },
+    {
+      "id": "imp-115",
+      "date": "2026-12-06",
+      "track": "calculator",
+      "title": "Disclose that the published backtest scorecard (v4.3) is behind the live tool (v4.4.2)",
+      "why": "Step 2: no entries due for judging today (earliest remaining checkAfter is imp-104's 2026-12-07). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.586, behind on finalRangeHitRate/calculatorViews7), conversion (gap 0.25, behind on follows7), traffic and news both on track. The last 2 log entries (imp-113, imp-114) were both traffic, so traffic was skipped by the 'last 2 runs' tiebreak regardless. Checked every scored goal for an open 'one open experiment per goal' watcher per the backlog rule added 2026-10-16: calculator (imp-102 until 2026-12-13, imp-111 until 2026-12-11), conversion (imp-105 until 2026-12-08), traffic (imp-113 until 2026-12-19), news (imp-104 until 2026-12-07, imp-110 until 2026-12-17), and even subscription (imp-107 until 2026-12-09) -- full gridlock, same pattern as 2026-12-02/03/04 (imp-111's note). Per the backlog's own fallback for this case ('fix something from the audit or the backlog that is not measured by a goal metric'), picked calculator -- the most-behind goal -- and looked for a real, unfixed gap rather than more analysis. Found one: reading supabase/functions/case-valuation-analyze/index.ts directly, ANALYSIS_VERSION is \"v4.4.2\" (deployed 2026-12-05 per its own comments), but js/backtest-results-data.js (generatedAt 2026-09-26) only has scored results through v4.3, and no HTML page on the site (grepped all of them for \"v4.4\") ever told a visitor the scorecard they are reading predates the live tool. case_valuation_project/backtest/README.md's own \"Version 4.4\" section already says this plainly -- \"Published scores stay tied to real runs; version 4.4's live results will be recorded on its next paid run\" -- and that paid run has never happened (G15, first found 2026-10-22 by imp-024/026/028, still open NEEDS JEFF; reconfirmed by imp-111 on 2026-12-04). This is a transparency/accuracy gap this routine can fix for free: it does not touch the valuation method, the published numbers, or anything Jeff-gated -- it only makes an already-public, already-true fact (read from the README and the deployed function) visible on the two pages that display calculator-accuracy stats.",
+      "files": [
+        "case-valuation-calibration.html",
+        "scripts/build_value_pages.ts"
+      ],
+      "commit": "b6edd151dc483aec9d028a1a230da552af1f0eb6",
+      "metric": "none directly -- this does not change any number in ops/metrics/goals.json; what to check next time is whether Jeff reads this disclosure and decides to fund a fresh v4.4.2 backtest run (G15), and whether build_value_pages.ts's new VERSION/LIVE text actually appears on case-valuation.html and the 8 value pages once prerender.yml next rebuilds them from this push (deno was unavailable here to verify locally)",
+      "window": "n/a",
+      "baseline": "n/a",
+      "checkAfter": "2026-12-20",
+      "status": "watching"
     }
   ]
 }
