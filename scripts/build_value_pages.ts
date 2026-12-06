@@ -282,7 +282,7 @@ for (const p of PAGES) {
       </div>
       <div class="card" style="padding:20px;">
         <div style="font-family:var(--font-display); font-size:2rem; color:var(--accent);">${fav !== null ? `${fav}%` : "Measured"}</div>
-        <p class="text-secondary" style="font-size:14px; line-height:1.6; margin-top:8px;">${fav !== null ? `of claims this calculator rated "favorable" (60–75% likely) were won on liability${weak !== null ? `; claims it rated "weak" won ${weak}%` : ""}${strong !== null ? ` and "strong" ${strong}%` : ""}.` : "Every rating is checked against how the court actually ruled."} Measured on ${issues} claims in ${coding.cases.length} resolved cases, each checked against the court's opinion.</p>
+        <p class="text-secondary" style="font-size:14px; line-height:1.6; margin-top:8px;">${fav !== null ? `of claims this calculator rated "favorable" (60–75% likely) were won on liability${weak !== null ? `; claims it rated "weak" won ${weak}%` : ""}${strong !== null ? ` and "strong" ${strong}%` : ""}.` : "Every rating is checked against how the court actually ruled."} Measured on ${issues} claims in ${coding.cases.length} resolved cases (version ${VERSION}${LIVE !== VERSION ? `; the live tool is now ${LIVE}` : ""}), each checked against the court's opinion.</p>
         <p class="text-muted" style="font-size:12px; margin-top:8px;"><a href="/case-valuation-calibration.html">Every case, hits and misses →</a></p>
       </div>
     </div>
