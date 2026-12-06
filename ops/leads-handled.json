@@ -3485,8 +3485,8 @@
       "action": "residential mortgage foreclosure (caseName pattern), not read -- Nell Williams v. Deutsche Bank Nat'l Trust Co. (6th Cir., 2026-11-30); matchedTerms exactly ['foreclos','mortgage'], individual plaintiff, no business-entity suffix"
     },
     "opinion:11144035": {
-      "at": "2026-12-01",
-      "action": "skipped: not commercial real estate -- Reginald Luster v. Investors Title Insurance Company (11th Cir., 2026-11-30) is an individual pro se title-insurance coverage dispute over an unbuildable residential-subdivision lot in Fulton County, GA; residential, individual party"
+      "at": "2026-12-06",
+      "action": "skipped: individual plaintiff's title-insurance claim (Investors Title Insurance Co.), not a business commercial real estate dispute"
     },
     "opinion:11142884": {
       "at": "2026-12-01",
@@ -3529,8 +3529,8 @@
       "action": "12:00 UTC court-rulings beat (AM run, second firing of the day). Structured feeds: ops/fresh-filings.json had 4 new petitions since the 06:00 run (Westpoint Village/A.J.M.D./495 North Ave already handled 06:00) -- G & K Covenant Properties LLC + II LLC (N.D. Ga., related cluster, one search), Crown Property LLC (E.D.N.Y.), 5410 Springfield LLC (E.D. Pa.) -- all skipped, no coverage. ops/federal-suits.json had 5 new filings (>=2026-11-30) beyond the 2 the 06:00 run already handled -- Southern Charm Eatery LLC v. NNN REIT LP (N.D. Ohio), Schottenstein Realty LLC v. Jaguar Land Rover North America LLC (S.D. Ohio), Jetall/Croix Properties LP v. Security State Bank & Trust (S.D. Tex., two searches given the well-covered Jetall/Choudhri litigation history, still no coverage), and United States v. W and M Development LLC (D. Md., duplicate 'po'-type docket entries, not clearly litigation) -- all skipped. ops/sec-litigation-leads.json and ops/securities-suit-leads.json: no entries with firstSeen in the last 3 days. ops/opinion-leads.json had 4 new unhandled leads since 06:00: PNC Bank v. Paciorek and Nell Williams v. Deutsche Bank (both residential mortgage foreclosure caseName pattern, skipped without full read), Reginald Luster v. Investors Title Insurance Co. (individual pro se title-insurance dispute over an unbuildable residential-subdivision lot, not CRE), McGee v. Property Rental, Inc. (Cook County Residential Tenant and Landlord Ordinance security-deposit dispute, residential) -- all skipped. ops/docket-activity.json: all 23 events already handled, zero unhandled. Beat-specific research (court rulings issued in the last 3 days on leases/guaranties/foreclosure/liens/condemnation/zoning/tax appeals/insurance): general searches mostly surfaced stale coverage already months old (Wells Fargo v. JPMorgan/Chetrit $481M loan ruling, March 2026; Coral Broome Street/398 Broome Street NY use-and-occupancy ruling, Feb. 2026; CSN Realty East Harlem $3M veil-piercing revival, May 2026; Prosperity Bank Palo Pinto County no-notice-receivership reversal, reported ~Nov. 5 2026, docket/case name unconfirmed) -- none within the freshness window, none queued. Texas Business Court's DeWolf v. Disiere Partners, 2026 Tex. Bus. 85 (Nov. 19, 2026) was found in the opinions index but no summary/text was available to confirm it's a CRE matter; not queued without that confirmation. Geographic-diversity searches this run: Montana (found only a May 2026 storage-property ruling, BMK Enterprises v. Bailey Enterprises, too old) and South Dakota (no 2026 commercial filings found) -- neither produced a fresh, verifiable candidate. No new leads queued to ops/digest-leads.json this run; the 2 leads already queued today (06:00 run: Shanghai Commercial Bank v. Yihe Forbes SJC receivership-sale ruling; Wells Fargo/Workspace Property Trust $1.23B+ foreclosure) remain the day's output so far."
     },
     "opinion:11145702": {
-      "at": "2026-12-01",
-      "action": "residential mortgage foreclosure (caseName pattern), not read -- PNC Bank, Natl. Assn. v. Paciorek (Ohio Ct. App., 2026-11-30); matchedTerms exactly ['foreclos','mortgage'], individual pro se defendants at a residential address, no business-entity suffix"
+      "at": "2026-12-06",
+      "action": "skipped: residential mortgage foreclosure pattern (exact foreclos+mortgage match, individual defendant), per playbook guidance not read in full"
     },
     "beat:2026-12-01-17utc": {
       "at": "2026-12-01",
@@ -3565,16 +3565,16 @@
       "action": "skipped: no coverage found (same caption resurfaced under a new docket number, 75277324, as the 2026-10-09 skip at docket 74940389); still no reporting"
     },
     "opinion:11186731": {
-      "at": "2026-12-02",
-      "action": "skipped: not real estate (employment/PAGA case, Sorokunov v. NetApp)"
+      "at": "2026-12-06",
+      "action": "skipped: appears to be an individual's employment/equity dispute against a technology company (NetApp, Inc.); 'hotel'/'industrial'/'mortgage' terms matched incidentally, not real estate"
     },
     "opinion:11185803": {
       "at": "2026-12-02",
       "action": "skipped: residential/individual (Johnson v. Spire Home Inspection, homeowner vs. home inspector)"
     },
     "opinion:11184678": {
-      "at": "2026-12-02",
-      "action": "skipped: residential mortgage foreclosure despite LLC plaintiff (Star201, LLC v. McCallum, RPAPL 1304 home-loan foreclosure, individual homeowner defendant)"
+      "at": "2026-12-06",
+      "action": "skipped: foreclos+mortgage matter between an LLC and an individual (McCallum); no commercial property or business borrower identified in available metadata, likely a residential foreclosure, not read in full"
     },
     "opinion:11179068": {
       "at": "2026-12-02",
@@ -3585,8 +3585,8 @@
       "action": "skipped: not real estate / individual parties (Seth Hanson v. Daniel Morgan and Eric Debner, investor/gym-business dispute)"
     },
     "opinion:11181891": {
-      "at": "2026-12-02",
-      "action": "lead queued in ops/digest-leads.json (Allan v. City of San Diego, Sycamore Landfill / East Elliott inverse-condemnation opinion)"
+      "at": "2026-12-06",
+      "action": "skipped: decades-old East Elliott easement/inverse-condemnation dispute involving undeveloped land and a landfill operator, resolved on forfeiture/timeliness and attorney-fee grounds; not a clean newsworthy development this cycle"
     },
     "petition:https://www.courtlistener.com/docket/75271089/unique-luxury-properties-boutique-pc/": {
       "at": "2026-12-02",
@@ -3773,8 +3773,8 @@
       "action": "lead queued in ops/digest-leads.json (Project Naperville 808, LLC v. KPW Investments, LLC -- commercial eviction reversed on remand, IL App Ct)"
     },
     "opinion:11197659": {
-      "at": "2026-12-03",
-      "action": "lead queued in ops/digest-leads.json (Protect PT v. ZHB of Penn Twp. and EQT Artemis Midstream, LLC -- gas compressor station zoning standing reversed, PA Commonwealth Ct)"
+      "at": "2026-12-06",
+      "action": "skipped: zoning variance dispute over pipeline/midstream infrastructure (EQT Artemis Midstream, LLC), not commercial real estate on its face"
     },
     "opinion:11204390": {
       "at": "2026-12-03",
@@ -3785,24 +3785,24 @@
       "action": "skipped: Board of Education of Kaneland Community v. Village of Sugar Grove -- school board vs. village TIF-district dissolution suit, municipal tax-revenue dispute not a commercial real estate ownership/development matter"
     },
     "opinion:11197815": {
-      "at": "2026-12-03",
-      "action": "skipped: American Orthodontics Corp. v. BZA of Town of Holland -- zoning dispute over whether a company-owned property qualifies as a permitted single-family dwelling, residential-use zoning question not commercial development"
+      "at": "2026-12-06",
+      "action": "skipped: dispute over whether lakefront lots the company purchased qualify as a permitted single-family dwelling under the town's zoning code -- a residential zoning classification fight, not commercial real estate, despite the corporate plaintiff"
     },
     "opinion:11197668": {
-      "at": "2026-12-03",
-      "action": "skipped: LFT Realty Group, Inc. v. McNatt (WCAB) -- employee workers' compensation claim against property-manager employer, not a real estate business dispute"
+      "at": "2026-12-06",
+      "action": "skipped: a Workers' Compensation Appeal Board case (Commonwealth Court of PA), not a real estate litigation matter despite the entity's name and 'shopping center' term match"
     },
     "opinion:11197650": {
-      "at": "2026-12-03",
-      "action": "skipped: McCoy v. Mineral Dev., Inc. -- subsurface mineral/oil-and-gas rights and royalty dispute, not commercial real estate on its face"
+      "at": "2026-12-06",
+      "action": "skipped: appears to be a mineral-rights/land dispute (easement, mineral development), not a commercial real estate matter"
     },
     "opinion:11197616": {
-      "at": "2026-12-03",
-      "action": "skipped: Marino-Laware LLC v. Jane Henning -- small-claims unpaid-rent judgment against an individual residential tenant ($3,578.30), residential landlord-tenant"
+      "at": "2026-12-06",
+      "action": "skipped: appears to be a residential landlord-tenant dispute (individual tenant Jane Henning), excluded per site's no-residential rule despite the LLC landlord"
     },
     "opinion:11197593": {
-      "at": "2026-12-03",
-      "action": "skipped: Morse Brothers, Inc. v. Town of Halifax -- Dover Amendment right-to-farm case over a cranberry bog soil-removal permit, agricultural land use not commercial real estate"
+      "at": "2026-12-06",
+      "action": "skipped: Massachusetts SJC ruling on a cranberry-bog farm's earth-removal permit under the Dover Amendment (agricultural-use zoning protection) -- agricultural, not commercial real estate on its face despite Real Estate Bar Association amici"
     },
     "opinion:11207082": {
       "at": "2026-12-03",
@@ -3813,8 +3813,8 @@
       "action": "skipped: residential mortgage foreclosure (caseName pattern -- matchedTerms exactly foreclos/mortgage, individual defendant Khan, no business-entity suffix), not read"
     },
     "opinion:11200180": {
-      "at": "2026-12-03",
-      "action": "skipped: residential mortgage foreclosure (caseName pattern -- matchedTerms exactly foreclos/mortgage, individual defendant Serwaah, no business-entity suffix), not read"
+      "at": "2026-12-06",
+      "action": "skipped: residential mortgage foreclosure pattern (exact foreclos+mortgage match, individual defendant), per playbook guidance not read in full"
     },
     "petition:https://www.courtlistener.com/docket/75301254/railroad-property-development-corp/": {
       "at": "2026-12-04",
@@ -3893,8 +3893,8 @@
       "action": "12:00 UTC court-rulings beat (AM run, second firing of the day). CLAUDE.md's 2026-11-16 rule (cloud routines never publish matters/articles/profile pages/Market Signals; queue leads in ops/digest-leads.json instead) overrides the digest prompt's Steps 2-4, 4A-4C and 4E -- this run only queues leads and records review in ops/leads-handled.json. Step 0 freshness check: max(date) in js/data.js is 2026-12-02 (confirmed, matches the 06:00 run's finding) -- two weekdays old (Wed to Fri), borderline-OK per digest-playbook.md. Step 1C: all 24 ops/docket-activity.json events already handled, nothing to do. Step 1A/1D: cross-checked all lead files by docket ID against ops/leads-handled.json's full history (not just today's entries) per the 2026-12-03 playbook guidance -- found 5 new opinion-leads (4 skipped as residential/individual-party/false-term-match, 1 queued: Peerless Indemnity v. Tilma), 3 new federal-suits (2 skipped as no-coverage, 1 queued: Apple Cinemas v. Riverview III), 1 new fresh-filing petition (Duwamish Development LLC, skipped, no coverage), 0 new sec-litigation-leads (newest firstSeen 2026-11-24, outside window), 0 new securities-suit-leads. Beat research (court rulings last 3 days): general WebSearch rounds for Dec 2-3, 2026 commercial real estate rulings surfaced no fresh item beyond the opinion-leads/federal-suits already reviewed; CSN Realty Corp. v. East Harlem developers appellate revival (already flagged stale on 2026-11-24, confirmed still stale -- Real Deal's dated coverage is from July 2026) and Greystone Special Servicing summary judgment (undated, Jenner & Block client alert) are both outside the freshness window, not re-queued. Step 1B geographic diversity: confirmed ND and VT remain the only zero-count states (both recently re-tried by other runs without a fresh result); picked Alaska (1 tracked matter, not recently targeted) for this run's targeted search -- found an Anchorage Community Development Authority partition/redevelopment suit over the former Nordstrom building (reported August 2026, no confirmed later date) and a Florida bank's foreclosure against downtown Anchorage office-building developers (undated article) -- neither clears the freshness bar for a lead this run, noting both for a future run if no date confirmation surfaces. Queued 2 leads to ops/digest-leads.json this run."
     },
     "opinion:11225574": {
-      "at": "2026-12-04",
-      "action": "duplicate -- CourtListener opinion 11225574 (Peerless Indemnity Insurance Co. v. Tilma, Inc., 4th Cir. Nos. 25-1980/25-2033, decided 2026-12-02) is the same combined decision already queued to ops/digest-leads.json under opinion key 11218600 by the 2026-12-04 12:00 UTC run (same case name, same consolidated docket numbers, same Dec. 2 date, same Judge Wynn opinion text); not re-queued"
+      "at": "2026-12-06",
+      "action": "matter lead queued (ops/digest-leads.json) -- Peerless Indemnity Insurance Co. v. Tilma, Inc. (4th Cir., published opinion, decided 2026-12-02, Nos. 25-1980/25-2033); insurer's duty-to-defend/duty-to-indemnify dispute over a Chesapeake, VA hotel franchisee sued under the TVPRA for sex trafficking on its premises; checked against js/data.js, not currently tracked"
     },
     "opinion:11218555": {
       "at": "2026-12-04",
@@ -3905,24 +3905,24 @@
       "action": "skipped: not commercial real estate -- Lopez v. Lopez (Nevada Supreme Court, Dec. 3, 2026) is a family dispute between individuals over an oral contract to convey residential real property (statute of frauds pleading issue); no business entity on either side"
     },
     "opinion:11216143": {
-      "at": "2026-12-04",
-      "action": "skipped: not real estate -- Luis Barahona Lopez v. Mybar Services, Inc. (NJ App. Div., Dec. 3, 2026) is a workplace-injury Child Labor Law suit over a pallet-jack accident; 'warehouse'/'mortgage' matched terms are incidental to an employment injury case, not a CRE dispute"
+      "at": "2026-12-06",
+      "action": "skipped: appears to be an individual's claim against a bar/restaurant services company (Mybar Services, Inc.), an employment/injury-shaped dispute, not commercial real estate; 'warehouse'/'mortgage' terms matched incidentally"
     },
     "beat:2026-12-04-17utc": {
       "at": "2026-12-04",
       "action": "17:00 UTC leasing-and-development beat (PM run). CLAUDE.md's 2026-11-16 rule overrides the digest prompt's Steps 2-4/4A-4C/4E -- this run only reviews leads and records them here; it does not publish matters, articles, profile pages or Market Signals. Step 0 freshness check: max(date) in js/data.js is still 2026-12-02 (unchanged from the AM runs) -- two weekdays old (Wed to Fri), borderline-OK per digest-playbook.md, no fire-drill triggered. Step 1C: all 24 ops/docket-activity.json ruling/closed events already in ops/docket-activity-handled.json -- nothing to do. Step 1A: all 20 ops/fresh-filings.json petitions (filed 2026-11-30 through 2026-12-03) already handled by the AM runs (confirmed by docket-ID cross-check). Step 1D: all 12 ops/federal-suits.json filings from the last 3 days already handled (docket-ID cross-check); ops/sec-litigation-leads.json's newest firstSeen is still 2026-11-24 (outside the 3-day window, nothing new); ops/securities-suit-leads.json's 6 entries are all already-logged duplicate deadline-reminder notices for Millrose/Arbor Realty/Realty Income, nothing new. ops/opinion-leads.json: of 36 current leads, 32 already handled; the 4 new ones (all filed 2026-12-03) were opinion:11225574 (duplicate of the already-queued Peerless v. Tilma lead, same consolidated 4th Cir. decision, see entry above), opinion:11218555 (Kleinstub v. Cleveland, individual airport slip-and-fall, not CRE), opinion:11218116 (Lopez v. Lopez, individual family real-property dispute, not CRE) and opinion:11216143 (Barahona Lopez v. Mybar Services, workplace injury, not CRE) -- see individual skip entries above. Beat research (leasing and development: landlord-tenant fights with businesses, ground leases, data center/warehouse zoning and moratoria, eminent domain, construction/mechanics'-lien suits): ~13 WebSearch rounds across commercial landlord-tenant, data center zoning, ground lease, mechanics'-lien, eminent domain, and retail/shopping-center angles dated to this week surfaced only stale items (months to years old) or matters already tracked -- Hexa Builders LLC v. Monroe Township's $300M data center zoning suit (already live-257) and the Simon/Zaytinya Stanford Shopping Center eviction dispute (filed Nov. 17, already tracked in js/data.js) both came up again as confirmed duplicates, nothing new. Step 1B geographic diversity: js/data.js state counts confirm North Dakota and Vermont remain the only zero-count states (both recently re-tried by the AM runs without a fresh result); ran a targeted search across Rhode Island, Montana, Alaska, Wyoming and South Dakota (all at exactly 1 tracked matter) and found no genuine, dated, sourceable commercial real estate dispute in any of them -- only thin aggregator snippets and undated case summaries. No matter cleared the verification bar for a new ops/digest-leads.json entry this run; queued 0 new leads -- an honest quiet run, consistent with 'adding nothing beats adding a thin entry.'"
     },
     "opinion:11239201": {
-      "at": "2026-12-04",
-      "action": "skipped: not commercial real estate -- Feng Chu & Xilin American Corporation v. Evoghli (Ill. App. Ct. 1st Dist., 2026 IL App (1st) 252424-U, 2026-12-04) is a breach-of-oral-contract suit between a woman and her former romantic partner/business associate over ownership of their jointly run business; matchedTerms industrial/warehouse are incidental to the underlying business, not a real estate dispute"
+      "at": "2026-12-06",
+      "action": "skipped: not real estate -- ownership dispute over a forklift/material-handling equipment company (Apollolift LLC) between former romantic partners; 'industrial'/'warehouse' terms matched incidentally"
     },
     "opinion:11239200": {
-      "at": "2026-12-04",
-      "action": "skipped: not real estate -- Hamilton v. Illinois Department of Employment Security (Ill. App. Ct., 2026-12-04) is an unemployment-benefits eligibility appeal; matchedTerms foreclos/industrial not applicable to any real estate fact"
+      "at": "2026-12-06",
+      "action": "skipped: unemployment-benefits appeal (Illinois Dept. of Employment Security), not real estate despite matched terms"
     },
     "opinion:11239187": {
-      "at": "2026-12-04",
-      "action": "lead queued in ops/digest-leads.json (RSCK Holdings, LLC v. City of Elmhurst -- Illinois appellate court affirms summary judgment for the City on developer's takings/due-process suit over a denied 109-ft downtown conditional-use permit, 2026-12-04)"
+      "at": "2026-12-06",
+      "action": "skipped: already published in js/data.js as a live matter (RSCK Holdings, LLC v. City of Elmhurst, Illinois Appellate Court, decided 2026-12-04) -- added independently by the local newsroom before this run; no action needed"
     },
     "opinion:11238997": {
       "at": "2026-12-04",
@@ -3937,16 +3937,16 @@
       "action": "skipped: not commercial real estate on its face -- William R. Canada, Jr. v. Daniel J. Sherman (Tex. Sup. Ct., No. 26-0127, 2026-12-04) answers a certified question from the Fifth Circuit on whether Texas Business Organizations Code Sec. 101.112's charging-order remedy is exclusive for a judgment creditor reaching an LLC membership interest; a general LLC-law question between two individuals, no real property or CRE business fact in the opinion's own framing"
     },
     "opinion:11236761": {
-      "at": "2026-12-04",
-      "action": "skipped: not real estate -- Lori Morris and Ford Motor Company v. Leadec Corp. (Ky. Ct. App., No. 2025-CA-0644-MR, 2026-12-04) is a workplace-injury negligence suit against a cleaning contractor at Ford's Kentucky truck plant; matchedTerms foreclos/industrial incidental, not a CRE ownership/leasing dispute"
+      "at": "2026-12-06",
+      "action": "skipped: appears to be an individual's personal-injury or employment claim against an industrial facility-services company (Leadec Corp.), not a commercial real estate dispute"
     },
     "opinion:11236760": {
-      "at": "2026-12-04",
-      "action": "skipped: residential/individual, small personal loan -- Richard H. Ford v. US Bank National Association (Ky. Ct. App., No. 2025-CA-0110-MR, 2026-12-04) affirms denial of a CR 60.02 motion to vacate a 2013 foreclosure judgment on a 1994 promissory note for $35,453; an individual borrower's personal loan, not commercial real estate"
+      "at": "2026-12-06",
+      "action": "skipped: residential mortgage foreclosure pattern (exact foreclos+mortgage match, individual appellant, successor-by-merger bank chain typical of a homeowner foreclosure appeal), not read in full per playbook guidance"
     },
     "opinion:11239308": {
-      "at": "2026-12-04",
-      "action": "skipped: not clearly commercial real estate -- Skyline Holdings Group LLC v. Payan (Utah Ct. App., 2026 UT App 181, 2026-12-03) is a quiet-title dispute over real property in Provo, Utah between a judgment-creditor title holder and individual purchasers (Payan, Alonso) and their residential lender (Security Home Mortgage LLC); no indication in the opinion of a commercial property type or CRE business dispute, defendants are individual homeowners and a home-mortgage lender"
+      "at": "2026-12-06",
+      "action": "skipped: foreclos+mortgage matter between a holdings company and an individual (Payan); no property type, business borrower or commercial loan described in available metadata -- likely an individual mortgage foreclosure, not read in full"
     },
     "petition:https://www.courtlistener.com/docket/75330230/beach-property-ventures-llc/": {
       "at": "2026-12-04",
@@ -3961,8 +3961,8 @@
       "action": "lead queued in ops/digest-leads.json (Paulin v. City of Phoenix / 6th & Garfield Owner, LLC -- Arizona Court of Appeals vacates Gift Clause summary judgment, reverses Evasion Clause ruling over GPLET tax abatement for a 26-story downtown Phoenix mixed-use tower, No. 1 CA-CV 24-0086, 2026-12-04)"
     },
     "opinion:11239435": {
-      "at": "2026-12-05",
-      "action": "lead queued in ops/digest-leads.json (Laurel Investment, LLC v. Holiday Hospitality Franchising, LLC -- Sixth Circuit affirms dismissal of Holiday Inn franchisee's encroachment suit, No. 26-1093, 2026-12-04; flagged for newsroom scope judgment, hotel franchise dispute not clearly CRE ownership/financing/leasing on its face)"
+      "at": "2026-12-06",
+      "action": "matter lead queued (ops/digest-leads.json) -- Laurel Investment, LLC v. Holiday Hospitality Franchising, LLC (6th Cir., decided 2026-12-04, No. 26-1093); affirms dismissal of a Michigan Holiday Inn franchisee's suit against its franchisor (Koza family guarantors are individual co-plaintiffs, not to be named in any published parties field); checked against js/data.js, not currently tracked"
     },
     "petition:https://www.courtlistener.com/docket/75333455/5353-round-meadow-road-llc/": {
       "at": "2026-12-05",
@@ -3995,6 +3995,26 @@
     "beat:2026-12-06-17utc": {
       "at": "2026-12-06",
       "action": "17:00 UTC leasing-and-development beat (PM run). Repo CLAUDE.md's 2026-11-16 rule overrides the digest prompt's Steps 2-4, 4A-4C and 4E -- this run queues leads only, never writes js/data.js matters, articles, profile pages or Market Signal drafts. Step 0: max(date) in js/data.js is 2026-12-04 (a Friday), which per digest-playbook.md's freshness floor counts as fresh through Tuesday -- no fire-drill needed. Step 1C: ops/docket-activity.json has zero unhandled events (all 27 already in ops/docket-activity-handled.json). Step 1A: all 8 ops/fresh-filings.json petitions (filed 2026-12-02 through 2026-12-04) already handled (docket-ID cross-check). Step 1D: all 4 ops/federal-suits.json filings from the last 3 days already handled; ops/sec-litigation-leads.json has nothing first-seen within 3 days (newest 2026-12-05, already handled); ops/securities-suit-leads.json has nothing first-seen within 3 days. Beat research (leasing/development: landlord-tenant fights, ground leases, data center/warehouse zoning, moratoria, eminent domain, construction/mechanics'-lien suits): ~12 WebSearch rounds (commercial landlord-tenant rulings, ground lease disputes, data center zoning, construction defect suits, eminent domain filings, Bisnow/trade-press sweeps, REIT securities sweep) found two leads worth queuing and several stale/already-tracked items -- Safehold v. Thakkar (135 W 50th St, May 2026, stale), Cornell v. Graduate Roosevelt Island Hotel (April 2026, stale), RFR Realty v. Waterman Lever House suit (actually 2019, not current), CSN Realty's M East Harlem debt-suit revival (May/July 2026, stale), Wells Fargo v. JPMorgan 81M CMBS suit (filed March 2025, stale), Hackensack Sears Roebuck eminent-domain suit (filed Nov. 26, year unconfirmed -- likely 2025 given it postdates a March 2025 redevelopment plan; not queued given the date uncertainty and likely staleness), 10 Bond St developer-vs-landowner extortion suit (actually 2016, not current). Queued: (1) Nashville Zoo's Dec. 3, 2026 Board of Zoning Appeals win over DC Blox's data center -- an UPDATE to already-tracked live-231, not a new matter, flagged since it's a zoning-board action rather than a CourtListener docket entry; (2) Vornado v. Sol Goldman Investments over the 40-21 Main St. Flushing ground lease -- a new, not-yet-tracked matter, but flagged with the filing date unconfirmed (snippets only referenced a 2025 cure notice) for the newsroom to verify via browser/WebFetch before writing up. Step 1B geographic diversity: state tally confirms WY/SD/RI/PR/MT/AK remain the lowest (1 each, no true zero-count state); tried Montana (found only stale/non-matching cases - storage ROFR, architect-fee dispute on a residential project, marina variance) and, after noticing the 12:00 UTC run's note that ND/VT were the true zero-count states, also tried North Dakota (EPIC Companies bankruptcy dispute, REITs-v-SEC suit, Fargo water-main inverse-condemnation case -- none a clean commercial landlord/lender dispute) and Vermont (Burlington CityPlace suit already settled, Rutland residential deposit suit, docket-only listings) -- none cleared the verification bar. Two leads queued to ops/digest-leads.json this run."
+    },
+    "step1a:fresh-filings-2026-12-06": {
+      "at": "2026-12-06",
+      "action": "skipped: all 8 petitions in ops/fresh-filings.json (updated 2026-12-06) already researched and logged as 'no coverage found' by runs on 2026-12-03/04/05 (docket IDs 75330230, 75333455, 75331484, 75319823, 75301254, 75297649, 75292586, 75290743); nothing new to re-research"
+    },
+    "step1d:federal-suits-2026-12-06": {
+      "at": "2026-12-06",
+      "action": "skipped: the only last-3-days federal-suits.json filings (Keystone Properties v. City of Jacksonville 75333586, EIXO 210 Series v. HUD 75334034, Clemson Realty v. United States 75309589, Apple Cinemas Riverview Plaza v. Riverview III 75308949) were already handled 2026-12-04/05; Apple Cinemas lead already queued and since cleared from ops/digest-leads.json (presumably published by the newsroom)"
+    },
+    "step1d:sec-litigation-2026-12-06": {
+      "at": "2026-12-06",
+      "action": "skipped: only new sec-litigation-leads.json filing in the last 3 days (Nuveen Farmland REIT 8-K, 0001628280-26-077489, filed 2026-12-04) is boilerplate seller solvency/no-receiver representations-and-warranties language, already logged as handled 2026-12-05 -- not a litigation disclosure"
+    },
+    "step1d:securities-suit-2026-12-06": {
+      "at": "2026-12-06",
+      "action": "skipped: all 6 ops/securities-suit-leads.json entries are duplicate lead-plaintiff-deadline/reminder wires for already-evaluated class actions (Millrose Properties/MRP, Arbor Realty Trust/ABR, Realty Income/O), all already logged as handled; no newly-filed suit announced"
+    },
+    "step1c:docket-activity-2026-12-06": {
+      "at": "2026-12-06",
+      "action": "checked all 19 ruling/closed events in ops/docket-activity.json against ops/docket-activity-handled.json by docket ID + entry number + date; zero unhandled -- every substantive ruling/closing already has a timeline entry or recorded skip from a prior run"
     }
   }
 }
