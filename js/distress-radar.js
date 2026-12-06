@@ -227,29 +227,37 @@
       state.kinds = new Set(Object.keys(KINDS)); state.st = ""; state.days = 90; state.type = ""; state.q = ""; $("radar-q").value = ""; update();
     });
 
-    const form = $("radar-alert-form");
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const msg = $("ra-msg"), btn = form.querySelector("button[type=submit]");
-      const email = $("ra-email").value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Enter a valid email address."; return; }
-      btn.disabled = true; msg.textContent = "Saving…";
-      try {
-        const r = await fetch("https://ribmcdyoydhmafnyfhpp.supabase.co/functions/v1/newsletter", {
-          method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ action: "subscribe", email, source: "distress-radar",
-            radar: { states: state.st ? [state.st] : [], kinds: [...state.kinds], propertyTypes: state.type ? [state.type] : [] } }),
-        });
-        const j = await r.json().catch(() => ({}));
-        if (r.ok && j.ok) {
-          msg.textContent = j.already ? "You're already subscribed. Your radar alert settings were saved." : "Check your inbox: one click confirms your radar alerts.";
-          try { window.va && window.va("event", { name: "radar_alert_signup" }); } catch (_) {}
-          try { window.RELAW_TRACK && window.RELAW_TRACK("signup", { detail: "radar-alert" }); } catch (_) {}
-          form.reset();
-        } else msg.textContent = j.error || "Couldn't save that. Try again in a minute.";
-      } catch (_) { msg.textContent = "Couldn't reach the server. Try again in a minute."; }
-      btn.disabled = false;
-    });
+    function wireAlertForm(formId, emailId, msgId, getRadar) {
+      const form = $(formId);
+      if (!form) return;
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const msg = $(msgId), btn = form.querySelector("button[type=submit]");
+        const email = $(emailId).value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Enter a valid email address."; return; }
+        btn.disabled = true; msg.textContent = "Saving…";
+        try {
+          const r = await fetch("https://ribmcdyoydhmafnyfhpp.supabase.co/functions/v1/newsletter", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "subscribe", email, source: "distress-radar", radar: getRadar() }),
+          });
+          const j = await r.json().catch(() => ({}));
+          if (r.ok && j.ok) {
+            msg.textContent = j.already ? "You're already subscribed. Your radar alert settings were saved." : "Check your inbox: one click confirms your radar alerts.";
+            try { window.va && window.va("event", { name: "radar_alert_signup" }); } catch (_) {}
+            try { window.RELAW_TRACK && window.RELAW_TRACK("signup", { detail: "radar-alert" }); } catch (_) {}
+            form.reset();
+          } else msg.textContent = j.error || "Couldn't save that. Try again in a minute.";
+        } catch (_) { msg.textContent = "Couldn't reach the server. Try again in a minute."; }
+        btn.disabled = false;
+      });
+    }
+
+    wireAlertForm("radar-alert-form", "ra-email", "ra-msg",
+      () => ({ states: state.st ? [state.st] : [], kinds: [...state.kinds], propertyTypes: state.type ? [state.type] : [] }));
+    // Hero CTA: shown before any filter is set, so it always subscribes to every state and record type.
+    wireAlertForm("radar-alert-form-top", "ra-email-top", "ra-msg-top",
+      () => ({ states: [], kinds: Object.keys(KINDS), propertyTypes: [] }));
   }
 
   Promise.all([fetch("js/radar-data.json").then((r) => r.json()), fetch("js/radar-geo.json").then((r) => r.json())])

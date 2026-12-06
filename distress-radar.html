@@ -214,6 +214,12 @@
   .radar-alert button { font: 600 15px var(--font-body); padding: 12px 20px; border-radius: 8px; border: 0; background: var(--redline); color:#fff; cursor:pointer; }
   .radar-alert button:disabled { opacity: .6; }
   .radar-alert #ra-msg { flex-basis: 100%; min-height: 1.2em; font-size: 13.5px; color: #dfe4f2; }
+  .radar-hero-cta { display:flex; flex-wrap:wrap; gap:10px; margin-top: 22px; max-width: 520px; }
+  .radar-hero-cta input { flex: 1 1 220px; min-width:0; font: 500 15px var(--font-body); padding: 11px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); }
+  .radar-hero-cta button { font: 600 15px var(--font-body); padding: 11px 18px; border-radius: 8px; border: 0; background: var(--redline); color: #fff; cursor: pointer; white-space: nowrap; }
+  .radar-hero-cta button:disabled { opacity: .6; }
+  .radar-hero-cta #ra-msg-top { flex-basis: 100%; min-height: 1.2em; font-size: 13px; color: var(--text-secondary); }
+  .radar-hero-cta-note { font-size: 13px; color: var(--text-muted); margin-top: 8px; }
   .radar-markets { margin-top: 36px; }
   .radar-markets h2 { font: 600 1.35rem/1.2 var(--font-display); margin: 0 0 8px; }
   .radar-markets p { line-height: 1.9; color: var(--text-muted); }
@@ -226,6 +232,13 @@
     <h1 class="mt-16">Every commercial real estate distress signal, on one map.</h1>
     <p class="lede mt-16">Foreclosure postings, CMBS loans in default or foreclosure, real estate Chapter 11 petitions, New York City foreclosure-sale deeds, lender lawsuits and federal CRE suits usually live in different places: county clerks, city registers, SEC trust filings, federal courts. CREdocket reads them every day and puts them in one feed you can filter by state, property type and record type. Click a state or a tile to narrow it; every record links to its own page and source.</p>
     <div class="rt-grid" id="radar-tiles" aria-label="Record types; select to filter"></div>
+    <form class="radar-hero-cta" id="radar-alert-form-top" novalidate>
+      <label class="sr-only" for="ra-email-top">Email address</label>
+      <input id="ra-email-top" type="email" placeholder="you@firm.com" autocomplete="email" required />
+      <button type="submit">Email me new records</button>
+      <span id="ra-msg-top" role="status"></span>
+    </form>
+    <p class="radar-hero-cta-note">Free, every state and record type, one-click unsubscribe. <a href="#alerts">Narrow it by state or property type ↓</a></p>
   </div>
 </header>
 
