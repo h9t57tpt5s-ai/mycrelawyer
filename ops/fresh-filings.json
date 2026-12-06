@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:31:08+00:00",
+ "updatedAt": "2026-12-06T03:26:26+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -88,94 +88,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75290743/927-utica-owner-llc/",
    "docketId": 75290743,
    "slug": "927-utica-owner-llc-nyeb-1-26-45579",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Unique Luxury Properties Boutique PC",
-   "court": "United States Bankruptcy Court, N.D. Georgia",
-   "courtId": "ganb",
-   "docketNumber": "26-66189",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75271089/unique-luxury-properties-boutique-pc/",
-   "docketId": 75271089,
-   "slug": "unique-luxury-properties-boutique-pc-ganb-26-66189",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Sunshine Properties RLB LLC",
-   "court": "United States Bankruptcy Court, W.D. Texas",
-   "courtId": "txwb",
-   "docketNumber": "26-53544",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75271933/sunshine-properties-rlb-llc/",
-   "docketId": 75271933,
-   "slug": "sunshine-properties-rlb-llc-txwb-26-53544",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "R. Gant Properties, LLC",
-   "court": "United States Bankruptcy Court, N.D. Ohio",
-   "courtId": "ohnb",
-   "docketNumber": "26-32863",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75278035/r-gant-properties-llc/",
-   "docketId": 75278035,
-   "slug": "r-gant-properties-llc-ohnb-26-32863",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "LANDCROWD DEVELOPERS LLC",
-   "court": "United States Bankruptcy Court, E.D. Texas",
-   "courtId": "txeb",
-   "docketNumber": "26-44272",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75276617/landcrowd-developers-llc/",
-   "docketId": 75276617,
-   "slug": "landcrowd-developers-llc-txeb-26-44272",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Hunt Properties Jackson, GP",
-   "court": "United States Bankruptcy Court, W.D. Tennessee",
-   "courtId": "tnwb",
-   "docketNumber": "26-11820",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75273075/hunt-properties-jackson-gp/",
-   "docketId": 75273075,
-   "slug": "hunt-properties-jackson-gp-tnwb-26-11820",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Erion Real Estate Investors, LLC",
-   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
-   "courtId": "paeb",
-   "docketNumber": "26-15085",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75268608/erion-real-estate-investors-llc/",
-   "docketId": 75268608,
-   "slug": "erion-real-estate-investors-llc-paeb-26-15085",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "3600 Lower Roswell Road LLC",
-   "court": "United States Bankruptcy Court, N.D. Georgia",
-   "courtId": "ganb",
-   "docketNumber": "26-66179",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75269979/3600-lower-roswell-road-llc/",
-   "docketId": 75269979,
-   "slug": "3600-lower-roswell-road-llc-ganb-26-66179",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "127 Lakes Rd, LLC",
-   "court": "United States Bankruptcy Court, S.D. New York",
-   "courtId": "nysb",
-   "docketNumber": "26-36277",
-   "dateFiled": "2026-12-01",
-   "docketUrl": "https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/",
-   "docketId": 75281234,
-   "slug": "127-lakes-rd-llc-nysb-26-36277",
    "type": "Chapter 11 petition"
   }
  ]
