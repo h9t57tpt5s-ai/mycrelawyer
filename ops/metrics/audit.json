@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-05T21:59:34+00:00",
- "pagesChecked": 1025,
+ "generatedAt": "2026-12-06T22:03:08+00:00",
+ "pagesChecked": 1030,
  "pagesByFolder": {
   "root": 238,
-  "matters": 385,
+  "matters": 390,
   "chapter-11": 234,
   "federal-cases": 168
  },
@@ -25,15 +25,15 @@
   "heavyPages": 0
  },
  "freshness": {
-  "matters": 385,
-  "newestMatterAdded": "2026-12-03",
-  "daysSinceNewestMatter": 2,
+  "matters": 390,
+  "newestMatterAdded": "2026-12-05",
+  "daysSinceNewestMatter": 1,
   "ch11Petitions": 234,
   "newestCh11Petition": "2026-12-04",
-  "daysSinceNewestCh11": 1,
+  "daysSinceNewestCh11": 2,
   "federalSuits": 169,
   "newestFederalSuit": "2026-12-04",
-  "daysSinceNewestSuit": 1
+  "daysSinceNewestSuit": 2
  },
  "findings": {
   "zeroStatCounters": [],
