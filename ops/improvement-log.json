@@ -2755,6 +2755,23 @@
       "baseline": "n/a",
       "checkAfter": "2026-12-20",
       "status": "watching"
+    },
+    {
+      "id": "imp-116",
+      "date": "2026-12-06",
+      "track": "conversion",
+      "title": "Add a top-of-hero email-alert signup to distress-radar.html",
+      "why": "Step 2: no watching entry due (earliest remaining checkAfter is imp-104's 2026-12-07). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.586), conversion (gap 0.25, behind on follows7), traffic and news both on track. Last 2 log entries (imp-114 traffic, imp-115 calculator) excluded calculator from this run under the 'last 2 runs' rule, leaving conversion. Checked whether a safe, unconfounded conversion change existed: follows7 is G17's structural NEEDS JEFF (docket follows require js/auth.js's magic-link sign-in step, off-limits to this routine) and conversion's other metrics (signUps7=8, newsletterSignups7=4, multiPageRate7=0.1045, all already above target) sit inside imp-105's open watcher until 2026-12-08 -- so no new experiment on those exact metrics would give a clean read either. Rather than default straight to the gridlock/G5 fallback, looked for a genuinely different, unconfounded conversion lever within scope: distress-radar.html is the site's #2 traffic page (28 of 555 7-day visits, per latest.json topPages) and Jeff's 2026-11-11 direction explicitly prioritizes 'clearer alert sign-up on the distress pages' when choosing conversion work. Read the page and found its only alert-signup form sits after the map, filter controls and full record feed -- the exact 'buried below content most visits never scroll to' shape imp-013 (2026-10-16) already fixed on index.html/litigation.html, but never applied here. Confirmed from js/distress-radar.js that this radar-alert signup is a single-step email POST to the newsletter function (no account, no magic-link gate) -- a structurally different, non-blocked mechanism from docket follows.",
+      "files": [
+        "distress-radar.html",
+        "js/distress-radar.js"
+      ],
+      "commit": "d6202bf",
+      "metric": "goals.json conversion.metrics.signUps7 / newsletterSignups7 (weak proxy: this form posts the same 'signup' track event as the existing lower form, so a sitewide signUps7/newsletterSignups7 read is diluted by every other signup path on the site, not a clean single-page read)",
+      "window": "7 days",
+      "baseline": "signUps7=8, newsletterSignups7=4 (2026-12-06, ops/metrics/goals.json)",
+      "checkAfter": "2026-12-13",
+      "status": "watching"
     }
   ]
 }
