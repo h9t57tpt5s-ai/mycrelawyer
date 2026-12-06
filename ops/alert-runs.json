@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-06T19:28:52+00:00",
+  "window": [
+   "2026-12-03",
+   "2026-12-06"
+  ],
+  "sources": {
+   "courtlistener": 0,
+   "sec_edgar": 27,
+   "Hillsborough FL": 4,
+   "Harris County TX justice courts": 3
+  },
+  "stored": 34,
+  "newMatches": 0,
+  "emailsSent": 0,
+  "emailsFailed": 0,
+  "slackSent": 0,
+  "slackFailed": 0,
+  "errors": [
+   "CourtListener pull failed: TimeoutError: The read operation timed out",
+   "Federal suits pull failed: TimeoutError: The read operation timed out"
+  ],
+  "ok": false
+ },
+ {
   "at": "2026-12-06T03:24:41+00:00",
   "window": [
    "2026-12-03",
@@ -1867,27 +1891,6 @@
    "Harris County TX justice courts": 0
   },
   "stored": 124,
-  "newMatches": 0,
-  "emailsSent": 0,
-  "emailsFailed": 0,
-  "slackSent": 0,
-  "slackFailed": 0,
-  "errors": [],
-  "ok": true
- },
- {
-  "at": "2026-10-22T15:59:58+00:00",
-  "window": [
-   "2026-10-19",
-   "2026-10-22"
-  ],
-  "sources": {
-   "courtlistener": 106,
-   "sec_edgar": 15,
-   "Hillsborough FL": 12,
-   "Harris County TX justice courts": 2
-  },
-  "stored": 135,
   "newMatches": 0,
   "emailsSent": 0,
   "emailsFailed": 0,
