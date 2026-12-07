@@ -1242,6 +1242,23 @@
      "https://www.sungazette.com/news/top-news/2026/12/judge-says-appeal-of-muncy-township-data-centers-deemed-approval-can-move-forward/"
     ]
    }
+  },
+  "live-484": {
+   "verifiedOn": "2026-12-07",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11301903/holt-logistics-corp-v-city-of-gloucester-city/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11301903/holt-logistics-corp-v-city-of-gloucester-city/"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11301903/holt-logistics-corp-v-city-of-gloucester-city/",
+     "/Users/jeffnovel/RELAW/.task-tmp/holt.pdf (local copy of https://storage.courtlistener.com/pdf/2026/12/07/holt_logistics_corp._v._city_of_gloucester_city.pdf)"
+    ]
+   }
   }
  }
 }

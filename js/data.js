@@ -16128,6 +16128,46 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 4, 2026", label: "Sun-Gazette reports Judge Carlucci's order letting the neighbors' appeal of the deemed approval proceed and striking curative-amendment references as moot (order date not reported)", current: true }
       ]
+    },
+    {
+      id: "live-484",
+      seoTitle: "Gloucester City Redevelopment Plan: Holt Logistics Appeal Fails",
+      seoDescription: "Holt Logistics and Cresmont lose N.J. appeal: court affirms denial of their bid to void Gloucester City's 1996 redevelopment designation and amended plan.",
+      property: {"name": "Former U.S. Coast Guard Building (Block 48)", "address": null, "city": "Gloucester City", "state": "NJ"},
+      addedDate: "2026-12-07",
+      title: "Holt Logistics Corp. v. City of Gloucester City: Appellate Division Affirms Denial of Challenge to Redevelopment Plan Covering Former Coast Guard Building",
+      brief: "The Appellate Division affirmed the denial of Holt Logistics Corp. and Cresmont Limited Partnership's bid to invalidate Gloucester City's 1996 redevelopment designation and amended plan covering the former Coast Guard Building.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-07",
+      jurisdiction: "New Jersey Superior Court, Appellate Division",
+      state: "NJ",
+      amount: "Validity of redevelopment designation and plan (no damages)",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11301903/holt-logistics-corp-v-city-of-gloucester-city/",
+      summary: "On December 7, 2026, the New Jersey Superior Court, Appellate Division affirmed a May 27, 2025 Law Division order that denied Holt Logistics Corp. and Cresmont Limited Partnership's request to invalidate Gloucester City's 1996 redevelopment designation, its Fourth Amended Redevelopment Plan and City Ordinance #03-2024. The plaintiffs argued the designation was no longer valid because the former Coast Guard Building had been rehabilitated and has a tenant. The panel held that rehabilitating that one building, standing alone, did not make the designation nonviable, and that the planning board's consistency determination was supported by the record.",
+      significance: "The ruling lets the City of Gloucester City rely on its 1996 redevelopment designation for an amended plan covering land where, according to the plaintiffs' complaint, Cresmont holds a leasehold and Holt has its headquarters. The panel put the burden on the plaintiffs to show the designation was stale and held that improvements to one building in the designated area did not meet it. The opinion is not for publication and binds only the parties.",
+      body: [
+        "On December 7, 2026, the New Jersey Superior Court, Appellate Division affirmed a May 27, 2025 order of the Law Division in Camden County that denied Holt Logistics Corp. and Cresmont Limited Partnership's request to invalidate the City of Gloucester City's 1996 redevelopment designation, its Fourth Amended Redevelopment Plan and City Ordinance #03-2024. The per curiam opinion is not for publication and, by its own terms, binds only the parties.",
+        "The designated area includes the former U.S. Coast Guard Building. According to the opinion, the city leased the building in August 1996 to Holt Hauling and Warehousing System, Inc., which assigned the lease to Cresmont that December. The plaintiffs' complaint says a settlement of later litigation gave Cresmont a 99-year leasehold in the building and surrounding land, and that Holt and other companies have used the building as headquarters for the last two decades. Testimony at the planning board's hearing, quoted in the opinion, described the plan as a non-condemnation plan under which existing real property interests cannot be superseded or taken.",
+        "The plaintiffs filed a complaint in lieu of prerogative writs in May 2024, arguing that the city relied on the 1996 designation without a fresh evaluation of whether the property still met the statutory criteria. The Law Division rejected that argument. On appeal, the plaintiffs argued the designation was no longer valid because the Coast Guard Building was rehabilitated and has a tenant, and challenged the finding that the plan was consistent with the city's Master Plan.",
+        "The Appellate Division held that the plaintiffs did not meet their burden to show the designation was stale, that rehabilitating the Coast Guard Building on its own did not make the designation nonviable, and that focusing on the building alone, to the exclusion of the surrounding area, was an unduly constrained reading of the redevelopment law given the acreage involved. It also held that the planning board's consistency determination was sufficiently supported by the record."
+      ],
+      tags: ["redevelopment", "new jersey", "prerogative writs", "leasehold"],
+      parties: [
+        { name: "Holt Logistics Corp.", role: "Plaintiff-Appellant" },
+        { name: "Cresmont Limited Partnership", role: "Plaintiff-Appellant" },
+        { name: "City of Gloucester City", role: "Defendant-Respondent" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "August 1996", label: "City leases the former Coast Guard Building to Holt Hauling and Warehousing System, Inc." },
+        { when: "December 1996", label: "Lease assigned to Cresmont" },
+        { when: "May 2024", label: "Holt Logistics and Cresmont file a complaint in lieu of prerogative writs against the city" },
+        { when: "May 27, 2025", label: "Law Division, Camden County, denies the request to invalidate the designation, plan and ordinance" },
+        { when: "December 7, 2026", label: "Appellate Division affirms", current: true }
+      ]
     }
   ],
 
