@@ -2546,7 +2546,12 @@
       "window": "7 days",
       "baseline": "0.015 (2026-11-29 snapshot, ops/metrics/goals.json)",
       "checkAfter": "2026-12-07",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-07",
+        "value": "leadsToMattersRatio7 0.015 -> 0.0336 (+124%, clears the mechanical threshold); the real test (own metric note) also confirms: ops/leads-handled.json shows the Millrose/Arbor Realty/Realty Income deadline-reminder-wire shape being skipped by citing the prior skip instead of re-deriving ('see 2026-11-26 skip above' on 2026-12-03; 'all already logged as handled' on 2026-12-06's step1d entry) rather than independently re-researched from scratch each time, which is exactly the behavior change the digest-playbook.md edit was meant to produce.",
+        "note": "helped"
+      }
     },
     {
       "id": "imp-105",
@@ -2771,6 +2776,25 @@
       "window": "7 days",
       "baseline": "signUps7=8, newsletterSignups7=4 (2026-12-06, ops/metrics/goals.json)",
       "checkAfter": "2026-12-13",
+      "status": "watching"
+    },
+    {
+      "id": "imp-117",
+      "date": "2026-12-07",
+      "track": "traffic",
+      "title": "New page: cre-distress-report-november-2026.html, a monthly national CRE distress report",
+      "why": "mostBehind was calculator/conversion/traffic/news; calculator (imp-115) and conversion (imp-116) both shipped in the last 2 runs (2026-12-06), so traffic is next. G12 (state/category guide pages) has returned 'no clear effect' four runs in a row and explicitly flags diminishing returns, directing this run to look for a different, not-yet-tried traffic lever instead of reflexively building another guide page. The playbook's own Traffic section already names the idea: 'a monthly commercial real estate bankruptcies and lawsuits data report ... so every number is literally true.' Built one: national November 2026 counts (57 Chapter 11 petitions, 55 federal lawsuits, 15 CMBS defaults totaling $329.2M, 36 Texas foreclosure-sale postings) counted directly from js/radar-data.json, broken down by state and property type, with links to the underlying records -- a genuinely different content format from the existing guide pages (data-report style rather than directory style), timed to a monthly news cycle. Linked from analysis-overview.html's Research grid (a hand-authored hub page, not a builder output) and from quarterly.html; sitemap.xml regenerated with scripts/build_sitemap.py so the page isn't orphaned. site_audit.py confirms orphanPages/missingFromSitemap/weakDescription all 0 after the change (weakDescription briefly went to 1 because the first description draft ran long; shortened to 311 chars and rechecked). check_case_fields.py OK (392 matters, unchanged). Did not touch scripts/build_market_pages.ts, scripts/build_distress_radar.ts or scripts/prerender.ts (page builders not on this file's 'what the routine may change' list) -- the new page is fully hand-authored, same pattern as the G12 guide pages.",
+      "files": [
+        "cre-distress-report-november-2026.html",
+        "analysis-overview.html",
+        "quarterly.html",
+        "sitemap.xml"
+      ],
+      "commit": "9501213a3d54fa5100584841ea0e88d8ba5c27b1",
+      "metric": "goals.json traffic.metrics.visits7 / googleLandings7",
+      "window": "14 days (Google-dependent, per imp-088/imp-113's precedent for this kind of page)",
+      "baseline": "visits7=554, googleLandings7=230 (2026-12-07 snapshot, ops/metrics/goals.json)",
+      "checkAfter": "2026-12-21",
       "status": "watching"
     }
   ]
