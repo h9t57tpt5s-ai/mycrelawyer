@@ -4023,6 +4023,34 @@
     "step1c:docket-activity-2026-12-06": {
       "at": "2026-12-06",
       "action": "checked all 19 ruling/closed events in ops/docket-activity.json against ops/docket-activity-handled.json by docket ID + entry number + date; zero unhandled -- every substantive ruling/closing already has a timeline entry or recorded skip from a prior run"
+    },
+    "opinion:11299467": {
+      "at": "2026-12-07",
+      "action": "matter lead queued (ops/digest-leads.json) -- Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC, Connecticut Appellate Court AC 47904, reversing landlord's breach-of-contract win and tortious-interference finding over a commercial lease termination without notice-and-cure"
+    },
+    "opinion:11301903": {
+      "at": "2026-12-07",
+      "action": "matter lead queued (ops/digest-leads.json) -- Holt Logistics Corp. v. City of Gloucester City, NJ Appellate Division A-3229-24, upholding the city's redevelopment designation against an industrial-property owner's challenge"
+    },
+    "opinion:11302012": {
+      "at": "2026-12-07",
+      "action": "matter lead queued (ops/digest-leads.json) as borderline -- Children's Hospital of Wisconsin v. City of Wauwatosa, Wis. Sup. Ct. 2026 WI 40, property-tax exemption denied for a hospital tower under construction; flagged for newsroom scope judgment since litigant is a nonprofit hospital, not a typical CRE owner, though the holding concerns commercial-building tax-exemption treatment during construction"
+    },
+    "opinion:11301984": {
+      "at": "2026-12-07",
+      "action": "skipped: individual pro se appellant (Gary Graham) seeking a use variance to store construction equipment next to his own convenience store; small individual zoning dispute, not a significant commercial real estate matter"
+    },
+    "opinion:11301971": {
+      "at": "2026-12-07",
+      "action": "skipped: Butler Cty. Bd. of Commrs. v. Duke Energy Ohio -- county government vs. utility company dispute over an easement/intersection-to-roundabout conversion; not a commercial real estate matter on its face (utility infrastructure easement dispute, not CRE ownership/financing/development/leasing)"
+    },
+    "opinion:11301901": {
+      "at": "2026-12-07",
+      "action": "skipped: John Patel v. New Jersey Motor Vehicle Commission -- auto dealership LLCs challenging state MVC dealer-licensing action; not a real estate matter despite 'foreclos'/'landlord' term matches (false positive on those terms within the dealer-licensing opinion text)"
+    },
+    "beat:2026-12-07-22utc": {
+      "at": "2026-12-07",
+      "action": "22:00 UTC the-big-players beat (PM run). CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json, never writes js/data.js matters, articles, profile pages or Market Signal drafts. Confirmed via the 06:00/17:00 runs' own notes and file updatedAt timestamps (all unchanged since those runs checked them) that ops/fresh-filings.json, ops/federal-suits.json, ops/sec-litigation-leads.json and ops/securities-suit-leads.json were already fully handled today -- nothing new there. ops/docket-activity.json unchanged since 2026-12-05, still fully handled (Step 1C: nothing to do). Step 0: max(date) in js/data.js is 2026-12-04, fresh through Tuesday -- no fire-drill needed. Worked ops/opinion-leads.json's 6 leads left unhandled by the day's earlier runs (new since the file's 17:36 UTC refresh): queued 2 clean CRE matters (Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC -- Connecticut Appellate Court reversing a landlord's breach-of-contract/tortious-interference win over a commercial lease termination without notice-and-cure; Holt Logistics Corp. v. City of Gloucester City -- NJ Appellate Division upholding a redevelopment designation against an industrial-property owner's challenge), queued 1 borderline case for newsroom judgment (Children's Hospital of Wisconsin v. City of Wauwatosa -- Wis. Supreme Court property-tax exemption ruling on a hospital tower under construction; nonprofit litigant, flagged rather than decided), and skipped 3 as not CRE/not significant (Graham v. Homestead Borough ZHB -- individual pro se convenience-store variance dispute; Butler Cty. Bd. of Commrs. v. Duke Energy Ohio -- utility easement/roundabout dispute, not CRE; Patel v. NJ MVC -- auto dealership licensing dispute, false term match). Beat research (REIT securities suits filed, sponsor/fund JV fights, brokerage/proptech suits, SEC/state enforcement): ~5 WebSearch rounds found nothing freshly dated beyond what's already live or already queued -- Arbor Realty Trust and CoStar/CBRE antitrust suits already tracked; the Dec. 1, 2026 SEC v. American Ventures/Shravan Parsi complaint already added to js/data.js by an earlier run today; no new REIT securities class action, sponsor/JV fight or brokerage suit found dated within the last few days. One candidate evaluated and left out: Lodging Opportunity Fund REIT et al. v. SEC (D.N.D., 3:26-cv-00268), two REITs suing the SEC to redirect a $4.8M Fair Fund payout to themselves rather than harmed investors -- confirmed via WebSearch that the only coverage (MLex) was published Aug. 19, 2026, the day after the Aug. 18 filing, so this is not newly reported despite being a genuine, undated-in-tracker North Dakota commercial real estate/REIT securities-enforcement matter; not queued for failing the freshness bar, not because of scope. Step 1B geographic diversity: North Dakota and Vermont remain the only zero-count states. Tried North Dakota via the SEC search above (no fresh result). Ran two differently-worded Vermont searches (general commercial-developer-sues-city, and a foreclosure/business-journal angle); found only the CityPlace Burlington dispute (Don Sinex/Brookfield Asset Management, a named individual as a party -- excluded per CLAUDE.md's no-individuals rule, and freshness/settlement status unclear) and the 835 Hinesburg Road takings case (developers Jeff Nick and Jeff Davis, individuals, and confirmed via a follow-up search to be a stale 2022 filing whose SCOTUS cert denial already happened) -- neither cleared the bar; not queued. ND/VT remain uncovered this run, consistent with CLAUDE.md's instruction not to lower the verification/freshness bar to hit a geography quota. No market-wide CRE data report worth a Market Signal came up this run. 3 leads queued to ops/digest-leads.json this run (2 clean, 1 flagged borderline)."
     }
   }
 }

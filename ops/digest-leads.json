@@ -11,6 +11,33 @@
       ],
       "why": "On Dec 3, 2026 Nashville's Board of Zoning Appeals unanimously ruled that DC Blox's planned data center next to the Nashville Zoo (DCB Nashville, LLC) cannot be reviewed under the older zoning rules it argued should apply -- rejecting the zoning administrator's vested-rights determination on appeals brought by Councilmember Courtney Johnston and the zoo. This is a separate administrative proceeding from the federal moratorium suit already tracked as live-231 (DCB Nashville, LLC v. Metropolitan Government of Nashville and Davidson County), but concerns the same underlying project/dispute. Event is 4 days old and well covered locally (WSMV, Fox17, Axios Nashville), but it is not from ops/docket-activity.json so this routine is not adding it to live-231's timeline itself -- needs a decision on whether to fold it into live-231 or treat as a related separate matter, and confirmation of whether DC Blox intends to appeal to court.",
       "eventDate": "2026-12-03"
+    },
+    {
+      "found": "2026-12-07",
+      "title": "Connecticut Appellate Court reverses landlord's breach-of-contract win over tenant Nest Arts Factory",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11299467/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/"
+      ],
+      "why": "Connecticut Appellate Court (AC 47904, officially released Dec. 8, 2026) reversed a trial court judgment that had favored landlord Langdon & Batcheller Lofts, LLC on its breach-of-contract counterclaim against tenant Nest Arts Factory, LLC over a commercial building lease, holding the landlord's lease termination was ineffective because the record did not show it gave the required notice-and-cure before terminating; the court also reversed the trial court's finding that the landlord tortiously interfered with the tenant's business relationships, vacating the related attorney's-fee award. Primary source is the opinion itself (CourtListener); no secondary press coverage searched yet. Guarantors on the tenant side include an individual -- leave that name out of any published write-up per CLAUDE.md's no-individuals rule and identify them only by corporate role if needed.",
+      "eventDate": "2026-12-08"
+    },
+    {
+      "found": "2026-12-07",
+      "title": "NJ Appellate Division upholds Gloucester City redevelopment designation against Holt Logistics' industrial-property challenge",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11301903/holt-logistics-corp-v-city-of-gloucester-city/"
+      ],
+      "why": "New Jersey Appellate Division (A-3229-24, decided Dec. 7, 2026) affirmed a trial court order denying Holt Logistics Corp. and Cresmont Limited Partnership's bid to invalidate the City of Gloucester City's 1996 'area in need of redevelopment' designation, its Fourth Amended Redevelopment Plan, and a 2024 implementing ordinance covering an industrial waterfront parcel (former U.S. Coast Guard station site) the companies own/control, rejecting their argument that the decades-old designation was stale or that the city's adoption of the plan was arbitrary and capricious. Primary source is the opinion itself; no secondary press coverage searched yet. Relevant to CRE owners facing long-dormant redevelopment/condemnation-adjacent designations resurfacing decades later.",
+      "eventDate": "2026-12-07"
+    },
+    {
+      "found": "2026-12-07",
+      "title": "Wisconsin Supreme Court: hospital addition under construction doesn't qualify for property-tax exemption",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11302012/childrens-hospital-of-wisconsin-inc-v-city-of-wauwatosa/"
+      ],
+      "why": "Wisconsin Supreme Court (2026 WI 40, decided Dec. 7, 2026) affirmed that Children's Hospital of Wisconsin's partially-completed North Tower addition did not qualify for the state's charitable property-tax exemption for the 2020 tax year because it was not yet 'used exclusively' for exempt purposes while under construction, upholding a roughly $122,870 tax assessment by the City of Wauwatosa. BORDERLINE CRE FIT -- flagging for the newsroom to judge: the litigant is a nonprofit hospital, not a typical commercial real estate owner, but the holding addresses property-tax exemption treatment of buildings under construction, which is directly relevant to any CRE developer doing phased/partial-occupancy construction and seeking exemption or assessment relief; include only if the newsroom judges this 'commercial real estate on its face' under CLAUDE.md's scope rule, otherwise skip. Primary source is the opinion itself; no secondary press coverage searched yet.",
+      "eventDate": "2026-12-07"
     }
   ]
 }
