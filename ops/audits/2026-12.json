@@ -1,0 +1,130 @@
+{
+ "month": "2026-12",
+ "checked": 10,
+ "failed": 6,
+ "results": [
+  {
+   "id": "live-477",
+   "verdict": "pass",
+   "problems": [],
+   "urlsOpened": [
+    "https://www.courtlistener.com/opinion/11239413/paulin-v-phoenix6th-garfield/"
+   ]
+  },
+  {
+   "id": "live-413",
+   "verdict": "fail",
+   "problems": [
+    "significance: 'Warehouse developers should expect each variance factor to be tested separately, including the effect on neighboring homes.' -> the opinion contains no such guidance or prediction; it only holds that 'Applicant's failure to satisfy each variance factor in the MPC required the Board to deny the variance request.' This is the writer's characterization, not in any source (https://www.pacourts.us/assets/opinions/Commonwealth/out/279CD24_11-16-2026.pdf)"
+   ],
+   "urlsOpened": [
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/279CD24_11-16-2026.pdf",
+    "https://www.pacourts.us/assets/opinions/Commonwealth/out/279CD24_11-16-2026.pdf?cb=1"
+   ]
+  },
+  {
+   "id": "live-454",
+   "verdict": "pass",
+   "problems": [],
+   "urlsOpened": [
+    "https://www.courtlistener.com/opinion/11068116/siegel-lv-n-strip-tolleson-llc-v-ec-215-las-vegas-llc/",
+    "https://storage.courtlistener.com/pdf/2026/11/21/siegel_lv_n._strip_tolleson_llc_v._ec_215_las_vegas_llc.pdf"
+   ]
+  },
+  {
+   "id": "live-467",
+   "verdict": "pass",
+   "problems": [],
+   "urlsOpened": [
+    "https://storage.courtlistener.com/pdf/2026/11/24/global_tradings_llc_v._lofton_enterprise_group_llc.pdf"
+   ]
+  },
+  {
+   "id": "live-410",
+   "verdict": "fail",
+   "problems": [
+    "body[1]: court 'separately approved a $180 million replacement financing facility from Farallon' on September 25, 2026 -> the Final DIP Order (Dkt. 1079) was signed 9/28/2026 after a 9/28 hearing; ElevenFlo says 'the September 28 final order approving the $180 million Farallon DIP loan' (https://cases.stretto.com/FStarSocorro/court-docket/, https://elevenflo.com/cases/f-star-socorro-l-p-2133/analysis)",
+    "significance: 'replace the original lender's financing with new bankruptcy loans' -> the docket calls Farallon's loan 'Replacement Postpetition Senior Secured Financing' (Dkt. 1079), replacing earlier bankruptcy financing; no source says it replaced Madison's original loan (https://cases.stretto.com/FStarSocorro/court-docket/)",
+    "summary/body attribution: November 13 approval, Madison allegations (stopped funding, manufactured defaults, scheduled Arizona foreclosure), $90 million credit bid and 'four' properties credited to 'the ElevenFlo case summary' -> the current ElevenFlo summary (updated Dec 6, 2026) contains none of these, and the CourtListener docket ends Nov 2, 2026; the $90M credit bid, property count and Madison allegations could not be confirmed on any page opened (https://elevenflo.com/cases/f-star-socorro-l-p-2133, https://elevenflo.com/cases/f-star-socorro-l-p-2133/analysis)",
+    "body[3]/timeline: clawback guaranty dispute 'set for hearing on November 19' -> not confirmed; the docket shows a 'Notice of Further Continued Hearing on Clawback Guaranty Dispute' filed 11/11/2026 (Dkt. 1330) without the date in the entry, and that date has passed with no outcome shown (https://cases.stretto.com/FStarSocorro/court-docket/)",
+    "summary/timeline: 'The plan, filed that day' / 'plan filed' on November 13 -> the Commercial Property Debtors' plan was first filed 11/10/2026 (Dkt. 1324); the November 13 filing (Dkt. 1341) is the solicitation version (https://cases.stretto.com/FStarSocorro/court-docket/court-docket-category/3866-commercial-property-debtors-plan-solicitation/)",
+    "status update: at a December 3 status conference counsel said the commercial plan was unopposed so far, and the Ritz plan confirmation hearing moved to January 12, 2027 (Dkt. 1387, 1388); the stale November 19 timeline entry has no outcome (https://elevenflo.com/cases/f-star-socorro-l-p-2133/analysis)"
+   ],
+   "urlsOpened": [
+    "https://elevenflo.com/cases/f-star-socorro-l-p-2133",
+    "https://elevenflo.com/cases/f-star-socorro-l-p-2133/analysis",
+    "https://www.courtlistener.com/docket/71870809/f-star-socorro-lp-and-official-committee-of-unsecured-creditors-for-f-st/",
+    "https://cases.stretto.com/FStarSocorro",
+    "https://cases.stretto.com/FStarSocorro/court-docket/",
+    "https://cases.stretto.com/FStarSocorro/court-docket/court-docket-category/3866-commercial-property-debtors-plan-solicitation/",
+    "https://cases.stretto.com/FStarSocorro/court-docket/sale-documents/"
+   ]
+  },
+  {
+   "id": "live-376",
+   "verdict": "fail",
+   "problems": [
+    "jurisdiction: 'Circuit Court of Cook County, Illinois, Chancery Division' -> source says only 'filed the Cook County suit Tuesday'; no division is stated (https://therealdeal.com/chicago/2026/11/05/shaya-pragers-35-west-wacker-faces-236m-foreclosure-suit/)",
+    "significance: 'A well-occupied tower can still end up in foreclosure when the sponsor's wider finances trigger loan defaults, here through unpaid taxes...' -> source does not link the unpaid property taxes to the sponsor's wider finances; the defaults are the complaint's allegations ('the suit says'), not established facts; 'more than 90 percent occupied' is Commercial Mortgage Alert's June description, not a current fact (https://therealdeal.com/chicago/2026/11/05/shaya-pragers-35-west-wacker-faces-236m-foreclosure-suit/)",
+    "body[2]: 'Prager is a personal guarantor of the loan but is not named in the suit' -> source says Prager 'isn't a defendant in the foreclosure', which does not say he is unnamed in the complaint (https://therealdeal.com/chicago/2026/11/05/shaya-pragers-35-west-wacker-faces-236m-foreclosure-suit/)"
+   ],
+   "urlsOpened": [
+    "https://therealdeal.com/chicago/2026/11/05/shaya-pragers-35-west-wacker-faces-236m-foreclosure-suit/"
+   ]
+  },
+  {
+   "id": "live-062",
+   "verdict": "pass",
+   "problems": [],
+   "urlsOpened": [
+    "https://abc11.com/post/attorney-general-jeff-jackson-announces-7m-settlement-major-nc-apartment-landlord-livcor/19325116/",
+    "https://www.courtlistener.com/docket/69074245/united-states-of-america-v-realpage-inc/?order_by=desc",
+    "https://www.courtlistener.com/docket/69074245/united-states-of-america-v-realpage-inc/?filed_after=12%2F15%2F2024&filed_before=01%2F10%2F2026&order_by=asc",
+    "https://www.courtlistener.com/docket/69074245/united-states-of-america-v-realpage-inc/?filed_after=12%2F01%2F2025&filed_before=01%2F31%2F2026&order_by=asc"
+   ]
+  },
+  {
+   "id": "live-080",
+   "verdict": "fail",
+   "problems": [
+    "body[3] / timeline (October 15, 2026): 'The district court docket on CourtListener shows the case was reopened on October 15, 2026' / 'District court reopens the case on remand' -> Docket entry 27 of Oct. 15, 2026 is the plaintiff's motion to lift the stay (CourtListener's label is 'Reopen Case'); the district court's Nov. 23, 2026 order calls it 'Plaintiff Transportation Consultants, Inc.'s Motion to Lift Stay, R. Doc. 27'. The case was not reopened (https://www.courtlistener.com/docket/67923531/transportation-consultants-inc-v-certain-underwriters-at-lloyds-london/ ; https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.37.0.pdf)",
+    "status / body / timeline / significance: the matter ends with briefing 'under way in November' and says whether the court case must wait 'is left to a fact-specific stay analysis in the district court' -> On Nov. 23, 2026 Judge Eldon E. Fallon denied the motion to lift the stay: 'IT IS ORDERED that Plaintiff Transportation Consultants, Inc.'s Motion to Lift Stay, R. Doc. 27, is hereby DENIED.' Litigation against the domestic insurers stays paused until arbitration with the foreign insurers ends. This newer development is missing and the 'current' timeline entry is out of date (https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.37.0.pdf)",
+    "timeline (December 15, 2023), minor: 'District court compels arbitration with all eleven insurers and stays the case' -> the order was signed Dec. 14, 2023 and filed/entered Dec. 15, 2023; Dec. 15 is the filing date, acceptable only if the filing date is intended (https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.8.0.pdf)"
+   ],
+   "urlsOpened": [
+    "https://www.courtlistener.com/opinion/10966064/transportation-conslt-v-certain-undwr/",
+    "https://www.courtlistener.com/docket/67923531/transportation-consultants-inc-v-certain-underwriters-at-lloyds-london/",
+    "https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.8.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.37.0.pdf"
+   ]
+  },
+  {
+   "id": "live-055",
+   "verdict": "fail",
+   "problems": [
+    "body[1]: 'Azalea Gardens, a nine-building, 92-unit property, has been owned for 15 years by TYTA LLC' stated as fact -> Bisnow attributes both to the TYTA manager; Urbanize (Mar. 26, 2026), citing the city demolition permit, says the complex 'consists of 20 buildings with 92 units' and names the owner as an LLC called 'Eleven15 Apartments, per Fulton County records' (https://www.bisnow.com/news/atlanta/affordable-housing/atlanta-council-approves-eminent-domain-against-two-apartments-130626 ; https://atlanta.urbanize.city/post/blighted-beltline-apartments-demolition-days-numbered-blighted-azalea-gardens)",
+    "parties: 'TYTA LLC - Property Owner' -> ownership comes only from the company's own statement to Bisnow; Fulton County records as reported by Urbanize list Eleven15 Apartments as owner; not reconciled (https://atlanta.urbanize.city/post/blighted-beltline-apartments-demolition-days-numbered-blighted-azalea-gardens)",
+    "status/timeline: status 'pending', timeline ends Aug. 18, 2025 -> later reporting (Urbanize, 2026) says Azalea Gardens was demolished by its owner under a city demolition permit; the matter does not reflect what happened since (https://atlanta.urbanize.city/post/blighted-beltline-apartments-demolition-days-numbered-blighted-azalea-gardens)",
+    "body[1]: 'Bisnow could not reach that owner' -> Bisnow says it 'could not find contact information for the owner' (https://www.bisnow.com/news/atlanta/affordable-housing/atlanta-council-approves-eminent-domain-against-two-apartments-130626)"
+   ],
+   "urlsOpened": [
+    "https://www.bisnow.com/news/atlanta/affordable-housing/atlanta-council-approves-eminent-domain-against-two-apartments-130626",
+    "https://atlanta.urbanize.city/post/blighted-beltline-apartments-demolition-days-numbered-blighted-azalea-gardens",
+    "https://www.atlantanewsfirst.com/2026/08/19/blighted-westside-properties-targeted-condemnation-by-atlanta-mayor/"
+   ]
+  },
+  {
+   "id": "live-366",
+   "verdict": "fail",
+   "problems": [
+    "significance: 'The lender's emergency utility payments show how a borrower's unpaid operating bills can be added to what a lender claims' -> source only says the summary-judgment request 'details two additional disbursements' to RG&E; it does not say they are added to the amount claimed or draw any general lesson; unsupported characterization (https://rbj.net/2026/10/22/wells-fargo-summary-judgment-rochester-tech-park-foreclosure/)",
+    "timeline: 'October 2026 - Wells Fargo moves for summary judgment' -> source (dated Oct. 22, 2026) says only that the lender 'is asking the court to grant a request for summary judgment'; no filing date for the motion is given, so October 2026 is the article date, not a sourced event date (same url)",
+    "timeline: '2024 - Wells Fargo pays Rochester Gas & Electric $2.356 million after a delinquency leads to a power shutoff' -> source: two emergency payments totaling $2.356 million; only the first cured the delinquency that led to the shutoff, the second prevented further shutoffs (same url)",
+    "body/amount: 'interest and fees' / 'mounting interest and fees' -> source says 'as well as mounting interest fees' (minor wording mismatch) (same url)"
+   ],
+   "urlsOpened": [
+    "https://rbj.net/2026/10/22/wells-fargo-summary-judgment-rochester-tech-park-foreclosure/"
+   ]
+  }
+ ]
+}
