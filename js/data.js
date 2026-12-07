@@ -16050,6 +16050,47 @@ const RELAW_DATA = {
         { when: "November 3, 2026", label: "Effingham County Board of Commissioners adopts an ordinance establishing new zoning rules and an official zoning map" },
         { when: "December 3, 2026", label: "Three residents file suit in Effingham County Superior Court challenging the ordinance for lack of required notice and hearings", current: true }
       ]
+    },
+    {
+      id: "live-482",
+      seoTitle: "Riverview Plaza Philadelphia: Apple Cinemas Sues Riverview III",
+      seoDescription: "Apple Cinemas sued Riverview III, LLC in federal court, alleging the Riverview Plaza theater space was not mold-free by deadline and a $360,000 installment was not provided.",
+      property: {"name": "Riverview Plaza", "address": "1400 S. Christopher Columbus Blvd.", "city": "Philadelphia", "state": "PA"},
+      addedDate: "2026-12-07",
+      title: "Apple Cinemas Riverview Plaza, Inc. v. Riverview III, LLC: Theater Operator Sues South Philadelphia Landlord Over Mold and Unpaid Buildout Contribution",
+      brief: "Apple Cinemas sued its landlord, Riverview III, LLC, alleging the Riverview Plaza theater space in South Philadelphia was not made mold-free by its deadlines and the first $360,000 of a $3.6 million buildout contribution was not provided.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-03",
+      jurisdiction: "U.S. District Court, Eastern District of Pennsylvania",
+      state: "PA",
+      amount: "Nearly $200,000 in project costs, plus interest and attorney's fees",
+      source: "live",
+      sourceUrl: "https://www.inquirer.com/news/philadelphia/apple-cinemas-bart-blatstein-riverview-plaza-movie-theater-20261206.html",
+      docketUrl: "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
+      docketLabel: "CourtListener docket",
+      summary: "Apple Cinemas Riverview Plaza, Inc. filed suit on December 3, 2026 in the U.S. District Court for the Eastern District of Pennsylvania against Riverview III, LLC, its landlord for a planned theater at Riverview Plaza in South Philadelphia. According to The Philadelphia Inquirer's account of the complaint, Apple Cinemas alleges the landlord missed deadlines to deliver a mold-free space in working order and did not provide the first $360,000 installment of a $3.6 million buildout contribution. Apple Cinemas terminated the lease in May 2026 and seeks repayment of the nearly $200,000 it says it spent on the project.",
+      significance: "The complaint puts a landlord's delivery-condition deadlines and its promised contribution toward a tenant's buildout at the center of a failed theater project. The case is at the complaint stage: the allegations are Apple Cinemas', and the Inquirer reports that Blatstein did not return a request for comment.",
+      body: [
+        "Apple Cinemas Riverview Plaza, Inc. filed suit on December 3, 2026 in the U.S. District Court for the Eastern District of Pennsylvania against Riverview III, LLC, according to the court's docket. The Philadelphia Inquirer, which reported the suit on December 6, describes the defendant as the company of landlord Bart Blatstein and the space as the Regal UA Riverview Plaza theater at 1400 S. Christopher Columbus Blvd., which it says closed during the COVID-19 pandemic. Apple Cinemas was to run the theater, which was set to open this year.",
+        "According to the Inquirer's account of the lawsuit, Apple Cinemas alleges that plans first signed in October 2024 to open the theater fell apart as Riverview let deadlines for contractually required deliverables pass. The lawsuit says the 81,725-square-foot property contained mold when the lease was signed and that Riverview promised to make it mold-free before handing it over for a potentially 17-screen theater with an IMAX screen. Apple Cinemas says Riverview did not deliver the property in working order by the April 2025 deadline or by an adjusted March 31, 2026 deadline, and did not provide the first $360,000 installment of the $3.6 million it agreed to contribute toward the buildout; according to the lawsuit, Riverview said it did not have the money.",
+        "Apple Cinemas says it had already spent $192,324 on architects, building equipment and permit applications. It terminated the lease in May 2026, and the Inquirer reports that Riverview did not try to fight the termination. The company says it asked Riverview the following month to reimburse its costs and was not repaid. It seeks repayment of the nearly $200,000 it says it spent, plus interest and attorney's fees, and has demanded a jury trial. Blatstein did not return the Inquirer's request for comment."
+      ],
+      tags: ["commercial lease", "movie theater", "philadelphia", "landlord delivery", "tenant improvements"],
+      parties: [
+        { name: "Apple Cinemas Riverview Plaza, Inc.", role: "Plaintiff (Tenant)" },
+        { name: "Riverview III, LLC", role: "Defendant (Landlord)" }
+      ],
+      judge: "John R. Padova",
+      amountUsd: null,
+      timeline: [
+        { when: "October 2024", label: "Plans to open the theater first signed, according to the lawsuit" },
+        { when: "April 2025", label: "Original deadline to deliver the property mold-free and in working order passes, the lawsuit says" },
+        { when: "March 31, 2026", label: "Adjusted delivery deadline passes without delivery or the first $360,000 buildout installment, the lawsuit says" },
+        { when: "May 2026", label: "Apple Cinemas terminates the lease" },
+        { when: "June 2026", label: "Apple Cinemas asks Riverview to reimburse its project costs, the lawsuit says" },
+        { when: "December 3, 2026", label: "Apple Cinemas files suit in the Eastern District of Pennsylvania", current: true }
+      ]
     }
   ],
 

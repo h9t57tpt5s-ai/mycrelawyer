@@ -1208,6 +1208,24 @@
      "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/"
     ]
    }
+  },
+  "live-482": {
+   "verifiedOn": "2026-12-07",
+   "sourceUrl": "https://www.inquirer.com/news/philadelphia/apple-cinemas-bart-blatstein-riverview-plaza-movie-theater-20261206.html",
+   "urls": [
+    "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
+    "https://www.inquirer.com/news/philadelphia/apple-cinemas-bart-blatstein-riverview-plaza-movie-theater-20261206.html"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.inquirer.com/news/philadelphia/apple-cinemas-bart-blatstein-riverview-plaza-movie-theater-20261206.html",
+     "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/"
+    ]
+   }
   }
  }
 }
