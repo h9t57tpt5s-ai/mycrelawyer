@@ -16555,6 +16555,19 @@ const RELAW_DATA = {
       summary: "A CRED iQ analysis published by Commercial Observer tracked 295 securitized apartment loans that received a new appraisal between January and October 2026. The properties were valued at $9.7 billion at securitization and $6.5 billion on the new appraisals, down 33 percent. The median loan's property lost 44 percent of its value, and 57 percent of the loans, carrying $3.7 billion of debt, now exceed the new value. The analysis cautions that servicers order new appraisals when loans get into trouble: 92 percent of these loans were delinquent or with the special servicer, so the figures describe distressed apartments, not the whole market. For the 272 distressed loans the median property lost 45 percent and the loan-to-value ratio went from 63 percent at securitization to 101 percent, while the 23 performing loans that were reappraised had a median gain of 24 percent. The New York metro area accounts for 130 of the loans, and the median reappraisal was down 42 percent in Dallas-Fort Worth and 35 percent in Houston.",
       significance: "A servicer's new appraisal is the number a workout, a receiver's sale or a foreclosure bid starts from, and a loan that exceeds it leaves the borrower with little equity to negotiate with. Apartment owners with loans in special servicing should expect new appraisals to shape modification terms and lenders' decisions to seek receivers or foreclose. The figures cover loans that were mostly already delinquent or in special servicing, not apartment values generally.",
       tags: ["multifamily", "appraisals", "special servicing", "cred iq", "loan-to-value"]
+    },
+    {
+      id: "trend-039",
+      title: "KBRA: CMBS Delinquency Edges Up to 7.8% in November as Distress Dips to 10.3%; Office Distress 82 bps Higher Than a Year Ago",
+      category: "lending-foreclosure",
+      date: "2026-12-01",
+      scope: "KBRA-rated U.S. private label CMBS (CMBS Loan Performance Trends, November 2026 servicer reporting period)",
+      metric: "30+ day delinquency 7.8% ($26 billion), up 8 bps; distress 10.3%, down 2 bps; conduit distress 12.4%; office distress up 8 bps in the month and 82 bps year over year",
+      source: "live",
+      sourceUrl: "https://www.kbra.com/publications/fGwTLzQM",
+      summary: "KBRA's report on the November 2026 servicer reporting period, released December 1, puts the 30+ day delinquency rate on KBRA-rated U.S. private label CMBS at 7.8% ($26 billion), up 8 basis points from October, while the distress rate, which adds current loans in special servicing, fell 2 bps to 10.3%. Conduit distress fell 13 bps to 12.4% while single-borrower and large-loan distress rose 20 bps to 5.8%. Retail distress rose 42 bps, driven mainly by Bridgewater Commons ($235.4 million) transferring to the special servicer for imminent maturity default and Wolfchase Galleria ($155.2 million) becoming a nonperforming matured balloon. Office distress rose 8 bps and is 82 bps higher than a year ago; new office delinquencies and transfers included One California Plaza ($276 million), 101 Hudson Street ($250 million), 540 West Madison ($216.5 million), 191 Peachtree ($175.5 million), 123 William Street ($155.2 million) and 80 Park Plaza ($116.1 million).",
+      significance: "The loans KBRA names are the ones now in servicers' hands, where the choice between a modification, a receiver and a foreclosure suit gets made; several of the office loans it lists have already drawn coverage on this tracker. A maturity-default transfer like Bridgewater Commons' is often the step before enforcement at the maturity date. The figures cover only KBRA-rated private label CMBS, not the whole commercial mortgage market.",
+      tags: ["cmbs", "kbra", "delinquency", "special servicing", "office"]
     }
   ],
 
