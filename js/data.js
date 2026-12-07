@@ -16091,6 +16091,43 @@ const RELAW_DATA = {
         { when: "June 2026", label: "Apple Cinemas asks Riverview to reimburse its project costs, the lawsuit says" },
         { when: "December 3, 2026", label: "Apple Cinemas files suit in the Eastern District of Pennsylvania", current: true }
       ]
+    },
+    {
+      id: "live-483",
+      seoTitle: "Muncy Township, Pa. Data Center: Deemed-Approval Appeal Proceeds",
+      seoDescription: "A Lycoming County judge let neighbors' appeal of the deemed approval of Danko Holdings II and Fishlips' 100-acre Muncy Township data center move forward.",
+      property: {"name": "Proposed Muncy Township data center", "address": null, "city": "Muncy Township", "state": "PA"},
+      addedDate: "2026-12-07",
+      title: "Muncy Township, Pa. Data Center: Judge Lets Neighbors' Appeal of 'Deemed Approval' Proceed",
+      brief: "A Lycoming County judge let neighbors' land-use appeal go forward against the deemed approval of a conditional use application by Danko Holdings II, LP/Fishlips, LLC for a proposed 100-acre data center in Muncy Township, Pa.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-04",
+      jurisdiction: "Pennsylvania state court, Lycoming County",
+      state: "PA",
+      amount: "Land-use appeal (no dollar figure reported)",
+      source: "live",
+      sourceUrl: "https://www.sungazette.com/news/top-news/2026/12/judge-says-appeal-of-muncy-township-data-centers-deemed-approval-can-move-forward/",
+      propertyType: "Data Center",
+      summary: "Lycoming County Judge William P. Carlucci, in an order the Williamsport Sun-Gazette reported on December 4, 2026, ruled that neighbors' appeal can move forward on their challenge to the deemed approval of a conditional use application by Danko Holdings II, LP/Fishlips, LLC for a proposed 100-acre data center. The developers' counsel had moved to quash the appeal. The order struck as moot the appeal's references to the landowner's curative zoning amendment, which the judge said expired through township inaction. The Sun-Gazette did not report the date of the order.",
+      significance: "The ruling keeps a court challenge alive against a data center approval that the developer claimed by operation of law rather than through a township hearing. A separate Commonwealth Court petition, joined by Muncy Township, challenges the constitutionality of the deemed-approval provisions themselves.",
+      body: [
+        "Lycoming County Judge William P. Carlucci ruled in a recent order that an appeal by neighbors of the proposed data center site can move forward on its challenge to the deemed approval of a conditional use application by Danko Holdings II, LP/Fishlips, LLC, the Williamsport Sun-Gazette reported on December 4, 2026. The Sun-Gazette describes the project as a proposed 100-acre data center in Muncy Township and did not report the date of the order. The developers' counsel had filed a motion to quash the appeal.",
+        "According to the Sun-Gazette, the judge found that the notice of land use appeal challenges the deemed approval of the conditional use application and a related landowner curative zoning amendment. He said it was uncontested that the curative amendment was never acted on by the township and expired through inaction, so the order struck the appeal's references to that amendment as moot.",
+        "The developer submitted plans in April and later published a notice of deemed approval after no hearing was held within 60 days, the paper reported. Separately, a petition filed in the Commonwealth Court of Pennsylvania on Sept. 25 challenges the constitutionality of the deemed-approval provisions in the state Municipalities Planning Code; Green Amendments For The Generations and Muncy Township and its supervisors are among the petitioners. The petitioners argue that a deemed approval without a hearing violates due process and residents' rights under Pennsylvania's Environmental Rights Amendment."
+      ],
+      tags: ["data center", "deemed approval", "conditional use", "pennsylvania", "land use appeal"],
+      parties: [
+        { name: "Danko Holdings II, LP", role: "Developer (applicant)" },
+        { name: "Fishlips, LLC", role: "Developer (applicant)" },
+        { name: "Muncy Township", role: "Petitioner, separate Commonwealth Court challenge" },
+        { name: "Green Amendments For The Generations", role: "Petitioner, separate Commonwealth Court challenge" }
+      ],
+      judge: "William P. Carlucci",
+      amountUsd: null,
+      timeline: [
+        { when: "December 4, 2026", label: "Sun-Gazette reports Judge Carlucci's order letting the neighbors' appeal of the deemed approval proceed and striking curative-amendment references as moot (order date not reported)", current: true }
+      ]
     }
   ],
 

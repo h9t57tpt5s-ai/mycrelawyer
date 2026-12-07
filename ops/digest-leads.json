@@ -1,15 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-07",
-      "title": "Federal National Mortgage Association v. 110 Madison Street CC LLC (S.D.N.Y., No. 1:26-cv-5003-MKV) -- receiver already in place, default-judgment motion denied Dec. 1, 2026",
-      "urls": [
-        "https://www.leagle.com/decision/infdco20261203903",
-        "https://www.mpamag.com/us/specialty/commercial/manhattan-multifamily-placed-in-receivership-in-fannie-mae-foreclosure/532108"
-      ],
-      "why": "On December 1, 2026 the court denied Fannie Mae's motion for default judgment without prejudice in its foreclosure suit against 110 Madison Street CC LLC and guarantor/co-defendant Mactaggart Family & Partners Limited over the Manhattan multifamily property at 110 Madison Street; the court had earlier entered Fannie Mae's requested Order Appointing Receiver by consent of those two defendants. Not yet in js/data.js (checked for '110 Madison' and 'Mactaggart' -- no match). WebSearch (no WebFetch/browser available here) only surfaced the Leagle case-law posting of the Dec. 1 order plus an older MPA Mag piece on a different Fannie Mae Manhattan receivership; could not confirm the loan amount, default narrative, or whether the Dec. 1 order itself has separate trade-press coverage. Newsroom should pull the docket (PACER/CourtListener) or the Leagle order's full text for the loan figure and default facts before writing up, and should independently confirm this is a multifamily financing dispute (commercial, not residential-tenant) before publishing given the 'nothing residential' scope rule -- the complaint's other defendants are occupant/tenant John Does in rent default, which the matter write-up should not center on.",
-      "eventDate": "2026-12-01"
-    }
-  ]
+  "leads": []
 }

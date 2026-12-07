@@ -1226,6 +1226,22 @@
      "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/"
     ]
    }
+  },
+  "live-483": {
+   "verifiedOn": "2026-12-07",
+   "sourceUrl": "https://www.sungazette.com/news/top-news/2026/12/judge-says-appeal-of-muncy-township-data-centers-deemed-approval-can-move-forward/",
+   "urls": [
+    "https://www.sungazette.com/news/top-news/2026/12/judge-says-appeal-of-muncy-township-data-centers-deemed-approval-can-move-forward/"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.sungazette.com/news/top-news/2026/12/judge-says-appeal-of-muncy-township-data-centers-deemed-approval-can-move-forward/"
+    ]
+   }
   }
  }
 }
