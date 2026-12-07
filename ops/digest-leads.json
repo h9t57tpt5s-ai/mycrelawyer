@@ -1,4 +1,16 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-07",
+      "title": "Nashville Board of Zoning Appeals rules against DC Blox's zoo-area data center (update to live-231)",
+      "urls": [
+        "https://www.wsmv.com/2026/12/04/we-won-nashville-zoo-celebrates-zoning-decision-blocking-proposed-data-center-next-door/",
+        "https://fox17.com/news/local/story/whats-next-for-the-proposed-data-center-next-to-nashville-zoo",
+        "https://www.axios.com/local/nashville/2026/12/03/zoning-board-data-center-nashville-zoo"
+      ],
+      "why": "On Dec 3, 2026 Nashville's Board of Zoning Appeals unanimously ruled that DC Blox's planned data center next to the Nashville Zoo (DCB Nashville, LLC) cannot be reviewed under the older zoning rules it argued should apply -- rejecting the zoning administrator's vested-rights determination on appeals brought by Councilmember Courtney Johnston and the zoo. This is a separate administrative proceeding from the federal moratorium suit already tracked as live-231 (DCB Nashville, LLC v. Metropolitan Government of Nashville and Davidson County), but concerns the same underlying project/dispute. Event is 4 days old and well covered locally (WSMV, Fox17, Axios Nashville), but it is not from ops/docket-activity.json so this routine is not adding it to live-231's timeline itself -- needs a decision on whether to fold it into live-231 or treat as a related separate matter, and confirmation of whether DC Blox intends to appeal to court.",
+      "eventDate": "2026-12-03"
+    }
+  ]
 }
