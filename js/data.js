@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-05",
+  lastUpdatedDate: "2026-12-07",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16015,6 +16015,40 @@ const RELAW_DATA = {
         { when: "November 2021", label: "WLAJ notifies Tompkins it will not renew the lease, per Wireless Estimator" },
         { when: "February 2024", label: "Case removed from Jackson County Circuit Court to federal court, per Wireless Estimator" },
         { when: "November 25, 2026", label: "Opinion and order granting the defendants' motion for summary judgment, per the docket and Wireless Estimator (The Desk and Inside Towers reported November 27)", current: true }
+      ]
+    },
+    {
+      id: "live-481",
+      seoTitle: "Effingham County, Ga. Data Center Zoning Suit: Project Camellia",
+      seoDescription: "Residents sued Effingham County, Georgia on Dec. 3 over a zoning ordinance tied to the proposed Project Camellia data center, citing notice and hearings.",
+      addedDate: "2026-12-07",
+      title: "Effingham County, Ga. Sued Over Zoning Ordinance Tied to Proposed Project Camellia Data Center",
+      brief: "Three residents sued Effingham County, Ga., on Dec. 3, alleging a Nov. 3 zoning ordinance was adopted without required public notice and hearings, in a dispute over the proposed Project Camellia data center.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-03",
+      jurisdiction: "Effingham County Superior Court",
+      state: "GA",
+      amount: "Request to strike down the zoning ordinance (no dollar figure)",
+      source: "live",
+      sourceUrl: "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/",
+      propertyType: "Data Center",
+      summary: "WTOC reported that three residents filed a lawsuit on Dec. 3 in Effingham County Superior Court challenging an ordinance the county Board of Commissioners adopted Nov. 3, which established new zoning rules and an official zoning map. They allege the county adopted it without the required public notice and hearings. According to the complaint, the zoning district at issue allows data centers at the proposed Project Camellia site.",
+      significance: "The suit asks the court to strike the ordinance or, failing that, its permitted-use and data center provisions and the changes made after the hearings. The residents allege the county's notice did not mention data centers or changes to permitted uses and that the adopted version included significant changes made without new notice or additional hearings.",
+      body: [
+        "WTOC reported that three residents filed another lawsuit against Effingham County, Ga., on Dec. 3 in Effingham County Superior Court over zoning rules tied to the proposed Project Camellia data center. They are challenging an ordinance the county Board of Commissioners adopted Nov. 3, which established new zoning rules and an official zoning map, and allege officials adopted it without the required public notice and hearings.",
+        "According to the complaint as WTOC reported it, the county's notice listed hearings for Oct. 13 and Oct. 20, but the residents say it did not mention data centers or changes to the list of permitted uses. The lawsuit says the county manager discussed data centers at the Oct. 20 hearing but did not mention the I-1 zoning district, which the complaint says allows data centers at the proposed Project Camellia site. The residents also say the version commissioners adopted appeared in the Nov. 3 meeting packet, after both hearings, and allege it included significant changes from the version presented to the Planning Board and the public without new notice or additional hearings.",
+        "The residents want a judge to strike down the ordinance. If the court does not invalidate the entire measure, they ask it to strike the provisions governing permitted uses and data centers, as well as changes made after the hearings, and to bar the county from using any provisions found invalid unless it follows the required procedures. They are asking for a trial. WTOC did not report a response from the county. A separate challenge to another county ordinance remains pending, according to the complaint."
+      ],
+      tags: ["data center", "zoning", "public notice", "georgia", "ordinance challenge"],
+      parties: [
+        { name: "Effingham County", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 3, 2026", label: "Effingham County Board of Commissioners adopts an ordinance establishing new zoning rules and an official zoning map" },
+        { when: "December 3, 2026", label: "Three residents file suit in Effingham County Superior Court challenging the ordinance for lack of required notice and hearings", current: true }
       ]
     }
   ],

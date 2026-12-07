@@ -1192,6 +1192,22 @@
      "https://www.courtlistener.com/docket/68292730/tompkins-inc-v-wlaj-tv-llc/"
     ]
    }
+  },
+  "live-481": {
+   "verifiedOn": "2026-12-07",
+   "sourceUrl": "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/",
+   "urls": [
+    "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.wtoc.com/2026/12/06/another-lawsuit-challenges-effingham-county-zoning-rules-tied-openai-data-center/"
+    ]
+   }
   }
  }
 }

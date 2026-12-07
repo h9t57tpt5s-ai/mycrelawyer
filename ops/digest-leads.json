@@ -1,46 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-06",
-      "title": "Nashville Zoo wins Board of Zoning Appeals ruling blocking DC Blox data center",
-      "urls": [
-        "https://www.wsmv.com/2026/12/04/we-won-nashville-zoo-celebrates-zoning-decision-blocking-proposed-data-center-next-door/",
-        "https://wsmv.com/2026/12/03/nashville-zoo-sees-historic-win-zoning-board-blocks-planned-data-center-nearby-unanimous-vote",
-        "https://fox17.com/news/local/controversial-data-center-near-nashville-zoo-blocked-after-zoning-board-ruling",
-        "https://www.axios.com/local/nashville/2026/12/03/zoning-board-data-center-nashville-zoo"
-      ],
-      "why": "This is an UPDATE lead, not a new matter: Metro Nashville's Board of Zoning Appeals voted 5-0 on Dec. 3, 2026 that DC Blox's proposed data center next to the Nashville Zoo cannot be reviewed under the old zoning rules and is not permitted under current rules, per WSMV/Fox17/Axios/NewsChannel5 (councilmember Courtney Johnston and the zoo jointly brought the appeal; the dispute traces to zoning administrator Joel Hargis's Nov. 10 letter; coverage doesn't say whether DC Blox will appeal). This is the same underlying dispute already tracked as live-231 (DCB Nashville, LLC's federal moratorium suit over the same site). It's a state/local zoning-board action, not a CourtListener docket entry, so this cloud run cannot apply it via the Step 1C docket-text mechanism -- flagging so the newsroom can confirm via browser/WebFetch and add it as a timeline update to live-231.",
-      "eventDate": "2026-12-03"
-    },
-    {
-      "found": "2026-12-06",
-      "title": "Vornado sues Sol Goldman Investments over Flushing mall ground lease (40-21 Main Street)",
-      "urls": [
-        "https://www.pincusco.com/vornado-fights-sol-goldman-family-over-flushing-mall-ground-lease-where-sam-chang-is-subtenant/"
-      ],
-      "why": "PincusCo reports Vornado Realty Trust sued landowner Sol Goldman Investments in New York State Supreme Court (Manhattan) over the ground lease at 40-21 Main Street in Flushing, Queens (the New World Mall site, subleased to Sam Chang/McSam Hotel Group), after Goldman allegedly threatened to terminate the lease over claimed building violations; the underlying ground lease expires January 2027 with one 10-year extension option. Not currently tracked (checked js/data.js for Vornado/Goldman/Flushing/40-21 Main/New World Mall -- no match). NOT verified to the freshness bar: this cloud run could not confirm the 2026 filing date from search snippets alone -- the only dated cure-notice reference found (a letter variously described as May 29, 2025 or March 12, 2025, with a 30-day cure period) may predate the suit, so the actual complaint-filing date is unconfirmed. Flagging for the newsroom to pull the actual NYSCEF filing (or PincusCo's full article) and confirm the date before writing it up.",
-      "eventDate": null
-    },
-    {
-      "found": "2026-12-06",
-      "title": "Laurel Investment, LLC v. Holiday Hospitality Franchising, LLC -- 6th Circuit affirms dismissal of hotel franchisee's suit over nearby Holiday Inn Express competition",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11239435/laurel-investment-llc-v-holiday-hospitality/",
-        "https://storage.courtlistener.com/pdf/2026/12/04/laurel_investment_llc_v._holiday_hospitality.pdf"
-      ],
-      "why": "Primary-source opinion lead from ops/opinion-leads.json (key 11239435), full text already in hand -- no browser/WebFetch needed to confirm the holding, just a secondary-source/style pass before publishing. 6th Circuit (No. 26-1093, decided Dec. 4, 2026) affirmed dismissal of Laurel Investment, LLC's suit against its franchisor, Holiday Hospitality Franchising, LLC: Laurel operates a Holiday Inn in Livonia, Michigan and sued in Michigan state court (removed to E.D. Mich. on diversity) alleging Holiday stifled its ability to compete by licensing a third nearby Holiday Inn Express and blurring brand marketing; the district court dismissed on the merits (mostly under Georgia choice-of-law) and denied leave to amend, and the panel (Larsen, J., joined by Moore & Gibbons) rejected Laurel's jurisdictional challenge, merits arguments, and amendment argument, affirming in full. Individual Koza-family guarantors (Majid, Kenny, Lyon, Carlo, Derek Koza) are co-plaintiffs/guarantors named in the caption -- per CLAUDE.md, do not name them in any published `parties` field, only the two LLC/corporate entities. Separately, Holiday has also sued Laurel in Georgia state court (removed, then transferred to E.D. Mich.) seeking unpaid fees/royalties; that companion suit is still pending and could be worth a follow-on docket watch. Checked js/data.js for Laurel Investment/Holiday Hospitality/Koza -- not currently tracked.",
-      "eventDate": "2026-12-04"
-    },
-    {
-      "found": "2026-12-06",
-      "title": "Peerless Indemnity Insurance Co. v. Tilma, Inc. -- 4th Circuit (published) splits on hotel franchisee's sex-trafficking liability coverage: duty to defend affirmed, duty to indemnify vacated and remanded",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11225574/peerless-indemnity-insurance-company-v-tilma-inc/",
-        "https://storage.courtlistener.com/pdf/2026/12/02/peerless_indemnity_insurance_company_v._tilma_inc._1.pdf"
-      ],
-      "why": "Primary-source opinion lead from ops/opinion-leads.json (key 11225574), full text already in hand. Published 4th Circuit opinion (Nos. 25-1980/25-2033, decided Dec. 2, 2026, Judge Wynn writing, joined by Wilkinson & Berner) in a declaratory-judgment insurance coverage dispute: Peerless Indemnity Insurance Co. and Ohio Security Insurance Co. (both Liberty Mutual-affiliated CGL insurers) sued their insured, Tilma, Inc., a Holiday Inn-type hotel franchisee in Chesapeake, Virginia, after a sex-trafficking survivor (proceeding as Jane Doe/A.M.G.) sued Tilma and five hotel-brand franchisors (Wyndham, Super 8, Choice Hotels entities) under the federal Trafficking Victims Protection Reauthorization Act, alleging hotel staff enabled trafficking at the property for profit. The district court held the insurers owed a duty to defend but prematurely ruled on the duty to indemnify before the facts were litigated; the 4th Circuit affirmed the duty-to-defend ruling, vacated and remanded the duty-to-indemnify ruling (and the related denial of leave to amend), and dismissed Tilma's cross-appeal. This is a commercial property insurance-coverage ruling (the franchisor hotel brands themselves are not parties to this coverage case) relevant to CRE hotel owners/operators on trafficking-liability CGL coverage. The underlying trafficking survivor should not be named beyond 'Jane Doe (A.M.G.)' as the source itself uses -- no further identifying detail is available or should be sought. Checked js/data.js for Tilma/Peerless Indemnity/Ohio Security -- not currently tracked.",
-      "eventDate": "2026-12-02"
-    }
-  ]
+  "leads": []
 }
