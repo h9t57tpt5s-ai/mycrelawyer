@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:39:32+00:00",
+ "updatedAt": "2026-12-07T03:46:16+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -44,50 +44,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75319823/duwamish-development-llc/",
    "docketId": 75319823,
    "slug": "duwamish-development-llc-wawb-26-13832",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Railroad Property Development Corp",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "1-26-45597",
-   "dateFiled": "2026-12-02",
-   "docketUrl": "https://www.courtlistener.com/docket/75301254/railroad-property-development-corp/",
-   "docketId": 75301254,
-   "slug": "railroad-property-development-corp-nyeb-1-26-45597",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Healthy Oceans Property Company, LLC",
-   "court": "United States Bankruptcy Court, N.D. California",
-   "courtId": "canb",
-   "docketNumber": "26-51845",
-   "dateFiled": "2026-12-02",
-   "docketUrl": "https://www.courtlistener.com/docket/75297649/healthy-oceans-property-company-llc/",
-   "docketId": 75297649,
-   "slug": "healthy-oceans-property-company-llc-canb-26-51845",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Equity & Trust Realty, Inc.",
-   "court": "United States Bankruptcy Court, N.D. Florida",
-   "courtId": "flnb",
-   "docketNumber": "26-31251",
-   "dateFiled": "2026-12-02",
-   "docketUrl": "https://www.courtlistener.com/docket/75292586/equity-trust-realty-inc/",
-   "docketId": 75292586,
-   "slug": "equity-trust-realty-inc-flnb-26-31251",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "927 Utica Owner LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "1-26-45579",
-   "dateFiled": "2026-12-02",
-   "docketUrl": "https://www.courtlistener.com/docket/75290743/927-utica-owner-llc/",
-   "docketId": 75290743,
-   "slug": "927-utica-owner-llc-nyeb-1-26-45579",
    "type": "Chapter 11 petition"
   }
  ]
