@@ -154,15 +154,18 @@ GOV = re.compile(r"\b(CITY OF NEW YORK|NYC |NEW YORK CITY|STATE OF NEW YORK|UNIT
 
 def get_json(dataset: str, params: dict, timeout: int = 180) -> list[dict]:
     url = f"{API}/{dataset}.json?" + urllib.parse.urlencode(params)
+    # Waits of 30 s, 1 and 2 minutes (2026-12-07): NYC Open Data answered 503
+    # for longer than the old 30 seconds of retries twice in 10 runs.
     for attempt in range(4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
-        except Exception:
+        except Exception as err:
             if attempt == 3:
                 raise
-            time.sleep(5 * (attempt + 1))
+            print(f"  {dataset} request failed ({err}); retrying")
+            time.sleep(30 * 2 ** attempt)
     raise RuntimeError("unreachable")
 
 

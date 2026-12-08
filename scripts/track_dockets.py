@@ -95,12 +95,18 @@ def is_ruling(text):
 
 
 class Client:
-    def __init__(self, token, budget):
+    def __init__(self, token, budget, minutes=12):
         self.token, self.remaining = token, budget
+        # A wall-clock limit as well as a request budget (2026-12-07): when
+        # CourtListener is slow, 35 requests with retries ran past the job's
+        # 20-minute limit twice, the job was cancelled and nothing was saved.
+        # Past the limit the run stops the way it does when the budget is
+        # spent, and keeps what it has.
+        self.deadline = time.monotonic() + minutes * 60
 
     def get(self, url):
-        if self.remaining <= 0:
-            raise RuntimeError("CourtListener request budget used up")
+        if self.remaining <= 0 or time.monotonic() > self.deadline:
+            raise RuntimeError("CourtListener request budget used up" + (" (time limit)" if self.remaining > 0 else ""))
         headers = {"User-Agent": "CREdocket docket tracker (credocket.com)"}
         if self.token:
             headers["Authorization"] = f"Token {self.token}"
@@ -114,7 +120,8 @@ class Client:
             except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as err:
                 code = getattr(err, "code", None)
                 print(f"  request failed ({code or err}); {self.remaining} left")
-                if (code is not None and code < 500 and code != 429) or attempt == 2 or self.remaining <= 0:
+                if (code is not None and code < 500 and code != 429) or attempt == 2 or self.remaining <= 0 \
+                        or time.monotonic() > self.deadline:
                     raise
                 time.sleep(30)
 
@@ -126,7 +133,7 @@ class Client:
             results += page.get("results", [])
             print(f"  {params.get('type')}: {len(results)} of {page.get('count')}")
             url = page.get("next")
-            if url and self.remaining <= 0:
+            if url and (self.remaining <= 0 or time.monotonic() > self.deadline):
                 # Newest first, so a cut-off run still has the latest entries.
                 print("  budget used up; older pages skipped until the next run")
                 break
@@ -227,6 +234,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=4, help="look back this many days for new entries (21 on the first run)")
     ap.add_argument("--budget", type=int, default=12)
+    ap.add_argument("--minutes", type=int, default=12, help="stop requesting after this long and keep what was found")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -246,7 +254,7 @@ def main():
     def added_on(k):
         return min(m["added"] for m in tracked[k])
 
-    cl = Client(os.environ.get("COURTLISTENER_TOKEN", ""), args.budget)
+    cl = Client(os.environ.get("COURTLISTENER_TOKEN", ""), args.budget, args.minutes)
     got = call_follows({"action": "dockets"})
     followed = set(got.get("dockets") or []) if got else set()
     print(f"{len(followed)} docket(s) followed by readers")

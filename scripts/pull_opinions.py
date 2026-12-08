@@ -107,17 +107,20 @@ class Client:
         headers = {"User-Agent": "CREdocket opinion leads (credocket.com)"}
         if self.token:
             headers["Authorization"] = f"Token {self.token}"
-        for attempt in range(2):
+        # Three tries with longer waits (2026-12-07): two tries 20 seconds
+        # apart failed on CourtListener read timeouts 3 times in 10 runs.
+        for attempt in range(3):
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=90) as r:
                     data = json.load(r)
                 time.sleep(13)  # CourtListener allows about 5 requests a minute
                 return data
-            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as err:
-                code = getattr(err, "code", 500)
-                if attempt == 1 or (code < 500 and code != 429):
+            except (urllib.error.HTTPError, urllib.error.URLError, OSError) as err:
+                code = getattr(err, "code", None) or 500
+                if attempt == 2 or (code < 500 and code != 429):
                     raise
-                time.sleep(65 if code == 429 else 20)
+                print(f"  request failed ({err}); retrying")
+                time.sleep(65 if code == 429 else 45 * (attempt + 1))
 
 
 def plain(opinion):
