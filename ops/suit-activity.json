@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T03:56:51+00:00",
+ "updatedAt": "2026-12-08T21:36:55+00:00",
  "source": "CourtListener RECAP archive (federal courts only): orders, judgments, dismissals and closings on recent federal lawsuits over commercial real estate. Entries appear when CourtListener receives them, so some are late or missing.",
  "errors": [],
  "dockets": {
@@ -3488,14 +3488,22 @@
    "lastEntryDate": null
   },
   "75277137": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 7,
+     "text": "Order Setting Answer Deadline AND Stipulation and Order",
+     "url": "https://www.courtlistener.com/docket/75277137/7/rrr-hotel-llc-v-landmark-american-insurance-company/",
+     "ruling": false
+    }
+   ],
    "checkedAt": "2026-12-08",
    "slug": "rrr-hotel-llc-v-landmark-american-insurance-company-paed-2-26-cv-09112",
    "court": "E.D. Pa.",
    "docketNumber": "2:26-cv-09112",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75277137/rrr-hotel-llc-v-landmark-american-insurance-company/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-08"
   },
   "75277324": {
    "entries": [],
@@ -3675,14 +3683,22 @@
    "lastEntryDate": null
   },
   "75334034": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 2,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/75334034/2/eixo-210-series-llc-v-the-hon-scott-turner/",
+     "ruling": false
+    }
+   ],
    "checkedAt": "2026-12-08",
    "slug": "eixo-210-series-llc-as-trustee-of-the-26jul-branch-post-10530-land-tru-txwd-5-26-cv-07455",
    "court": "W.D. Tex.",
    "docketNumber": "5:26-cv-07455",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75334034/eixo-210-series-llc-v-the-hon-scott-turner/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-08"
   },
   "75384542": {
    "entries": [
@@ -3691,6 +3707,55 @@
      "number": 4,
      "text": "Order Referring Case to Magistrate Judge AND Scheduling Order",
      "url": "https://www.courtlistener.com/docket/75384542/4/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 3,
+     "text": "Summons Issued",
+     "url": "https://www.courtlistener.com/docket/75384542/3/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Summon(s) Olivia Starks",
+     "url": "https://www.courtlistener.com/docket/75384542/1/10/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Summon(s) Gummakonda Properties, Inc.",
+     "url": "https://www.courtlistener.com/docket/75384542/1/9/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Exhibit G",
+     "url": "https://www.courtlistener.com/docket/75384542/1/8/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Exhibit Comp F",
+     "url": "https://www.courtlistener.com/docket/75384542/1/7/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Exhibit E",
+     "url": "https://www.courtlistener.com/docket/75384542/1/6/shield-indemnity-inc-v-gummakonda-properties-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-07",
+     "number": 1,
+     "text": "Exhibit Comp D",
+     "url": "https://www.courtlistener.com/docket/75384542/1/5/shield-indemnity-inc-v-gummakonda-properties-inc/",
      "ruling": false
     }
    ],
@@ -3713,14 +3778,22 @@
    "lastEntryDate": null
   },
   "75392777": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 6,
+     "text": "Clerks Order Extending Time to Answer",
+     "url": "https://www.courtlistener.com/docket/75392777/6/central-mall-realty-holding-llc-v-dunhams-athleisure-corporation/",
+     "ruling": false
+    }
+   ],
    "checkedAt": "2026-12-08",
    "slug": "central-mall-realty-holdings-llc-v-dunham-s-athleisure-corporation-ksd-5-26-cv-04151",
    "court": "D. Kan.",
    "docketNumber": "5:26-cv-04151",
    "dateTerminated": null,
-   "url": "https://www.courtlistener.com/docket/75392777/central-mall-realty-holdings-llc-v-dunhams-athleisure-corporation/",
-   "lastEntryDate": null
+   "url": "https://www.courtlistener.com/docket/75392777/central-mall-realty-holding-llc-v-dunhams-athleisure-corporation/",
+   "lastEntryDate": "2026-12-08"
   },
   "75393225": {
    "entries": [],

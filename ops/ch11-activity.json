@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T03:53:25+00:00",
+ "updatedAt": "2026-12-08T21:34:11+00:00",
  "source": "CourtListener RECAP archive (federal courts only): orders, judgments, dismissals and closings on recent commercial real estate Chapter 11 dockets. Entries appear when CourtListener receives them, so some are late or missing.",
  "errors": [],
  "dockets": {
@@ -4200,6 +4200,13 @@
   "75148215": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 17,
+     "text": "Order on Motion to Dismiss Case",
+     "url": "https://www.courtlistener.com/docket/75148215/17/3-beech-brook-developement-llc/",
+     "ruling": true
+    },
+    {
      "date": "2026-12-03",
      "number": 15,
      "text": "Order To Set Hearing",
@@ -4234,7 +4241,7 @@
    "docketNumber": "26-12754",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75148215/3-beech-brook-developement-llc/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-08"
   },
   "75148383": {
    "entries": [
@@ -4310,17 +4317,32 @@
    "lastEntryDate": null
   },
   "75158346": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 31,
+     "text": "Miscellaneous Motion Order",
+     "url": "https://www.courtlistener.com/docket/75158346/31/388-prosper-llc/",
+     "ruling": false
+    }
+   ],
    "checkedAt": "2026-12-08",
    "slug": "388-prosper-llc-flsb-26-25555",
    "court": "Bankr. S.D. Florida",
    "docketNumber": "26-25555",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75158346/388-prosper-llc/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-08"
   },
   "75161217": {
    "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 42,
+     "text": "Dismiss/Withdraw Document",
+     "url": "https://www.courtlistener.com/docket/75161217/42/87-uptown-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-11-24",
      "number": 26,
@@ -4363,7 +4385,7 @@
    "docketNumber": "26-31074",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75161217/87-uptown-llc/",
-   "lastEntryDate": "2026-11-24"
+   "lastEntryDate": "2026-12-08"
   },
   "75162599": {
    "entries": [
@@ -4400,6 +4422,13 @@
   "75166179": {
    "entries": [
     {
+     "date": "2026-12-07",
+     "number": 16,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/75166179/16/4935-jimmy-carter-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-30",
      "number": 12,
      "text": "Order and Notice",
@@ -4427,10 +4456,17 @@
    "docketNumber": "26-65855",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75166179/4935-jimmy-carter-llc/",
-   "lastEntryDate": "2026-11-30"
+   "lastEntryDate": "2026-12-07"
   },
   "75166478": {
    "entries": [
+    {
+     "date": "2026-12-07",
+     "number": 16,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/75166478/16/1173-s-hairston-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-11-30",
      "number": 12,
@@ -4459,7 +4495,7 @@
    "docketNumber": "26-65858",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75166478/1173-s-hairston-llc/",
-   "lastEntryDate": "2026-11-30"
+   "lastEntryDate": "2026-12-07"
   },
   "75168892": {
    "entries": [
@@ -4550,6 +4586,13 @@
   "75181470": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 23,
+     "text": "Order on Motion to Extend",
+     "url": "https://www.courtlistener.com/docket/75181470/23/colangelo-massachusetts-real-estate-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-03",
      "number": 17,
      "text": "Order To Set Hearing",
@@ -4597,13 +4640,6 @@
      "text": "Notice of Appearance and Request for Notice",
      "url": "https://www.courtlistener.com/docket/75181470/11/colangelo-massachusetts-real-estate-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-01",
-     "number": 10,
-     "text": "Order To Set Hearing",
-     "url": "https://www.courtlistener.com/docket/75181470/10/colangelo-massachusetts-real-estate-llc/",
-     "ruling": false
     }
    ],
    "checkedAt": "2026-12-08",
@@ -4612,7 +4648,7 @@
    "docketNumber": "26-41431",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75181470/colangelo-massachusetts-real-estate-llc/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-08"
   },
   "75181651": {
    "entries": [],
@@ -4729,7 +4765,7 @@
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66165",
    "dateTerminated": null,
-   "url": "https://www.courtlistener.com/docket/75251775/g-k-covenant-properties-llc/",
+   "url": "https://www.courtlistener.com/docket/75251775/g-k-covenant-properties-llc-and-g-k-covenant-properties-ii-llc/",
    "lastEntryDate": "2026-12-04"
   },
   "75251997": {
@@ -4944,6 +4980,13 @@
   "75273075": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 17,
+     "text": "Order On Motion To Shorten Time",
+     "url": "https://www.courtlistener.com/docket/75273075/17/hunt-properties-jackson-gp/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-07",
      "number": 11,
      "text": "Dismiss Case",
@@ -4971,7 +5014,7 @@
    "docketNumber": "26-11820",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75273075/hunt-properties-jackson-gp/",
-   "lastEntryDate": "2026-12-07"
+   "lastEntryDate": "2026-12-08"
   },
   "75276617": {
    "entries": [
@@ -5026,6 +5069,13 @@
   "75281234": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 6,
+     "text": "Notice, Proposed Order/Presentment",
+     "url": "https://www.courtlistener.com/docket/75281234/6/127-lakes-rd-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 1,
      "text": "Voluntary Petition (Chapter 11)",
@@ -5039,7 +5089,7 @@
    "docketNumber": "26-36277",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75281234/127-lakes-rd-llc/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-08"
   },
   "75290743": {
    "entries": [],
@@ -5120,6 +5170,13 @@
   "75319823": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 10,
+     "text": "Order to Show Cause",
+     "url": "https://www.courtlistener.com/docket/75319823/10/duwamish-development-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-07",
      "number": 8,
      "text": "Scheduling Order Status Hearing Subchapter V",
@@ -5133,7 +5190,7 @@
    "docketNumber": "26-13832",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75319823/duwamish-development-llc/",
-   "lastEntryDate": "2026-12-07"
+   "lastEntryDate": "2026-12-08"
   },
   "75330230": {
    "entries": [
@@ -5240,6 +5297,16 @@
   }
  },
  "events": [
+  {
+   "key": "75148215:17:2026-12-08:order on motion to dismiss case",
+   "docketId": "75148215",
+   "date": "2026-12-08",
+   "kind": "ruling",
+   "text": "Order on Motion to Dismiss Case",
+   "entry": 17,
+   "url": "https://www.courtlistener.com/docket/75148215/17/3-beech-brook-developement-llc/",
+   "firstSeen": "2026-12-08"
+  },
   {
    "key": "75330230:2:2026-12-04:order of impending dismissal",
    "docketId": "75330230",

@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08T03:51:07+00:00",
+ "updatedAt": "2026-12-08T21:30:32+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 20,
+ "requestsUsed": 21,
  "errors": [],
  "dockets": {
   "14669317": {
@@ -84,6 +84,13 @@
   "66581116": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": null,
+     "text": "Order AND ~Util - Set Hearings",
+     "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-03",
      "number": 187,
      "text": "Status Conference",
@@ -131,13 +138,6 @@
      "text": "Declaration",
      "url": "https://www.courtlistener.com/docket/66581116/181/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-06",
-     "number": 180,
-     "text": "Response in Opposition to Motion",
-     "url": "https://www.courtlistener.com/docket/66581116/180/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -147,7 +147,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-08"
   },
   "66730007": {
    "entries": [
@@ -1358,6 +1358,13 @@
   "73684397": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 24,
+     "text": "Extension of Time to File Answer",
+     "url": "https://www.courtlistener.com/docket/73684397/24/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-03",
      "number": 23,
      "text": "Order AND ~Util - Set Hearings",
@@ -1405,13 +1412,6 @@
      "text": "Order on Motion for Leave to File Document",
      "url": "https://www.courtlistener.com/docket/73684397/17/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-03",
-     "number": 16,
-     "text": "Leave to File Document",
-     "url": "https://www.courtlistener.com/docket/73684397/16/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1421,10 +1421,17 @@
    "docketNumber": "1:26-cv-06435",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73684397/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-08"
   },
   "73687065": {
    "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 34,
+     "text": "Stay",
+     "url": "https://www.courtlistener.com/docket/73687065/34/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-03",
      "number": 33,
@@ -1473,13 +1480,6 @@
      "text": "Case Management Report",
      "url": "https://www.courtlistener.com/docket/73687065/27/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-02",
-     "number": 26,
-     "text": "Disclosure Statement - LR 3.03 and FRCP 7.1",
-     "url": "https://www.courtlistener.com/docket/73687065/26/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1489,7 +1489,7 @@
    "docketNumber": "8:26-cv-02186",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-08"
   },
   "73737749": {
    "entries": [
@@ -1581,6 +1581,13 @@
   "74637961": {
    "entries": [
     {
+     "date": "2026-12-07",
+     "number": 42,
+     "text": "Amend/Correct",
+     "url": "https://www.courtlistener.com/docket/74637961/42/dcb-nashville-llc-v-the-metropolitan-government-of-nashville-and-davidson/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 41,
      "text": "Case Management Order",
@@ -1616,10 +1623,24 @@
    "docketNumber": "3:26-cv-01143",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74637961/dcb-nashville-llc-v-the-metropolitan-government-of-nashville-and-davidson/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-07"
   },
   "74638795": {
    "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 16,
+     "text": "Request for Clerk's Entry of Default",
+     "url": "https://www.courtlistener.com/docket/74638795/16/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-08",
+     "number": null,
+     "text": "QC - Incorrect Event Selected",
+     "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
+     "ruling": false
+    },
     {
      "date": "2026-12-04",
      "number": 15,
@@ -1661,20 +1682,6 @@
      "text": "Affidavit of Service",
      "url": "https://www.courtlistener.com/docket/74638795/12/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-06",
-     "number": 11,
-     "text": "Appoint Receiver",
-     "url": "https://www.courtlistener.com/docket/74638795/11/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-06",
-     "number": null,
-     "text": "Set/Reset Motion and R&R Deadlines/Hearings",
-     "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1684,7 +1691,7 @@
    "docketNumber": "3:26-cv-10200",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-   "lastEntryDate": "2026-12-04"
+   "lastEntryDate": "2026-12-08"
   },
   "74650685": {
    "entries": [
@@ -2327,7 +2334,15 @@
    "lastEntryDate": "2026-12-07"
   },
   "75308949": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-08",
+     "number": 5,
+     "text": "Acceptance of Service",
+     "url": "https://www.courtlistener.com/docket/75308949/5/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
+     "ruling": false
+    }
+   ],
    "caseIds": [
     "live-482"
    ],
@@ -2335,7 +2350,7 @@
    "docketNumber": "2:26-cv-09163",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-08"
   }
  },
  "events": [
