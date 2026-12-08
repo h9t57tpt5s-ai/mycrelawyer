@@ -393,6 +393,11 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
   h = fill(h, "cov-states", `<p style="font-size:14px; margin:0 0 8px;"><strong>${statesLabel}</strong> have at least one matter. Densest: ${esc(dense)}.</p><p class="text-muted" style="font-size:13px; margin:0;">${thin} of those ${states.size} jurisdictions have two matters or fewer, which is presence, not coverage.</p>`, f);
   h = fill(h, "cov-categories", `<ul style="margin:0; padding-left:18px; font-size:14px;">${catCounts.map(([l, n]) => `<li>${esc(l)}: ${n}</li>`).join("")}</ul>`, f);
   h = setText(h, "cov-generated", `Figures computed from the live dataset on ${new Date().toISOString().slice(0, 10)}.`, f);
+  const corrections = JSON.parse(await Deno.readTextFile("js/corrections.json")) as { startedOn: string; entries: { date: string }[] };
+  const correctionsNote = corrections.entries.length
+    ? `When a published fact turns out wrong, it is corrected and logged publicly, not just quietly fixed: <strong>${corrections.entries.length} correction${corrections.entries.length === 1 ? "" : "s"}</strong> logged since ${esc(corrections.startedOn)}, most recent ${esc(corrections.entries[0].date)}. See the full <a href="corrections.html">corrections log</a>.`
+    : `No corrections have been logged since ${esc(corrections.startedOn)}. See the <a href="corrections.html">corrections log</a>.`;
+  h = fill(h, "cov-corrections", `<p class="text-secondary" style="font-size:14px; line-height:1.7; margin:0;">${correctionsNote}</p>`, f);
   await Deno.writeTextFile(f, h); written.push(f);
 }
 
