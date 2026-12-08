@@ -2836,6 +2836,23 @@
       "baseline": "1 confirmed occurrence (Nuveen Farmland REIT, 2026-12-04 skip) as of 2026-12-08",
       "checkAfter": "2026-12-22",
       "status": "watching"
+    },
+    {
+      "id": "imp-120",
+      "date": "2026-12-08",
+      "track": "subscription",
+      "title": "coverage.html: add a computed corrections count and a consolidated \"known gaps\" card (checklist item 2)",
+      "why": "Step 2: nothing to judge (earliest remaining checkAfter is imp-107, 2026-12-09). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.596)/conversion (0.25), traffic/news on track. Full gridlock, same as 2026-12-02/03/06: every scored goal (calculator: imp-102/111/118; conversion: imp-116; traffic: imp-113/117; news: imp-110/119) and even subscription (imp-107) already has an open \"one open experiment per goal\" watcher. Also found a new, already-self-healed prerender.yml rebase-conflict failure today (run 48083021111, 14:34 UTC: 30 live-*.html matter pages plus sitemap.xml/news-sitemap.xml conflicted when two Newsroom pushes landed 2 minutes apart; a later workflow_dispatch at 14:52 rebuilt cleanly and site_audit.py is clean) -- a different failure shape than G22 (that one is a missing git-add entry; this one is a same-minute concurrency race between two prerender runs) -- not reflagging it as a new NEEDS JEFF item this run since it was a single occurrence that fully self-corrected with zero lasting damage, unlike G22's multi-hour stalls; worth flagging if it recurs. Per the gridlock fallback (fix backlog/audit work not tied to a goal metric), picked subscription checklist item 2 (\"a plain data-sources and accuracy page buyers' compliance teams can read: what is covered, how often, known gaps, corrections log\"): coverage.html already had every other piece of that checklist item but only linked corrections.html from the footer, with no count or recency stated, and the page's many already-true gap disclosures (11/50 thin jurisdictions, TX foreclosures' 6 counties, NYC's 2 boroughs, Court Outcomes' 44-state/20-opinion threshold, portfolio monitoring's 2 state court systems) were scattered across five separate cards instead of collected in one place for a compliance reviewer. Added a \"Known gaps, in one place\" card restating those existing disclosures together, plus a corrections count/most-recent-date line computed from js/corrections.json in scripts/prerender.ts using the same marker-fill pattern as cov-table/cov-states/cov-categories, so the number never goes stale by hand. deno was unavailable in this environment, so per CLAUDE.md's fallback only the builder (scripts/prerender.ts) was changed with logic, not hand-typed output; the new cov-corrections marker is left empty in coverage.html for prerender.yml's next run to fill. Verified before committing: HTML tag-balance check (Python html.parser, void-element-aware) clean on coverage.html; the new TypeScript was syntax-checked with tsc against an ESM-wrapped copy of the file (no Deno runtime available here), surfacing only pre-existing Deno/browser-global errors, none in the new code; check_case_fields.py clean (397 matters, OK); site_audit.py clean and no count regressed (1048 pages, missingDescription still the same 3 pre-known noindex pages, brokenLinks/orphanPages/duplicateTitles all 0); git status --short showed exactly the 2 intended files staged, nothing under case_valuation_project/data/; reverted this run's own goal_scoreboard.py regeneration of ops/metrics/goals.json before committing; no upstream drift (git fetch showed nothing to rebase onto).",
+      "files": [
+        "coverage.html",
+        "scripts/prerender.ts"
+      ],
+      "commit": "ac9fbb9def63da56e630ffc2d81d3e980aaf2fb3",
+      "metric": "none (no dedicated subscription metric in goals.json, same as imp-082/094/099/106/107); judged next run by whether prerender.yml's next build fills the new cov-corrections marker without error and the rendered count/date on the live page matches js/corrections.json, and longer-term by whether this helps a future procurement reviewer find known gaps and the corrections log from one place",
+      "window": "1 day (build-correctness check)",
+      "baseline": "cov-corrections marker did not exist before this change; js/corrections.json has entries as of 2026-12-08",
+      "checkAfter": "2026-12-09",
+      "status": "watching"
     }
   ]
 }
