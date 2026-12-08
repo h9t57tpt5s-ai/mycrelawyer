@@ -3,6 +3,66 @@
  "startedOn": "2026-09-12",
  "entries": [
   {
+   "date": "2026-12-07",
+   "scope": "live-410",
+   "caseId": "live-410",
+   "subject": "In re F-Star Socorro, L.P. (Five Star Development): Court Conditionally Approves Disclosure Statement, Sending Commercial Property Debtors' $180M Exit Plan to a Creditor Vote",
+   "kind": "Corrected: date, description, party, source",
+   "was": "$180M Farallon financing approved September 25 | plan filed November 13 | new loans 'replace the original lender's financing' | filed 'amid a liquidity crisis' | sale to Madison presented as part of the Commercial Property Debtors' track; guaranty dispute 'will shape the outcome for creditors' | DIP lender 'Farallon' | facts credited to an ElevenFlo summary that no longer states them",
+   "now": "approved September 28 | first filed November 10; solicitation version November 13 | loans repaid Corebridge's prepetition loan and B.H. Capital's earlier DIP loan | deleted, not in any source | sale described as separate, of four other El Paso County properties; speculation deleted | EFS Lender, LLC, a Farallon affiliate | re-sourced to the court's orders and the first-day declaration",
+   "basis": "Court docket and orders: Final DIP Order Dkt. 1079 'Signed on 9/28/2026', proceeds to 'repay in full in cash' amounts owed to Corebridge and B.H. Capital | Dkt. 1324 plan filed 11/10/2026; Dkt. 1344 'Solicitation Version' | Dkt. 19 first-day declaration | Sale order Dkt. 1062; disclosure statement Dkt. 1342 | Dkt. 1079 | Dkt. 1338 order"
+  },
+  {
+   "date": "2026-12-07",
+   "scope": "live-080",
+   "caseId": "live-080",
+   "subject": "Transportation Consultants, Inc. v. Certain Underwriters at Lloyd's, London (Louisiana Surplus Lines Arbitration Ruling)",
+   "kind": "Corrected: body, timeline",
+   "was": "The district court docket on CourtListener shows the case was reopened on October 15, 2026 | District court reopens the case on remand",
+   "now": "On October 15, 2026, Transportation Consultants moved to lift the stay of its claims against the domestic insurers",
+   "basis": "The Oct. 15, 2026 docket entry (R. Doc. 27) is a motion, not a reopening; the district court's Nov. 23, 2026 order calls it \"Plaintiff Transportation Consultants, Inc.’s Motion to Lift Stay, R. Doc. 27\" (CourtListener's docket label for it is 'Reopen Case')."
+  },
+  {
+   "date": "2026-12-07",
+   "scope": "live-376",
+   "caseId": "live-376",
+   "subject": "CommunityAmerica Credit Union v. Liberty 35 Wacker LLC (Leo Burnett Building Foreclosure)",
+   "kind": "Corrected: jurisdiction, significance, description, headline, amount basis",
+   "was": "Circuit Court of Cook County, Illinois, Chancery Division | A well-occupied tower can still end up in foreclosure when the sponsor's wider finances trigger loan defaults, here through unpaid taxes | Prager is a personal guarantor of the loan but is not named in the suit | tax and payment defaults stated as fact in the timeline | '$236M loan' in headline and description; 'no loan payment has been made since July'",
+   "now": "Circuit Court of Cook County, Illinois | the complaint treats the bankruptcy case against the guarantor as a default, a case that also keeps him out of the suit for now | Prager personally guaranteed the loan but is not a defendant in the foreclosure | defaults attributed to the complaint | $220M loan with $236M claimed due; borrower 'missed its July loan payment and every one since'",
+   "basis": "Checked against The Real Deal article: it says the credit union 'filed the Cook County suit Tuesday' (no division stated); the defaults are what 'the suit says'; Prager 'isn't a defendant in the foreclosure' The Real Deal's text gives the loan as $220 million and says the borrower 'missed its July loan payment and every one since'."
+  },
+  {
+   "date": "2026-12-07",
+   "scope": "live-366",
+   "caseId": "live-366",
+   "subject": "Wells Fargo Bank, N.A. v. Tech Park Owner LLC (Rochester Tech Park $96.9M Foreclosure)",
+   "kind": "Corrected: title, significance, summary, body, amount, timeline",
+   "was": "Utility payments 'show how a borrower's unpaid operating bills can be added to what a lender claims'; all $2.356M paid after a power shutoff 'to restore and keep power'; motion dated October 2026; 'interest and fees'; caption-style title",
+   "now": "Two RG&E payments totaling $2.356M, the first curing a delinquency that led to a shutoff, the second preventing further shutoffs; motion's filing date not reported (RBJ report of Oct. 22, 2026); 'mounting interest fees'; headline title",
+   "basis": "The Rochester Business Journal says the request 'details two additional disbursements' and 'The first payment cured a delinquency that led to a power shutoff'; it gives no filing date or caption."
+  },
+  {
+   "date": "2026-12-07",
+   "scope": "live-055",
+   "caseId": "live-055",
+   "subject": "Atlanta City Council Approves Eminent Domain Plan for Azalea Gardens and Magnolia Park Apartments",
+   "kind": "Corrected: brief, summary, significance, body, parties",
+   "was": "TYTA LLC stated as Azalea Gardens' owner and the complex as nine buildings; 'Bisnow could not reach' Magnolia Park's owner",
+   "now": "TYTA's ownership and the nine-building count attributed to its manager; Fulton County records (per Urbanize Atlanta) list Eleven15 Apartments as owner and a city permit lists 20 buildings; Bisnow could not find the owner's contact information",
+   "basis": "Bisnow attributes ownership to a TYTA manager; Urbanize Atlanta: owned by \"an LLC named for the property address, Eleven15 Apartments, per Fulton County records\""
+  },
+  {
+   "date": "2026-12-07",
+   "scope": "live-413",
+   "caseId": "live-413",
+   "subject": "Water's Edge at Wind Gap, LLC v. Zoning Hearing Board of Moore Township: Pennsylvania Commonwealth Court Affirms Denial of Woodland Variance for Two-Warehouse Plan",
+   "kind": "Corrected: significance",
+   "was": "Warehouse developers should expect each variance factor to be tested separately, including the effect on neighboring homes.",
+   "now": "Sentence deleted; the opinion offers no guidance to developers generally.",
+   "basis": "Opinion (Nov. 16, 2026) decides only this applicant's request: 'Applicant's failure to satisfy each variance factor in the MPC required the Board to deny the variance request.'"
+  },
+  {
    "date": "2026-11-16",
    "scope": "live-002",
    "caseId": "live-002",

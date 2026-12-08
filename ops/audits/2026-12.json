@@ -20,7 +20,11 @@
    "urlsOpened": [
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/279CD24_11-16-2026.pdf",
     "https://www.pacourts.us/assets/opinions/Commonwealth/out/279CD24_11-16-2026.pdf?cb=1"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); independent re-check passed"
+   }
   },
   {
    "id": "live-454",
@@ -58,7 +62,11 @@
     "https://cases.stretto.com/FStarSocorro/court-docket/",
     "https://cases.stretto.com/FStarSocorro/court-docket/court-docket-category/3866-commercial-property-debtors-plan-solicitation/",
     "https://cases.stretto.com/FStarSocorro/court-docket/sale-documents/"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); independent re-check passed"
+   }
   },
   {
    "id": "live-376",
@@ -70,7 +78,11 @@
    ],
    "urlsOpened": [
     "https://therealdeal.com/chicago/2026/11/05/shaya-pragers-35-west-wacker-faces-236m-foreclosure-suit/"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); passed on the second re-check after two more fixes"
+   }
   },
   {
    "id": "live-062",
@@ -96,7 +108,11 @@
     "https://www.courtlistener.com/docket/67923531/transportation-consultants-inc-v-certain-underwriters-at-lloyds-london/",
     "https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.8.0.pdf",
     "https://storage.courtlistener.com/recap/gov.uscourts.laed.266410/gov.uscourts.laed.266410.37.0.pdf"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); independent re-check passed"
+   }
   },
   {
    "id": "live-055",
@@ -111,7 +127,11 @@
     "https://www.bisnow.com/news/atlanta/affordable-housing/atlanta-council-approves-eminent-domain-against-two-apartments-130626",
     "https://atlanta.urbanize.city/post/blighted-beltline-apartments-demolition-days-numbered-blighted-azalea-gardens",
     "https://www.atlantanewsfirst.com/2026/08/19/blighted-westside-properties-targeted-condemnation-by-atlanta-mayor/"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); independent re-check passed"
+   }
   },
   {
    "id": "live-366",
@@ -124,7 +144,11 @@
    ],
    "urlsOpened": [
     "https://rbj.net/2026/10/22/wells-fargo-summary-judgment-rochester-tech-park-foreclosure/"
-   ]
+   ],
+   "corrected": {
+    "date": "2026-12-07",
+    "note": "corrected (js/corrections.json); independent re-check passed"
+   }
   }
  ]
 }
