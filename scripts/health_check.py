@@ -131,13 +131,19 @@ def check_content(problems, notes):
     held = sorted(p.stem for p in (ROOT / "ops/held-matters").glob("*.json"))
     if held:
         problems.append(f"{len(held)} matter(s) held for failing the verification gate, not published: {', '.join(held)}")
-    # Monthly accuracy audit (credocket-monthly-audit task): any failure is
-    # reported until next month's audit.
+    # Monthly accuracy audit (credocket-monthly-audit task): a failed matter
+    # is reported until it is corrected and passes a second independent check
+    # (scripts/record_audit_fix.py sets "corrected" on its result).
     audits = sorted((ROOT / "ops/audits").glob("*.json"))
     if audits:
         a = json.loads(audits[-1].read_text())
-        if a.get("failed"):
-            problems.append(f"Accuracy audit {a.get('month')}: {a['failed']} of {a.get('checked')} published matters failed an independent check (ops/audits/{audits[-1].name})")
+        failed = [r for r in a.get("results", []) if r.get("verdict") != "pass"]
+        open_ = [r["id"] for r in failed if not r.get("corrected")]
+        if open_:
+            problems.append(f"Accuracy audit {a.get('month')}: {len(failed)} of {a.get('checked')} published matters failed an independent check, "
+                            f"{len(open_)} not yet corrected: {', '.join(open_)} (ops/audits/{audits[-1].name})")
+        elif failed:
+            notes.append(f"Accuracy audit {a.get('month')}: {len(failed)} of {a.get('checked')} failed; all corrected and re-checked")
         else:
             notes.append(f"Accuracy audit {a.get('month')}: all {a.get('checked')} matters passed")
     if (today - dt.date.fromisoformat(newest_added)).days > 1:
