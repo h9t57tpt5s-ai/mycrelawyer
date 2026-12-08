@@ -1,7 +1,59 @@
 {
- "updatedAt": "2026-12-07T03:46:16+00:00",
+ "updatedAt": "2026-12-08T00:59:57+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "SHIELD INDEMNITY, INC. v. GUMMAKONDA PROPERTIES, INC.",
+   "court": "District Court, S.D. Florida",
+   "courtId": "flsd",
+   "docketNumber": "0:26-cv-63437",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75384542/shield-indemnity-inc-v-gummakonda-properties-inc/",
+   "docketId": 75384542,
+   "suitNature": "",
+   "cause": "",
+   "slug": "shield-indemnity-inc-v-gummakonda-properties-inc-flsd-0-26-cv-63437",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Fifth Third Bank, National Association v. Dreamview Development Corporation",
+   "court": "District Court, N.D. Illinois",
+   "courtId": "ilnd",
+   "docketNumber": "1:26-cv-15270",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75393225/fifth-third-bank-national-association-v-dreamview-development-corporation/",
+   "docketId": 75393225,
+   "suitNature": "",
+   "cause": "",
+   "slug": "fifth-third-bank-national-association-v-dreamview-development-corporat-ilnd-1-26-cv-15270",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Equiplink Construction LLC v. Two54 Development LLC",
+   "court": "District Court, M.D. Tennessee",
+   "courtId": "tnmd",
+   "docketNumber": "3:26-cv-01973",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75392460/equiplink-construction-llc-v-two54-development-llc/",
+   "docketId": 75392460,
+   "suitNature": "",
+   "cause": "",
+   "slug": "equiplink-construction-llc-v-two54-development-llc-tnmd-3-26-cv-01973",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Central Mall Realty Holdings LLC v. Dunham's Athleisure Corporation",
+   "court": "District Court, D. Kansas",
+   "courtId": "ksd",
+   "docketNumber": "5:26-cv-04151",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75392777/central-mall-realty-holdings-llc-v-dunhams-athleisure-corporation/",
+   "docketId": 75392777,
+   "suitNature": "",
+   "cause": "",
+   "slug": "central-mall-realty-holdings-llc-v-dunham-s-athleisure-corporation-ksd-5-26-cv-04151",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Keystone Properties L.L.C. v. City of Jacksonville",
    "court": "District Court, M.D. Florida",

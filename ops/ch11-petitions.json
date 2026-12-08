@@ -1,7 +1,62 @@
 {
- "updatedAt": "2026-12-07T03:46:16+00:00",
+ "updatedAt": "2026-12-08T00:59:57+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last year, from federal court records via CourtListener; is_cre_debtor in scripts/ingest_court_filings.py decides which. Business debtors only. Builds bankruptcy-watch.html and chapter-11/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "S.L.N.P. Properties, LLC",
+   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
+   "courtId": "paeb",
+   "docketNumber": "26-15169",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75385519/slnp-properties-llc/",
+   "docketId": 75385519,
+   "slug": "s-l-n-p-properties-llc-paeb-26-15169",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Birmingham Real Property Development Inc",
+   "court": "United States Bankruptcy Court, N.D. Alabama",
+   "courtId": "alnb",
+   "docketNumber": "26-04067",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75398181/birmingham-real-property-development-inc/",
+   "docketId": 75398181,
+   "slug": "birmingham-real-property-development-inc-alnb-26-04067",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "458 Bridgehampton Sag Harbor, LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "8-26-74733",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75389698/458-bridgehampton-sag-harbor-llc/",
+   "docketId": 75389698,
+   "slug": "458-bridgehampton-sag-harbor-llc-nyeb-8-26-74733",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "275 HYW Holdings, LLC",
+   "court": "United States Bankruptcy Court, M.D. Florida",
+   "courtId": "flmb",
+   "docketNumber": "8:26-bk-11131",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75398666/275-hyw-holdings-llc/",
+   "docketId": 75398666,
+   "slug": "275-hyw-holdings-llc-flmb-8-26-bk-11131",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "2727 Thompson Webb, LLC",
+   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
+   "courtId": "paeb",
+   "docketNumber": "26-15167",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75385163/2727-thompson-webb-llc/",
+   "docketId": 75385163,
+   "slug": "2727-thompson-webb-llc-paeb-26-15167",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Beach Property Ventures LLC",
    "court": "United States Bankruptcy Court, M.D. Florida",
