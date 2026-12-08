@@ -57,10 +57,13 @@ COURT = re.compile(r"\b((?:United States )?(?:District|Bankruptcy|Superior|Circu
 # receiver" as defaults; they are not lawsuits. Press-release exhibits
 # (ex99) are kept. The hyphen is required too, or a filer's own
 # "...ex-101.htm" (2026-11-14: airc2026q3ex-101.htm, a loan-exhibit
-# ground-lease-assignment clause) slips past this filter.
+# ground-lease-assignment clause) slips past this filter. Some exhibit
+# filenames have no digit after "ex" at all (2026-12-08:
+# freitxpantheracquisitionex.htm, a purchase agreement's seller-insolvency
+# reps), so BOILERPLATE below is the real backstop for those.
 CONTRACT_EXHIBIT = re.compile(r"ex-?(?!99)\d", re.I)
 BOILERPLATE = re.compile(r"shall mean|\bmeans\b|event of default|act of insolvency|hereunder|herein|hereof|aggregate principal amount|"
-                         r"noteholders|indenture|general assignment for the benefit of creditors|interim period|"
+                         r"noteholders|indenture|general assignment for the benefit of.{0,30}creditors|interim period|"
                          r"may be subject to|could be subject to|from time to time,? (?:we|the company) (?:are|is|may be)", re.I)
 
 WIRE_FEEDS = [
