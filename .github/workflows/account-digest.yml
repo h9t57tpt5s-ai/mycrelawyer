@@ -1,0 +1,68 @@
+name: Account email digest
+
+# The email every signed-in account gets (supabase/functions/send-morning-
+# digest): new write-ups plus Distress Radar records that match the reader's
+# alert settings (js/alert-setup.js), names they flagged first.
+#
+# Moved here from pg_cron on 2026-12-08. The pg_cron jobs ("morning-digest",
+# "weekly-digest") sent no Authorization header, so the function gateway
+# answered 401, and the secret stored in them no longer matched the
+# function's AUTOMATION_SECRET; accounts were getting no digest. GitHub's
+# AUTOMATION_SECRET is the one every other job uses.
+#
+# Runs after the morning feeds (radar alerts go at 14:41) so the day's new
+# records are on the radar first.
+
+on:
+  schedule:
+    - cron: "52 14 * * *"   # daily, ~8:50am Central
+    - cron: "57 14 * * 1"   # weekly roundup, Mondays
+  workflow_dispatch:
+    inputs:
+      period:
+        type: choice
+        options: [daily, weekly]
+        default: daily
+      dry_run:
+        description: "Build every email but send none (prints counts, saves one sample)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Send
+        env:
+          AUTOMATION_SECRET: ${{ secrets.AUTOMATION_SECRET }}
+          PERIOD: ${{ inputs.period || (github.event.schedule == '57 14 * * 1' && 'weekly' || 'daily') }}
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+        run: |
+          status=$(curl -sS -o /tmp/r.json -w "%{http_code}" --max-time 600 \
+            -X POST 'https://ribmcdyoydhmafnyfhpp.supabase.co/functions/v1/send-morning-digest' \
+            -H "x-automation-secret: $AUTOMATION_SECRET" \
+            -H "Content-Type: application/json" \
+            --data "{\"period\":\"$PERIOD\",\"dryRun\":$DRY}")
+          echo "digest $PERIOD dryRun=$DRY HTTP $status"
+          python3 - <<'PY'
+          import json
+          d = json.load(open("/tmp/r.json"))
+          s = d.pop("sample", None)
+          print(json.dumps(d))
+          if s:
+              print("sample subject:", s["subject"])
+              open("/tmp/sample.html", "w").write(s["html"])
+          PY
+          [[ "$status" =~ ^2 ]]
+      - name: Keep the sample email
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-sample
+          path: /tmp/sample.html
+          if-no-files-found: ignore
+          retention-days: 7

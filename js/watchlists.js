@@ -66,6 +66,8 @@
   }
 
   async function findMatches(watchlist) {
+    // Alert-setup watchlists can leave write-ups out (js/alert-setup.js).
+    if (watchlist.kinds && watchlist.kinds.length && !watchlist.kinds.includes("matter")) return [];
     let query = sb.from("case_data").select("*");
     if (watchlist.states && watchlist.states.length) query = query.in("state", watchlist.states);
     if (watchlist.categories && watchlist.categories.length) query = query.in("category", watchlist.categories);
@@ -86,6 +88,9 @@
       bits.push(w.categories.map((c) => catMap[c] || c).join(", "));
     }
     if (w.keyword) bits.push(`"${w.keyword}"`);
+    const kindLabels = { matter: "write-ups", bankruptcy: "Chapter 11", lawsuit: "federal suits", foreclosure: "foreclosure postings", cmbs: "CMBS", nyc: "NYC deeds" };
+    if (w.kinds && w.kinds.length && w.kinds.length < 6) bits.push(w.kinds.map((k) => kindLabels[k] || k).join(", "));
+    if (w.property_types && w.property_types.length) bits.push(w.property_types.join(", "));
     return bits.length ? bits.join(" · ") : "All matters";
   }
 
@@ -183,6 +188,7 @@
 
   document.getElementById("account-signin-btn")?.addEventListener("click", () => window.RELAW_AUTH.openSignInModal());
 
+  document.addEventListener("relaw:alerts-changed", () => { if (window.RELAW_AUTH.getSession()) renderWatchlists(); });
   sb.auth.getSession().then(renderAccountState);
   sb.auth.onAuthStateChange(renderAccountState);
 })();

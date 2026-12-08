@@ -19,6 +19,10 @@
   const PENDING_CASE_KEY = "credocket_pending_case";
   const PENDING_CASE_MAX_AGE_MS = 30 * 60 * 1000; // 30 minutes — magic links can be clicked from a different tab/device
   let currentSession = null;
+  // Read before Supabase strips the token from the URL: true when this page
+  // load is the return from a sign-in link (js/alert-setup.js then opens the
+  // alert setup right away instead of a small card).
+  const cameFromSignInLink = /access_token=|[?&]code=|type=(magiclink|signup|recovery)/.test(window.location.href);
 
   /* ---------- Session bootstrap ---------- */
   sb.auth.getSession().then(({ data }) => {
@@ -27,15 +31,37 @@
     resumePendingCaseIfAny();
     resumePendingWatchlistIfAny();
     resumePendingFollowIfAny();
+    offerAlertSetup(false);
   });
 
-  sb.auth.onAuthStateChange((_event, session) => {
+  sb.auth.onAuthStateChange((event, session) => {
     currentSession = session;
     renderNavWidget();
     resumePendingCaseIfAny();
     resumePendingWatchlistIfAny();
     resumePendingFollowIfAny();
+    if (event === "SIGNED_IN") offerAlertSetup(true);
   });
+
+  /* ---------- Alert setup for new accounts (js/alert-setup.js) ----------
+     Signed-in readers with no watchlist and no flagged names are offered a
+     20-second setup: markets, record types, property types, names, email
+     frequency. Loaded only when needed; it decides itself whether to show. */
+  let alertSetupOffered = false;
+  function offerAlertSetup(justSignedIn) {
+    if (!currentSession || alertSetupOffered) return;
+    if (/\/account(\.html)?$/.test(window.location.pathname)) return;
+    alertSetupOffered = true;
+    const run = () => window.RELAW_ALERT_SETUP && window.RELAW_ALERT_SETUP.offer({ justSignedIn: justSignedIn || cameFromSignInLink });
+    if (window.RELAW_ALERT_SETUP) return run();
+    // Let pending watchlists/follows from the sign-up land first.
+    setTimeout(() => {
+      const sc = document.createElement("script");
+      sc.src = "/js/alert-setup.js?v=20261208";
+      sc.onload = run;
+      document.head.appendChild(sc);
+    }, 1500);
+  }
 
   /* ---------- One-field sign-up from the sign-in prompt or an alert box ----------
      Sends a sign-in link (no password). Remembers what the reader was doing

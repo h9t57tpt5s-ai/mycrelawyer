@@ -107,6 +107,7 @@ type NewCase = {
 type Watchlist = {
   id: string; user_id: string; name: string;
   states: string[] | null; categories: string[] | null; keyword: string | null;
+  kinds?: string[] | null;
 };
 
 type PortfolioEntity = {
@@ -164,6 +165,11 @@ function getPortfolioMatchMethod(entity: PortfolioEntity, c: NewCase): Portfolio
 // empty/unset filter dimension matches everything, matching that file's
 // own "All matters" fallback semantics.
 function matchesWatchlist(w: Watchlist, c: NewCase): boolean {
+  // Watchlists saved by the alert setup (js/alert-setup.js, 2026-12-08)
+  // carry record types and are delivered in the morning digest, which
+  // covers write-ups and Distress Radar records together. Skip them here
+  // so a reader never gets the same matter twice.
+  if (w.kinds && w.kinds.length) return false;
   if (w.states && w.states.length) {
     if (!c.state || !w.states.includes(c.state)) return false;
   }
