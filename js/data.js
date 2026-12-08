@@ -16690,6 +16690,19 @@ const RELAW_DATA = {
       summary: "KBRA's report on the November 2026 servicer reporting period, released December 1, puts the 30+ day delinquency rate on KBRA-rated U.S. private label CMBS at 7.8% ($26 billion), up 8 basis points from October, while the distress rate, which adds current loans in special servicing, fell 2 bps to 10.3%. Conduit distress fell 13 bps to 12.4% while single-borrower and large-loan distress rose 20 bps to 5.8%. Retail distress rose 42 bps, driven mainly by Bridgewater Commons ($235.4 million) transferring to the special servicer for imminent maturity default and Wolfchase Galleria ($155.2 million) becoming a nonperforming matured balloon. Office distress rose 8 bps and is 82 bps higher than a year ago; new office delinquencies and transfers included One California Plaza ($276 million), 101 Hudson Street ($250 million), 540 West Madison ($216.5 million), 191 Peachtree ($175.5 million), 123 William Street ($155.2 million) and 80 Park Plaza ($116.1 million).",
       significance: "The loans KBRA names are the ones now in servicers' hands, where the choice between a modification, a receiver and a foreclosure suit gets made; several of the office loans it lists have already drawn coverage on this tracker. A maturity-default transfer like Bridgewater Commons' is often the step before enforcement at the maturity date. The figures cover only KBRA-rated private label CMBS, not the whole commercial mortgage market.",
       tags: ["cmbs", "kbra", "delinquency", "special servicing", "office"]
+    },
+    {
+      id: "trend-040",
+      title: "Trepp: CMBS Delinquency Rate Falls 14 Basis Points to 7.73% in November as Office Cures Outpace New Delinquencies",
+      category: "lending-foreclosure",
+      date: "2026-12-02",
+      scope: "U.S. CMBS loans, Trepp CMBS delinquency rate for November 2026 (as reported by CRE Daily)",
+      metric: "Overall 7.73% (-14 bps), second straight monthly decline after 8.02% in September; office 11.87% (-46 bps); multifamily 8.25% (+16 bps); retail 7.39% (+18 bps)",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/cmbs-delinquency-rate-falls-14-bps-to-7-73-in-november/",
+      summary: "CRE Daily reported that Trepp's CMBS delinquency rate fell 14 basis points to 7.73% in November, the second straight monthly decline after the rate reached 8.02% in September. Office delinquency dropped 46 basis points to 11.87% on cures, while multifamily rose 16 basis points to 8.25% and retail rose 18 basis points to 7.39%, which CRE Daily attributed mostly to a single Memphis mall loan.",
+      significance: "The overall decline came from office cures, while multifamily and retail delinquency rose in the same month. Lenders, special servicers and owners tracking default risk should read the property-type figures alongside the headline rate.",
+      tags: ["cmbs", "delinquency", "trepp", "office", "multifamily"]
     }
   ],
 
