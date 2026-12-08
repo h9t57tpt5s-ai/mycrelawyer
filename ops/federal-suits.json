@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T00:59:57+00:00",
+ "updatedAt": "2026-12-08T07:51:41+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -10,8 +10,8 @@
    "dateFiled": "2026-12-07",
    "docketUrl": "https://www.courtlistener.com/docket/75384542/shield-indemnity-inc-v-gummakonda-properties-inc/",
    "docketId": 75384542,
-   "suitNature": "",
-   "cause": "",
+   "suitNature": "110 Insurance",
+   "cause": "28:1332 Diversity-Declaratory Judgment",
    "slug": "shield-indemnity-inc-v-gummakonda-properties-inc-flsd-0-26-cv-63437",
    "type": "Federal civil case"
   },

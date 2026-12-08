@@ -1,7 +1,76 @@
 {
- "updatedAt": "2026-12-08T01:00:46+00:00",
+ "updatedAt": "2026-12-08T07:52:28+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-060500",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-07",
+   "caseName": "DIGNITARY CAFE LLC v. SHARKS WHOLESALE LLC",
+   "plaintiffs": [
+    "DIGNITARY CAFE LLC"
+   ],
+   "defendants": [
+    "SHARKS WHOLESALE LLC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-07",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261207.csv",
+   "slug": "dignitary-cafe-llc-v-sharks-wholesale-llc-fl-hillsborough-26-cc-060500"
+  },
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CA-012996",
+   "caseType": "Construction defect",
+   "dateFiled": "2026-12-07",
+   "caseName": "ARTISAN LAKES MASTER ASSOCIATION, INC v. 84 LUMBER COMPANY, LIMITED PARTNERSHIP et al.",
+   "plaintiffs": [
+    "ARTISAN LAKES MASTER ASSOCIATION, INC"
+   ],
+   "defendants": [
+    "84 LUMBER COMPANY, LIMITED PARTNERSHIP",
+    "A & BD PAINTING INC",
+    "AQUILA INSPECTION SERVICES LLC",
+    "BMG EXTERIOR SOLUTIONS LLC",
+    "CENTRAL FLORIDA WRAP LLC",
+    "FCA CONSTRUCTION & SONS INC",
+    "FIVE STAR PAINTING OF FLORIDA, LLC",
+    "GRADE SERVICES INCORPORATED",
+    "GULF WESTERN ROOFING & SHEET METAL, INC",
+    "GWR SOUTH, LLC",
+    "GULF WESTERN ROOFING SOUTH, LLC",
+    "LEOLA CONSTRUCTION, L.L.C",
+    "LEOLA CONSTRUCTION, INC",
+    "LEVINSON BUILT, LLC",
+    "ALL AMERICAN SHUTTERS & GLASS, INC",
+    "M & M INSULATION, INC",
+    "MANASOTA FLOORING, INC",
+    "MANATEE LANDSCAPE & IRRIGATION, INC",
+    "MILLARD ROOFING, INC",
+    "PATRICIO ENTERPRISES, INC",
+    "PHOENIX CONSTRUCTION GROUP LLC",
+    "PHOENIX SERVICES OF TAMPA LLC",
+    "P J PAINTING GENERAL SERVICES LLC",
+    "QUICK ROOFING, LLC",
+    "SUTTON CONTRACTING SOLUTIONS, INC",
+    "TAYLOR MORRISON OF FLORIDA, INC",
+    "TAYLOR WOODROW COMMUNITIES AT ARTISAN LAKES, L.L.C",
+    "VORTEX ENGINEERING, LLC",
+    "WEINTRAUB ENGINEERING AND INSPECTIONS, INC",
+    "WEINTRAUB INSPECTIONS & FORENSICS, INC",
+    "YODER CONSTRUCTION SERVICES LLC",
+    "SUTTON CONTRACTING INC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-07",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261207.csv",
+   "slug": "artisan-lakes-master-association-inc-v-84-lumber-company-limited-partn-fl-hillsborough-26-ca-012996"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",
