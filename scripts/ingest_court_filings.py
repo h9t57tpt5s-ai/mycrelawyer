@@ -384,7 +384,37 @@ NOT_CRE_PARTY = re.compile(
     r"equal employment|labor relations|secretary of labor|department of labor|pharmaceutical|therapeutics|biotech|"
     r"biosciences|pharmacy|clinic|dental|worldwide|franchis|travelodge hotels|choice hotels|hotels international|"
     r"owners association|homeowners|nationstar|rocket mortgage|newrez|shellpoint|carrington mortgage|pennymac|"
-    r"freedom mortgage|ocwen|onity|loancare|lakeview loan|select portfolio|mr\.? cooper|specialized loan servicing", re.I)
+    r"freedom mortgage|ocwen|onity|loancare|lakeview loan|select portfolio|mr\.? cooper|specialized loan servicing"
+    r"|g6 hospitality|greentree hospitality|inns international|engel ?& ?volkers|betmgm|hotel trades council", re.I)
+# 2026-12-08 audit: the Chapter 11 name list above is too loose for a
+# two-sided caption, where one word in either party's name used to be enough.
+# "Tower" let in Tower Semiconductor and cell-tower zoning suits, "Land" a
+# HUD land-trust suit and Jaguar Land Rover, "Development(s)"/"Developers" a
+# water utility, a burrito chain and software firms. So a lawsuit side counts
+# as a property company only on the narrower ALLOWLIST below; a single
+# building named "X Tower, LLC" still counts.
+LAWSUIT_CRE_NAME = re.compile(
+    r"^\d+(-\d+)?\s|\b(propert(y|ies)|realty|real estate|reits?|apartments?|plaza"
+    r"|hotels?|motels?|lodging|resorts?|mall|shopping (center|centre)|office (park|building|center|plaza)|business park"
+    r"|industrial park|self[- ]storage|mini[- ]storage"
+    r"|(executive|office|business|medical|commerce|corporate|trade|outlet|retail|industrial|logistics|distribution) (center|centre|park|plaza|campus))\b"
+    r"|\btower,?\s+(llc|l\.l\.c|lp|l\.p|inc|owner)\b", re.I)
+# Any party named like one of these takes the case out, on either path:
+# residential and land-trust investors, agriculture, utilities and railroads,
+# telecom, chips, property-service firms, union benefit funds and photo
+# licensors (copyright).
+LAWSUIT_NOT_CRE = re.compile(
+    r"\b(land trust|housing development fund|homeowners?|homes?|residential|condominiums?|single[- ]family|house plans?"
+    r"|ranch(es)?|(?<!state )farms?|vineyards?|winery|wines?|railway|railroad|energy|semiconductors?|wireless|cellular|spectrum"
+    r"|telecom|maintenance|inspections?|design|pension|benefits? fund|welfare fund|annuity fund|photos?|photography)\b", re.I)
+GENERIC_FIRST_WORD = {"the", "first", "united", "national", "federal", "american", "us", "u.s.", "usa", "city", "county", "state"}
+
+
+def same_name_dispute(sides):
+    """Both sides start with the same distinctive word ("Endeavor Real Estate
+    Group v. Endeavor Group Real Estate"): a trademark or name dispute."""
+    firsts = [(re.split(r"[\s,]+", s.strip().lower()) or [""])[0] for s in sides]
+    return firsts[0] == firsts[1] and len(firsts[0]) >= 3 and firsts[0] not in GENERIC_FIRST_WORD
 
 
 def caption_sides(case_name):
@@ -403,7 +433,7 @@ def is_org(side):
 
 
 def is_cre_side(side):
-    return bool(CRE_INCLUDE.search(side)) and not CRE_EXCLUDE.search(side) and not GOVERNMENT_NAME.search(side)
+    return bool(LAWSUIT_CRE_NAME.search(side)) and not CRE_EXCLUDE.search(side) and not GOVERNMENT_NAME.search(side)
 
 
 def is_cre_suit(case_name, suit_nature="", court_id=""):
@@ -417,6 +447,8 @@ def is_cre_suit(case_name, suit_nature="", court_id=""):
     if not sides or not all(is_org(x) for x in sides) or any(NOT_CRE_PARTY.search(x) for x in sides):
         return False
     if any(re.fullmatch(r"(?:[A-Z]\.){2,4}", x.replace(" ", "")) for x in sides):  # initials stand for a person
+        return False
+    if any(LAWSUIT_NOT_CRE.search(x) for x in sides) or same_name_dispute(sides):
         return False
     if any(is_cre_side(x) for x in sides):
         return True
@@ -746,10 +778,13 @@ def write_fresh():
         path.parent.mkdir(exist_ok=True)
         path.write_text(json.dumps({"updatedAt": stamp, "about": about, "filings": rows}, indent=1) + "\n")
         print(f"{path}: {len(rows)} petition(s) since {cutoff}")
+    # Federal Lawsuit Watch: cases already published stay until they age out
+    # (Jeff, 2026-12-08: the 2026-12-08 tightening of is_cre_suit applies to
+    # new cases only, so no published case is removed by it). New cases
+    # already passed is_cre_suit in pull_property_suits.
     cutoff = (today - dt.timedelta(days=PETITION_DAYS_KEPT)).isoformat()
     old = json.loads(SUITS.read_text()).get("filings", []) if SUITS.exists() else []
-    merged = {r["docketUrl"]: r for r in old + SUIT_ROWS
-              if r.get("dateFiled", "") >= cutoff and is_cre_suit(r["caseName"], r.get("suitNature", ""), r.get("courtId", ""))}
+    merged = {r["docketUrl"]: r for r in old + SUIT_ROWS if r.get("dateFiled", "") >= cutoff}
     rows = sorted(merged.values(), key=lambda r: (r["dateFiled"], r["caseName"]), reverse=True)
     SUITS.write_text(json.dumps({"updatedAt": stamp, "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).", "filings": rows}, indent=1) + "\n")
     print(f"{SUITS}: {len(rows)} case(s) since {cutoff}")
