@@ -1310,6 +1310,22 @@
      "https://therealdeal.com/chicago/2025/07/08/stonemonts-markwell-drags-suburban-offices-into-big-foreclosure/"
     ]
    }
+  },
+  "live-488": {
+   "verifiedOn": "2026-12-08",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-00854/pdf/USCOURTS-dcd-1_23-cv-00854-0.pdf",
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-00854/pdf/USCOURTS-dcd-1_23-cv-00854-0.pdf"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-00854/pdf/USCOURTS-dcd-1_23-cv-00854-0.pdf (read in full, all 13 pages, from the editor's saved copy at /Users/jeffnovel/RELAW/.task-tmp/jemal.pdf)"
+    ]
+   }
   }
  }
 }

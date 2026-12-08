@@ -16291,6 +16291,48 @@ const RELAW_DATA = {
         { when: "July 8, 2025", label: "The Real Deal reports CWCapital Asset Management's federal foreclosure suit and receivership petition" },
         { when: "December 7, 2026", label: "The Real Deal reports the 39-property handover; the Schaumburg deed was recorded the week before (exact date not reported)", current: true }
       ]
+    },
+    {
+      id: "live-488",
+      seoTitle: "Legal Sea Foods Penn Quarter Leases: Successor Liability Ruling",
+      seoDescription: "Federal judge in D.C. grants Legal Sea Foods Restaurant Group and PPX summary judgment on successor liability for unpaid rent on two Penn Quarter leases.",
+      property: {"name": null, "address": "700-704 7th Street N.W. and 702 7th Street N.W.", "city": "Washington", "state": "DC"},
+      addedDate: "2026-12-08",
+      title: "Jemal’s Chinatown II, LLC v. Legal Sea Foods Restaurant Group: D.C. Federal Court Rejects Successor-Liability Claims for Unpaid Rent on Two Penn Quarter Restaurant Leases",
+      brief: "Landlords Jemal’s Chinatown II and Jemal’s Mickelson claim over $2.5 million in unpaid rent and other charges on two Penn Quarter restaurant leases; a federal judge granted Legal Sea Foods Restaurant Group and PPX summary judgment on successor liability.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-03",
+      jurisdiction: "U.S. District Court, District of Columbia",
+      state: "DC",
+      amount: "Over $2.5 million in claimed unpaid rent and other charges",
+      source: "live",
+      sourceUrl: "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-00854/pdf/USCOURTS-dcd-1_23-cv-00854-0.pdf",
+      propertyType: "Retail",
+      summary: "On December 3, 2026, the U.S. District Court for the District of Columbia granted summary judgment to Legal Sea Foods Restaurant Group and PPX Hospitality Holdings LP on the landlords' successor-liability claims. The landlords, Jemal’s Chinatown II LLC and Jemal’s Mickelson LLC, claim they are owed over $2.5 million in unpaid rent and other charges on two Penn Quarter restaurant leases after Legal Sea Foods Inc. vacated the spaces. In July 2026, Legal Sea Foods Inc. and its successor LSFW LLC stipulated to a consent judgment in the landlords' favor, and the court entered judgment against those two entities only.",
+      significance: "The ruling decides only whether the buyer of a restaurant company's assets, which did not agree to take on two leases, became liable for the unpaid rent as a successor. The court found that the two exceptions the landlords invoked, de facto merger and mere continuation, did not apply on this record. The judgment against Legal Sea Foods Inc. and LSFW LLC was entered separately.",
+      body: [
+        "In a December 3, 2026 memorandum opinion, Judge Amit P. Mehta of the U.S. District Court for the District of Columbia granted summary judgment to Legal Sea Foods Restaurant Group and PPX Hospitality Holdings LP in two related cases. The landlords, Jemal’s Chinatown II LLC and Jemal’s Mickelson LLC, claim they are owed over $2.5 million in unpaid rent and other charges after Legal Sea Foods Inc. vacated the leased spaces. The opinion describes the leases as covering restaurant space in the Penn Quarter neighborhood, at 700-704 7th Street N.W. and 702 7th Street N.W.",
+        "According to the opinion, Legal Sea Foods Inc. and its successor LSFW LLC stipulated to a consent judgment in favor of Jemal’s Chinatown II LLC for $1,991,992.47 and in favor of Jemal’s Mickelson LLC for $722,921.36. What remained was the landlords' claim that Legal Sea Foods Restaurant Group and PPX are liable as successors. The court noted that the restaurant group had purchased much of Legal Sea Foods Inc.'s assets but did not agree to take on the Penn Quarter leases.",
+        "The court found that PPX was not a party to the asset purchase agreement and entered summary judgment for it. As to the restaurant group, the court found no continuation of ownership interests, so the de facto merger exception did not apply, and no common owners or directors, so the mere continuation exception did not apply either. The landlords argued that the group was effectively the same business as Legal Sea Foods Inc. after the sale; the court answered that the test is whether the seller's corporate entity continued, not whether its business operation did."
+      ],
+      tags: ["restaurant lease", "successor liability", "unpaid rent", "washington dc", "asset purchase"],
+      parties: [
+        { name: "Jemal’s Chinatown II, LLC", role: "Plaintiff (landlord)" },
+        { name: "Jemal’s Mickelson, LLC", role: "Plaintiff (landlord)" },
+        { name: "Legal Sea Foods Restaurant Group", role: "Defendant" },
+        { name: "PPX Hospitality Holdings LP", role: "Defendant" },
+        { name: "Legal Sea Foods Inc.", role: "Defendant (former tenant)" },
+        { name: "LSFW LLC", role: "Defendant (successor to former tenant)" }
+      ],
+      judge: "Amit P. Mehta",
+      amountUsd: null,
+      timeline: [
+        { when: "October 2007", label: "Landlords and Legal Sea Foods Inc. execute the two Penn Quarter leases" },
+        { when: "January 31, 2023", label: "Landlords sue Legal Sea Foods Inc., LSFW LLC, Legal Sea Foods Restaurant Group and PPX in D.C. Superior Court" },
+        { when: "July 2026", label: "Legal Sea Foods Inc. and LSFW LLC stipulate to a consent judgment in the landlords' favor" },
+        { when: "December 3, 2026", label: "District court grants summary judgment to Legal Sea Foods Restaurant Group and PPX on successor liability", current: true }
+      ]
     }
   ],
 
