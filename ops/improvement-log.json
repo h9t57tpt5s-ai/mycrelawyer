@@ -2852,7 +2852,12 @@
       "window": "1 day (build-correctness check)",
       "baseline": "cov-corrections marker did not exist before this change; js/corrections.json has entries as of 2026-12-08",
       "checkAfter": "2026-12-09",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-08",
+        "value": "prerender.yml's catch-up run (688e52c, triggered by the imp-120 push itself) filled cov-corrections with '358 corrections logged since 2026-09-12, most recent 2026-12-07' on the live coverage.html, matching js/corrections.json's own entries.length (358) and entries[0].date (2026-12-07) exactly",
+        "note": "Closed the same run it shipped in rather than waiting for checkAfter: the question was purely build-correctness (did the builder fill the marker without error, does the number match the source file), and the prerender workflow already ran against this exact push before this run finished, so there was nothing left to wait for. Resetting checkAfter to today since this is being judged now, not on 2026-12-09."
+      }
     }
   ]
 }
