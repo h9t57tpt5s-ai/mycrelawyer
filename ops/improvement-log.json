@@ -2571,7 +2571,15 @@
         "date": "2026-12-01"
       },
       "checkAfter": "2026-12-08",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-08",
+        "value": {
+          "newsletterSignups7": 5,
+          "signUps7": 9
+        },
+        "note": "Clean, sustained climb starting exactly on the 2026-12-01 ship date (nl7 series: 0,0,0 through 11-29, then 1,2,4,4,4,5 through 12-06), confirmed by the 28-day trend (5->10 over the same stretch) and goals.json's own 2026-12-08 snapshot (5/9, re-confirmed 4/11 on the fresher same-day snapshot after rebase). Not confounded by imp-116 (shipped 2026-12-06) since the climb was already underway days earlier."
+      }
     },
     {
       "id": "imp-106",
@@ -2811,6 +2819,22 @@
       "window": "7 days (page/content change, not Google-dependent)",
       "baseline": "calculatorViews7=6 (2026-12-07 snapshot, ops/metrics/goals.json)",
       "checkAfter": "2026-12-14",
+      "status": "watching"
+    },
+    {
+      "id": "imp-119",
+      "date": "2026-12-08",
+      "track": "news",
+      "title": "Widen BOILERPLATE regex in scripts/pull_leads.py to catch an entity-name-inserted seller-insolvency rep",
+      "why": "Step 2: judged imp-105 (checkAfter today) helped -- see its own verdict. Step 3: goal_scoreboard.py mostBehind calculator (0.586)/conversion (0.25)/traffic (0.0)/news (0.0). Last 2 log entries (imp-117 traffic, imp-118 calculator, both 2026-12-07) excluded both from the last-2-runs rule. Conversion, next in mostBehind order, is fully blocked: its one real behind metric (follows7) is G17's structural NEEDS JEFF, and its other metrics (just closed by imp-105's verdict) sit inside imp-116's still-open watcher until 2026-12-13. News is on track (gap 0.0) and free of a real confound (imp-110's open watcher covers only leadsToMattersTotal/leadsToMattersRatio7). Sampled all 97 non-beat ops/leads-handled.json entries since imp-110 (2026-12-03) for a new recurring skip-reason fingerprint (G16/G18/G21/G23/G26/G27/G30/G31 style) -- found none new (the one repeat, docket 75292586, is the same single occurrence imp-110's own 2026-12-05 note already recorded). Found a different, concrete gap instead: a live ops/sec-litigation-leads.json lead (Nuveen Farmland REIT, a purchase-agreement exhibit) was already correctly skipped by the digest as boilerplate, but pull_leads.py's own BOILERPLATE filter should have caught it automatically and didn't -- its excerpt reads 'general assignment for the benefit of Seller's creditors,' and the filter's literal phrase 'general assignment for the benefit of creditors' doesn't match with 'Seller's' inserted. Verified against the full, currently-saved 74-lead file: the widened regex changes exactly this one excerpt and none of the 7 leads with real litigation captions. A narrower, single-occurrence version of the G26 pattern; doesn't change what gets published, only saves a future repeat read if the same phrasing recurs.",
+      "files": [
+        "scripts/pull_leads.py"
+      ],
+      "commit": "02386d3f965db7ea2dc06f9891487e3ea64facb3",
+      "metric": "ops/leads-handled.json (whether this exact unfiltered-boilerplate shape recurs); no goals.json metric moves directly from a filter fix this narrow",
+      "window": "N/A -- watch for recurrence, not a 7/28-day metric window",
+      "baseline": "1 confirmed occurrence (Nuveen Farmland REIT, 2026-12-04 skip) as of 2026-12-08",
+      "checkAfter": "2026-12-22",
       "status": "watching"
     }
   ]
