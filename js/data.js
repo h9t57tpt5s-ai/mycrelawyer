@@ -16252,6 +16252,45 @@ const RELAW_DATA = {
         { when: "March 26, 2025", label: "Trial court verdict: no cause of action on Count 1, $19,310.01 awarded on Count 2" },
         { when: "December 7, 2026", label: "Michigan Court of Appeals affirms in unpublished per curiam opinion", current: true }
       ]
+    },
+    {
+      id: "live-487",
+      seoTitle: "Markwell Venture Surrenders 39 Properties to CMBS Trust",
+      seoDescription: "A Zack Markwell venture handed deeds to 39 properties, including Motorola's Schaumburg campus, to a CMBS trust after a $925 million JPMorgan loan, The Real Deal reports.",
+      addedDate: "2026-12-08",
+      title: "Zack Markwell Venture Hands 39 Offices and Bank Branches, Including Motorola's Schaumburg Campus, to CMBS Trust Rather Than Fight Foreclosure Suit",
+      brief: "A Zack Markwell venture handed deeds to 39 properties, led by Motorola's Schaumburg campus, to a CMBS trust instead of fighting a foreclosure suit over a $925 million JPMorgan loan, The Real Deal reported Dec. 7.",
+      category: "lending-foreclosure",
+      status: "settled",
+      date: "2026-12-07",
+      jurisdiction: "U.S. federal court in Illinois (district not reported)",
+      state: "IL",
+      amount: "$925 million JPMorgan loan; about $665 million owed at maturity",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/chicago/2026/12/07/zack-markwell-surrenders-suburban-chicago-offices/",
+      propertyType: "Office",
+      summary: "The Real Deal reported on Dec. 7, 2026 that a venture of Atlanta-based landlord Zack Markwell surrendered a 39-property portfolio of offices and bank branches to a trust for CMBS bondholders, handing the lender deeds rather than fighting a foreclosure lawsuit filed last year. The largest property is the two-building, 517,000-square-foot campus at 2000 and 2100 Progress Parkway in Schaumburg, whose deed was recorded in Cook County the week before the report. The loan, $925 million made by JPMorgan, came due in January 2025 with about $665 million still owed, according to the report.",
+      significance: "The Real Deal describes the handover as among the largest suburban Chicago office give-backs of the post-pandemic downturn. CWCapital, the special servicer, said in October it plans to sell the remaining properties in stages, according to the report.",
+      body: [
+        "The Real Deal reported on Dec. 7, 2026 that a trust for commercial mortgage-backed securities bondholders took title to 39 properties from a venture of Zack Markwell, who handed the lender deeds rather than fight a lawsuit filed last year. The largest is the two-building, 517,000-square-foot campus at 2000 and 2100 Progress Parkway in Schaumburg, where Motorola Solutions has its last offices in the village. The deed recorded in Cook County the week before the report put the campus's value at $88 million; the article says it is unclear whether that is the figure the lender assigns to it. According to an Oct. 30 court filing cited by the outlet, the deeds went to a new company controlled by Wells Fargo, as trustee for the bondholders, and CWCapital is directing the process as special servicer.",
+        "According to The Real Deal's Dec. 7 report, JPMorgan lent $925 million against the portfolio in January 2020 (the outlet's July 2025 report said the loan was issued in September 2019), and the loan came due in January 2025 with about $665 million still owed. The outlet's July 2025 report said CWCapital Asset Management, the loan's special servicer, had filed suit on behalf of the bondholders to foreclose on the properties in federal court and had petitioned for a receiver, and that Markwell's venture planned to consent to FTI Consulting as receiver; the Dec. 7 report says the borrowers consented to a receiver. In July 2025 the outlet also reported that Stonemont said it was cooperating with CWCapital as the servicer moved to resolve the default through foreclosure or a settlement leading to dismissal of the suit. The Dec. 7 report describes the trustee for the bondholders as having sued for default and receivership, arguing that on a loan the borrowers could walk away from, they had little incentive to manage and maintain the property. Under receivership, $37.2 million was swept to the lender this year through October, according to the receiver's reports as described by the outlet.",
+        "One property, a vacant St. Louis office tower that was the portfolio's 40th building, was sold at a court-supervised auction over the summer, the report says. Markwell is CEO of Stonemont Financial Group but owned this portfolio separately, according to The Real Deal. Markwell did not return requests for comment made through Stonemont, and neither did an attorney for his venture; CWCapital declined to comment."
+      ],
+      tags: ["cmbs", "deed in lieu", "suburban office", "chicago", "receivership"],
+      parties: [
+        { name: "Wells Fargo", role: "Trustee for CMBS bondholders" },
+        { name: "CWCapital Asset Management", role: "Special Servicer" },
+        { name: "JPMorgan", role: "Original Lender" }
+      ],
+      judge: null,
+      amountUsd: 925000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "January 2020", label: "JPMorgan lends $925 million against the portfolio, per The Real Deal's Dec. 7 report (its July 2025 report gave September 2019)" },
+        { when: "January 2025", label: "Loan matures with about $665 million owed, per The Real Deal" },
+        { when: "July 8, 2025", label: "The Real Deal reports CWCapital Asset Management's federal foreclosure suit and receivership petition" },
+        { when: "December 7, 2026", label: "The Real Deal reports the 39-property handover; the Schaumburg deed was recorded the week before (exact date not reported)", current: true }
+      ]
     }
   ],
 

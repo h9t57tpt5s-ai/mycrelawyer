@@ -1292,6 +1292,24 @@
      "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/"
     ]
    }
+  },
+  "live-487": {
+   "verifiedOn": "2026-12-08",
+   "sourceUrl": "https://therealdeal.com/chicago/2026/12/07/zack-markwell-surrenders-suburban-chicago-offices/",
+   "urls": [
+    "https://therealdeal.com/chicago/2025/07/08/stonemonts-markwell-drags-suburban-offices-into-big-foreclosure/",
+    "https://therealdeal.com/chicago/2026/12/07/zack-markwell-surrenders-suburban-chicago-offices/"
+   ],
+   "quotes": 22,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/chicago/2026/12/07/zack-markwell-surrenders-suburban-chicago-offices/",
+     "https://therealdeal.com/chicago/2025/07/08/stonemonts-markwell-drags-suburban-offices-into-big-foreclosure/"
+    ]
+   }
   }
  }
 }
