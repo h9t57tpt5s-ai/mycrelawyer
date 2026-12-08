@@ -2246,7 +2246,7 @@
     },
     "0002071778-26-000058:frmi-20260930.htm": {
       "at": "2026-11-13",
-      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Pe\u00f1a and Summers) is an equity/employment dispute with individual parties, not CRE"
+      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Peña and Summers) is an equity/employment dispute with individual parties, not CRE"
     },
     "opinion:11060461": {
       "at": "2026-11-13",
@@ -2574,7 +2574,7 @@
     },
     "opinion:11064355": {
       "at": "2026-11-18",
-      "action": "skipped: borderline scope \u2014 DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
+      "action": "skipped: borderline scope — DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
     },
     "opinion:11065705": {
       "at": "2026-11-19",
@@ -2898,7 +2898,7 @@
     },
     "opinion:11067772": {
       "at": "2026-11-20",
-      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. \u2014 individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
+      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. — individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
     },
     "petition:https://www.courtlistener.com/docket/75149152/roque-estate-development-llc/": {
       "at": "2026-11-24",
@@ -4051,6 +4051,70 @@
     "beat:2026-12-07-22utc": {
       "at": "2026-12-07",
       "action": "22:00 UTC the-big-players beat (PM run). CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json, never writes js/data.js matters, articles, profile pages or Market Signal drafts. Confirmed via the 06:00/17:00 runs' own notes and file updatedAt timestamps (all unchanged since those runs checked them) that ops/fresh-filings.json, ops/federal-suits.json, ops/sec-litigation-leads.json and ops/securities-suit-leads.json were already fully handled today -- nothing new there. ops/docket-activity.json unchanged since 2026-12-05, still fully handled (Step 1C: nothing to do). Step 0: max(date) in js/data.js is 2026-12-04, fresh through Tuesday -- no fire-drill needed. Worked ops/opinion-leads.json's 6 leads left unhandled by the day's earlier runs (new since the file's 17:36 UTC refresh): queued 2 clean CRE matters (Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC -- Connecticut Appellate Court reversing a landlord's breach-of-contract/tortious-interference win over a commercial lease termination without notice-and-cure; Holt Logistics Corp. v. City of Gloucester City -- NJ Appellate Division upholding a redevelopment designation against an industrial-property owner's challenge), queued 1 borderline case for newsroom judgment (Children's Hospital of Wisconsin v. City of Wauwatosa -- Wis. Supreme Court property-tax exemption ruling on a hospital tower under construction; nonprofit litigant, flagged rather than decided), and skipped 3 as not CRE/not significant (Graham v. Homestead Borough ZHB -- individual pro se convenience-store variance dispute; Butler Cty. Bd. of Commrs. v. Duke Energy Ohio -- utility easement/roundabout dispute, not CRE; Patel v. NJ MVC -- auto dealership licensing dispute, false term match). Beat research (REIT securities suits filed, sponsor/fund JV fights, brokerage/proptech suits, SEC/state enforcement): ~5 WebSearch rounds found nothing freshly dated beyond what's already live or already queued -- Arbor Realty Trust and CoStar/CBRE antitrust suits already tracked; the Dec. 1, 2026 SEC v. American Ventures/Shravan Parsi complaint already added to js/data.js by an earlier run today; no new REIT securities class action, sponsor/JV fight or brokerage suit found dated within the last few days. One candidate evaluated and left out: Lodging Opportunity Fund REIT et al. v. SEC (D.N.D., 3:26-cv-00268), two REITs suing the SEC to redirect a $4.8M Fair Fund payout to themselves rather than harmed investors -- confirmed via WebSearch that the only coverage (MLex) was published Aug. 19, 2026, the day after the Aug. 18 filing, so this is not newly reported despite being a genuine, undated-in-tracker North Dakota commercial real estate/REIT securities-enforcement matter; not queued for failing the freshness bar, not because of scope. Step 1B geographic diversity: North Dakota and Vermont remain the only zero-count states. Tried North Dakota via the SEC search above (no fresh result). Ran two differently-worded Vermont searches (general commercial-developer-sues-city, and a foreclosure/business-journal angle); found only the CityPlace Burlington dispute (Don Sinex/Brookfield Asset Management, a named individual as a party -- excluded per CLAUDE.md's no-individuals rule, and freshness/settlement status unclear) and the 835 Hinesburg Road takings case (developers Jeff Nick and Jeff Davis, individuals, and confirmed via a follow-up search to be a stale 2022 filing whose SCOTUS cert denial already happened) -- neither cleared the bar; not queued. ND/VT remain uncovered this run, consistent with CLAUDE.md's instruction not to lower the verification/freshness bar to hit a geography quota. No market-wide CRE data report worth a Market Signal came up this run. 3 leads queued to ops/digest-leads.json this run (2 clean, 1 flagged borderline)."
+    },
+    "petition:https://www.courtlistener.com/docket/75385519/slnp-properties-llc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage found explaining the filing -- WebSearch for S.L.N.P. Properties LLC Chapter 11 returned nothing matching this debtor (only an unrelated 'S&P Properties, LLC' case)."
+    },
+    "petition:https://www.courtlistener.com/docket/75398181/birmingham-real-property-development-inc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage found explaining the filing -- WebSearch returned nothing on this debtor (only an unrelated Birmingham, MI condo association bankruptcy and Birmingham Steel Corp.)."
+    },
+    "petition:https://www.courtlistener.com/docket/75389698/458-bridgehampton-sag-harbor-llc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage of this filing; property appears to be a single small residential spec lot (1,817 sq ft/1.6 acre) in Bridgehampton, not clearly commercial, and an aggregator's record of a same-named entity's earlier 2026 case shows conflicting 'Closed' status -- not verifiable as a CRE matter worth a lead."
+    },
+    "petition:https://www.courtlistener.com/docket/75398666/275-hyw-holdings-llc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage of this Dec. 7 Chapter 11 filing itself -- found only an unrelated pre-existing foreclosure suit (U.S. Bank as trustee, Pinellas County) and a code-enforcement matter on a small Gulfport, FL property, neither of which explains this bankruptcy."
+    },
+    "petition:https://www.courtlistener.com/docket/75385163/2727-thompson-webb-llc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage of the bankruptcy filing -- only found this entity named as a plaintiff in an unrelated 2026 federal suit against an attorney, which does not explain the Chapter 11 case."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75384542/shield-indemnity-inc-v-gummakonda-properties-inc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage found -- small surety/indemnity suit, no named major player, bare docket per digest-playbook.md guidance."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75393225/fifth-third-bank-national-association-v-dreamview-development-corporation/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage confirmed -- found a Law360 report of Fifth Third Bank pursuing $80M from a Texas developer on guaranty claims, but that suit is in Texas federal court while this docket is N.D. Illinois and the article doesn't name Dreamview; could not confirm they are the same case, so not queued."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75392460/equiplink-construction-llc-v-two54-development-llc/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage found -- small construction-company-vs-developer suit, no named major player, bare docket."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75392777/central-mall-realty-holdings-llc-v-dunhams-athleisure-corporation/": {
+      "at": "2026-12-08",
+      "action": "skipped: no coverage found explaining this Dec. 7, 2026 D. Kan. filing -- search surfaced only an unrelated, already-resolved Holly Hill Mall, LLC v. Dunham's Athleisure Corp. case (M.D.N.C., filed 2023, 2025 ruling against the mall) and Central Mall Salina storm-damage closure coverage naming Dunham's only as an unaffected tenant; neither explains this new Kansas suit, so not queued despite the suggestive mall-vs-Dunham's pattern."
+    },
+    "opinion:11313677": {
+      "at": "2026-12-08",
+      "action": "skipped: not real estate -- Cal.-Am. Wat. Co. v. Marina Coast Wat. Dist. (Cal. Ct. App., 1st Dist.) is a water utility dispute (negligence/interference claims between water companies); matchedTerms ('guaranty','mortgage') were generic false positives."
+    },
+    "opinion:11302852": {
+      "at": "2026-12-08",
+      "action": "skipped: not a litigation matter -- Arkansas AG Opinion No. 2026-125 is a ballot-title certification for a proposed residential tenant-habitability initiated act; residential and not a court ruling on a dispute."
+    },
+    "opinion:11300751": {
+      "at": "2026-12-08",
+      "action": "skipped: not real estate -- Caradimitropoulo v. Kruse (Ohio Supreme Court) decides a receiver's quasi-judicial immunity, but the underlying receivership was over a boat manufacturer's (Spectre Powerboats) assets, not commercial real estate; matchedTerms ('receiver','warehouse') were generic false positives."
+    },
+    "search:zack-markwell-stonemont-schaumburg-chicago-665m": {
+      "at": "2026-12-08",
+      "action": "lead queued in ops/digest-leads.json -- The Real Deal (Dec. 7, 2026) reported a JPMorgan-led CMBS trust now owns 39 suburban Chicago office properties (incl. Motorola Solutions' Schaumburg campus) after Zack Markwell's personally-held venture surrendered the ~$665M-default portfolio rather than contest a 2025 foreclosure suit. Fresh, large-dollar, well-sourced; flagged as strong flagship candidate."
+    },
+    "search:montana-cre-foreclosure-2026-12-08": {
+      "at": "2026-12-08",
+      "action": "skipped: geographic-diversity search (MT, 1 tracked matter) -- no fresh, verifiable commercial filing found; only an older (May 2026) Montana Supreme Court storage-property right-of-first-refusal ruling and undated foreclosure docket listings with no commercial detail."
+    },
+    "search:south-dakota-cre-foreclosure-2026-12-08": {
+      "at": "2026-12-08",
+      "action": "skipped: geographic-diversity search (SD, 1 tracked matter) -- no fresh, verifiable commercial filing found; results were residential foreclosure notices and general UCC background."
+    },
+    "beat:2026-12-08-06utc": {
+      "at": "2026-12-08",
+      "action": "06:00 UTC lending-and-distress beat (AM run). CLAUDE.md overrides the digest prompt's Steps 2-4 and 4E for this cloud routine: no js/data.js matters, articles, profile pages or Market Signal drafts written; leads queued to ops/digest-leads.json for the local newsroom instead. Step 0: max(date) in js/data.js is 2026-12-07 (yesterday), within the freshness floor, no fire-drill needed. Step 1C: all 27 ops/docket-activity.json events already in ops/docket-activity-handled.json; zero unhandled, nothing to do. Step 1A: 5 of 8 ops/fresh-filings.json petitions were new (not yet in leads-handled by docket ID); researched all 5, none had coverage explaining the filing -- all skipped (see petition: entries). Step 1D: ops/federal-suits.json had 4 unhandled suits filed in the last 3 days; researched all 4, none had coverage explaining the dispute -- all skipped (see federal-suit: entries); ops/sec-litigation-leads.json and ops/securities-suit-leads.json had zero unhandled entries from the last 3 days. Also checked ops/opinion-leads.json (not this beat's primary source) for unhandled leads outside the known residential-foreclosure pattern: 3 candidates, all confirmed not commercial real estate on inspection (water utility dispute, a residential-habitability ballot-title AG opinion, and a boat manufacturer's receivership) -- skipped. Beat research (CMBS/bank foreclosures, receiverships, guaranty suits, special servicers, bankruptcies): found and queued one strong lead -- Zack Markwell/Stonemont's $665M suburban Chicago office portfolio surrender to a JPMorgan-led CMBS trust, reported by The Real Deal Dec. 7, 2026 (see search: entry). Step 1B geographic diversity: ran targeted searches for Montana and South Dakota (both at 1 tracked matter); neither turned up a fresh, verifiable commercial matter, so proceeded with just the one lead found. No market-wide CRE data report worth a Market Signal came up this run (and cloud routines do not draft Market Signals per CLAUDE.md/digest-playbook.md regardless). One lead queued to ops/digest-leads.json this run."
     }
   }
 }
