@@ -1276,6 +1276,22 @@
      "/Users/jeffnovel/RELAW/.task-tmp/nestarts.pdf (local copy of https://storage.courtlistener.com/pdf/2026/12/07/nest_arts_factory_llc_v._langdon__batcheller_lofts_llc.pdf, read in full)"
     ]
    }
+  },
+  "live-486": {
+   "verifiedOn": "2026-12-08",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 17,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/"
+    ]
+   }
   }
  }
 }

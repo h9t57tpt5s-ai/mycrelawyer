@@ -16213,6 +16213,45 @@ const RELAW_DATA = {
         { when: "November 2, 2018", label: "Nest Arts Factory and Langdon & Batcheller Lofts sign a commercial lease for the 345 Railroad Avenue building" },
         { when: "December 8, 2026", label: "Connecticut Appellate Court opinion officially released: lease termination held ineffective, fee award vacated, tortious-interference finding and loan-payoff order reversed", current: true }
       ]
+    },
+    {
+      id: "live-486",
+      seoTitle: "Nassar v. Tenneco: Appeals Court Bars Lost-Profit Fee Claim",
+      seoDescription: "Michigan Court of Appeals affirms that Nassar Companies Management could not recover future management fees from Tenneco under a lost-profits limitation clause.",
+      addedDate: "2026-12-08",
+      title: "Nassar Companies Management LLC v. Tenneco Automotive Operating Company Inc: Michigan Court of Appeals Upholds Lost-Profits Bar on Property Manager's Fee Claim",
+      brief: "Michigan Court of Appeals upheld a ruling that a building manager could not recover the $879,418.39 it sought on its main claim after Tenneco ended their management agreement, because the contract barred lost-profit damages.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-07",
+      jurisdiction: "Michigan Court of Appeals",
+      state: "MI",
+      amount: "$879,418.39 sought on Count 1; $19,310.01 awarded on Count 2",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/",
+      propertyType: "Office",
+      summary: "In an unpublished per curiam opinion, the Michigan Court of Appeals affirmed a trial court's bench-trial verdict of no cause of action on Count 1 of Nassar Companies Management LLC's breach-of-contract suit against Tenneco Automotive Operating Company Inc. The trial court found that Tenneco breached the property management agreement first, but held that a limitation clause barred the manager from recovering its claimed management fees as lost profits. The trial court awarded $19,310.01 on Count 2, including the unpaid August 2020 management fee, which the clause allowed as unpaid but due.",
+      significance: "The Court of Appeals held that the trial court did not err in finding no cause of action on the manager's claim for management fees, which the agreement's limitation clause treated as lost profits except where the fees were unpaid but due. The opinion is unpublished.",
+      body: [
+        "According to the opinion, the plaintiff began construction on a commercial office building and sold it to a third-party company before construction was complete; that company leased the building to Tenneco Automotive Operating Company Inc in 2019 on a 15-year lease with a start date of February 14, 2020. The plaintiff, Nassar Companies Management LLC (formerly known as Amson Management LLC), entered into a Property Management Agreement with Tenneco, which agreed to pay a management fee of 4% of the base rent and to pay for permitted maintenance expenditures. Section 10.3 of the agreement said neither party would be liable for lost profits, loss of opportunity or other consequential damages, except that the manager's lost profits attributable to unpaid but due management fees would count as actual damages.",
+        "Tenneco terminated the agreement on the evening of March 5, 2021, claiming the manager had failed to cure a breach after 30 days' notice. In its posttrial brief, the manager calculated its Count 1 damages at $879,418.39, made up of $284,009.92 in past management fees, $29,884.26 in prejudgment interest and $565,524.21 in future fees through February 28, 2035. Tenneco argued that the fees were lost profits barred by Section 10.3.",
+        "On March 26, 2025, the trial court found that, while the manager breached the agreement by failing to ensure HVAC maintenance services were performed in 2020, Tenneco breached first, as of March 1, 2020, by failing to pay the March 2020 management fee and maintenance costs, and that Tenneco therefore could not pursue its breach-of-contract counterclaim. The trial court nonetheless found no cause of action on Count 1. The manager's then controller had described the 4% fee as purely profit. On Count 2 the trial court awarded $19,310.01, including $5,893.33 for the unpaid August 2020 management fee.",
+        "On appeal, the manager argued that the fees were its benefit of the bargain, or expectancy, damages rather than lost profits. The Court of Appeals panel (Judges Maldonado, Swartzle and Lievense) held that the trial court did not err in finding no cause of action on Count 1. It declined to address the manager's challenge concerning its posttrial motion, holding the issue moot, and affirmed."
+      ],
+      tags: ["property management agreement", "lost profits", "limitation of damages", "michigan", "office"],
+      parties: [
+        { name: "Nassar Companies Management LLC", role: "Plaintiff/Counterdefendant-Appellant" },
+        { name: "Tenneco Automotive Operating Company Inc", role: "Defendant/Counterplaintiff-Appellee" }
+      ],
+      judge: null,
+      amountUsd: 879418.39,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "February 14, 2020", label: "Start date of Tenneco's 15-year lease of the building" },
+        { when: "March 5, 2021", label: "Tenneco terminates the Property Management Agreement" },
+        { when: "March 26, 2025", label: "Trial court verdict: no cause of action on Count 1, $19,310.01 awarded on Count 2" },
+        { when: "December 7, 2026", label: "Michigan Court of Appeals affirms in unpublished per curiam opinion", current: true }
+      ]
     }
   ],
 

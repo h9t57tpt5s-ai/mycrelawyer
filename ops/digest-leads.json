@@ -1,25 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-08",
-      "title": "Zack Markwell venture surrenders 39-property, ~$665M suburban Chicago office portfolio to JPMorgan-led CMBS trust",
-      "urls": [
-        "https://therealdeal.com/chicago/2026/12/07/zack-markwell-surrenders-suburban-chicago-offices/",
-        "https://therealdeal.com/chicago/2025/07/08/stonemonts-markwell-drags-suburban-offices-into-big-foreclosure/"
-      ],
-      "why": "The Real Deal reported Dec. 7, 2026 that the trust holding a roughly $925M JPMorgan loan made in January 2020 (the default reported at $664-665M) now owns 39 Chicago-suburb office properties, including Motorola Solutions' Schaumburg campus, after the Markwell-controlled venture surrendered the portfolio instead of contesting a foreclosure suit filed in 2025 (prior TRD coverage from July 2025 has the case background/docket). Markwell (CEO of Stonemont Financial Group) held this portfolio personally, separate from the firm. Fresh (1 day old at queue time), large-dollar CMBS default resolution with named lender/servicer/borrower and a specific office portfolio -- fits lending-and-distress beat, strong flagship candidate for the newsroom to verify against the underlying foreclosure docket and write up.",
-      "eventDate": "2026-12-07"
-    },
-    {
-      "found": "2026-12-08",
-      "title": "Michigan Court of Appeals affirms Tenneco Automotive wins on lost-profits cap, barring ~$850K of property manager's claimed management fees",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11362269/nassar-companies-management-llc-v-tenneco-automotive-operating-co/",
-        "https://storage.courtlistener.com/pdf/2026/12/07/nassar_companies_management_llc_v._tenneco_automotive_operating_co.pdf"
-      ],
-      "why": "Michigan Court of Appeals opinion (unpublished, per curiam, filed Dec. 7, 2026, No. 375781, Oakland Circuit Court LC No. 2022-197018-CB) -- a primary source with the full opinion text in ops/opinion-leads.json (key 11362269). Nassar Companies Management LLC (formerly Amson Management LLC) managed a commercial office building in Oakland County, Michigan under a Property Management Agreement tied to Tenneco Automotive Operating Company's 15-year lease of the building (start date Feb. 14, 2020). After a dispute over HVAC maintenance and unpaid fees, Tenneco terminated the Agreement in March 2021. At a bench trial, Nassar sought $879,418.39 on Count 1 (unpaid future management fees through the end of the 15-year term) plus about $19,000 on Count 2 (the unpaid August 2020 fee). The Oakland Circuit Court found Tenneco breached first but held the Agreement's Section 10.3 limitation-of-damages clause barred recovery of the future fees as unrecoverable 'lost profits' (plaintiff's own witness called the 4% fee 'purely profit'), awarding only $19,310.01 on Count 2. The Court of Appeals (Maldonado, P.J., Swartzle and Lievense, JJ.) affirmed in full, rejecting Nassar's bid to amend the verdict or get a new trial. A real commercial-lease-adjacent property-management dispute with a well-known national company (Tenneco Automotive) as the tenant/counterparty, a clear holding, and a specific dollar figure barred by contract language -- solid court-rulings-beat candidate for the newsroom to write up (category likely lease-disputes or a property-management variant; no docketUrl beyond the CourtListener opinion itself has been confirmed).",
-      "eventDate": "2026-12-07"
-    }
-  ]
+  "leads": []
 }
