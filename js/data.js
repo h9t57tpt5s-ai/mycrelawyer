@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-07",
+  lastUpdatedDate: "2026-12-08",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16176,6 +16176,42 @@ const RELAW_DATA = {
         { when: "May 2024", label: "Holt Logistics and Cresmont file a complaint in lieu of prerogative writs against the city" },
         { when: "May 27, 2025", label: "Law Division, Camden County, denies the request to invalidate the designation, plan and ordinance" },
         { when: "December 7, 2026", label: "Appellate Division affirms", current: true }
+      ]
+    },
+    {
+      id: "live-485",
+      seoTitle: "345 Railroad Avenue Bridgeport: Lease Termination Ineffective",
+      seoDescription: "Connecticut Appellate Court reverses Langdon & Batcheller Lofts' lease win over Nest Arts Factory at 345 Railroad Avenue, Bridgeport: no notice or cure shown.",
+      property: {"name": null, "address": "345 Railroad Avenue", "city": "Bridgeport", "state": "CT"},
+      addedDate: "2026-12-08",
+      title: "Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC: Connecticut Appellate Court Holds Bridgeport Landlord's Lease Termination Ineffective Without Notice and Cure",
+      brief: "Connecticut's Appellate Court reversed a landlord's breach-of-lease win against an arts-studio tenant at 345 Railroad Avenue in Bridgeport, ruling the termination ineffective because the landlord did not show it gave notice and a chance to cure.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-08",
+      jurisdiction: "Connecticut Appellate Court",
+      state: "CT",
+      amount: "Lease termination and landlord's attorney's fee award",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11299467/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/",
+      summary: "The Connecticut Appellate Court reversed the trial court's judgment for landlord Langdon & Batcheller Lofts, LLC on its breach-of-lease counterclaim against tenant Nest Arts Factory, LLC and the lease guarantors. It held that the landlord's attempt to end the lease was ineffective because the record did not show the landlord complied with the lease's notice and cure provision, and it vacated the landlord's attorney's fee award. The court also reversed the trial court's finding that the landlord tortiously interfered with the tenant's business relationships, and the order that the landlord pay the tenant's outstanding loan balance.",
+      significance: "The ruling turned on the lease's own notice-and-cure terms: the landlord's letter tried to end the lease without giving notice of default or a chance to cure, and the Appellate Court held that termination ineffective, so the landlord lost both its breach-of-lease judgment and its fee award. On the cross appeal, the court reversed the tortious-interference finding because the tenant had not shown that its employee was acting as the landlord's agent.",
+      body: [
+        "In an opinion by Judge Wilson, officially released December 8, 2026, the Connecticut Appellate Court affirmed in part and reversed in part a trial court judgment in a dispute between Langdon & Batcheller Lofts, LLC and its tenant, Nest Arts Factory, LLC. According to the opinion, Langdon & Batcheller bought 345 Railroad Avenue in Bridgeport in May 2015. The property is a three-story commercial building with 34,185 gross rentable square feet. On November 2, 2018, the landlord leased the building to Nest, an arts organization that rents studio space to artists, for use as an artist cooperative and studios.",
+        "The lease made Nest's obligations conditional on Nest obtaining $200,000 in financing by November 30, 2018. In its counterclaim, the landlord alleged that Nest breached the lease by not providing tenant improvement plans and by not obtaining the $200,000 in financing. In 2020 the landlord's attorney sent a letter that, according to the opinion, called the tenant's conduct \"dilatory\" and \"bad faith\" and proposed that the landlord take over Nest's $140,000 construction loan in exchange for ending the lease. The letter did not give Nest notice of default or a chance to cure. The trial court ruled for the landlord on that counterclaim and awarded it attorney's fees.",
+        "On appeal, the landlord argued that the tenant had not raised the notice-and-cure issue in the trial court, and that the trial court correctly found the tenant had not submitted the plans or obtained the financing. The Appellate Court rejected the preservation argument and held the termination ineffective because the record did not show the landlord complied with the lease's notice and cure provision. It declined to consider Nest's separate argument that the landlord's failure to give notice was itself a material breach and a repudiation of the lease, because Nest raised it for the first time on appeal.",
+        "On the landlord's cross appeal, the trial court had found that the landlord tortiously interfered with Nest's relationships with its subtenants and its lender, Capital for Change, through a Nest employee, and had ordered the landlord to pay the outstanding loan balance directly to the lender. The appellants argued that the trial court resolved those issues correctly. The Appellate Court held that Nest had not shown the employee was acting as the landlord's agent when the alleged interference happened, and reversed the interference finding and the loan-payoff order."
+      ],
+      tags: ["lease termination", "notice and cure", "commercial lease", "connecticut"],
+      parties: [
+        { name: "Nest Arts Factory, LLC", role: "Plaintiff/Tenant/Appellant" },
+        { name: "Langdon & Batcheller Lofts, LLC", role: "Defendant/Landlord/Cross Appellant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 2, 2018", label: "Nest Arts Factory and Langdon & Batcheller Lofts sign a commercial lease for the 345 Railroad Avenue building" },
+        { when: "December 8, 2026", label: "Connecticut Appellate Court opinion officially released: lease termination held ineffective, fee award vacated, tortious-interference finding and loan-payoff order reversed", current: true }
       ]
     }
   ],

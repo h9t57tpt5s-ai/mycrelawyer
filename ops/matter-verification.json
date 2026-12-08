@@ -1259,6 +1259,23 @@
      "/Users/jeffnovel/RELAW/.task-tmp/holt.pdf (local copy of https://storage.courtlistener.com/pdf/2026/12/07/holt_logistics_corp._v._city_of_gloucester_city.pdf)"
     ]
    }
+  },
+  "live-485": {
+   "verifiedOn": "2026-12-08",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11299467/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11299467/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/"
+   ],
+   "quotes": 21,
+   "confirmedByChecker": 21,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11299467/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/",
+     "/Users/jeffnovel/RELAW/.task-tmp/nestarts.pdf (local copy of https://storage.courtlistener.com/pdf/2026/12/07/nest_arts_factory_llc_v._langdon__batcheller_lofts_llc.pdf, read in full)"
+    ]
+   }
   }
  }
 }
