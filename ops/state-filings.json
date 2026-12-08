@@ -1,7 +1,45 @@
 {
- "updatedAt": "2026-12-08T07:52:28+00:00",
+ "updatedAt": "2026-12-08T22:40:44+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "264100540482",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-08",
+   "caseName": "LIVE OAK NUMBER ONE, INC v. WESTFIELD COMMERCE PROPERTIES, LLC",
+   "plaintiffs": [
+    "LIVE OAK NUMBER ONE, INC"
+   ],
+   "defendants": [
+    "WESTFIELD COMMERCE PROPERTIES, LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "live-oak-number-one-inc-v-westfield-commerce-properties-llc-tx-harris-264100540482"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "264100540480",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-08",
+   "caseName": "Extra Space Management, Inc v. R&J and Associates",
+   "plaintiffs": [
+    "Extra Space Management, Inc"
+   ],
+   "defendants": [
+    "R&J and Associates"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "extra-space-management-inc-v-r-j-and-associates-tx-harris-264100540480"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",

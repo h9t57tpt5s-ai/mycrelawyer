@@ -1,21 +1,21 @@
 {
  "ok": true,
- "generatedAt": "2026-12-08T07:51:41.611Z",
+ "generatedAt": "2026-12-08T22:39:57.836Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 598,
+   "stored": 613,
    "liveSince": "2026-09-19",
-   "lagSample": 598,
+   "lagSample": 613,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
   "sec_edgar": {
-   "stored": 175,
+   "stored": 180,
    "liveSince": "2026-09-19",
-   "lagSample": 175,
+   "lagSample": 180,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -181,7 +181,7 @@
    "emailed": 0
   },
   "2026-12-08": {
-   "stored": 52,
+   "stored": 72,
    "alerts": 0,
    "emailed": 0
   }

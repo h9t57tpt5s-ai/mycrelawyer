@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-08T07:51:41+00:00",
+ "updatedAt": "2026-12-08T22:39:57+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "State Farm Fire & Casualty Company v. CRI Commercial Property, LLC",
+   "court": "District Court, E.D. Missouri",
+   "courtId": "moed",
+   "docketNumber": "4:26-cv-02106",
+   "dateFiled": "2026-12-08",
+   "docketUrl": "https://www.courtlistener.com/docket/75455443/state-farm-fire-casualty-company-v-cri-commercial-property-llc/",
+   "docketId": 75455443,
+   "suitNature": "",
+   "cause": "",
+   "slug": "state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "SHIELD INDEMNITY, INC. v. GUMMAKONDA PROPERTIES, INC.",
    "court": "District Court, S.D. Florida",
@@ -52,6 +65,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "central-mall-realty-holdings-llc-v-dunham-s-athleisure-corporation-ksd-5-26-cv-04151",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Central Mall Realty Holding, LLC v. Dunham's Athleisure Corporation",
+   "court": "District Court, D. Kansas",
+   "courtId": "ksd",
+   "docketNumber": "5:26-cv-04151",
+   "dateFiled": "2026-12-07",
+   "docketUrl": "https://www.courtlistener.com/docket/75392777/central-mall-realty-holding-llc-v-dunhams-athleisure-corporation/",
+   "docketId": 75392777,
+   "suitNature": "",
+   "cause": "",
+   "slug": "central-mall-realty-holding-llc-v-dunham-s-athleisure-corporation-ksd-5-26-cv-04151",
    "type": "Federal civil case"
   },
   {
