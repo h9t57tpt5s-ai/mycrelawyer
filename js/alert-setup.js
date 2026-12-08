@@ -295,7 +295,8 @@
     const q = new URLSearchParams();
     if (prefs.kinds.length && prefs.kinds.length < KINDS.length) q.set("kind", prefs.kinds.map((k) => KINDS.find((x) => x.id === k).radar).join(","));
     if (prefs.states.length === 1) q.set("state", prefs.states[0]);
-    if (prefs.types.length === 1) q.set("type", prefs.types[0]);
+    // No type= here: the radar page drops records that name no property
+    // type, which would hide most court records these settings include.
     q.set("days", "30");
     const when = { daily: "every morning", weekly: "on Mondays", both: "every morning and on Mondays", none: "" }[frequency];
     host.innerHTML = `
