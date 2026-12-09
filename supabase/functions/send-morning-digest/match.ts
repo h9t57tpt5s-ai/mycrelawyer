@@ -9,7 +9,7 @@ export type Watchlist = {
 export type Case = { id?: string; title?: string; summary?: string; category?: string; state?: string };
 export type RadarRec = {
   id: string; kind: string; date: string; seen?: string; title: string; detail?: string; city?: string; state: string;
-  propertyType?: string; amount?: number | null; url: string;
+  propertyType?: string; amount?: number | null; url: string; names?: string[];
 };
 
 const list = (v: string[] | null | undefined) => (Array.isArray(v) ? v : []);
@@ -61,6 +61,17 @@ export function nameHit(names: string[], title: string): string | null {
   for (const n of names) {
     const k = normName(n);
     if (k.length >= 4 && t.includes(` ${k} `)) return n;
+  }
+  return null;
+}
+
+// A radar record hits on its title or on any party it names (owner, lender,
+// debtor, plaintiff, defendant, buyer: js/radar-data.json `names`).
+export function recordNameHit(flagged: string[], r: { title: string; names?: string[] }): string | null {
+  if (!flagged.length) return null;
+  for (const text of [r.title, ...(r.names || [])]) {
+    const hit = nameHit(flagged, text);
+    if (hit) return hit;
   }
   return null;
 }

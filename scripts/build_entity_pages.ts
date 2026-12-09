@@ -61,7 +61,7 @@ export function propertyKey(p: Property | null | undefined): string {
   return base ? `${base}|${p.state.toUpperCase()}` : "";
 }
 
-const SOVEREIGN = /^(united states( of america)?|usa|(the )?state of [a-z ]+|(the )?commonwealth of [a-z ]+)$/;
+const SOVEREIGN = /^(united states( of america)?|usa|(the )?state of [a-z ]+|(the )?commonwealth of [a-z ]+|(the )?district of columbia)$/;
 const curated = (data.trackedParties || []).map((t) => ({ key: partyKey(t.name), term: (t.matchTerm || t.name).toLowerCase(), slug: t.slug }));
 const word = (term: string) => new RegExp(`(^|[^a-z0-9])${term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^a-z0-9])`);
 const curatedFor = (key: string, name: string) =>
@@ -107,8 +107,67 @@ export function siteKey(address?: string | null, city?: string | null, state?: s
   return `${a}|${city.toLowerCase().replace(/[^a-z]+/g, " ").trim()}|${state.toUpperCase()}`;
 }
 
+// Every court and county record that names a business (2026-12-09): federal
+// and Chapter 11 captions, state court filings (State Court Watch), Texas
+// foreclosure notices (owner of record, lender named) and NYC referee's
+// deeds (owner, buyer). A company page collects them with its write-ups, so
+// a reader looking up a borrower, lender or sponsor sees every public record
+// CREdocket holds in one place. County and appraisal-roll names count only
+// when they read as a business (individuals are never listed).
+type Hit = { kind: "ch11" | "fed" | "state" | "tx" | "nyc"; role: string; date: string; title: string; href: string; detail: string;
+  name: string; docketId?: number | null; external?: boolean; txKey?: string; caseKey: string };
+type StateFiling = { court: string; caseType: string; dateFiled: string; caseName: string; plaintiffs: string[]; defendants: string[]; slug: string };
+type Nyc = { docTypeLabel: string; recordedDate: string; address: string; borough: string; owner?: string; filer?: string; filerRole?: string;
+  amount?: number | null; acrisUrl: string; documentId: string };
+const BUSINESS = /\b(llc|l\.?l\.?c|inc|incorporated|corp|corporation|company|co|lp|l\.?p|llp|ltd|trust|bank|bancorp|association|partners|partnership|properties|property|holdings?|capital|realty|fund|funding|group|investments?|ventures?|management|reit|n\.?a|plc|lending|financial|mortgage|servicing|assets?|equities|development|enterprises)\b/i;
+const titleCase = (s: string) => /[a-z]/.test(s) ? s
+  : s.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\b(Llc|Lp|Llp|Na|Ii|Iii|Iv|Reit|Usa|Us)\b/g, (m) => m.toUpperCase());
+// "Wilmington Trust, N.A., as trustee for the holders of ..." -> "Wilmington Trust, N.A."
+export function cleanName(raw: string): string {
+  return String(raw || "").replace(/,?\s+(?:solely\s+)?(?:as|in its capacity as)\s+(?:successor\s+)?(?:trustee|servicer|special servicer|agent|administrative agent|receiver|indenture trustee)\b.*$/i, "")
+    .replace(/\s+d\/?b\/?a\s+.*$/i, "").replace(/,?\s+et\.?\s*al\.?,?$/i, "").replace(/\s+/g, " ").trim();
+}
+const hitMap = new Map<string, Hit[]>();
+function addHit(raw: string, h: Omit<Hit, "name" | "caseKey"> & { caseKey?: string }, needsBusiness: boolean) {
+  const name = cleanName(raw);
+  if (!name || (needsBusiness && !BUSINESS.test(name))) return;
+  const k = partyKey(name);
+  if (k.length < 4 || SOVEREIGN.test(k)) return;
+  hitMap.set(k, [...(hitMap.get(k) || []), { ...h, name, caseKey: h.caseKey || h.href }]);
+}
+const shortCourt = (c: string) => c.replace(/^United States Bankruptcy Court,\s*/, "Bankruptcy Court, ").replace(/^District Court,\s*/, "U.S. District Court, ");
+for (const { rec, folder } of records) {
+  const href = `/${folder}/${rec.slug}.html`, docketId = (rec as Record_ & { docketId?: number | null }).docketId ?? null;
+  // CourtListener sometimes holds two dockets for one case; the court and
+  // case number identify the case.
+  const caseKey = `${(rec as Record_ & { courtId?: string }).courtId || rec.court}|${String(rec.docketNumber || rec.slug).toLowerCase().replace(/-[a-z]{2,4}(-[a-z]{2,4})*$/, "")}`;
+  const base = { date: rec.dateFiled, title: titleCase(rec.caseName), href, detail: `${shortCourt(rec.court)} · No. ${rec.docketNumber || ""}`, docketId, caseKey };
+  if (folder === "chapter-11") { addHit(rec.caseName, { ...base, kind: "ch11", role: "Debtor" }, false); continue; }
+  const sides = rec.caseName.split(/\s+v(?:s)?\.?\s+/i);
+  if (sides.length !== 2) continue;
+  addHit(sides[0], { ...base, kind: "fed", role: "Plaintiff" }, false);
+  addHit(sides[1], { ...base, kind: "fed", role: "Defendant" }, false);
+}
+for (const f of (await readJson<{ filings: StateFiling[] }>("ops/state-filings.json", { filings: [] })).filings) {
+  const base = { kind: "state" as const, date: f.dateFiled, title: titleCase(f.caseName), href: `/state-cases/${f.slug}.html`, detail: `${f.caseType} · ${f.court}` };
+  for (const n of f.plaintiffs || []) addHit(n, { ...base, role: "Plaintiff" }, true);
+  for (const n of f.defendants || []) addHit(n, { ...base, role: "Defendant" }, true);
+}
+for (const t of txRows) {
+  const base = { kind: "tx" as const, date: t.saleDate, title: titleCase(t.propertyName || t.address) + `, ${titleCase(t.city)}, TX`,
+    href: "/texas-foreclosures.html", detail: `${t.county} County notice of trustee's sale, sale date ${fmtDate(t.saleDate)}`, txKey: `${t.county}:${t.parcel}` };
+  if (t.owner) addHit(t.owner, { ...base, role: "Owner on the appraisal roll" }, true);
+  if (t.lender) addHit(t.lender, { ...base, role: "Lender named in the notice" }, true);
+}
+for (const n of (await readJson<{ filings: Nyc[] }>("ops/nyc-commercial-distress.json", { filings: [] })).filings) {
+  const base = { kind: "nyc" as const, date: n.recordedDate, title: `${titleCase(n.address)}, ${n.borough}, NY`, href: n.acrisUrl, external: true,
+    detail: `${n.docTypeLabel}, recorded ${fmtDate(n.recordedDate)}` };
+  if (n.owner) addHit(n.owner, { ...base, role: "Owner before the referee's sale" }, true);
+  if (n.filer && /grantee|buyer/i.test(n.filerRole || "")) addHit(n.filer, { ...base, role: "Buyer at the referee's sale" }, true);
+}
+
 type Group = { kind: "party" | "property"; key: string; name: string; cases: Case[]; slug: string; roles: Map<string, number>; recs: typeof records;
-  tx?: Tx[]; cmbs?: Cmbs[]; owner?: string; where?: string };
+  tx?: Tx[]; cmbs?: Cmbs[]; owner?: string; where?: string; hits?: Hit[] };
 const groups: Group[] = [];
 
 const byParty = new Map<string, { names: Map<string, number>; roles: Map<string, number>; ids: Set<string> }>();
@@ -123,12 +182,27 @@ for (const c of data.cases) {
     byParty.set(k, e);
   }
 }
-for (const [key, e] of byParty) {
-  if (e.ids.size < 2) continue;
-  const name = [...e.names.entries()].sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
+const docketOf = (u?: string) => Number(/courtlistener\.com\/docket\/(\d+)\//.exec(u || "")?.[1] || 0) || null;
+for (const key of new Set([...byParty.keys(), ...hitMap.keys()])) {
+  const e = byParty.get(key);
+  const cases = e ? data.cases.filter((c) => e.ids.has(c.id)) : [];
+  // A court record that a write-up already covers is the same case: the
+  // write-up links to it, so it is neither counted nor listed twice.
+  const covered = new Set(cases.map((c) => docketOf((c as Case & { docketUrl?: string }).docketUrl)).filter(Boolean));
+  const seenHit = new Set<string>();
+  const hits = (hitMap.get(key) || []).filter((h) => {
+    const id = `${h.caseKey}|${h.role}`;
+    if (seenHit.has(id) || (h.docketId && covered.has(h.docketId))) return false;
+    seenHit.add(id);
+    return true;
+  }).sort((a, b) => (b.date > a.date ? 1 : -1));
+  if (cases.length + new Set(hits.map((h) => h.caseKey)).size < 2) continue;
+  const names = e ? [...e.names.entries()] : [];
+  const name = names.length
+    ? names.sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0]
+    : titleCase((hits.find((h) => /[a-z]/.test(h.name)) || hits[0]).name);
   if (curatedFor(key, name)) continue;
-  groups.push({ kind: "party", key, name, cases: data.cases.filter((c) => e.ids.has(c.id)), slug: slugify(name), roles: e.roles,
-    recs: records.filter((r) => r.keys.includes(key)) });
+  groups.push({ kind: "party", key, name, cases, slug: slugify(name), roles: e?.roles || new Map(), recs: [], hits });
 }
 
 const byProp = new Map<string, Case[]>();
@@ -184,7 +258,7 @@ const aliases = new Map<string, Group>();
   for (const g of groups) if (g.kind === "property") bySet.set(g.cases.map((c) => c.id).sort().join(","), g);
   for (const g of [...groups].sort((a, b) => a.name.length - b.name.length)) {
     if (g.kind !== "party") continue;
-    const sig = g.cases.map((c) => c.id).sort().join(",");
+    const sig = g.cases.map((c) => c.id).sort().join(",") + (g.hits?.length ? `|${g.hits.map((h) => h.href).sort().join(",")}` : "");
     const kept = bySet.get(sig);
     if (kept) { aliases.set(g.key, kept); groups.splice(groups.indexOf(g), 1); } else bySet.set(sig, g);
   }
@@ -211,11 +285,16 @@ function headFor(g: Group, title: string, desc: string): string {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "CollectionPage", name: title, description: desc, url: pageUrl(g),
-        mainEntity: { "@type": "ItemList", itemListElement: g.cases.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/matters/${c.id}.html`, name: clip(plain(c.title), 110) })) } },
+        mainEntity: { "@type": "ItemList", itemListElement: [
+          ...g.cases.map((c) => ({ url: `${SITE}/matters/${c.id}.html`, name: clip(plain(c.title), 110) })),
+          ...[...new Map((g.hits || []).filter((h) => h.href.startsWith("/") && h.kind !== "tx").map((h) => [h.href, h])).values()]
+            .map((h) => ({ url: `${SITE}${h.href}`, name: clip(h.title, 110) })),
+        ].map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) } },
       ...(g.tx?.length ? [{ "@type": "Place", name: g.name, address: { "@type": "PostalAddress", streetAddress: g.tx[0].address,
         addressLocality: g.tx[0].city, addressRegion: "TX", postalCode: g.tx[0].zip, addressCountry: "US" } }] : []),
       { "@type": "BreadcrumbList", itemListElement: [
         g.tx?.length ? { "@type": "ListItem", position: 1, name: "Texas Foreclosure Sales", item: `${SITE}/texas-foreclosures.html` }
+          : g.hits?.length ? { "@type": "ListItem", position: 1, name: "Distress Radar", item: `${SITE}/distress-radar.html` }
           : { "@type": "ListItem", position: 1, name: "Litigation Tracker", item: `${SITE}/litigation.html` },
         { "@type": "ListItem", position: 2, name: clip(g.name, 110), item: pageUrl(g) }] },
     ],
@@ -337,8 +416,87 @@ function signalMain(g: Group): { title: string; desc: string; html: string } {
   return { title, desc, html };
 }
 
-function mainFor(g: Group): { title: string; desc: string; html: string } {
+// A company or agency: its write-ups, then every court and county record
+// naming it, each with the role the record gives it. Only what the records
+// state; no characterization of the company.
+const HIT_KIND: Record<Hit["kind"], { one: string; many: string; head: string; title: string }> = {
+  ch11: { one: "Chapter 11 case", many: "Chapter 11 cases", head: "Chapter 11 cases", title: "Bankruptcy" },
+  fed: { one: "federal lawsuit", many: "federal lawsuits", head: "Federal lawsuits", title: "Lawsuit" },
+  state: { one: "state court case", many: "state court cases", head: "State court cases", title: "Lawsuit" },
+  tx: { one: "Texas foreclosure notice", many: "Texas foreclosure notices", head: "Texas foreclosure notices", title: "Foreclosure" },
+  nyc: { one: "NYC referee's deed", many: "NYC referee's deeds", head: "NYC referee's deeds", title: "Foreclosure" },
+};
+const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+function partyMain(g: Group): { title: string; desc: string; html: string } {
+  const hits = g.hits || [];
+  if (!hits.length) return mainFor(g, true);
   const n = g.cases.length;
+  const byKind = new Map<Hit["kind"], Hit[]>();
+  for (const h of hits) byKind.set(h.kind, [...(byKind.get(h.kind) || []), h]);
+  const parts: string[] = [];
+  if (n) parts.push(count(n, "CREdocket write-up", "CREdocket write-ups"));
+  for (const [k, hs] of byKind) {
+    const roles = new Map<string, number>();
+    for (const h of hs) roles.set(h.role.toLowerCase(), (roles.get(h.role.toLowerCase()) || 0) + 1);
+    const cases = new Set(hs.map((h) => h.caseKey)).size;
+    parts.push(`${count(cases, HIT_KIND[k].one, HIT_KIND[k].many)}${roles.size ? ` (${[...roles].map(([r, c]) => cases > 1 || roles.size > 1 ? `${r} in ${c}` : r).join(", ")})` : ""}`);
+  }
+  const dates = [...g.cases.map((c) => c.date), ...hits.map((h) => h.date)].filter(Boolean).sort();
+  const total = n + new Set(hits.map((h) => h.caseKey)).size;
+  const kindsInTitle = [...new Set([...(n ? ["Lawsuit"] : []), ...[...byKind.keys()].map((k) => HIT_KIND[k].title)])]
+    .sort((a, b) => ["Lawsuit", "Bankruptcy", "Foreclosure"].indexOf(a) - ["Lawsuit", "Bankruptcy", "Foreclosure"].indexOf(b));
+  const title = `${g.name}: ${kindsInTitle.length > 1 ? kindsInTitle.slice(0, -1).join(", ") + " and " + kindsInTitle.at(-1) : kindsInTitle[0]} Records`;
+  const listText = parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts.at(-1) : parts[0];
+  const intro = `${esc(g.name)} is named in ${total} public record${total === 1 ? "" : "s"} CREdocket tracks: ${esc(listText)}, dated ${esc(fmtDate(dates[0]))} to ${esc(fmtDate(dates.at(-1)))}.`;
+  const desc = clip(plain(`${g.name}: ${listText} in commercial real estate court and property records tracked by CREdocket, ${fmtDate(dates[0])} to ${fmtDate(dates.at(-1))}.`), 300);
+  const hitHref = (h: Hit) => h.kind === "tx" && h.txKey && index.tx[h.txKey] ? index.tx[h.txKey] : h.href;
+  const sections = [...byKind].map(([k, hs]) => `
+    <h2 class="matter-h2" style="margin-top:36px;">${esc(HIT_KIND[k].head)}</h2>
+    <ul class="matter-related">${[...new Map(hs.map((h) => [`${h.caseKey}|${h.role}`, h])).values()].map((h) => `
+      <li><a href="${esc(hitHref(h))}"${h.external ? ' rel="nofollow noopener" target="_blank"' : ""}>${esc(h.title)}</a><span>${esc(h.role)} · ${esc(h.detail)}${h.kind === "tx" || h.kind === "nyc" ? "" : ` · ${esc(fmtDate(h.date))}`}</span></li>`).join("")}
+    </ul>`).join("");
+  const { items, cta, foot } = sharedBlocks(g);
+  const watch = `<div class="card matter-cta entity-watch" style="margin-top:36px;" data-flag-name="${esc(g.name)}">
+      <div class="eyebrow">Free alert</div>
+      <h2 class="matter-h2">Get an email when ${esc(g.name)} shows up in a new record</h2>
+      <p class="text-secondary">New Chapter 11 filings, lawsuits, foreclosure notices and deeds naming it, in your morning email. Names you watch are private to your account.</p>
+      <form class="gate-form" data-flag-form novalidate>
+        <label class="sr-only" for="entity-flag-email">Email address</label>
+        <input type="email" id="entity-flag-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Watch this name</button>
+      </form>
+      <p class="gate-form-status" data-flag-status role="status"></p>
+    </div>`;
+  const html = `<main id="main-content" tabindex="-1">
+
+<header class="page-header matter-header">
+  <div class="container" style="max-width:860px;">
+    <nav class="matter-crumbs" aria-label="Breadcrumb"><a href="/distress-radar.html">Distress Radar</a><span aria-hidden="true">/</span><span>Companies</span></nav>
+    <h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">${esc(title)}</h1>
+    <p class="lede mt-16">${intro}</p>
+    <p class="text-muted" style="font-size:13px; margin-top:10px;">A listing reflects a public filing, notice or report. It is not a finding that any party did anything wrong or cannot pay its debts.</p>
+  </div>
+</header>
+
+<section class="section-tight">
+  <div class="container" style="max-width:860px;">
+    ${n ? `<h2 class="matter-h2">CREdocket write-ups</h2>
+    <ul class="entity-matters" style="list-style:none; padding:0; display:grid; gap:16px;">${items}
+    </ul>` : ""}
+    ${sections}
+    ${watch}
+    ${cta}
+    ${foot.replace("public court records", "public court, county and property records")}
+  </div>
+</section>
+
+</main>`;
+  return { title, desc, html };
+}
+
+function mainFor(g: Group, plainParty = false): { title: string; desc: string; html: string } {
+  const n = g.cases.length;
+  if (g.kind === "party" && !plainParty) return partyMain(g);
   if (g.tx?.length || g.cmbs?.length) return signalMain(g);
   const first = g.cases[n - 1].date, last = g.cases[0].date;
   const st = states(g);
@@ -377,22 +535,35 @@ function mainFor(g: Group): { title: string; desc: string; html: string } {
 
 // tx: parcel -> page and cmbs: event slug -> page let the Texas foreclosure
 // list and the CMBS pages link to a property's page.
-const index: { parties: Record<string, string>; properties: Record<string, string>; tx: Record<string, string>; cmbs: Record<string, string> } =
-  { parties: {}, properties: {}, tx: {}, cmbs: {} };
+// records: court-record page -> the company pages for the parties it names
+// (build_record_pages.ts and build_state_pages.ts link them).
+const index: { parties: Record<string, string>; properties: Record<string, string>; tx: Record<string, string>; cmbs: Record<string, string>;
+  records: Record<string, { name: string; page: string }[]> } = { parties: {}, properties: {}, tx: {}, cmbs: {}, records: {} };
 const keep = new Set<string>();
 const used = new Set<string>();
 for (const folder of ["parties", "properties"]) await Deno.mkdir(folder, { recursive: true });
+// Every page's path first, so a company page can link a Texas notice to
+// its property page whichever is written first.
+const fileOf = new Map<Group, string>();
 for (const g of groups) {
   while (used.has(`${g.kind}/${g.slug}`)) g.slug += "-2";
   used.add(`${g.kind}/${g.slug}`);
-  const folder = g.kind === "party" ? "parties" : "properties";
-  const file = `${folder}/${g.slug}.html`;
-  const { title, desc, html } = mainFor(g);
-  await Deno.writeTextFile(file, headFor(g, title, desc) + html + tail);
-  keep.add(file);
+  const file = `${g.kind === "party" ? "parties" : "properties"}/${g.slug}.html`;
+  fileOf.set(g, file);
   index[g.kind === "party" ? "parties" : "properties"][g.key] = `/${file}`;
   for (const r of g.tx || []) index.tx[`${r.county}:${r.parcel}`] = `/${file}`;
   for (const r of g.cmbs || []) index.cmbs[r.slug] = `/${file}`;
+  for (const h of g.hits || []) {
+    if (h.external || !/^\/(chapter-11|federal-cases|state-cases)\//.test(h.href)) continue;
+    const list = (index.records[h.href] ||= []);
+    if (!list.some((x) => x.page === `/${file}`)) list.push({ name: g.name, page: `/${file}` });
+  }
+}
+for (const g of groups) {
+  const file = fileOf.get(g)!;
+  const { title, desc, html } = mainFor(g);
+  await Deno.writeTextFile(file, headFor(g, title, desc) + html + tail);
+  keep.add(file);
 }
 let removed = 0;
 for (const folder of ["parties", "properties"]) {

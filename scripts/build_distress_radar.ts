@@ -75,7 +75,15 @@ async function geocode(address: string, city: string, state: string, zip = ""): 
 type Rec = {
   id: string; kind: string; date: string; title: string; detail: string; city: string; state: string; propertyType: string;
   amount: number | null; amountLabel: string; url: string; source: string; x?: number; y?: number; future?: string;
+  // Business parties the record names (owner, lender, debtor, plaintiff,
+  // defendant, buyer). Matched against names readers flag (2026-12-09).
+  names?: string[];
 };
+// County and appraisal-roll names are kept only when they read as a business
+// (never an individual's name). Same test as build_entity_pages.ts BUSINESS.
+const BUSINESS = /\b(llc|l\.?l\.?c|inc|incorporated|corp|corporation|company|co|lp|l\.?p|llp|ltd|trust|bank|bancorp|association|partners|partnership|properties|property|holdings?|capital|realty|fund|funding|group|investments?|ventures?|management|reit|n\.?a|plc|lending|financial|mortgage|servicing|assets?|equities|development|enterprises)\b/i;
+const businesses = (xs: (string | undefined)[]) => xs.filter((x): x is string => !!x && BUSINESS.test(x)).map(titleCase);
+const partySides = (caseName: string) => caseName.split(/\s+v(?:s)?\.?\s+/i).map((x) => x.replace(/,?\s+et\.?\s*al\.?,?$/i, "").trim()).filter(Boolean);
 const recs: Rec[] = [];
 const place = async (r: Rec, address: string, zip = "") => {
   if (!address || !/^\d/.test(address.trim())) return;
@@ -95,6 +103,7 @@ for (const t of (await readJson<{ properties: Tx[] }>("ops/tx-foreclosures.json"
     detail: [`${t.county} County notice of trustee's sale`, size, t.lender ? `lender named in the notice: ${t.lender}` : ""].filter(Boolean).join(" · "),
     amount: t.originalAmount, amountLabel: t.originalAmount ? "original loan" : "",
     url: `/${page || "texas-foreclosures.html"}`, source: `${t.county} County foreclosure notice`,
+    names: businesses([(t as Tx & { owner?: string }).owner, t.lender]),
   };
   await place(r, t.address, t.zip);
   recs.push(r);
@@ -116,12 +125,12 @@ type Filing = { caseName: string; court: string; dateFiled: string; slug: string
 for (const f of (await readJson<{ filings: Filing[] }>("ops/ch11-petitions.json", { filings: [] })).filings) {
   recs.push({ id: `ch11-${f.slug}`, kind: "bankruptcy", date: f.dateFiled, title: f.caseName, city: "", state: courtState(f.court),
     propertyType: "", detail: `${f.court.replace(/^United States Bankruptcy Court,\s*/, "Bankruptcy Court, ")} · No. ${f.docketNumber}`,
-    amount: null, amountLabel: "", url: `/chapter-11/${f.slug}.html`, source: "Federal bankruptcy court" });
+    amount: null, amountLabel: "", url: `/chapter-11/${f.slug}.html`, source: "Federal bankruptcy court", names: [titleCase(f.caseName)] });
 }
 for (const f of (await readJson<{ filings: Filing[] }>("ops/federal-suits.json", { filings: [] })).filings) {
   recs.push({ id: `fed-${f.slug}`, kind: "lawsuit", date: f.dateFiled, title: titleCase(f.caseName), city: "", state: courtState(f.court),
     propertyType: "", detail: `${f.court.replace(/^District Court,\s*/, "U.S. District Court, ")} · No. ${f.docketNumber}`,
-    amount: null, amountLabel: "", url: `/federal-cases/${f.slug}.html`, source: "Federal district court" });
+    amount: null, amountLabel: "", url: `/federal-cases/${f.slug}.html`, source: "Federal district court", names: partySides(titleCase(f.caseName)) });
 }
 
 type Nyc = { docTypeLabel: string; recordedDate: string; documentId: string; address: string; borough: string; zip: string;
@@ -132,6 +141,7 @@ for (const n of (await readJson<{ filings: Nyc[] }>("ops/nyc-commercial-distress
     propertyType: n.propertyType || "", detail: [n.docTypeLabel, n.owner ? `owner of record: ${titleCase(n.owner)}` : "",
       n.filer ? `deed to ${titleCase(n.filer)}` : ""].filter(Boolean).join(" · "),
     amount: n.amount ?? null, amountLabel: n.amount ? "price on the deed" : "", url: n.acrisUrl, source: "NYC ACRIS recorded deed",
+    names: businesses([n.owner, n.filer]),
   };
   const p = n.lat && n.lon ? proj([n.lon, n.lat]) : null;
   if (p) { r.x = +p[0].toFixed(1); r.y = +p[1].toFixed(1); }
@@ -142,11 +152,12 @@ for (const n of (await readJson<{ filings: Nyc[] }>("ops/nyc-commercial-distress
 const src = await Deno.readTextFile("js/data-lite.js");
 const data = JSON.parse(src.slice(src.indexOf("const RELAW_DATA = ") + 19, src.lastIndexOf(";")));
 for (const c of data.cases as { id: string; title: string; category: string; date: string; state?: string; propertyType?: string;
-  amountUsd?: number | null; amountBasis?: string; jurisdiction?: string; brief?: string }[]) {
+  amountUsd?: number | null; amountBasis?: string; jurisdiction?: string; brief?: string; parties?: { name: string }[] }[]) {
   if (c.category !== "lending-foreclosure") continue;
   recs.push({ id: `m-${c.id}`, kind: "litigation", date: c.date, title: c.title.replace(/\s*\([^)]*\)\s*$/, ""), city: "", state: c.state || "",
     propertyType: c.propertyType || "", detail: [c.jurisdiction, c.brief].filter(Boolean).join(" · ").slice(0, 220),
-    amount: c.amountUsd ?? null, amountLabel: c.amountUsd ? (c.amountBasis || "") : "", url: `/matters/${c.id}.html`, source: "CREdocket tracker write-up" });
+    amount: c.amountUsd ?? null, amountLabel: c.amountUsd ? (c.amountBasis || "") : "", url: `/matters/${c.id}.html`, source: "CREdocket tracker write-up",
+    names: (c.parties || []).map((p) => p.name).filter(Boolean) });
 }
 
 // When each record first appeared on the radar (drives the daily alert

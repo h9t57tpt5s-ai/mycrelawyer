@@ -31,6 +31,8 @@
     resumePendingCaseIfAny();
     resumePendingWatchlistIfAny();
     resumePendingFollowIfAny();
+    resumePendingFlagIfAny();
+    wireFlagForms();
     offerAlertSetup(false);
   });
 
@@ -40,6 +42,8 @@
     resumePendingCaseIfAny();
     resumePendingWatchlistIfAny();
     resumePendingFollowIfAny();
+    resumePendingFlagIfAny();
+    wireFlagForms();
     if (event === "SIGNED_IN") offerAlertSetup(true);
   });
 
@@ -78,12 +82,15 @@
     if (opts.watchlist) {
       try { localStorage.setItem(PENDING_WATCHLIST_KEY, JSON.stringify({ ...opts.watchlist, savedAt: Date.now() })); } catch (e) { /* private window */ }
     }
+    if (opts.flag) {
+      try { localStorage.setItem(PENDING_FLAG_KEY, JSON.stringify({ name: opts.flag, savedAt: Date.now() })); } catch (e) { /* private window */ }
+    }
     if (opts.follow) {
       try { localStorage.setItem(PENDING_FOLLOW_KEY, JSON.stringify({ ...opts.follow, savedAt: Date.now() })); } catch (e) { /* private window */ }
     }
     const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: opts.redirectTo || window.location.href } });
     if (error) return { ok: false, error: error.message || "Something went wrong. Try again." };
-    if (window.RELAW_TRACK) window.RELAW_TRACK("magic_link_sent", { caseId: opts.caseId || null, detail: opts.follow ? "follow" : opts.watchlist ? "watchlist" : "prompt" });
+    if (window.RELAW_TRACK) window.RELAW_TRACK("magic_link_sent", { caseId: opts.caseId || null, detail: opts.follow ? "follow" : opts.flag ? "flag" : opts.watchlist ? "watchlist" : "prompt" });
     return { ok: true };
   }
 
@@ -98,6 +105,58 @@
     if (error) return { ok: false, error: error.message || "Couldn't save the watchlist." };
     if (window.RELAW_TRACK) window.RELAW_TRACK("watchlist_cta", { detail: "created" });
     return { ok: true };
+  }
+
+  /* ---------- Watch a company name (company pages, 2026-12-09) ----------
+     Adds the name to the reader's private portfolio_entities list; the
+     morning email leads with new records naming it (send-morning-digest).
+     Forms: <div data-flag-name="..."><form data-flag-form>...<p data-flag-status>. */
+  const PENDING_FLAG_KEY = "credocket_pending_flag";
+  async function flagName(name) {
+    if (!currentSession || !currentSession.user) return { ok: false, error: "Not signed in." };
+    name = String(name || "").trim().slice(0, 160);
+    if (name.length < 3) return { ok: false, error: "That name is too short." };
+    const { data: existing } = await sb.from("portfolio_entities").select("id").ilike("entity_name", name.replace(/[%_\\]/g, "\\$&")).limit(1);
+    if (existing && existing.length) return { ok: true, existed: true };
+    const { error } = await sb.from("portfolio_entities").insert({ user_id: currentSession.user.id, entity_name: name, entity_type: "counterparty" });
+    if (error) return { ok: false, error: error.message || "Couldn't save the name." };
+    if (window.RELAW_TRACK) window.RELAW_TRACK("watchlist_cta", { detail: "flag_name" });
+    return { ok: true };
+  }
+  let resumingFlag = false;
+  async function resumePendingFlagIfAny() {
+    if (!currentSession || resumingFlag) return;
+    let pending = null;
+    try { pending = JSON.parse(localStorage.getItem(PENDING_FLAG_KEY) || "null"); } catch (e) { pending = null; }
+    if (!pending || !pending.name) return;
+    resumingFlag = true;
+    try { localStorage.removeItem(PENDING_FLAG_KEY); } catch (e) { /* ignore */ }
+    if (Date.now() - (pending.savedAt || 0) > 24 * 60 * 60 * 1000) { resumingFlag = false; return; }
+    const res = await flagName(pending.name);
+    resumingFlag = false;
+    if (res.ok && window.RELAW_UTILS && window.RELAW_UTILS.showToast) {
+      window.RELAW_UTILS.showToast(`You're watching ${pending.name}. New records naming it will lead your morning email.`);
+    }
+  }
+  function wireFlagForms() {
+    document.querySelectorAll("[data-flag-name]").forEach((box) => {
+      const form = box.querySelector("[data-flag-form]");
+      const status = box.querySelector("[data-flag-status]");
+      const input = form && form.querySelector('input[type="email"]');
+      if (!form) return;
+      if (input) input.hidden = !!currentSession;
+      if (form.dataset.wired) return;
+      form.dataset.wired = "1";
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = box.getAttribute("data-flag-name");
+        status.textContent = "Saving…";
+        const res = currentSession ? await flagName(name) : await sendMagicLink(input ? input.value : "", { flag: name });
+        status.textContent = !res.ok ? res.error
+          : currentSession ? (res.existed ? `You're already watching ${name}.` : `Done. New records naming ${name} will lead your morning email.`)
+          : "Check your email for a sign-in link. Opening it turns this alert on.";
+      });
+    });
   }
 
   /* ---------- Follow one case ("Email me when the court rules") ----------
@@ -557,6 +616,7 @@
     getSession: () => currentSession,
     sendMagicLink,
     createWatchlist,
+    flagName,
     followDocket,
     isFollowing,
     unfollowDocket,

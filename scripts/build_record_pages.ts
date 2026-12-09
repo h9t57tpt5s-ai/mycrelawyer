@@ -88,6 +88,11 @@ const docketOf = (k: Kind, r: Rec): Docket => (r.docketId && activity[k].dockets
 const pagePath = (k: Kind, r: Rec) => `/${KINDS[k].dir}/${r.slug}.html`;
 const pageUrl = (k: Kind, r: Rec) => SITE + pagePath(k, r);
 const partyNames = (k: Kind, r: Rec) => k === "ch11" ? [r.caseName] : sides(r.caseName);
+// Company pages for the parties this record names (scripts/build_entity_pages.ts).
+const entityRecords = (await readJson<{ records?: Record<string, { name: string; page: string }[]> }>("js/entity-index.json", {})).records || {};
+const companyLinks = (path: string) => (entityRecords[path] || []).length
+  ? `<p class="body-text"><strong>Every record naming ${entityRecords[path].length === 1 ? "this party" : "these parties"}:</strong> ${entityRecords[path].map((x) => `<a href="${esc(x.page)}">${esc(x.name)}</a>`).join("; ")}</p>`
+  : "";
 
 // Every party key -> the records (of both kinds) that name it.
 const byParty = new Map<string, { k: Kind; r: Rec }[]>();
@@ -248,6 +253,7 @@ function mainFor(k: Kind, r: Rec): string {
     ${w.intro}
     ${cov.sameCase ? `<p class="body-text"><strong>CREdocket write-up of this case:</strong> <a href="/matters/${esc(cov.sameCase.id)}.html">${esc(plainTitle(cov.sameCase.title))}</a></p>` : ""}
     ${cov.involving.length ? `<p class="body-text"><strong>Other CREdocket matters naming ${k === "ch11" ? esc(r.caseName) : "these parties"}:</strong> ${cov.involving.map((c) => `<a href="/matters/${esc(c.id)}.html">${esc(plainTitle(c.title))}</a>`).join("; ")}</p>` : ""}
+    ${companyLinks(pagePath(k, r))}
     <div class="matter-sources">${isCourtListener(r.docketUrl) ? `<a href="${esc(r.docketUrl)}" target="_blank" rel="noopener">Court docket (CourtListener) ↗</a>` : ""}</div>
 
     <h2 class="matter-h2" style="margin-top:32px;">Latest orders and rulings</h2>

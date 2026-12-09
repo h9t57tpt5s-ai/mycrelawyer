@@ -1,5 +1,5 @@
 import { assertEquals } from "jsr:@std/assert@1";
-import { caseMatches, nameHit, radarMatches } from "./match.ts";
+import { caseMatches, nameHit, radarMatches, recordNameHit } from "./match.ts";
 
 const rec = (o: Record<string, unknown>) => ({ id: "x", kind: "bankruptcy", date: "2026-12-07", title: "Main Street Owner LLC", state: "TX", url: "/x", ...o });
 const ALL = ["matter", "bankruptcy", "lawsuit", "foreclosure", "cmbs", "nyc"];
@@ -39,4 +39,11 @@ Deno.test("flagged names match whole words, ignoring entity suffixes", () => {
   assertEquals(nameHit(["Main Street Owner, L.L.C."], "In re Main Street Owner LLC"), "Main Street Owner, L.L.C.");
   assertEquals(nameHit(["Acme"], "Acmeville Partners LP"), null);
   assertEquals(nameHit(["Co"], "Co Holdings"), null);
+});
+
+Deno.test("flagged names match a record's parties, not only its title", () => {
+  const r = { title: "Falls of Wilcrest", names: ["Falls Of Wilcrest LP", "JLL Real Estate Capital, LLC"] };
+  assertEquals(recordNameHit(["JLL Real Estate Capital"], r), "JLL Real Estate Capital");
+  assertEquals(recordNameHit(["Wilcrest Partners"], r), null);
+  assertEquals(recordNameHit([], r), null);
 });

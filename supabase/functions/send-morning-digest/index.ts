@@ -33,7 +33,7 @@
 // fetch/review/push/redeploy discipline as every other function.
 
 import { createClient } from "jsr:@supabase/supabase-js@2";
-import { caseMatches, nameHit, type RadarRec, radarMatches, type Watchlist } from "./match.ts";
+import { caseMatches, nameHit, type RadarRec, radarMatches, recordNameHit, type Watchlist } from "./match.ts";
 
 const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY")!;
 const AUTOMATION_SECRET = Deno.env.get("AUTOMATION_SECRET")!;
@@ -222,7 +222,7 @@ Deno.serve(async (req) => {
     const myNames = (entities || []).filter((e: any) => e.user_id === user.id).map((e: any) => String(e.entity_name));
     const setUp = myWatchlists.length > 0 || myNames.length > 0;
 
-    const flaggedRadar = myNames.length ? freshRadar.map((r) => ({ ...r, flag: nameHit(myNames, r.title) })).filter((r) => r.flag) : [];
+    const flaggedRadar = myNames.length ? freshRadar.map((r) => ({ ...r, flag: recordNameHit(myNames, r) })).filter((r) => r.flag) : [];
     const flaggedCases = myNames.length ? todaysCases.filter((c) => nameHit(myNames, c.title || "")) : [];
     const radarMine = freshRadar.filter((r) => !flaggedRadar.some((f) => f.id === r.id) && myWatchlists.some((w) => radarMatches(w, r)));
     const casesMine = todaysCases.filter((c) => !flaggedCases.includes(c) && myWatchlists.some((w) => caseMatches(w, c)));

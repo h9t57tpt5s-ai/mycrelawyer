@@ -68,9 +68,10 @@
     if (prefs.types.length && rec.propertyType && !prefs.types.includes(rec.propertyType)) return false;
     return true;
   }
+  // Title or any party the record names (radar-data.json `names`).
   function nameHit(names, rec) {
-    const t = " " + norm(rec.title) + " ";
-    return names.find((n) => { const k = norm(n); return k.length >= 4 && t.includes(" " + k + " "); }) || null;
+    const texts = [rec.title].concat(rec.names || []).map((x) => " " + norm(x) + " ");
+    return names.find((n) => { const k = norm(n); return k.length >= 4 && texts.some((t) => t.includes(" " + k + " ")); }) || null;
   }
 
   /* ---------- styles (scoped, theme tokens from css/styles.css) ---------- */

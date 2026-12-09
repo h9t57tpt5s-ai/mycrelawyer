@@ -47,6 +47,8 @@ function partyKey(name: string): string {
 const tooCommon = /\b(bank|trust company|trustee|national association|united states|city of|county|state of|department|wells fargo|federal national mortgage|fannie mae|freddie mac|insurance)\b/i;
 // "Baltimore City" is a county-level jurisdiction, not "Baltimore City County".
 const place = (r: { county: string }) => /\bCity$/.test(r.county) ? r.county : `${r.county} County`;
+// Company pages for the parties this case names (scripts/build_entity_pages.ts).
+const entityRecords = (JSON.parse(await Deno.readTextFile("js/entity-index.json").catch(() => "{}")) as { records?: Record<string, { name: string; page: string }[]> }).records || {};
 const keysOf = (r: Rec) => [...r.plaintiffs, ...r.defendants].filter((n) => !tooCommon.test(n)).map(partyKey).filter((k) => k.length >= 4);
 const sides = (name: string) => name.split(/\s+v(?:s)?\.?\s+/i).map((x) => x.replace(/,?\s+et\.?\s*al\.?,?$/i, "").trim());
 
@@ -137,6 +139,7 @@ function mainFor(r: Rec): string {
 
     <p class="body-text">${esc(r.caseName)} was filed in the ${esc(r.court)} on ${esc(fmtDate(r.dateFiled))}, case no. ${esc(r.caseNumber)}, as a ${esc(r.caseType.toLowerCase())} case, according to the court's own case index.</p>
     <p class="body-text">It is on CREdocket's <a href="/${LIST}">State Court Watch</a> because its case type is a real property type and the parties are businesses or governments. That is a reading of the court's index, not of the complaint; the court file says what the dispute is about. Only business and government parties are listed.</p>
+    ${(entityRecords[`/state-cases/${r.slug}.html`] || []).length ? `<p class="body-text"><strong>Every record naming ${entityRecords[`/state-cases/${r.slug}.html`].length === 1 ? "this party" : "these parties"}:</strong> ${entityRecords[`/state-cases/${r.slug}.html`].map((x) => `<a href="${esc(x.page)}">${esc(x.name)}</a>`).join("; ")}</p>` : ""}
     ${matters.length ? `<p class="body-text"><strong>CREdocket write-ups naming these parties:</strong> ${matters.map((c) => `<a href="/matters/${esc(c.id)}.html">${esc(plainTitle(c.title))}</a>`).join("; ")}</p>` : ""}
     <div class="matter-sources"><a href="${esc(r.sourceUrl)}" target="_blank" rel="noopener">Source: ${esc(r.sourceName)} ↗</a></div>
 
