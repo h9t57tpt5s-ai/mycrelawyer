@@ -2250,7 +2250,7 @@
     },
     "0002071778-26-000058:frmi-20260930.htm": {
       "at": "2026-11-13",
-      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Peña and Summers) is an equity/employment dispute with individual parties, not CRE"
+      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Pe\u00f1a and Summers) is an equity/employment dispute with individual parties, not CRE"
     },
     "opinion:11060461": {
       "at": "2026-11-13",
@@ -2578,7 +2578,7 @@
     },
     "opinion:11064355": {
       "at": "2026-11-18",
-      "action": "skipped: borderline scope — DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
+      "action": "skipped: borderline scope \u2014 DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
     },
     "opinion:11065705": {
       "at": "2026-11-19",
@@ -2902,7 +2902,7 @@
     },
     "opinion:11067772": {
       "at": "2026-11-20",
-      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. — individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
+      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. \u2014 individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
     },
     "petition:https://www.courtlistener.com/docket/75149152/roque-estate-development-llc/": {
       "at": "2026-11-24",
@@ -4167,6 +4167,34 @@
     "beat:2026-12-09-17utc": {
       "at": "2026-12-09",
       "action": "17:00 UTC leasing-and-development beat (PM run per Step 0's AM/PM determination; hour 17). CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json, never writes js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts. Step 0 freshness floor: max(date) in js/data.js is 2026-12-08, within the 2-weekday floor, no fire-drill needed. Step 1A/1C/1D re-checked by docket-ID/key cross-check against the full ops/leads-handled.json history before any new research: ops/fresh-filings.json (5 filings, all 5 already skipped 2026-12-08 as no-coverage-found), ops/federal-suits.json (176 filings, newest two dated 2026-12-08 already skipped by the 06:00/12:00 runs today), ops/sec-litigation-leads.json (74 leads, newest firstSeen 2026-12-05, already skipped 2026-12-05 as boilerplate) and ops/securities-suit-leads.json (6 leads, newest firstSeen 2026-11-29, all already-logged duplicate Millrose/Arbor Realty lead-plaintiff-deadline reminders) -- zero unhandled. ops/opinion-leads.json: all 40 current leads already have handled-dict keys. ops/docket-activity.json unchanged since 2026-12-08T21:30:32Z, already confirmed 0 of 27 events unhandled by the 12:00 run -- nothing to add as a docket-text timeline entry this beat. Delegated the open-ended beat research (leasing and development: commercial landlord-tenant fights, ground leases, data center/warehouse zoning and moratoria, eminent domain, construction/mechanics'-lien suits) plus Step 1B geographic diversity to a sub-agent, ~14 WebSearch rounds: Quantum Park LLC/Ox LLC v. Loudoun County data-center-zoning suit and Simon Property Group v. Zaytinya (Stanford Shopping Center) both reconfirmed already live, not re-added. Effingham County, GA 'Project Camellia' OpenAI data-center zoning suit (filed Dec. 3, 2026) evaluated and left out: plaintiffs are three named individual residents, not a business or government party -- fails CLAUDE.md's no-individuals rule regardless of the commercial-adjacent subject matter. Various data-center-moratorium suits (Gibraltar MI, Hill County TX, Cave City KY, Monroe Township NJ, New Windsor NY) and the Hackensack, NJ Sears-building eminent domain suit all reconfirmed stale (months old, or filed Nov. 2025 not 2026 in Hackensack's case) by prior runs. General mechanics'-lien, construction-defect and this-week trade-press searches surfaced only stale or undated items. Step 1B geographic diversity: picked Maine (no prior search attempt found anywhere in ops/leads-handled.json's history, unlike ND/VT/MT/WY/SD/RI/AK/ID/NH/NM/UT/CT/KS/MS/DC/IA/NE/OK, all tried within roughly the last 1-2 weeks) -- 5 differently-angled searches found two genuine but disqualified candidates: High Tide Capital LLC v. Sunday River Resort (Rumford, ME employee-housing/lease-collapse suit) is ~6 months stale and residential-adjacent enough to be borderline on scope; Waterside Commercial Finance v. Vertical Harvest/Raiven Fund Management (Westbrook, ME hydroponic-farm broker-fee suit, ~$48.75M USDA loan) is a year old and names an individual defendant. Neither queued; Maine remains without a fresh lead this run, consistent with not lowering the verification bar to hit a geography quota. No market-wide CRE data report was drafted as a Market Signal (cloud routines can't open pages to verify quotes, per CLAUDE.md/playbook), but Trepp/CRED iQ's December 2026 CMBS hard-maturity report ($4.88B across 124 loans, 62% already in special servicing, office the largest slice at $1.33B/76% in special servicing) is flagged here for the local newsroom -- https://www.credaily.com/briefs/4-88b-of-cmbs-hits-hard-maturity-in-december/. 0 leads queued to ops/digest-leads.json this run -- an honest quiet beat, every Step 1A/1C/1D structured feed already fully cleared by earlier runs today and no genuinely new, dated, verifiable, in-scope candidate turned up in the open-ended beat/geo-diversity research."
+    },
+    "opinion:11425721": {
+      "at": "2026-12-09",
+      "action": "matter lead queued to ops/digest-leads.json -- U.S. Bank Trust, N.A. v. Budget Approved, LLC, Pa. Superior Court, filed 2026-12-09, affirms commercial mortgage foreclosure summary judgment, $489,995.02 in rem judgment. Primary source (opinion text), both parties business entities, no individuals named."
+    },
+    "opinion:11425771": {
+      "at": "2026-12-09",
+      "action": "matter lead queued to ops/digest-leads.json -- Limetree Estates, LLC v. City of Rancho Palos Verdes, Ninth Circuit, filed 2026-12-09, affirms summary judgment for city on inverse-condemnation/takings claim (Portuguese Bend landslide easement dispute). Flagged residential/commercial land ambiguity for newsroom to confirm before publishing."
+    },
+    "opinion:11425809": {
+      "at": "2026-12-09",
+      "action": "skipped: not commercial real estate -- Rastelli Partners LLC v. James A. Baker (3d Cir.) is a Shark Tank 'Bubba's Q' BBQ-rib food-company LLC operating-agreement/settlement dispute; matchedTerms ['industrial','receiver'] were false positives from unrelated contract language, no real property or CRE issue in the opinion."
+    },
+    "opinion:11425770": {
+      "at": "2026-12-09",
+      "action": "skipped: residential mortgage foreclosure (caseName pattern), not read -- Deutsche Bank National Trust Company v. Terry L. Grant (2); matchedTerms exactly ['foreclos','mortgage'], defendant is an individual with no business-entity suffix, matching the confirmed residential-foreclosure fingerprint in digest-playbook.md."
+    },
+    "opinion:in-re-nj-hmfa-housing-affordability-controls": {
+      "at": "2026-12-09",
+      "action": "skipped: residential -- In Re New Jersey Housing and Mortgage Finance Agency Housing Affordability Controls (NJ App. Div.) is municipalities-vs-state litigation over affordable-housing (Mount Laurel) regulatory quotas; a residential housing-policy dispute, not a commercial real estate matter on its face, out of CLAUDE.md scope."
+    },
+    "opinion:darby-borough-v-shahid-ansari": {
+      "at": "2026-12-09",
+      "action": "skipped: individual party -- Darby Borough v. Abdus Shahid and Halima Ansari (Pa. Commonwealth Court) is a municipal tax-lien appeal (quashed as untimely) on a commercial warehouse at 850 Summit Street, Darby Borough, PA, but the only named parties are two individual property owners (husband and wife, pro se); CLAUDE.md bars naming individuals from court files, and no business entity exists to substitute, so not queued."
+    },
+    "beat:2026-12-09-ran-by-hand": {
+      "at": "2026-12-09",
+      "action": "Manual/out-of-schedule run (fired 21:14 UTC, closest to the 22:00 UTC 'big players' beat: REIT securities suits, sponsor/fund JV fights, brokerage/proptech suits, SEC/state enforcement, plus geographic-diversity search). CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- queued leads only, no js/data.js matters/articles/profile pages/Market Signal drafts written. Step 0 freshness floor: max(date) in js/data.js is current, no fire-drill needed. Step 1A: all 5 ops/fresh-filings.json petitions (filed 2026-12-07) already researched and skipped 2026-12-08 for no coverage (docket-ID cross-check), nothing new. Step 1C: all 27 ops/docket-activity.json events already fully handled, nothing new. Step 1D: all 7 recent (last-3-day) ops/federal-suits.json entries, the one recent ops/sec-litigation-leads.json entry (filed 2026-12-04), and all ops/securities-suit-leads.json entries (all firstSeen on or before 2026-11-29, recurring Millrose/Arbor wire reminders already logged) already handled by earlier runs today -- confirmed via docket-ID/key cross-check, nothing new. Step 0 opinion leads: found 6 of 40 ops/opinion-leads.json entries unhandled (all filed/dateFiled 2026-12-09, today) -- 2 queued as fresh, verified, primary-source matter leads (see opinion:11425721, opinion:11425771 above), 4 skipped (not-CRE false positive, residential-foreclosure fingerprint, residential housing-policy litigation, individual-party tax lien). Beat research (~6 WebSearch rounds: REIT securities suits filed this week, CRE joint-venture/sponsor disputes, brokerage/proptech suits, Miami $290M foreclosure follow-up, EPIC Companies ND bankruptcy jury-trial outcome, Lodging Fund REIT/SEC North Dakota suit status) found nothing newly filed or newly ruled in the last few days beyond background/stale items already known to prior runs (Arbor Realty Trust shareholder suit filed Nov. 9, 2026, over a month stale; Royal Palm Companies $290M Miami Worldcenter foreclosure, March 2026, stale; EPIC Companies Midwest Fargo bankruptcy jury trial, began Oct. 6, 2026, no post-trial verdict coverage found; Lodging Opportunity Fund/Lodging Fund REIT III v. SEC, N.D. federal court, filed August 2026, no ruling found yet) -- one international item (Hektar REIT, Malaysia, RM1.7B lawsuit, filed Dec. 7, 2026) found but out of scope, this tracker is US-courts-only. Step 1B geographic diversity: confirmed via state: tally in js/data.js that North Dakota and Vermont remain the only true zero-count states (402 cases tallied); ran a fresh North Dakota search this run -- surfaced the EPIC Companies and Lodging Fund REIT items above, neither fresh/ruled enough to queue. No market-wide CRE data report worth a Market Signal came up this run (per digest-playbook.md, drafting ops/pending-signals/ is reserved for sessions that can open source pages, which this cloud routine cannot). Two leads queued to ops/digest-leads.json this run."
     }
   }
 }

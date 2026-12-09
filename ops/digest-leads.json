@@ -1,4 +1,25 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-09",
+      "title": "U.S. Bank Trust, N.A. v. Budget Approved, LLC -- Pa. Superior Court affirms mortgage foreclosure summary judgment and $489,995.02 in rem judgment",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11425721/us-bank-trust-v-budget-approved/",
+        "https://storage.courtlistener.com/pdf/2026/12/09/u.s._bank_trust_v._budget_approved.pdf"
+      ],
+      "why": "Opinion text (ops/opinion-leads.json key 11425721) is a primary source: Pennsylvania Superior Court, No. 729 EDA 2026, filed Dec. 9, 2026, affirms the Philadelphia County Court of Common Pleas' Feb. 6, 2026 summary judgment for U.S. Bank Trust N.A. against Budget Approved, LLC on a commercial mortgage foreclosure, awarding an in rem judgment of $489,995.02 plus interest from Dec. 2, 2025. The mortgage (recorded Aug. 1, 2022, Philadelphia County) secured a commercial promissory note for $387,750.00 originated by RCN Capital, LLC and later assigned to U.S. Bank; Budget Approved (the LLC mortgagor) lost on appeal, arguing unsuccessfully that U.S. Bank failed to prove possession of the original wet-ink allonge. Lending-foreclosure category; both named parties are business entities (no individuals); no property address appears in the opinion text. Newsroom should pull the full opinion/docket for any additional detail (property address, lender's real-party status) before publishing.",
+      "eventDate": "2026-12-09"
+    },
+    {
+      "found": "2026-12-09",
+      "title": "Limetree Estates, LLC v. City of Rancho Palos Verdes -- Ninth Circuit affirms summary judgment for city on inverse-condemnation/takings claim over Portuguese Bend landslide easement dispute",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11425771/limetree-estates-llc-v-city-of-rancho-palos-verdes/",
+        "https://storage.courtlistener.com/pdf/2026/12/09/limetree_estates_llc_v._city_of_rancho_palos_verdes.pdf"
+      ],
+      "why": "Opinion text (ops/opinion-leads.json key 11425771) is a primary source: Ninth Circuit, No. 25-1459, memorandum filed Dec. 9, 2026, affirms the C.D. Cal. district court's summary judgment for the City of Rancho Palos Verdes and the Portuguese Bend Community Association against Limetree Estates, LLC (and co-plaintiff RPV Equities, LLC) on an inverse-condemnation/takings claim. Limetree argued the city's refusal to permit demolition of a landslide-shifted private road (Tangerine Road) onto its parcel effected a taking; the court held PBCA's express easement rights travel with the road regardless of the landslide shift, so no taking occurred. Both plaintiffs are LLCs (land-holding entities), eminent-domain category -- flagging one open question for the newsroom: the underlying parcels are in the Portuguese Bend landslide area of Rancho Palos Verdes, which is largely residential/vacant land, so confirm the property's commercial-vs-residential character before publishing per the site's CRE-only scope (CLAUDE.md: 'land' counts as commercial real estate for an owner/developer entity, but this one is borderline on the facts in the opinion alone).",
+      "eventDate": "2026-12-09"
+    }
+  ]
 }
