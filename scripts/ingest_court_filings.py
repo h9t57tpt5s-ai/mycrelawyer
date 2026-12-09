@@ -512,13 +512,27 @@ def hillsborough_rule(case_type):
     return None
 
 
-def http_get(url, opener=None, referer=None, timeout=120):
+def http_get(url, opener=None, referer=None, timeout=120, tries=3):
+    # County servers go down for a minute or two (Harris County answered
+    # Cloudflare 522 on 2026-12-08), so server errors, rate limits and
+    # timeouts are retried after 30 s and 90 s. Client errors (4xx) are not.
     headers = {"User-Agent": STATE_UA}
     if referer:
         headers["Referer"] = referer
-    req = urllib.request.Request(url, headers=headers)
-    with (opener.open(req, timeout=timeout) if opener else urllib.request.urlopen(req, timeout=timeout)) as resp:
-        return resp.read().decode("utf-8-sig", errors="replace")
+    for attempt in range(tries):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with (opener.open(req, timeout=timeout) if opener else urllib.request.urlopen(req, timeout=timeout)) as resp:
+                return resp.read().decode("utf-8-sig", errors="replace")
+        except urllib.error.HTTPError as err:
+            if attempt == tries - 1 or not (err.code >= 500 or err.code == 429):
+                raise
+            print(f"  {urllib.parse.urlsplit(url).netloc}: HTTP {err.code}, retrying", file=sys.stderr)
+        except (urllib.error.URLError, TimeoutError, OSError) as err:
+            if attempt == tries - 1:
+                raise
+            print(f"  {urllib.parse.urlsplit(url).netloc}: {err}, retrying", file=sys.stderr)
+        time.sleep((30, 90)[min(attempt, 1)])
 
 
 def pull_hillsborough(date_from, date_to):
