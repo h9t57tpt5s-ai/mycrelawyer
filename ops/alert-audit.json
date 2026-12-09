@@ -1,14 +1,14 @@
 {
  "ok": true,
- "generatedAt": "2026-12-09T00:55:07.929Z",
+ "generatedAt": "2026-12-09T07:02:57.475Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 615,
+   "stored": 620,
    "liveSince": "2026-09-19",
-   "lagSample": 615,
+   "lagSample": 620,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -20,9 +20,9 @@
    "p90LagDays": 2
   },
   "hillsborough_fl": {
-   "stored": 72,
+   "stored": 75,
    "liveSince": "2026-09-20",
-   "lagSample": 72,
+   "lagSample": 75,
    "medianLagDays": 2,
    "p90LagDays": 2
   },
@@ -36,7 +36,7 @@
  },
  "byDay": {
   "2026-11-09": {
-   "stored": 41,
+   "stored": 39,
    "alerts": 0,
    "emailed": 0
   },
@@ -186,7 +186,7 @@
    "emailed": 0
   },
   "2026-12-09": {
-   "stored": 4,
+   "stored": 14,
    "alerts": 0,
    "emailed": 0
   }
