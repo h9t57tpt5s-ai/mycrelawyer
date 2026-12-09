@@ -256,7 +256,10 @@
       });
     }
     function row(job, note, last, status) {
-      return "<tr><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;\">" + esc(job) + "<div class=\"text-muted\" style=\"font-size:12px; margin-top:2px;\">" + note + "</div></td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;\">" + esc(last) + "</td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;\">" + status + "</td></tr>";
+      var days = Math.round((Date.now() - new Date(last + "T00:00:00Z").getTime()) / 86400000);
+      var stale = !isNaN(days) && days > 2;
+      var shown = stale ? status + " &mdash; " + days + " days since last refresh" : status;
+      return "<tr><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;\">" + esc(job) + "<div class=\"text-muted\" style=\"font-size:12px; margin-top:2px;\">" + note + "</div></td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;\">" + esc(last) + "</td><td style=\"padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;" + (stale ? " color:#b45309;" : "") + "\">" + shown + "</td></tr>";
     }
     Promise.all([
       fetch("ops/market-pulse.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
