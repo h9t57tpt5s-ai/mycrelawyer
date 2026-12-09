@@ -1,4 +1,23 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-09",
+      "title": "MainStreet Bank foreclosure notice on The Quincy, Ascend Hotel Collection (DC Golden Triangle)",
+      "urls": [
+        "https://www.connectcre.com/stories/return-to-lender-week-of-dec-3-2026/"
+      ],
+      "why": "ConnectCRE's 'Return to Lender' roundup for the week of Dec. 3, 2026, citing the Washington Business Journal, reports a foreclosure auction notice filed on behalf of Fairfax, VA-based MainStreet Bank against The Quincy, Ascend Hotel Collection, a 99-key hotel in DC's Golden Triangle neighborhood (1823 L St NW) that reopened about two years ago after a multimillion-dollar renovation. This cloud routine has no WebFetch/browser access to open the Washington Business Journal original or the ConnectCRE roundup itself to confirm the auction date, loan amount, or the hotel's owning/borrower entity -- needs a page-reading session to verify before any matter is written.",
+      "eventDate": "2026-12-03"
+    },
+    {
+      "found": "2026-12-09",
+      "title": "Denver apartment building sold to lender at foreclosure auction, bid $8.1M short of $41M debt",
+      "urls": [
+        "https://www.connectcre.com/stories/return-to-lender-week-of-dec-3-2026/"
+      ],
+      "why": "The same ConnectCRE roundup (week of Dec. 3, 2026), citing the Denver Business Journal, reports a Denver apartment building that had been struggling with leasing was sold to its lender at a foreclosure auction; the winning bid was $32.9 million against roughly $41 million in debt on the property, an $8.1 million shortfall. Neither the property name/address nor the lender's or borrower's name appears in the available search snippets -- needs a page-reading session to open the Denver Business Journal original and the ConnectCRE roundup to identify the parties before any matter is written.",
+      "eventDate": "2026-12-03"
+    }
+  ]
 }
