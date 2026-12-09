@@ -1,14 +1,14 @@
 {
  "ok": true,
- "generatedAt": "2026-12-08T22:39:57.836Z",
+ "generatedAt": "2026-12-09T00:55:07.929Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 613,
+   "stored": 615,
    "liveSince": "2026-09-19",
-   "lagSample": 613,
+   "lagSample": 615,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -27,9 +27,9 @@
    "p90LagDays": 2
   },
   "harris_jp_tx": {
-   "stored": 28,
+   "stored": 30,
    "liveSince": "2026-09-20",
-   "lagSample": 28,
+   "lagSample": 30,
    "medianLagDays": 2,
    "p90LagDays": 3
   }
@@ -182,6 +182,11 @@
   },
   "2026-12-08": {
    "stored": 72,
+   "alerts": 0,
+   "emailed": 0
+  },
+  "2026-12-09": {
+   "stored": 4,
    "alerts": 0,
    "emailed": 0
   }

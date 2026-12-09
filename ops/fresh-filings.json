@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:39:57+00:00",
+ "updatedAt": "2026-12-09T00:55:06+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -55,39 +55,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75385163/2727-thompson-webb-llc/",
    "docketId": 75385163,
    "slug": "2727-thompson-webb-llc-paeb-26-15167",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Beach Property Ventures LLC",
-   "court": "United States Bankruptcy Court, M.D. Florida",
-   "courtId": "flmb",
-   "docketNumber": "8:26-bk-11048",
-   "dateFiled": "2026-12-04",
-   "docketUrl": "https://www.courtlistener.com/docket/75330230/beach-property-ventures-llc/",
-   "docketId": 75330230,
-   "slug": "beach-property-ventures-llc-flmb-8-26-bk-11048",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "5353 Round Meadow Road, LLC",
-   "court": "United States Bankruptcy Court, C.D. California",
-   "courtId": "cacb",
-   "docketNumber": "1:26-bk-12648",
-   "dateFiled": "2026-12-04",
-   "docketUrl": "https://www.courtlistener.com/docket/75333455/5353-round-meadow-road-llc/",
-   "docketId": 75333455,
-   "slug": "5353-round-meadow-road-llc-cacb-1-26-bk-12648",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "10 West 122nd Street MA LLC",
-   "court": "United States Bankruptcy Court, S.D. New York",
-   "courtId": "nysb",
-   "docketNumber": "26-12857",
-   "dateFiled": "2026-12-04",
-   "docketUrl": "https://www.courtlistener.com/docket/75331484/10-west-122nd-street-ma-llc/",
-   "docketId": 75331484,
-   "slug": "10-west-122nd-street-ma-llc-nysb-26-12857",
    "type": "Chapter 11 petition"
   }
  ]

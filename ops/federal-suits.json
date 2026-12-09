@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:39:57+00:00",
+ "updatedAt": "2026-12-09T00:55:06+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -13,6 +13,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "NRG Business Marketing, LLC v. MK Oakland Mall, LLC",
+   "court": "District Court, E.D. Michigan",
+   "courtId": "mied",
+   "docketNumber": "2:26-cv-14628",
+   "dateFiled": "2026-12-08",
+   "docketUrl": "https://www.courtlistener.com/docket/75459646/nrg-business-marketing-llc-v-mk-oakland-mall-llc/",
+   "docketId": 75459646,
+   "suitNature": "",
+   "cause": "",
+   "slug": "nrg-business-marketing-llc-v-mk-oakland-mall-llc-mied-2-26-cv-14628",
    "type": "Federal civil case"
   },
   {
