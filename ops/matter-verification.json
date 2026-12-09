@@ -1326,6 +1326,40 @@
      "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-00854/pdf/USCOURTS-dcd-1_23-cv-00854-0.pdf (read in full, all 13 pages, from the editor's saved copy at /Users/jeffnovel/RELAW/.task-tmp/jemal.pdf)"
     ]
    }
+  },
+  "live-489": {
+   "verifiedOn": "2026-12-09",
+   "sourceUrl": "https://therealdeal.com/la/2026/12/09/jpmorgan-launches-74-million-foreclosure-on-sola-impact/",
+   "urls": [
+    "https://therealdeal.com/la/2026/12/09/jpmorgan-launches-74-million-foreclosure-on-sola-impact/"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/la/2026/12/09/jpmorgan-launches-74-million-foreclosure-on-sola-impact/"
+    ]
+   }
+  },
+  "live-490": {
+   "verifiedOn": "2026-12-09",
+   "sourceUrl": "https://www.businessinsurance.com/aig-unit-must-pay-2-5m-for-ohio-shopping-center-cleanup-judge/",
+   "urls": [
+    "https://www.businessinsurance.com/aig-unit-must-pay-2-5m-for-ohio-shopping-center-cleanup-judge/",
+    "https://www.courtlistener.com/?type=r&case_name=%22AIG+Specialty%22+%22SITE+Centers%22&court=ohnd"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.businessinsurance.com/aig-unit-must-pay-2-5m-for-ohio-shopping-center-cleanup-judge/",
+     "https://www.courtlistener.com/?type=r&case_name=%22AIG+Specialty%22+%22SITE+Centers%22&court=ohnd"
+    ]
+   }
   }
  }
 }

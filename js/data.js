@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-08",
+  lastUpdatedDate: "2026-12-09",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16332,6 +16332,82 @@ const RELAW_DATA = {
         { when: "January 31, 2023", label: "Landlords sue Legal Sea Foods Inc., LSFW LLC, Legal Sea Foods Restaurant Group and PPX in D.C. Superior Court" },
         { when: "July 2026", label: "Legal Sea Foods Inc. and LSFW LLC stipulate to a consent judgment in the landlords' favor" },
         { when: "December 3, 2026", label: "District court grants summary judgment to Legal Sea Foods Restaurant Group and PPX on successor liability", current: true }
+      ]
+    },
+    {
+      id: "live-489",
+      seoTitle: "SoLa Impact Fund II: JPMorgan Chase Multifamily Foreclosure Suit",
+      seoDescription: "JPMorgan Chase sued SoLa Impact's Fund II in Los Angeles County Superior Court over 72 multifamily loans, seeking foreclosure, a receiver and rents.",
+      addedDate: "2026-12-09",
+      title: "JPMorgan Chase Sues to Foreclose on SoLa Impact Fund II's Los Angeles County Multifamily Loans: More Than $74 Million in Principal",
+      brief: "JPMorgan Chase sued SoLa Impact's Fund II in Los Angeles County Superior Court on Dec. 1, alleging defaults on 72 multifamily loans and seeking foreclosure, a receiver and rents; The Real Deal puts the principal at more than $74 million.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-01",
+      jurisdiction: "California Superior Court, Los Angeles County",
+      state: "CA",
+      amount: "More than $74 million in principal on 72 loans, plus interest and fees (per The Real Deal's review of the loans)",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/la/2026/12/09/jpmorgan-launches-74-million-foreclosure-on-sola-impact/",
+      propertyType: "Multifamily",
+      summary: "The Real Deal reported on Dec. 9 that JPMorgan Chase filed a lawsuit on Dec. 1 in Los Angeles County Superior Court against SoLa Impact's Fund II, alleging the fund defaulted on 72 loans tied to multifamily properties in Los Angeles County. The bank seeks to foreclose, to have a receiver appointed and an order preventing SoLa from collecting rents. According to The Real Deal's review of the loans, JPMorgan is seeking more than $74 million in principal plus interest and fees.",
+      significance: "The lender is asking for a receiver and for SoLa to turn over all rents collected since May, including housing subsidy payments, across what The Real Deal reports are 68 parcels in the fund. SoLa blamed its financial distress on Los Angeles eviction policies, and its general counsel said JPMorgan rejected its restructuring proposals; JPMorgan declined to comment.",
+      body: [
+        "The Real Deal reported on Dec. 9, 2026 that JPMorgan Chase filed a lawsuit on Dec. 1 in Los Angeles County Superior Court against SoLa Impact's Fund II, alleging the fund defaulted on 72 loans tied to multifamily properties in Los Angeles County. According to the suit as described by The Real Deal, SoLa stopped making monthly payments in May on 70 of the 72 loans and on another in June; the bank sent default notices in August, demanded full repayment of 71 loans in September, and sent a notice of default on the final loan in October. First Republic Bank made the loans between 2019 and 2022, and JPMorgan took them on after it acquired the failed First Republic Bank in 2023.",
+        "JPMorgan is seeking to foreclose, to have a receiver appointed and to obtain an order preventing SoLa from collecting rents. It also wants SoLa to turn over all rents collected since May, including housing subsidy payments, and an accounting of how SoLa spent the money. Based on its review of the loans, The Real Deal reported that the bank is seeking more than $74 million in principal plus interest and fees, and that if JPMorgan prevails the 68 parcels in the fund could be sold.",
+        "SoLa's general counsel told The Real Deal that SoLa had proposed multiple debt restructuring alternatives and requested forbearance to refinance the properties, and that JPMorgan rejected the proposals. In an email statement, SoLa blamed its financial distress on Los Angeles' eviction policies, which the general counsel alleged have \"effectively stripped housing providers of their ability to collect past-due rent.\" He said the vast majority of SoLa's residents receive government assistance and that many tenants have stopped paying rent altogether. JPMorgan declined to comment, and its attorneys did not respond to The Real Deal's request for comment."
+      ],
+      tags: ["foreclosure", "receivership", "multifamily", "los angeles", "jpmorgan"],
+      parties: [
+        { name: "JPMorgan Chase", role: "Plaintiff/Lender" },
+        { name: "SoLa Impact", role: "Defendant/Borrower (Fund II)" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 1, 2026", label: "JPMorgan Chase files foreclosure suit against SoLa Impact's Fund II in Los Angeles County Superior Court" },
+        { when: "December 9, 2026", label: "The Real Deal reports the suit; SoLa responds, JPMorgan declines to comment", current: true }
+      ]
+    },
+    {
+      id: "live-490",
+      seoTitle: "Stow Community Center, Ohio: AIG Must Pay SITE Centers $2.5M",
+      seoDescription: "A federal judge in Cleveland ordered AIG Specialty Insurance to pay SITE Centers $2.5 million to cover cleanup of slag runoff under the Stow Community Center parking lot.",
+      property: {"name": "Stow Community Center", "address": null, "city": "Stow", "state": "OH"},
+      addedDate: "2026-12-09",
+      title: "AIG Specialty Insurance Co. v. SITE Centers Corp.: Insurer Ordered to Pay $2.5 Million for Stow, Ohio Shopping Center Parking Lot Cleanup",
+      brief: "After a four-day bench trial, a federal judge in Cleveland ordered AIG Specialty Insurance to pay SITE Centers $2.5 million, the rest of a $3 million pollution policy limit, for removing slag under the Stow Community Center parking lot.",
+      category: "environmental",
+      status: "ruling",
+      date: "2026-12-01",
+      jurisdiction: "U.S. District Court, Northern District of Ohio",
+      state: "OH",
+      amount: "$2.5 million, the unused portion of a $3 million pollution policy limit, plus interest and costs",
+      source: "live",
+      sourceUrl: "https://www.businessinsurance.com/aig-unit-must-pay-2-5m-for-ohio-shopping-center-cleanup-judge/",
+      docketUrl: "https://www.courtlistener.com/docket/63136467/aig-specialty-insurance-company-v-site-centers-corp/",
+      docketLabel: "CourtListener docket",
+      propertyType: "Retail",
+      summary: "A judge of the U.S. District Court for the Northern District of Ohio sided with SITE Centers Corp. after a four-day bench trial and ordered AIG Specialty Insurance to pay $2.5 million, the unused portion of a $3 million limit, plus interest and costs, Business Insurance reported on Dec. 3. The claim covers SITE Centers' cleanup of alkaline stormwater discharge from steel slag under the parking lot of the Stow Community Center in Stow, Ohio.",
+      significance: "The court held the insurer to the policy's \"reasonable and necessary\" cost language rather than a cost-effectiveness test, and found that nothing but removing the slag was shown to eliminate the discharge that state orders and directives required. It also found AIG Specialty unreasonably withheld its consent to SITE Centers' cleanup proposals.",
+      body: [
+        "Business Insurance reported on Dec. 3, 2026 that a judge of the U.S. District Court for the Northern District of Ohio in Cleveland ruled on Tuesday, Dec. 1, in AIG Specialty Insurance Co. v. SITE Centers Corp., siding with SITE Centers after a four-day bench trial. He ordered AIG Specialty Insurance to pay $2.5 million, the unused portion of a $3 million limit, plus interest and costs. The court's docket lists the case as assigned to Judge Christopher A. Boyko.",
+        "The case involves the Stow Community Center in Stow, Ohio. According to Business Insurance, the Ohio Environmental Protection Agency told SITE Centers in 2016 that stormwater flowing through steel slag under the parking lot was creating a highly alkaline discharge into a tributary of Fish Creek, and the agency classified it as hazardous waste. AIG Specialty paid about $479,000 for emergency response and monitoring, then refused to cover removing the slag and replacing part of the lot.",
+        "The judge found that state orders and directives required eliminating the discharge and that nothing but removing the slag was shown to do that. The insurer's expert proposed a treatment system costing about $450,000, which the judge said would not have stopped the leachate from forming. He wrote that the court \"will not substitute economic effectiveness\" for the policy's reasonable-and-necessary language, found that AIG Specialty unreasonably withheld its consent after SITE Centers gave the insurer six opportunities to weigh in on its proposals, and found no competent evidence that the pollution existed before the policy began or was known to the company."
+      ],
+      tags: ["environmental", "insurance coverage", "shopping center", "ohio", "pollution"],
+      parties: [
+        { name: "AIG Specialty Insurance Co.", role: "Plaintiff/Insurer" },
+        { name: "SITE Centers Corp.", role: "Defendant/Property Owner" }
+      ],
+      judge: "Christopher A. Boyko",
+      amountUsd: 2500000,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "2016", label: "Ohio EPA tells SITE Centers that stormwater through steel slag under the parking lot is creating an alkaline discharge" },
+        { when: "March 4, 2022", label: "AIG Specialty Insurance Company v. SITE Centers Corp. filed in the Northern District of Ohio (No. 1:22-cv-00361)" },
+        { when: "December 1, 2026", label: "After a four-day bench trial, the court orders AIG Specialty to pay $2.5 million plus interest and costs", current: true },
+        { when: "December 3, 2026", label: "Business Insurance reports the ruling" }
       ]
     }
   ],
