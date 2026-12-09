@@ -166,6 +166,39 @@ def main():
     suit_newest, suit_n = newest("federal-suits.json")
     days = lambda d: (today - dt.date.fromisoformat(d)).days if d else None
 
+    # Stale-feed check (2026-12-09): each ingestion job writes its own
+    # "updatedAt"/"generated" timestamp, same fields alert-log.html's live
+    # per-source freshness table reads. A job can keep reporting a green
+    # GitHub Actions run (a step's own continue-on-error can mask a real
+    # failure, as happened to the Texas foreclosure pull -- see the
+    # improvement playbook's G32) while its output file stops advancing.
+    # This surfaces that here too, so a future run sees it in the audit
+    # printout instead of needing a manual GitHub Actions check each time.
+    # Same >2-days-old threshold alert-log.html's table already uses for
+    # these twice-daily/daily jobs.
+    FEED_FILES = {
+        "ops/ch11-petitions.json": "Chapter 11 petitions",
+        "ops/federal-suits.json": "Federal civil suits",
+        "ops/state-filings.json": "State court filings",
+        "ops/cmbs-distress.json": "CMBS distress events",
+        "ops/tx-foreclosures.json": "Texas foreclosure-sale notices",
+        "ops/docket-activity.json": "Counterparty docket activity",
+        "ops/opinion-leads.json": "Court opinion leads",
+        "ops/sec-litigation-leads.json": "SEC & wire litigation leads",
+    }
+    stale_feeds = []
+    for relpath, label in FEED_FILES.items():
+        try:
+            feed = json.loads((ROOT / relpath).read_text())
+        except (FileNotFoundError, ValueError):
+            continue
+        ts = feed.get("updatedAt") or feed.get("generated")
+        if not ts:
+            continue
+        age = days(str(ts)[:10])
+        if age is not None and age > 2:
+            stale_feeds.append({"file": relpath, "label": label, "lastUpdated": str(ts)[:10], "daysStale": age})
+
     # Visible regressions (2026-10-14: litigation.html showed "0 Tracked
     # Matters" as unstyled text for a month after a redesign removed the
     # .hero-stats styles). Stat counters must not ship as "0" when there are
@@ -193,7 +226,7 @@ def main():
         "brokenLinks": broken, "missingTitle": no_title, "longTitle": long_title, "missingDescription": no_desc,
         "weakDescription": weak_desc, "missingCanonical": no_canon, "duplicateTitles": dup_titles,
         "orphanPages": orphans, "missingFromSitemap": missing_from_sitemap, "sitemapUrlsWithoutFile": sitemap_without_file,
-        "imagesWithoutAlt": no_alt, "heavyPages": heavy,
+        "imagesWithoutAlt": no_alt, "heavyPages": heavy, "staleFeeds": stale_feeds,
     }
     summary = {k: len(v) for k, v in findings.items()}
     out = {
