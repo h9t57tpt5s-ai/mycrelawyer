@@ -16823,6 +16823,19 @@ const RELAW_DATA = {
       summary: "CRE Daily reported that Trepp's CMBS delinquency rate fell 14 basis points to 7.73% in November, the second straight monthly decline after the rate reached 8.02% in September. Office delinquency dropped 46 basis points to 11.87% on cures, while multifamily rose 16 basis points to 8.25% and retail rose 18 basis points to 7.39%, which CRE Daily attributed mostly to a single Memphis mall loan.",
       significance: "The overall decline came from office cures, while multifamily and retail delinquency rose in the same month. Lenders, special servicers and owners tracking default risk should read the property-type figures alongside the headline rate.",
       tags: ["cmbs", "delinquency", "trepp", "office", "multifamily"]
+    },
+    {
+      id: "trend-041",
+      title: "Commercial Observer: 1.74% of Banks' $675 Billion in Apartment Loans Delinquent as of Sept. 30, Highest Since Early 2013",
+      category: "lending-foreclosure",
+      date: "2026-12-07",
+      scope: "Multifamily loans held by U.S. banks as of Sept. 30, 2026 (as published by Commercial Observer; securitized and agency comparison from CRED iQ data)",
+      metric: "1.74% of $675 billion delinquent (30+ days past due or nonaccrual), up from 1.41% in June; $11.7 billion delinquent, up from $9.4 billion; $421 million of foreclosed apartment property held by banks; other commercial property loans 1.45%; securitized and agency apartment loans 1.3%",
+      source: "live",
+      sourceUrl: "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/",
+      summary: "Commercial Observer reported that as of Sept. 30, 1.74 percent of the $675 billion in multifamily loans held by banks were delinquent, 30 days or more past due or on nonaccrual, up from 1.41 percent in June and the highest rate since the first quarter of 2013. Delinquent bank apartment loans rose to $11.7 billion from $9.4 billion in three months, and banks held $421 million of foreclosed apartment property, triple the level of two years earlier. For the first time since 2010, banks' apartment loans were in worse shape than their office, retail and other commercial property loans, which stood at 1.45 percent. CRED iQ's data on $986 billion of securitized and agency apartment loans show no matching spike, with a combined delinquency rate of 1.3 percent in September.",
+      significance: "The rise is in apartment loans held on bank balance sheets, not in securitized or agency apartment debt, whose delinquency rate fell over the year. Lenders, owners and guarantors with bank-financed apartment properties should read the bank figures separately from CMBS and agency data.",
+      tags: ["multifamily", "bank lending", "delinquency", "cred iq"]
     }
   ],
 
