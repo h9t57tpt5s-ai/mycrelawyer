@@ -1,0 +1,51 @@
+{
+ "trend": {
+  "id": "trend-041",
+  "title": "Commercial Observer: 1.74% of Banks' $675 Billion in Apartment Loans Delinquent as of Sept. 30, Highest Since Early 2013",
+  "category": "lending-foreclosure",
+  "date": "2026-12-07",
+  "scope": "Multifamily loans held by U.S. banks as of Sept. 30, 2026 (as published by Commercial Observer; securitized and agency comparison from CRED iQ data)",
+  "metric": "1.74% of $675 billion delinquent (30+ days past due or nonaccrual), up from 1.41% in June; $11.7 billion delinquent, up from $9.4 billion; $421 million of foreclosed apartment property held by banks; other commercial property loans 1.45%; securitized and agency apartment loans 1.3%",
+  "sourceUrl": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/",
+  "summary": "Commercial Observer reported that as of Sept. 30, 1.74 percent of the $675 billion in multifamily loans held by banks were delinquent, 30 days or more past due or on nonaccrual, up from 1.41 percent in June and the highest rate since the first quarter of 2013. Delinquent bank apartment loans rose to $11.7 billion from $9.4 billion in three months, and banks held $421 million of foreclosed apartment property, triple the level of two years earlier. For the first time since 2010, banks' apartment loans were in worse shape than their office, retail and other commercial property loans, which stood at 1.45 percent. CRED iQ's data on $986 billion of securitized and agency apartment loans show no matching spike, with a combined delinquency rate of 1.3 percent in September.",
+  "significance": "The rise is in apartment loans held on bank balance sheets, not in securitized or agency apartment debt, whose delinquency rate fell over the year. Lenders, owners and guarantors with bank-financed apartment properties should read the bank figures separately from CMBS and agency data.",
+  "tags": [
+   "multifamily",
+   "bank lending",
+   "delinquency",
+   "cred iq"
+  ]
+ },
+ "verification": [
+  {
+   "claim": "1.74% of $675 billion of bank multifamily loans delinquent as of Sept. 30, up from 1.41% in June, highest since Q1 2013",
+   "quote": "As of Sept. 30, 1.74 percent of the $675 billion in multifamily loans held by banks were delinquent, 30 days or more past due or on nonaccrual, up from 1.41 percent in June and the highest rate since the first quarter of 2013.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  },
+  {
+   "claim": "Worse than office, retail and other commercial loans for first time since 2010; those at 1.45%",
+   "quote": "For the first time since 2010, banks’ apartment loans were in worse shape than their office, retail and other commercial property loans, at 1.45 percent.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  },
+  {
+   "claim": "$11.7 billion delinquent, up from $9.4 billion in three months",
+   "quote": "Delinquent bank apartment loans rose to $11.7 billion from $9.4 billion in three months.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  },
+  {
+   "claim": "$421 million of foreclosed apartment property, triple two years earlier",
+   "quote": "Banks held $421 million of foreclosed apartment property, triple the level of two years ago.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  },
+  {
+   "claim": "$986 billion of securitized and agency apartment loans show no matching spike",
+   "quote": "data on securitized and agency apartment loans — $986 billion across Freddie Mac, Fannie Mae, commercial mortgage-backed securities (CMBS) and commercial real estate collateralized loan obligations (CRE CLOs) — show no matching spike.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  },
+  {
+   "claim": "Securitized/agency combined delinquency rate 1.3% in September, down from 1.37% a year earlier",
+   "quote": "Their combined delinquency rate was 1.3 percent in September, down from 1.37 percent a year earlier.",
+   "url": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+  }
+ ]
+}
