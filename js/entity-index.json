@@ -8,15 +8,62 @@
   "city of boston": "/parties/city-of-boston.html",
   "keybank": "/parties/keybank-national-association.html",
   "trigild ivl": "/parties/trigild-ivl-llc.html",
+  "tegethoff development": "/parties/tegethoff-development-co-llc.html",
   "sierra club": "/parties/sierra-club.html",
   "harrison county mississippi": "/parties/harrison-county-mississippi.html",
   "city of san antonio": "/parties/city-of-san-antonio.html",
   "american hospitality properties reit": "/parties/american-hospitality-properties-reit-inc.html",
+  "american hospitality properties reit ii": "/parties/american-hospitality-properties-reit-ii-inc.html",
+  "zurich american insurance": "/parties/zurich-american-insurance-company.html",
+  "computershare trust": "/parties/computershare-trust-co.html",
+  "greenbrier hotel": "/parties/greenbrier-hotel-corporation.html",
   "cwcapital asset management": "/parties/cwcapital-asset-management-llc.html",
+  "federal insurance": "/parties/federal-insurance-company.html",
+  "liberty mutual insurance": "/parties/liberty-mutual-insurance-company.html",
   "city of phoenix": "/parties/city-of-phoenix.html",
+  "zh development i": "/parties/zh-development-i.html",
+  "colangelo massachusetts real estate": "/parties/colangelo-massachusetts-real-estate-llc.html",
   "american strategic investment": "/parties/american-strategic-investment-company.html",
+  "duwamish development": "/parties/duwamish-development-llc.html",
+  "unique luxury properties boutique pc": "/parties/unique-luxury-properties-boutique-pc.html",
+  "hunt properties jackson gp": "/parties/hunt-properties-jackson-gp.html",
+  "erion real estate investors": "/parties/erion-real-estate-investors-llc.html",
+  "jetall/croix properties": "/parties/jetall-croix-properties-lp.html",
+  "zap realty": "/parties/zap-realty-corp.html",
+  "lesam realty": "/parties/lesam-realty-llc.html",
+  "state farm fire and casualty": "/parties/state-farm-fire-and-casualty-company.html",
+  "aberdeen developers": "/parties/aberdeen-developers-llc.html",
+  "byblos development": "/parties/byblos-development-inc.html",
+  "cooperstown properties": "/parties/cooperstown-properties-llc.html",
+  "1361 realty holdings": "/parties/1361-realty-holdings-llc.html",
+  "one true vine": "/parties/one-true-vine-llc.html",
+  "owners insurance": "/parties/owners-insurance-company.html",
+  "endeavor group real estate": "/parties/endeavor-group-real-estate-llc.html",
+  "millville 47 developers": "/parties/millville-47-developers-llc.html",
+  "bandb realty": "/parties/b-and-b-realty-corp.html",
+  "auto-owners insurance": "/parties/auto-owners-insurance-company.html",
+  "selective insurance company of the southeast": "/parties/selective-insurance-company-of-the-southeast.html",
+  "gulfstream towers holding": "/parties/gulfstream-towers-holding-company-llc.html",
+  "flagler county": "/parties/flagler-county.html",
+  "mesa underwriters specialty insurance": "/parties/mesa-underwriters-specialty-insurance-company.html",
+  "lument real estate capital": "/parties/lument-real-estate-capital-llc.html",
+  "betmgm": "/parties/betmgm-llc.html",
+  "randr express properties": "/parties/r-and-r-express-properties-llc.html",
+  "t-mobile central": "/parties/t-mobile-central-llc.html",
+  "twin city fire insurance": "/parties/twin-city-fire-insurance-co.html",
+  "empire pipe and supply": "/parties/empire-pipe-and-supply-company-inc.html",
+  "exodus transport": "/parties/exodus-transport-ltd.html",
+  "westfield commerce properties": "/parties/westfield-commerce-properties-llc.html",
+  "arian global": "/parties/arian-global-llc.html",
   "via mizner owner iii": "/parties/via-mizner-lender-1-llc.html",
-  "american hospitality properties reit ii": "/parties/american-hospitality-properties-reit-inc.html",
+  "huntington national bank": "/parties/r-and-r-express-properties-llc.html",
+  "rsbc real estate company lllp": "/parties/exodus-transport-ltd.html",
+  "principal financial group": "/parties/aberdeen-developers-llc.html",
+  "raising canes restaurants": "/parties/millville-47-developers-llc.html",
+  "oak tree executive center a": "/parties/t-mobile-central-llc.html",
+  "endeavor real estate group": "/parties/endeavor-group-real-estate-llc.html",
+  "first-citizens bank and trust": "/parties/byblos-development-inc.html",
+  "redbird capital partners management": "/parties/cooperstown-properties-llc.html",
   "costar group": "/company-costar-group.html",
   "cbre group": "/company-cbre-group.html",
   "jones lang lasalle": "/company-jll.html",
@@ -153,5 +200,453 @@
   "3300-renner-richardson-tx-foreclosure-2026-09": "/properties/3300-renner-richardson-tx.html",
   "sugar-creek-center-sugar-land-tx-reo-2026-11": "/properties/sugar-creek-center-sugar-land-tx.html",
   "sugar-creek-center-sugar-land-tx-foreclosure-2026-10": "/properties/sugar-creek-center-sugar-land-tx.html"
+ },
+ "records": {
+  "/federal-cases/lakeport-hotel-gp-llc-v-tegethoff-development-llc-mowd-4-26-cv-00863.html": [
+   {
+    "name": "Tegethoff Development Co, LLC",
+    "page": "/parties/tegethoff-development-co-llc.html"
+   }
+  ],
+  "/chapter-11/american-hospitality-properties-reit-ii-inc-txnb-26-80072.html": [
+   {
+    "name": "American Hospitality Properties REIT II, Inc.",
+    "page": "/parties/american-hospitality-properties-reit-ii-inc.html"
+   }
+  ],
+  "/federal-cases/ghost-hotels-llc-v-zurich-american-insurance-company-cod-1-26-cv-05898.html": [
+   {
+    "name": "Zurich American Insurance Company",
+    "page": "/parties/zurich-american-insurance-company.html"
+   }
+  ],
+  "/federal-cases/computershare-trust-company-na-v-wisconsin-milwaukee-hotel-llc-wied-2-26-cv-01974.html": [
+   {
+    "name": "Computershare Trust Co.",
+    "page": "/parties/computershare-trust-co.html"
+   }
+  ],
+  "/federal-cases/betmgm-llc-v-greenbrier-hotel-corporation-ded-1-26-cv-01296.html": [
+   {
+    "name": "Greenbrier Hotel Corporation",
+    "page": "/parties/greenbrier-hotel-corporation.html"
+   },
+   {
+    "name": "BetMGM, LLC",
+    "page": "/parties/betmgm-llc.html"
+   }
+  ],
+  "/federal-cases/betmgm-llc-v-greenbrier-hotel-corporation-ded-1-26-cv-01196.html": [
+   {
+    "name": "Greenbrier Hotel Corporation",
+    "page": "/parties/greenbrier-hotel-corporation.html"
+   },
+   {
+    "name": "BetMGM, LLC",
+    "page": "/parties/betmgm-llc.html"
+   }
+  ],
+  "/federal-cases/southeastern-site-development-inc-v-federal-insurance-company-gand-3-26-cv-00233.html": [
+   {
+    "name": "Federal Insurance Company",
+    "page": "/parties/federal-insurance-company.html"
+   }
+  ],
+  "/federal-cases/belair-real-estate-llc-v-liberty-mutual-insurance-company-gand-1-26-cv-07329.html": [
+   {
+    "name": "Liberty Mutual Insurance Company",
+    "page": "/parties/liberty-mutual-insurance-company.html"
+   }
+  ],
+  "/chapter-11/zh-development-i-llc-flmb-6-26-bk-08515.html": [
+   {
+    "name": "ZH Development I",
+    "page": "/parties/zh-development-i.html"
+   }
+  ],
+  "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html": [
+   {
+    "name": "Colangelo Massachusetts Real Estate LLC",
+    "page": "/parties/colangelo-massachusetts-real-estate-llc.html"
+   }
+  ],
+  "/chapter-11/duwamish-development-llc-wawb-26-13832.html": [
+   {
+    "name": "Duwamish Development LLC",
+    "page": "/parties/duwamish-development-llc.html"
+   }
+  ],
+  "/chapter-11/duwamish-development-llc-wawb-26-12730.html": [
+   {
+    "name": "Duwamish Development LLC",
+    "page": "/parties/duwamish-development-llc.html"
+   }
+  ],
+  "/chapter-11/unique-luxury-properties-boutique-pc-ganb-26-66189.html": [
+   {
+    "name": "Unique Luxury Properties Boutique PC",
+    "page": "/parties/unique-luxury-properties-boutique-pc.html"
+   }
+  ],
+  "/chapter-11/unique-luxury-properties-boutique-pc-ganb-26-61753.html": [
+   {
+    "name": "Unique Luxury Properties Boutique PC",
+    "page": "/parties/unique-luxury-properties-boutique-pc.html"
+   }
+  ],
+  "/chapter-11/hunt-properties-jackson-gp-tnwb-26-11820.html": [
+   {
+    "name": "Hunt Properties Jackson, GP",
+    "page": "/parties/hunt-properties-jackson-gp.html"
+   }
+  ],
+  "/chapter-11/hunt-properties-jackson-gp-tnwb-26-11592.html": [
+   {
+    "name": "Hunt Properties Jackson, GP",
+    "page": "/parties/hunt-properties-jackson-gp.html"
+   }
+  ],
+  "/chapter-11/erion-real-estate-investors-llc-paeb-26-15085.html": [
+   {
+    "name": "Erion Real Estate Investors, LLC",
+    "page": "/parties/erion-real-estate-investors-llc.html"
+   }
+  ],
+  "/chapter-11/erion-real-estate-investors-llc-paeb-26-13670.html": [
+   {
+    "name": "Erion Real Estate Investors, LLC",
+    "page": "/parties/erion-real-estate-investors-llc.html"
+   }
+  ],
+  "/federal-cases/jetall-croix-properties-lp-v-security-state-bank-trust-txsd-4-26-cv-10360.html": [
+   {
+    "name": "JetAll/Croix Properties, LP",
+    "page": "/parties/jetall-croix-properties-lp.html"
+   }
+  ],
+  "/chapter-11/jetall-croix-properties-lp-txsb-26-38421.html": [
+   {
+    "name": "JetAll/Croix Properties, LP",
+    "page": "/parties/jetall-croix-properties-lp.html"
+   }
+  ],
+  "/chapter-11/zap-realty-corp-nyeb-1-26-44683.html": [
+   {
+    "name": "Zap Realty Corp",
+    "page": "/parties/zap-realty-corp.html"
+   }
+  ],
+  "/chapter-11/lesam-realty-llc-ganb-26-63571.html": [
+   {
+    "name": "Lesam Realty LLC",
+    "page": "/parties/lesam-realty-llc.html"
+   }
+  ],
+  "/chapter-11/lesam-realty-llc-ganb-26-61666.html": [
+   {
+    "name": "Lesam Realty LLC",
+    "page": "/parties/lesam-realty-llc.html"
+   }
+  ],
+  "/federal-cases/state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106.html": [
+   {
+    "name": "State Farm Fire & Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
+  "/federal-cases/state-farm-fire-and-casualty-company-v-762-properties-llc-mied-2-26-cv-14247.html": [
+   {
+    "name": "State Farm Fire & Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
+  "/federal-cases/b-b-realty-corp-v-state-farm-fire-and-casualty-company-njd-2-26-cv-14324.html": [
+   {
+    "name": "State Farm Fire & Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   },
+   {
+    "name": "B&B Realty Corp",
+    "page": "/parties/b-and-b-realty-corp.html"
+   }
+  ],
+  "/federal-cases/b-b-realty-corp-v-state-farm-fire-and-casualty-company-njd-1-26-cv-14324.html": [
+   {
+    "name": "State Farm Fire & Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   },
+   {
+    "name": "B&B Realty Corp",
+    "page": "/parties/b-and-b-realty-corp.html"
+   }
+  ],
+  "/federal-cases/aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-cv-00520.html": [
+   {
+    "name": "Aberdeen Developers LLC",
+    "page": "/parties/aberdeen-developers-llc.html"
+   }
+  ],
+  "/federal-cases/aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-mc-00046.html": [
+   {
+    "name": "Aberdeen Developers LLC",
+    "page": "/parties/aberdeen-developers-llc.html"
+   }
+  ],
+  "/federal-cases/byblos-development-inc-v-first-citizens-bank-trust-company-nced-5-26-cv-00970.html": [
+   {
+    "name": "Byblos Development, Inc.",
+    "page": "/parties/byblos-development-inc.html"
+   }
+  ],
+  "/federal-cases/byblos-development-inc-v-first-citizens-bank-trust-company-flmd-6-26-cv-02348.html": [
+   {
+    "name": "Byblos Development, Inc.",
+    "page": "/parties/byblos-development-inc.html"
+   }
+  ],
+  "/federal-cases/cooperstown-properties-llc-v-redbird-capital-partners-management-llc-nynd-6-26-mc-00041.html": [
+   {
+    "name": "Cooperstown Properties, LLC",
+    "page": "/parties/cooperstown-properties-llc.html"
+   }
+  ],
+  "/federal-cases/cooperstown-properties-llc-v-redbird-capital-partners-management-llc-nysd-1-26-mc-00467.html": [
+   {
+    "name": "Cooperstown Properties, LLC",
+    "page": "/parties/cooperstown-properties-llc.html"
+   }
+  ],
+  "/federal-cases/wilmington-trust-national-association-as-trustee-for-the-benefit-of-th-nysd-1-26-cv-10069.html": [
+   {
+    "name": "1361 Realty Holdings LLC",
+    "page": "/parties/1361-realty-holdings-llc.html"
+   }
+  ],
+  "/federal-cases/wilmington-trust-national-association-as-trustee-for-the-benefit-of-th-nysd-1-26-cv-10097.html": [
+   {
+    "name": "1361 Realty Holdings LLC",
+    "page": "/parties/1361-realty-holdings-llc.html"
+   }
+  ],
+  "/federal-cases/pavitt-family-vineyards-llc-v-one-true-vine-llc-cand-3-26-cv-13990.html": [
+   {
+    "name": "One True Vine, LLC",
+    "page": "/parties/one-true-vine-llc.html"
+   }
+  ],
+  "/federal-cases/calistoga-wine-llc-v-one-true-vine-llc-cand-3-26-cv-13460.html": [
+   {
+    "name": "One True Vine, LLC",
+    "page": "/parties/one-true-vine-llc.html"
+   }
+  ],
+  "/federal-cases/aldara-apartment-associates-llc-v-owners-insurance-company-utd-2-26-cv-01127.html": [
+   {
+    "name": "Owners Insurance Company",
+    "page": "/parties/owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/owners-insurance-company-v-budd-commercial-real-estate-llc-gamd-7-26-cv-00312.html": [
+   {
+    "name": "Owners Insurance Company",
+    "page": "/parties/owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/sandra-doyle-properties-llc-v-owners-insurance-company-gand-4-26-cv-00289.html": [
+   {
+    "name": "Owners Insurance Company",
+    "page": "/parties/owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/jao-properties-v-owners-insurance-company-gand-4-26-cv-00286.html": [
+   {
+    "name": "Owners Insurance Company",
+    "page": "/parties/owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/endeavor-real-estate-group-ltd-v-endeavor-group-real-estate-llc-txnd-4-26-cv-01449.html": [
+   {
+    "name": "Endeavor Group Real Estate, LLC",
+    "page": "/parties/endeavor-group-real-estate-llc.html"
+   }
+  ],
+  "/federal-cases/endeavor-real-estate-group-ltd-v-endeavor-group-real-estate-llc-txnd-4-26-cv-01432.html": [
+   {
+    "name": "Endeavor Group Real Estate, LLC",
+    "page": "/parties/endeavor-group-real-estate-llc.html"
+   }
+  ],
+  "/federal-cases/millville-47-developers-llc-v-raising-cane-s-restaurants-llc-njd-1-26-cv-14367.html": [
+   {
+    "name": "Millville 47 Developers LLC",
+    "page": "/parties/millville-47-developers-llc.html"
+   }
+  ],
+  "/federal-cases/millville-47-developers-llc-v-raising-cane-s-restaurants-llc-njd-3-26-cv-14367.html": [
+   {
+    "name": "Millville 47 Developers LLC",
+    "page": "/parties/millville-47-developers-llc.html"
+   }
+  ],
+  "/federal-cases/jhej-property-llc-v-auto-owners-insurance-company-gand-1-26-cv-06640.html": [
+   {
+    "name": "Auto-Owners Insurance Company",
+    "page": "/parties/auto-owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/brementown-mini-mall-llc-v-auto-owners-insurance-company-ilnd-1-26-cv-12616.html": [
+   {
+    "name": "Auto-Owners Insurance Company",
+    "page": "/parties/auto-owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/auto-owners-insurance-company-v-calwood-properties-llc-gamd-3-26-cv-00109.html": [
+   {
+    "name": "Auto-Owners Insurance Company",
+    "page": "/parties/auto-owners-insurance-company.html"
+   }
+  ],
+  "/federal-cases/scg-hotel-llc-v-selective-insurance-company-of-the-southeast-flmd-8-26-cv-03232.html": [
+   {
+    "name": "Selective Insurance Company of the Southeast",
+    "page": "/parties/selective-insurance-company-of-the-southeast.html"
+   }
+  ],
+  "/federal-cases/elegant-views-office-properties-llc-v-selective-insurance-company-of-t-nmd-2-26-cv-03099.html": [
+   {
+    "name": "Selective Insurance Company of the Southeast",
+    "page": "/parties/selective-insurance-company-of-the-southeast.html"
+   }
+  ],
+  "/federal-cases/gulfstream-towers-holding-company-llc-v-flagler-county-florida-flmd-3-26-cv-02902.html": [
+   {
+    "name": "Gulfstream Towers Holding Company LLC",
+    "page": "/parties/gulfstream-towers-holding-company-llc.html"
+   }
+  ],
+  "/federal-cases/gulfstream-towers-holding-company-llc-v-flagler-county-flmd-3-26-cv-02899.html": [
+   {
+    "name": "Gulfstream Towers Holding Company LLC",
+    "page": "/parties/gulfstream-towers-holding-company-llc.html"
+   },
+   {
+    "name": "Flagler County",
+    "page": "/parties/flagler-county.html"
+   }
+  ],
+  "/federal-cases/gulfstream-towers-holding-company-llc-v-flagler-county-flmd-3-26-cv-02902.html": [
+   {
+    "name": "Flagler County",
+    "page": "/parties/flagler-county.html"
+   }
+  ],
+  "/federal-cases/omriddhi-corp-valley-view-motel-v-mesa-underwriters-specialty-insuranc-txnd-3-26-cv-03629.html": [
+   {
+    "name": "Mesa Underwriters Specialty Insurance Company",
+    "page": "/parties/mesa-underwriters-specialty-insurance-company.html"
+   }
+  ],
+  "/federal-cases/mesa-underwriters-specialty-insurance-company-v-greenfield-properties-mtd-9-26-cv-00146.html": [
+   {
+    "name": "Mesa Underwriters Specialty Insurance Company",
+    "page": "/parties/mesa-underwriters-specialty-insurance-company.html"
+   }
+  ],
+  "/federal-cases/consolidated-capital-investments-llc-v-lument-real-estate-capital-llc-nysd-1-26-cv-09129.html": [
+   {
+    "name": "Lument Real Estate Capital, LLC",
+    "page": "/parties/lument-real-estate-capital-llc.html"
+   }
+  ],
+  "/federal-cases/lument-real-estate-capital-llc-v-lansing-riverwood-llc-ilnd-1-26-cv-11144.html": [
+   {
+    "name": "Lument Real Estate Capital, LLC",
+    "page": "/parties/lument-real-estate-capital-llc.html"
+   }
+  ],
+  "/federal-cases/the-huntington-national-bank-v-r-r-express-properties-llc-pawd-2-26-cv-02184.html": [
+   {
+    "name": "R&R Express Properties, LLC",
+    "page": "/parties/r-and-r-express-properties-llc.html"
+   }
+  ],
+  "/federal-cases/the-huntington-national-bank-v-r-r-express-properties-llc-pawd-2-26-mc-01053.html": [
+   {
+    "name": "R&R Express Properties, LLC",
+    "page": "/parties/r-and-r-express-properties-llc.html"
+   }
+  ],
+  "/federal-cases/oak-tree-executive-center-a-llc-v-t-mobile-central-llc-ohnd-1-26-cv-02559.html": [
+   {
+    "name": "T-Mobile Central LLC",
+    "page": "/parties/t-mobile-central-llc.html"
+   }
+  ],
+  "/federal-cases/oak-tree-executive-center-a-llc-v-t-mobile-central-llc-ohnd-1-26-cv-02543.html": [
+   {
+    "name": "T-Mobile Central LLC",
+    "page": "/parties/t-mobile-central-llc.html"
+   }
+  ],
+  "/federal-cases/bossier-village-lane-properties-l-l-c-v-twin-city-fire-insurance-co-lawd-5-26-cv-03847.html": [
+   {
+    "name": "Twin City Fire Insurance Co",
+    "page": "/parties/twin-city-fire-insurance-co.html"
+   }
+  ],
+  "/federal-cases/bossier-village-lane-properties-llc-v-twin-city-fire-insurance-company-lawd-1-26-cv-03847.html": [
+   {
+    "name": "Twin City Fire Insurance Co",
+    "page": "/parties/twin-city-fire-insurance-co.html"
+   }
+  ],
+  "/federal-cases/empire-pipe-supply-company-inc-v-plaza-mexico-holdings-llc-flmd-8-26-cv-02643.html": [
+   {
+    "name": "Empire Pipe & Supply Company, Inc.",
+    "page": "/parties/empire-pipe-and-supply-company-inc.html"
+   }
+  ],
+  "/state-cases/empire-pipe-supply-company-inc-v-vellanki-llc-ga-fulton-26cv010368.html": [
+   {
+    "name": "Empire Pipe & Supply Company, Inc.",
+    "page": "/parties/empire-pipe-and-supply-company-inc.html"
+   }
+  ],
+  "/federal-cases/exodus-transport-ltd-v-rsbc-real-estate-company-lllp-flsd-1-26-cv-26186.html": [
+   {
+    "name": "Exodus Transport, Ltd",
+    "page": "/parties/exodus-transport-ltd.html"
+   }
+  ],
+  "/federal-cases/exodus-transport-ltd-v-rsbc-real-estate-company-lllp-flsd-9-26-cv-81205.html": [
+   {
+    "name": "Exodus Transport, Ltd",
+    "page": "/parties/exodus-transport-ltd.html"
+   }
+  ],
+  "/state-cases/live-oak-number-one-inc-v-westfield-commerce-properties-llc-tx-harris-264100540482.html": [
+   {
+    "name": "Westfield Commerce Properties, LLC",
+    "page": "/parties/westfield-commerce-properties-llc.html"
+   }
+  ],
+  "/state-cases/live-oak-number-one-inc-successors-and-assigns-v-westfield-commerce-pr-tx-harris-265100518694.html": [
+   {
+    "name": "Westfield Commerce Properties, LLC",
+    "page": "/parties/westfield-commerce-properties-llc.html"
+   }
+  ],
+  "/state-cases/regalia-at-the-park-holdings-llc-v-arian-global-llc-tx-harris-261200502571.html": [
+   {
+    "name": "Arian Global LLC",
+    "page": "/parties/arian-global-llc.html"
+   }
+  ],
+  "/state-cases/1720-crestdale-llc-v-arian-global-llc-tx-harris-265200475335.html": [
+   {
+    "name": "Arian Global LLC",
+    "page": "/parties/arian-global-llc.html"
+   }
+  ]
  }
 }
