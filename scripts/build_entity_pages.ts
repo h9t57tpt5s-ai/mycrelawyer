@@ -120,8 +120,10 @@ type StateFiling = { court: string; caseType: string; dateFiled: string; caseNam
 type Nyc = { docTypeLabel: string; recordedDate: string; address: string; borough: string; owner?: string; filer?: string; filerRole?: string;
   amount?: number | null; acrisUrl: string; documentId: string };
 const BUSINESS = /\b(llc|l\.?l\.?c|inc|incorporated|corp|corporation|company|co|lp|l\.?p|llp|ltd|trust|bank|bancorp|association|partners|partnership|properties|property|holdings?|capital|realty|fund|funding|group|investments?|ventures?|management|reit|n\.?a|plc|lending|financial|mortgage|servicing|assets?|equities|development|enterprises)\b/i;
-const titleCase = (s: string) => /[a-z]/.test(s) ? s
-  : s.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\b(Llc|Lp|Llp|Na|Ii|Iii|Iv|Reit|Usa|Us)\b/g, (m) => m.toUpperCase());
+// All-caps captions ("B&B REALTY CORP v. STATE FARM ...") read as title case.
+const titleCase = (s: string) => /[a-z]{2}/.test(s.replace(/\bv(s)?\.?(?=\s)/g, "")) ? s
+  : s.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\b(Llc|Lp|Llp|Na|Ii|Iii|Iv|Reit|Usa|Us)\b/g, (m) => m.toUpperCase())
+    .replace(/\sVs?\.?(?=\s)/g, " v.").replace(/(?<=\s)(And|Of|The|For|In|At|To|As)(?=\s)/g, (m) => m.toLowerCase());
 // "Wilmington Trust, N.A., as trustee for the holders of ..." -> "Wilmington Trust, N.A."
 export function cleanName(raw: string): string {
   return String(raw || "").replace(/,?\s+(?:solely\s+)?(?:as|in its capacity as)\s+(?:successor\s+)?(?:trustee|servicer|special servicer|agent|administrative agent|receiver|indenture trustee)\b.*$/i, "")
@@ -140,7 +142,9 @@ for (const { rec, folder } of records) {
   const href = `/${folder}/${rec.slug}.html`, docketId = (rec as Record_ & { docketId?: number | null }).docketId ?? null;
   // CourtListener sometimes holds two dockets for one case; the court and
   // case number identify the case.
-  const caseKey = `${(rec as Record_ & { courtId?: string }).courtId || rec.court}|${String(rec.docketNumber || rec.slug).toLowerCase().replace(/-[a-z]{2,4}(-[a-z]{2,4})*$/, "")}`;
+  // The leading office code ("1:" vs "2:") changes when a case moves between
+  // a district's offices, and judge initials trail some numbers.
+  const caseKey = `${(rec as Record_ & { courtId?: string }).courtId || rec.court}|${String(rec.docketNumber || rec.slug).toLowerCase().replace(/^\d+:/, "").replace(/-[a-z]{2,4}(-[a-z]{2,4})*$/, "")}`;
   const base = { date: rec.dateFiled, title: titleCase(rec.caseName), href, detail: `${shortCourt(rec.court)} · No. ${rec.docketNumber || ""}`, docketId, caseKey };
   if (folder === "chapter-11") { addHit(rec.caseName, { ...base, kind: "ch11", role: "Debtor" }, false); continue; }
   const sides = rec.caseName.split(/\s+v(?:s)?\.?\s+/i);
