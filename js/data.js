@@ -16836,6 +16836,19 @@ const RELAW_DATA = {
       summary: "Commercial Observer reported that as of Sept. 30, 1.74 percent of the $675 billion in multifamily loans held by banks were delinquent, 30 days or more past due or on nonaccrual, up from 1.41 percent in June and the highest rate since the first quarter of 2013. Delinquent bank apartment loans rose to $11.7 billion from $9.4 billion in three months, and banks held $421 million of foreclosed apartment property, triple the level of two years earlier. For the first time since 2010, banks' apartment loans were in worse shape than their office, retail and other commercial property loans, which stood at 1.45 percent. CRED iQ's data on $986 billion of securitized and agency apartment loans show no matching spike, with a combined delinquency rate of 1.3 percent in September.",
       significance: "The rise is in apartment loans held on bank balance sheets, not in securitized or agency apartment debt, whose delinquency rate fell over the year. Lenders, owners and guarantors with bank-financed apartment properties should read the bank figures separately from CMBS and agency data.",
       tags: ["multifamily", "bank lending", "delinquency", "cred iq"]
+    },
+    {
+      id: "trend-042",
+      title: "Texas Foreclosure Postings Nearly Double to $1.1 Billion for December as Distress Reaches Newly Built Class A Apartments",
+      category: "lending-foreclosure",
+      date: "2026-11-30",
+      scope: "Texas Triangle (Dallas–Fort Worth, Houston, Austin, San Antonio)",
+      metric: "$1.1 billion across 39 properties posted for December auctions, up from below $600 million in November; three Class A projects opened since 2024 carry over $195 million",
+      source: "live",
+      sourceUrl: "https://finance.yahoo.com/real-estate/articles/texas-distress-report-foreclosures-top-140000539.html",
+      summary: "The Real Deal's monthly Texas distress report, which draws on Roddy's Foreclosure Listing Service, found $1.1 billion in commercial real estate loans posted for December foreclosure auctions, up from below $600 million in November. Thirty-nine properties were posted, and Bexar County had the most, with 13. Three Class A apartment communities that opened in 2024 or later, 901 Rendon in Burleson, Jefferson Railhead in Frisco and Zenith Apartments in Austin, together carry more than $195 million of the debt. Landmark Companies' 288-unit 901 Rendon faces sale on a $47 million Peachtree Group loan after eight contractor liens totaling more than $800,000 were recorded since August, and TDI's 453-unit Jefferson Railhead was sold to a Liberty Bankers Insurance Group affiliate shortly before its December 1 auction. The largest item is a $365.6 million Rialto Capital loan that the lender alleges Ashcroft Capital defaulted on; it is secured by five properties with 1,688 units in Texas and Georgia. Eleven of the 39 properties were also posted in an earlier month.",
+      significance: "Distress in projects that are still leasing up raises different disputes from distress in older value-add apartments. Mechanics' liens can compete with the mortgage for priority, and guaranty, completion and loan-conversion claims tend to follow. Participated bank loans raise the question of which lender controls enforcement, and portfolio loans raise cross-default and multistate enforcement issues. Developers, construction lenders, loan participants and limited partners in syndicated funds should treat repeat postings and contractor liens as early signs of contested foreclosures.",
+      tags: ["multifamily", "foreclosure", "texas", "construction liens", "syndication"]
     }
   ],
 
