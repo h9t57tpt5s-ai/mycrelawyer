@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T00:56:59+00:00",
+ "generatedAt": "2026-12-09T21:38:32+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -53,11 +53,11 @@
     "sourcedMatters7": 18,
     "freshSourcedMatters7": 17,
     "medianDaysEventToAdded": 1.0,
-    "leadsReviewedTotal": 1036,
-    "leadsToMattersTotal": 77,
-    "leadsReviewedWindow7": 155,
-    "leadsToMattersWindow7": 7,
-    "leadsToMattersRatio7": 0.0452
+    "leadsReviewedTotal": 1049,
+    "leadsToMattersTotal": 79,
+    "leadsReviewedWindow7": 168,
+    "leadsToMattersWindow7": 9,
+    "leadsToMattersRatio7": 0.0536
    },
    "targets": {
     "freshSourcedMatters7": 7,

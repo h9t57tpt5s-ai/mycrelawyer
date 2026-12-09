@@ -472,8 +472,12 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
     const marketPulse = JSON.parse(await Deno.readTextFile("ops/market-pulse.json")) as { generated: string; errors: unknown[] };
     const nyc = JSON.parse(await Deno.readTextFile("ops/nyc-commercial-distress.json")) as { generated: string; acrisThrough: string; filings: unknown[] };
     const radar = JSON.parse(await Deno.readTextFile("js/radar-data.json")) as { generated: string; count: number };
-    const row = (job: string, note: string, last: string, status: string) =>
-      `<tr><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;">${esc(job)}<div class="text-muted" style="font-size:12px; margin-top:2px;">${note}</div></td><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;">${esc(last)}</td><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;">${status}</td></tr>`;
+    const row = (job: string, note: string, last: string, status: string) => {
+      const days = Math.round((Date.now() - new Date(`${last}T00:00:00Z`).getTime()) / 86400000);
+      const stale = !Number.isNaN(days) && days > 2;
+      const shown = stale ? `${status} &mdash; ${days} days since last refresh` : status;
+      return `<tr><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;">${esc(job)}<div class="text-muted" style="font-size:12px; margin-top:2px;">${note}</div></td><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top; white-space:nowrap;">${esc(last)}</td><td style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); vertical-align:top;${stale ? " color:#b45309;" : ""}">${shown}</td></tr>`;
+    };
     const table = `<div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; font-size:13.5px;"><thead><tr><th style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;">Job</th><th style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left; white-space:nowrap;">Last refreshed</th><th style="padding:8px 10px 8px 0; border-bottom:1px solid var(--border-soft); text-align:left;">Status</th></tr></thead><tbody>` +
       row("Bank CRE Stress credit indicators", "FDIC Call Reports and FRED, via scripts/pull_market_pulse.py", marketPulse.generated.slice(0, 10), marketPulse.errors.length > 0 ? `${marketPulse.errors.length} source error(s) on the last run` : "Clean") +
       row("NYC commercial distress", `ACRIS referee's deeds; city Open Data copy current through ${esc(nyc.acrisThrough)}`, nyc.generated, `${nyc.filings.length} on record`) +
