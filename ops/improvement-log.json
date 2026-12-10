@@ -2881,7 +2881,12 @@
         "date": "2026-12-09"
       },
       "checkAfter": "2026-12-10",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-10",
+        "value": "staleFeeds still reports 1 (tx-foreclosures, stuck since 2026-11-12, G32) -- correctly continuing to surface the one real feed problem rather than going quiet",
+        "note": "working as designed"
+      }
     },
     {
       "id": "imp-122",
@@ -2928,6 +2933,30 @@
         "date": "2026-12-09"
       },
       "checkAfter": "2026-12-10",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-10",
+        "value": "marker filled without error; row() staleness math confirmed correct in isolation (replayed in Node against today's source files, no exception, no false flag)",
+        "note": "the committed baked HTML itself was stale (Nov 21-23 dates vs Dec 10 source data) but this traces to the pre-existing, already-filed G22 gap -- alert-log.html's own client-side re-fetch script (added 2026-11-24) already overwrites it with correct data on every real pageview with JS enabled, so this is a known limitation for no-JS/crawler views, not a defect this entry introduced"
+      }
+    },
+    {
+      "id": "imp-125",
+      "date": "2026-12-10",
+      "track": "subscription",
+      "title": "coverage.html: extend the existing client-side freshness fallback to the Court Outcomes card (cov-outcomes/cov-outcomes-states)",
+      "why": "Step 2: judged imp-121 (helped -- staleFeeds still correctly reports 1 for tx-foreclosures/G32) and imp-124 (helped -- marker filled and its staleness math is correct; the baked HTML itself was stale but that traces to the pre-existing, already-filed G22 gap, already mitigated client-side for alert-log.html since 2026-11-24). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.606)/conversion (0.25), traffic/news on track. Last 2 log entries (imp-123 calculator, imp-124 subscription) excluded both from the last-2-runs rule, leaving conversion next; no goal had gone 7 days untouched. Re-verified conversion fresh against live goals.json: follows7=0/target 3 is still the only behind metric (signUps7 10/5, newsletterSignups7 4/3, multiPageRate7 0.1274/0.08 are all above target and already inside imp-116's open watcher until 2026-12-13); follows7 itself has no open watcher but is G17's structural block (js/auth.js's two-step magic-link follow, plus only ~15% of matters carrying a docketUrl at all), re-confirmed three times already (2026-10-26, 2026-11-07, 2026-11-22) with no new angle found today. calculator's calculatorViews7 already has three concurrent open watchers (imp-102/118/123); finalRangeHitRate needs a Jeff-approved valuation change. traffic has two open watchers (imp-113/117) on its only metric. Full gridlock across all four scored goals, same pattern as 2026-12-02/03/04/06/08/09. While verifying imp-124 above, found coverage.html's Court Outcomes card (reads js/opinion-outcomes.json) had never been given the same client-side re-fetch protection already applied to alert-log.html (2026-11-24) and to coverage.html's own cov-radar/cov-bank card (2026-11-27) against the identical G22 prerender/data-refresh ordering gap. js/opinion-outcomes.json isn't currently stale (generated 2026-12-02, unchanged 8 days, baked table matches it exactly) so this is a preventive fix, not a correction of a live-wrong number. Extended the existing IIFE to also fetch js/opinion-outcomes.json and rebuild the card, reusing the same row()/esc() helpers and RELAW_DATA.categories for category labels (the same source scripts/prerender.ts's own cat() helper reads) rather than duplicating them.",
+      "files": [
+        "coverage.html"
+      ],
+      "commit": "91caea55dc47c1c4f2074e060844b9d9e41d76a5",
+      "metric": "none directly (no goals.json metric for this card); judged by whether js/opinion-outcomes.json ever drifts from the baked page again without the live page self-correcting",
+      "window": "next time opinion-outcomes.json refreshes out of step with a prerender run",
+      "baseline": {
+        "note": "verified the new client logic reproduces the current baked numbers exactly (10,198 opinions, same 8 per-category counts, 44 states, generated 2026-12-02) by replaying it in Node against the live file before shipping",
+        "date": "2026-12-10"
+      },
+      "checkAfter": "2026-12-24",
       "status": "watching"
     }
   ]
