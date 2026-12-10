@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-10T01:44:22+00:00",
+ "updatedAt": "2026-12-10T10:44:16+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "617 Images LLC v. Downtown Boston Realty LLC",
+   "court": "District Court, D. Massachusetts",
+   "courtId": "mad",
+   "docketNumber": "1:26-cv-15446",
+   "dateFiled": "2026-12-09",
+   "docketUrl": "https://www.courtlistener.com/docket/75489176/617-images-llc-v-downtown-boston-realty-llc/",
+   "docketId": 75489176,
+   "suitNature": "",
+   "cause": "",
+   "slug": "617-images-llc-v-downtown-boston-realty-llc-mad-1-26-cv-15446",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "State Farm Fire & Casualty Company v. CRI Commercial Property, LLC",
    "court": "District Court, E.D. Missouri",
