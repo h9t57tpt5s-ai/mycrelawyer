@@ -1,0 +1,540 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T05:13:55+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 97,
+  "pageViews": 124,
+  "multiPageVisits": 14,
+  "multiPageRate": 0.1443,
+  "funnel": {
+   "viewedAMatter": 35,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 1,
+   "signedUpOrIn": 2,
+   "readFullWriteUp": 35,
+   "clickedWatchlist": 2,
+   "shared": 0
+  },
+  "signUps": 1,
+  "follows": 1,
+  "newsletterSignups": 0,
+  "contactSends": 0,
+  "sourceClicks": 6,
+  "searches": 9,
+  "byEvent": {
+   "page_view": 92,
+   "full_read": 41,
+   "matter_page_view": 32,
+   "panel_open": 9,
+   "search": 9,
+   "source_click": 6,
+   "watchlist_cta": 6,
+   "signin_open": 2,
+   "signup": 1,
+   "magic_link_sent": 1,
+   "docket_follow": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    6
+   ],
+   [
+    "/chapter-11/mcneill-properties-v-llc-njb-26-19953.html",
+    6
+   ],
+   [
+    "/matters/live-487.html",
+    4
+   ],
+   [
+    "/account.html",
+    4
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    4
+   ],
+   [
+    "/properties/3300-renner-richardson-tx.html",
+    3
+   ],
+   [
+    "/",
+    3
+   ],
+   [
+    "/state-cases/vmc-master-finance-3-llc-v-allister-ep-llc-et-al-fl-hillsborough-26-ca-011428.html",
+    3
+   ],
+   [
+    "/matters/live-453.html",
+    3
+   ],
+   [
+    "/matters/live-376.html",
+    3
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 0,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 1,
+   "litigation-index": 2,
+   "-tracker": 0
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    39
+   ],
+   [
+    "direct or unknown",
+    37
+   ],
+   [
+    "utm:chatgpt.com",
+    8
+   ],
+   [
+    "bing.com",
+    8
+   ],
+   [
+    "duckduckgo.com",
+    3
+   ],
+   [
+    "search.yahoo.com",
+    1
+   ],
+   [
+    "utm:credocket",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-394",
+    5
+   ],
+   [
+    "live-487",
+    4
+   ],
+   [
+    "live-453",
+    3
+   ],
+   [
+    "live-376",
+    3
+   ],
+   [
+    "live-489",
+    3
+   ],
+   [
+    "live-236",
+    2
+   ],
+   [
+    "live-379",
+    2
+   ],
+   [
+    "live-396",
+    2
+   ],
+   [
+    "live-337",
+    2
+   ],
+   [
+    "live-436",
+    1
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 549,
+  "pageViews": 760,
+  "multiPageVisits": 74,
+  "multiPageRate": 0.1348,
+  "funnel": {
+   "viewedAMatter": 225,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 12,
+   "signedUpOrIn": 9,
+   "readFullWriteUp": 225,
+   "clickedWatchlist": 2,
+   "shared": 0
+  },
+  "signUps": 7,
+  "follows": 1,
+  "newsletterSignups": 2,
+  "contactSends": 1,
+  "sourceClicks": 37,
+  "searches": 21,
+  "byEvent": {
+   "page_view": 535,
+   "full_read": 259,
+   "matter_page_view": 225,
+   "source_click": 37,
+   "panel_open": 34,
+   "search": 21,
+   "signin_open": 15,
+   "signup": 7,
+   "watchlist_cta": 6,
+   "magic_link_sent": 4,
+   "contact_submit": 1,
+   "permalink": 1,
+   "docket_follow": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    58
+   ],
+   [
+    "/",
+    39
+   ],
+   [
+    "/matters/live-376.html",
+    25
+   ],
+   [
+    "/distress-radar.html",
+    24
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    18
+   ],
+   [
+    "/bank-cre-stress.html",
+    14
+   ],
+   [
+    "/matters/live-272.html",
+    14
+   ],
+   [
+    "/cmbs-watch.html",
+    13
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    13
+   ],
+   [
+    "/texas-foreclosures.html",
+    9
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 0,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 2,
+   "litigation-index": 9,
+   "-tracker": 22
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    230
+   ],
+   [
+    "direct or unknown",
+    223
+   ],
+   [
+    "utm:chatgpt.com",
+    46
+   ],
+   [
+    "bing.com",
+    29
+   ],
+   [
+    "search.yahoo.com",
+    8
+   ],
+   [
+    "duckduckgo.com",
+    7
+   ],
+   [
+    "com.google.android.gm",
+    1
+   ],
+   [
+    "609-crm.netlify.app",
+    1
+   ],
+   [
+    "noai.duckduckgo.com",
+    1
+   ],
+   [
+    "status.internal.bluedd.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-376",
+    25
+   ],
+   [
+    "live-272",
+    14
+   ],
+   [
+    "live-109",
+    12
+   ],
+   [
+    "live-004",
+    10
+   ],
+   [
+    "live-266",
+    8
+   ],
+   [
+    "live-453",
+    8
+   ],
+   [
+    "live-173",
+    7
+   ],
+   [
+    "live-477",
+    6
+   ],
+   [
+    "live-474",
+    6
+   ],
+   [
+    "live-487",
+    6
+   ]
+  ]
+ },
+ "last28Days": {
+  "visits": 1837,
+  "pageViews": 2612,
+  "multiPageVisits": 238,
+  "multiPageRate": 0.1296,
+  "funnel": {
+   "viewedAMatter": 806,
+   "sawSignInPrompt": 21,
+   "openedSignIn": 28,
+   "signedUpOrIn": 28,
+   "readFullWriteUp": 788,
+   "clickedWatchlist": 2,
+   "shared": 2
+  },
+  "signUps": 22,
+  "follows": 1,
+  "newsletterSignups": 11,
+  "contactSends": 2,
+  "sourceClicks": 109,
+  "searches": 42,
+  "byEvent": {
+   "page_view": 1780,
+   "full_read": 999,
+   "matter_page_view": 832,
+   "panel_open": 190,
+   "source_click": 109,
+   "search": 42,
+   "signin_open": 32,
+   "signup": 22,
+   "gate_shown": 21,
+   "magic_link_sent": 11,
+   "watchlist_cta": 6,
+   "signin": 3,
+   "contact_submit": 2,
+   "share": 2,
+   "permalink": 2,
+   "docket_follow": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    256
+   ],
+   [
+    "/",
+    143
+   ],
+   [
+    "/distress-radar.html",
+    102
+   ],
+   [
+    "/matters/live-221.html",
+    63
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    51
+   ],
+   [
+    "/matters/live-265.html",
+    46
+   ],
+   [
+    "/updates.html",
+    45
+   ],
+   [
+    "/texas-foreclosures.html",
+    43
+   ],
+   [
+    "/cmbs-watch.html",
+    40
+   ],
+   [
+    "/matters/live-376.html",
+    37
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 10,
+   "lease-clause-redline": 2,
+   "settlement-benchmarks": 4,
+   "litigation-index": 16,
+   "-tracker": 69
+  },
+  "landingReferrers": [
+   [
+    "google.com",
+    802
+   ],
+   [
+    "direct or unknown",
+    685
+   ],
+   [
+    "utm:chatgpt.com",
+    218
+   ],
+   [
+    "bing.com",
+    60
+   ],
+   [
+    "duckduckgo.com",
+    20
+   ],
+   [
+    "search.yahoo.com",
+    16
+   ],
+   [
+    "utm:defebdxfg",
+    9
+   ],
+   [
+    "ecosia.org",
+    5
+   ],
+   [
+    "utm:perplexity",
+    2
+   ],
+   [
+    "utm:credocket",
+    2
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-050",
+    71
+   ],
+   [
+    "live-221",
+    63
+   ],
+   [
+    "live-265",
+    46
+   ],
+   [
+    "live-266",
+    42
+   ],
+   [
+    "live-376",
+    37
+   ],
+   [
+    "live-208",
+    34
+   ],
+   [
+    "live-137",
+    25
+   ],
+   [
+    "live-109",
+    25
+   ],
+   [
+    "live-205",
+    20
+   ],
+   [
+    "live-272",
+    20
+   ]
+  ]
+ },
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 0,
+   "staleFeeds": 1
+  },
+  "freshness": {
+   "matters": 400,
+   "newestMatterAdded": "2026-12-09",
+   "daysSinceNewestMatter": 1,
+   "ch11Petitions": 243,
+   "newestCh11Petition": "2026-12-09",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 176,
+   "newestFederalSuit": "2026-12-08",
+   "daysSinceNewestSuit": 2
+  },
+  "pagesChecked": 1058
+ },
+ "pipelines": {
+  "chapter11Petitions": 243,
+  "federalSuits": 176,
+  "secLeads": 74,
+  "wireLeads": 6,
+  "leadsHandled": 1053
+ }
+}
