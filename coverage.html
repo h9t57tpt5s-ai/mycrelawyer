@@ -320,11 +320,19 @@
   // rebuilding this card client-side -- the exact same fields and math
   // scripts/prerender.ts uses -- keeps it honest regardless of whether that
   // prerender step ran today. If a fetch fails, the prerendered card (last
-  // known-good) stays on screen.
+  // known-good) stays on screen. The Court Outcomes card below reads its own
+  // separately-refreshed js/opinion-outcomes.json and was never given this same
+  // protection when it was added -- the identical gap, just not yet hit while
+  // that file's own refresh cadence happened to stay in sync with a prerender
+  // run. Fixed here too, reusing this IIFE's row()/esc() and RELAW_DATA.categories
+  // (the live tracker category labels, same source scripts/prerender.ts's own
+  // cat() helper reads) instead of a second copy of the same helpers.
   (function () {
     var radarEl = document.getElementById("cov-radar");
     var statesEl = document.getElementById("cov-radar-states");
     var bankEl = document.getElementById("cov-bank");
+    var outcomesEl = document.getElementById("cov-outcomes");
+    var outcomesStatesEl = document.getElementById("cov-outcomes-states");
     if (!radarEl || !statesEl || !bankEl) return;
     function esc(s) {
       return String(s).replace(/[&<>"']/g, function (c) {
@@ -333,6 +341,33 @@
     }
     function row(k, v, note) {
       return "<tr><td style=\"padding:10px 0; border-bottom:1px solid var(--border-soft);\">" + k + (note ? "<div class=\"text-muted\" style=\"font-size:12px; margin-top:2px;\">" + note + "</div>" : "") + "</td><td class=\"mono\" style=\"padding:10px 0; border-bottom:1px solid var(--border-soft); text-align:right; white-space:nowrap; vertical-align:top;\">" + v + "</td></tr>";
+    }
+    function catLabel(id) {
+      if (typeof RELAW_DATA !== "undefined" && RELAW_DATA.categories) {
+        for (var i = 0; i < RELAW_DATA.categories.length; i++) {
+          if (RELAW_DATA.categories[i].id === id) return RELAW_DATA.categories[i].label;
+        }
+      }
+      return id;
+    }
+    if (outcomesEl && outcomesStatesEl) {
+      fetch("js/opinion-outcomes.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (oo) {
+        var ids = Object.keys(oo.categories);
+        var stateSet = {};
+        var rows = [];
+        for (var i = 0; i < ids.length; i++) {
+          var c = oo.categories[ids[i]];
+          for (var s in c.states) stateSet[s] = true;
+          rows.push([catLabel(ids[i]), c.cases]);
+        }
+        rows.sort(function (a, b) { return b[1] - a[1]; });
+        var table = "<table style=\"width:100%; border-collapse:collapse; font-size:14px;\"><tbody>" +
+          row("Written court opinions mined", oo.opinions.toLocaleString("en-US"), "CourtListener's public bulk data, 2000&ndash;2026; totals only, case-level data not published");
+        for (var j = 0; j < rows.length; j++) table += row(esc(rows[j][0]), rows[j][1].toLocaleString("en-US"));
+        table += "</tbody></table>";
+        outcomesEl.innerHTML = table;
+        outcomesStatesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">At least one opinion exists in <strong>" + Object.keys(stateSet).length + " states</strong>; a state/category only gets its own page at " + oo.minN + "+ opinions. Outcome data last generated " + esc(String(oo.generated).slice(0, 10)) + ".</p>";
+      }).catch(function () { /* leave the prerendered card in place */ });
     }
     Promise.all([
       fetch("js/radar-data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
