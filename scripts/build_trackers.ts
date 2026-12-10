@@ -61,18 +61,21 @@ const TOPICS = [
     match: (c: Case) => /data cent/i.test(text(c)),
     intro: "Fights over where data centers can be built are moving into court: developers challenging local moratoriums and rezoning denials, neighbors and towns challenging approvals, and disputes over permits, noise and land covenants. Every data center matter CREdocket covers is listed here, newest first, each with a plain-English write-up.",
     extra: (cs: Case[]) => { const n = cs.filter((c) => /moratori/i.test(text(c))).length; return n ? `${plural(n, "matter")} involve a local moratorium on data centers.` : ""; },
+    calc: { heading: "If a data center dispute like these needs a number", blurb: "Moratorium fights, zoning denials and permit suits often turn into claims over development costs, delay and lost value. Describe your own case and get a probability-informed damages range, grounded in real cited settlements and judgments.", category: "" },
   },
   {
     slug: "office-foreclosure-tracker", name: "Office Foreclosure & Receivership Tracker", noun: ["office lending matter", "office lending matters"],
     match: (c: Case) => c.category === "lending-foreclosure" && (c.propertyType === "Office" || /office (tower|building|campus|complex|park|property|portfolio)/i.test(c.title + " " + c.summary)),
     intro: "Lender actions against office buildings: foreclosure suits, receiverships, auctions, court-approved sales and the fights between owners, lenders and investors that come with them. Every office lending matter CREdocket covers is listed here, newest first.",
     extra: (cs: Case[]) => { const n = cs.filter((c) => /receiver/i.test(text(c))).length; return n ? `${plural(n, "matter")} involve a receiver.` : ""; },
+    calc: { heading: "If an office foreclosure like these turns into a fight over value", blurb: "Deficiency judgments, workout disputes and a receiver's conduct often lead to a damages claim of their own. Describe your own case and get a probability-informed damages range, grounded in real cited settlements and judgments.", category: "lending-foreclosure" },
   },
   {
     slug: "cmbs-litigation-tracker", name: "CMBS Foreclosure & Special Servicing Tracker", noun: ["CMBS matter", "CMBS matters"],
     match: (c: Case) => c.category === "lending-foreclosure" && /\bCMBS\b|special servic|pass-through|mortgage securities trust/i.test(c.title + " " + c.summary),
     intro: "Litigation over loans held in commercial mortgage-backed securities: trustee foreclosures, special servicer actions, receiverships, sales and repurchase claims. Every CMBS matter CREdocket covers is listed here, newest first.",
     extra: (_cs: Case[]) => "",
+    calc: { heading: "If a CMBS dispute like these needs a number", blurb: "Special servicer actions, trustee foreclosures and repurchase claims often turn adversarial. Describe your own case and get a probability-informed damages range, grounded in real cited settlements and judgments.", category: "lending-foreclosure" },
   },
 ];
 
@@ -122,6 +125,20 @@ const newsletter = (source: string) => `
         <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
       </form>
       <p class="gate-form-status" data-newsletter-status role="status"></p>
+    </div>`;
+
+const calcPromo = (heading: string, blurb: string, category: string) => `
+    <div class="card cta-photo-card reveal" style="padding:40px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-top:24px;">
+      <div class="cta-photo-bg"><img src="img/photos/office-building.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+      <div>
+        <div class="eyebrow">Case Value Calculator &middot; Beta</div>
+        <h2 style="font-size:clamp(1.4rem,2.2vw,1.8rem);">${esc(heading)}</h2>
+        <p class="text-secondary mt-16" style="max-width:440px;">${esc(blurb)}</p>
+      </div>
+      <a href="case-valuation.html${category ? `?category=${encodeURIComponent(category)}#cv-form` : ""}" class="btn btn-primary">
+        Try the Case Value Calculator
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
     </div>`;
 
 const TABLE_CSS = `<style>
@@ -189,7 +206,8 @@ ${TABLE_CSS}
     ${chips(states.map(([k, n]) => [k, n]))}
     ${table(cs)}
     <p class="tracker-note">Updated ${esc(fmtDate(lastUpdated))}. Counts are the matters in CREdocket's tracker, not every case filed; we add matters as they are reported or decided. See our <a href="/methodology.html#standards">sourcing standards</a> and <a href="/corrections.html">corrections log</a>.</p>
-    ${newsletter("tracker:" + t.slug)}`;
+    ${newsletter("tracker:" + t.slug)}
+    ${calcPromo(t.calc.heading, t.calc.blurb, t.calc.category)}`;
   const ld = [
     { "@type": "CollectionPage", name: t.name, description: desc, url: `${SITE}/${t.slug}.html`, dateModified: lastUpdated,
       mainEntity: { "@type": "ItemList", numberOfItems: cs.length, itemListElement: cs.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/matters/${c.id}.html`, name: clip(plain(c.seoTitle || c.title), 110) })) } },
