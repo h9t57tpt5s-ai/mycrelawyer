@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08T21:30:32+00:00",
+ "updatedAt": "2026-12-10T00:18:01+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 21,
+ "requestsUsed": 23,
  "errors": [],
  "dockets": {
   "14669317": {
@@ -34,8 +34,40 @@
    "url": "https://www.courtlistener.com/docket/63107484/pioneer-hi-bred-international-inc-v-alten-llc/",
    "lastEntryDate": null
   },
+  "63136467": {
+   "entries": [],
+   "caseIds": [
+    "live-490"
+   ],
+   "court": "N.D. Ohio",
+   "docketNumber": "1:22-cv-00361",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/63136467/aig-specialty-insurance-company-v-site-centers-corp/",
+   "lastEntryDate": null
+  },
   "63600354": {
    "entries": [
+    {
+     "date": "2026-12-09",
+     "number": 143,
+     "text": "Summary Judgment",
+     "url": "https://www.courtlistener.com/docket/63600354/143/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-08",
+     "number": 142,
+     "text": "Order on Motion for Leave to File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/142/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-08",
+     "number": 141,
+     "text": "File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/141/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
     {
      "date": "2026-11-25",
      "number": 140,
@@ -79,10 +111,17 @@
    "docketNumber": "2:22-cv-01196",
    "dateTerminated": "2024-07-26",
    "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-   "lastEntryDate": "2026-11-25"
+   "lastEntryDate": "2026-12-09"
   },
   "66581116": {
    "entries": [
+    {
+     "date": "2026-12-09",
+     "number": 189,
+     "text": "Status Conference",
+     "url": "https://www.courtlistener.com/docket/66581116/189/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-08",
      "number": null,
@@ -131,13 +170,6 @@
      "text": "Declaration",
      "url": "https://www.courtlistener.com/docket/66581116/182/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-06",
-     "number": 181,
-     "text": "Declaration",
-     "url": "https://www.courtlistener.com/docket/66581116/181/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -147,7 +179,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-08"
+   "lastEntryDate": "2026-12-09"
   },
   "66730007": {
    "entries": [
@@ -483,6 +515,13 @@
   "69723262": {
    "entries": [
     {
+     "date": "2026-12-09",
+     "number": 84,
+     "text": "Stipulation",
+     "url": "https://www.courtlistener.com/docket/69723262/84/scls-realty-llc-v-town-of-johnston-rhode-island/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-06",
      "number": 83,
      "text": "Notice (Other)",
@@ -530,13 +569,6 @@
      "text": "Transcript Order Acknowledgment (Form Attached)",
      "url": "https://www.courtlistener.com/docket/69723262/80/scls-realty-llc-v-town-of-johnston-rhode-island/",
      "ruling": false
-    },
-    {
-     "date": "2026-10-07",
-     "number": 79,
-     "text": "Transcript Order",
-     "url": "https://www.courtlistener.com/docket/69723262/79/scls-realty-llc-v-town-of-johnston-rhode-island/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -546,7 +578,7 @@
    "docketNumber": "1:25-cv-00088",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69723262/scls-realty-llc-v-town-of-johnston-rhode-island/",
-   "lastEntryDate": "2026-11-06"
+   "lastEntryDate": "2026-12-09"
   },
   "69929611": {
    "entries": [
@@ -1250,6 +1282,13 @@
   "73509496": {
    "entries": [
     {
+     "date": "2026-12-08",
+     "number": 39,
+     "text": "Amend/Correct",
+     "url": "https://www.courtlistener.com/docket/73509496/39/thor-equities-llc-v-city-of-urbana-ohio/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-20",
      "number": 38,
      "text": "Witness List",
@@ -1264,7 +1303,7 @@
    "docketNumber": "3:26-cv-00196",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73509496/thor-equities-llc-v-city-of-urbana-ohio/",
-   "lastEntryDate": "2026-11-20"
+   "lastEntryDate": "2026-12-08"
   },
   "73568530": {
    "entries": [
@@ -1359,6 +1398,13 @@
    "entries": [
     {
      "date": "2026-12-08",
+     "number": 25,
+     "text": "Order on Motion for Extension of Time to Answer",
+     "url": "https://www.courtlistener.com/docket/73684397/25/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-08",
      "number": 24,
      "text": "Extension of Time to File Answer",
      "url": "https://www.courtlistener.com/docket/73684397/24/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
@@ -1405,13 +1451,6 @@
      "text": "Amended Complaint",
      "url": "https://www.courtlistener.com/docket/73684397/18/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-04",
-     "number": 17,
-     "text": "Order on Motion for Leave to File Document",
-     "url": "https://www.courtlistener.com/docket/73684397/17/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1430,6 +1469,13 @@
      "number": 34,
      "text": "Stay",
      "url": "https://www.courtlistener.com/docket/73687065/34/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-08",
+     "number": null,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
     },
     {
@@ -1472,13 +1518,6 @@
      "number": 28,
      "text": "Case Management Scheduling Order",
      "url": "https://www.courtlistener.com/docket/73687065/28/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-02",
-     "number": 27,
-     "text": "Case Management Report",
-     "url": "https://www.courtlistener.com/docket/73687065/27/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
     }
    ],
@@ -1628,6 +1667,13 @@
   "74638795": {
    "entries": [
     {
+     "date": "2026-12-09",
+     "number": null,
+     "text": "QC - Improper Default Request",
+     "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-08",
      "number": 16,
      "text": "Request for Clerk's Entry of Default",
@@ -1675,13 +1721,6 @@
      "text": "Motions No Longer Referred",
      "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-13",
-     "number": 12,
-     "text": "Affidavit of Service",
-     "url": "https://www.courtlistener.com/docket/74638795/12/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1691,7 +1730,7 @@
    "docketNumber": "3:26-cv-10200",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-   "lastEntryDate": "2026-12-08"
+   "lastEntryDate": "2026-12-09"
   },
   "74650685": {
    "entries": [
@@ -1732,6 +1771,13 @@
   },
   "74712343": {
    "entries": [
+    {
+     "date": "2026-12-09",
+     "number": 30,
+     "text": "Notice of Mediator Selection and/or Hearing",
+     "url": "https://www.courtlistener.com/docket/74712343/30/the-alder-at-lake-park-llc-v-town-of-lake-park/",
+     "ruling": false
+    },
     {
      "date": "2026-12-03",
      "number": 29,
@@ -1780,13 +1826,6 @@
      "text": "Response in Opposition to Motion",
      "url": "https://www.courtlistener.com/docket/74712343/24/the-alder-at-lake-park-llc-v-town-of-lake-park/",
      "ruling": false
-    },
-    {
-     "date": "2026-10-28",
-     "number": 22,
-     "text": "- Order (PAPERLESS or pdf attached)",
-     "url": "https://www.courtlistener.com/docket/74712343/22/the-alder-at-lake-park-llc-v-town-of-lake-park/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1796,7 +1835,7 @@
    "docketNumber": "9:26-cv-81070",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74712343/the-alder-at-lake-park-llc-v-town-of-lake-park/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-09"
   },
   "74781923": {
    "entries": [
@@ -1997,6 +2036,27 @@
   "74927117": {
    "entries": [
     {
+     "date": "2026-12-09",
+     "number": 110,
+     "text": "Exhibit",
+     "url": "https://www.courtlistener.com/docket/74927117/110/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
+     "number": 109,
+     "text": "Certificate of Service",
+     "url": "https://www.courtlistener.com/docket/74927117/109/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-08",
+     "number": 108,
+     "text": "Notice",
+     "url": "https://www.courtlistener.com/docket/74927117/108/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-07",
      "number": 107,
      "text": "Order (Generic)",
@@ -2030,27 +2090,6 @@
      "text": "Order (Generic)",
      "url": "https://www.courtlistener.com/docket/74927117/103/southbridge-associates-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-02",
-     "number": 102,
-     "text": "Order on Motion To Set Bar Date",
-     "url": "https://www.courtlistener.com/docket/74927117/102/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-02",
-     "number": 101,
-     "text": "Set Bar Date",
-     "url": "https://www.courtlistener.com/docket/74927117/101/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-02",
-     "number": 100,
-     "text": "Certificate of Service",
-     "url": "https://www.courtlistener.com/docket/74927117/100/southbridge-associates-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2060,10 +2099,17 @@
    "docketNumber": "26-41208",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74927117/southbridge-associates-llc/",
-   "lastEntryDate": "2026-12-07"
+   "lastEntryDate": "2026-12-09"
   },
   "74945850": {
    "entries": [
+    {
+     "date": "2026-12-08",
+     "number": null,
+     "text": "Pre-Motion Conference AND ~Util - Set Deadlines",
+     "url": "https://www.courtlistener.com/docket/74945850/computershare-trust-company-national-association-as-trustee-v-starwood/",
+     "ruling": false
+    },
     {
      "date": "2026-11-30",
      "number": null,
@@ -2079,7 +2125,7 @@
    "docketNumber": "1:26-cv-08961",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74945850/computershare-trust-company-national-association-as-trustee-v-starwood/",
-   "lastEntryDate": "2026-11-30"
+   "lastEntryDate": "2026-12-08"
   },
   "74948724": {
    "entries": [
@@ -2268,59 +2314,59 @@
   "75047315": {
    "entries": [
     {
-     "date": "2026-12-07",
-     "number": 125,
-     "text": "Generic Order",
-     "url": "https://www.courtlistener.com/docket/75047315/125/zom-holding-inc/",
+     "date": "2026-12-09",
+     "number": 132,
+     "text": "Proof of Service (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/132/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-07",
-     "number": 124,
-     "text": "Certificate Of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/124/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-04",
-     "number": 123,
-     "text": "CHAP Pro Memo - Hearing Held",
-     "url": "https://www.courtlistener.com/docket/75047315/123/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-04",
-     "number": 122,
+     "date": "2026-12-09",
+     "number": 131,
      "text": "Order (Generic)",
-     "url": "https://www.courtlistener.com/docket/75047315/122/zom-holding-inc/",
+     "url": "https://www.courtlistener.com/docket/75047315/131/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-09",
+     "number": 130,
+     "text": "Appear pro hac vice",
+     "url": "https://www.courtlistener.com/docket/75047315/130/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
+     "number": 129,
+     "text": "Authority to Maintain Pre-Petition Bank Accounts",
+     "url": "https://www.courtlistener.com/docket/75047315/129/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
+     "number": 128,
+     "text": "Generic Order",
+     "url": "https://www.courtlistener.com/docket/75047315/128/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
+     "number": 127,
+     "text": "Generic Order",
+     "url": "https://www.courtlistener.com/docket/75047315/127/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
+     "number": 126,
+     "text": "Utility Services",
+     "url": "https://www.courtlistener.com/docket/75047315/126/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-09",
      "number": null,
-     "text": "Request for Audio Recording of Proceeding",
+     "text": "(NO PAPER) - Chapter 11 - Continuance of Meeting of Creditors",
      "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 121,
-     "text": "Certificate Of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/121/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 120,
-     "text": "Motion to Appear pro hac vice (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/120/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 119,
-     "text": "Allow",
-     "url": "https://www.courtlistener.com/docket/75047315/119/zom-holding-inc/",
      "ruling": false
     }
    ],
@@ -2331,10 +2377,17 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-07"
+   "lastEntryDate": "2026-12-09"
   },
   "75308949": {
    "entries": [
+    {
+     "date": "2026-12-09",
+     "number": 6,
+     "text": "Pro Hac Vice (Credit Card Payment)",
+     "url": "https://www.courtlistener.com/docket/75308949/6/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-08",
      "number": 5,
@@ -2350,10 +2403,23 @@
    "docketNumber": "2:26-cv-09163",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
-   "lastEntryDate": "2026-12-08"
+   "lastEntryDate": "2026-12-09"
   }
  },
  "events": [
+  {
+   "key": "63600354:143:2026-12-09:summary judgment",
+   "docketId": "63600354",
+   "caseIds": [
+    "live-333"
+   ],
+   "date": "2026-12-09",
+   "kind": "ruling",
+   "text": "Summary Judgment",
+   "entry": 143,
+   "url": "https://www.courtlistener.com/docket/63600354/143/industrial-park-center-llc-v-great-northern-insurance-company/",
+   "firstSeen": "2026-12-10"
+  },
   {
    "key": "74638795:15:2026-12-04:request for default judgment by clerk",
    "docketId": "74638795",
