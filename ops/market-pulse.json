@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:27:09Z",
+  "generated": "2026-12-10T01:33:20Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -342,27 +342,27 @@
       "value": 5.01,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-12-04",
+          "date": "2026-12-07",
           "value": 5.01,
           "change": 0.0,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-11-30",
-          "value": 4.93,
-          "change": 0.08,
+          "date": "2026-12-01",
+          "value": 5.06,
+          "change": -0.05,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-05",
-          "value": 4.14,
-          "change": 0.87,
+          "date": "2025-12-08",
+          "value": 4.17,
+          "change": 0.84,
           "changeUnit": "percentage points"
         }
       ],
