@@ -1,5 +1,49 @@
 {
   "handled": {
+    "beat:2026-12-10-06utc": {
+      "at": "2026-12-10",
+      "action": "06:00 UTC lending-and-distress beat (AM run). Repo CLAUDE.md's rule overrides the digest prompt's Steps 2-4 and Step 4E -- this run only queues leads to ops/digest-leads.json for the local newsroom, never writes js/data.js matters, articles, profile pages or Market Signal drafts; the one exception taken was a docket-text-only timeline entry on an existing matter (Step 1C carve-out). Step 0: max(date) in js/data.js is 2026-12-08 (Tuesday), which per digest-playbook.md's freshness floor counts as fresh through Tuesday -- no fire-drill needed. Step 1C: of 28 ops/docket-activity.json events, 27 already handled; processed the 1 remaining unhandled event (live-333, Industrial Park Center LLC v. Great Northern Insurance Co., docket entry 143 'Summary Judgment' on Dec. 9, 2026) as a docket-text-only timeline entry -- no outcome inferred, status/summary untouched; recorded in ops/docket-activity-handled.json. Step 1A: all 9 ops/fresh-filings.json petitions checked by docket ID; 5 already handled 2026-12-08, the 4 newly-seen (Detail Empire Realty Group LLC 75477824, Arya Properties LLC 75482525, 965 College Ave LLC 75478301, 414 W Ridgecrest Rd LLC 75482120, all filed 2026-12-09) each got one targeted WebSearch and returned no coverage -- skipped below, no new leads (these still get their own auto-generated record page via the separate ingest pipeline). Step 1D: ops/federal-suits.json's 6 distinct docket IDs from the last 3 days all already logged 2026-12-08/09; ops/sec-litigation-leads.json's newest firstSeen (2026-12-05) and ops/securities-suit-leads.json's newest firstSeen (2026-11-29, recurring Millrose/Arbor/Realty Income deadline reminders) both fall outside the 3-day window -- nothing new to review. Step 0 (opinion leads): all 40 ops/opinion-leads.json entries checked; 34 already handled, 6 newly-seen screened out as non-CRE/thin (residential foreclosure caseName pattern x2, a life-estate/tenant succession dispute, a thin premises-liability procedural reversal with no merits holding, a residential affordable-housing regulatory challenge, and a $13,092.65 tax-lien appeal quashed on timeliness grounds only) -- skipped below. Beat research (CMBS/bank foreclosures, receiverships, guaranty suits, special servicers, bankruptcies): ~6 WebSearch rounds (CMBS foreclosure, special-servicer suits, receiverships, lender-vs-borrower defaults, bankruptcy filings, foreclosure auctions) surfaced nothing freshly dated with a confirmed court/docket and outcome within the last 3 days -- Illinois Center/AmTrust Chicago foreclosure is from Nov. 2024, the Boston 174 Middlesex Turnpike auction piece is from Dec. 2025, Foshay Tower Minneapolis lacks a confirmed lender/filing date, and the EPIC Companies Midwest bankruptcy adversary trial vs. HI West Acres LLC (D.N.D. bankruptcy court, trial started Oct. 6, 2026) has no verdict yet -- none queued. Step 1B geographic diversity: state tally confirms Vermont and North Dakota remain the only zero-count states; targeted searches on both turned up only a Burlington v. CityPlace developers dispute (Vermont Superior Court, commercial/mixed-use, reportedly settled, but filing date/docket/current status unconfirmed from available snippets) and the same EPIC/HI West Acres North Dakota bankruptcy trial noted above (not fresh/resolved) -- neither cleared the verification bar. One market-wide CRE data item flagged for a future Market Signal (not drafted, per CLAUDE.md): CRED iQ/CRE Daily reported $4.88B of private-label CMBS hitting hard maturity in December 2026 (124 whole loans, 62% of balance already with a special servicer), https://www.credaily.com/briefs/4-88b-of-cmbs-hits-hard-maturity-in-december/. Zero leads queued to ops/digest-leads.json this run -- every candidate across all sources either lacked coverage, was already tracked/handled, or failed the freshness/verification bar on closer check."
+    },
+    "opinion:11425964": {
+      "at": "2026-12-10",
+      "action": "skipped: residential mortgage foreclosure (caseName pattern -- Bank of N.Y. Mellon v. Fortis), not read"
+    },
+    "opinion:11425911": {
+      "at": "2026-12-10",
+      "action": "skipped: residential mortgage foreclosure (caseName pattern -- U.S. Bank N.A. v. Silva), not read"
+    },
+    "opinion:11425962": {
+      "at": "2026-12-10",
+      "action": "skipped: not CRE -- Beach Minyan at the Summer Shul, Inc. v. Booth (NY App Div, 2d Dept), a lease/life-estate dispute between a religious nonprofit tenant and individual remaindermen over a Westhampton Beach property with life-tenant succession; residential in character, individual-party core dispute"
+    },
+    "opinion:11425954": {
+      "at": "2026-12-10",
+      "action": "skipped: too thin -- Kawik v. Port Auth. of N.Y. & N.J. (NY App Div, 2d Dept), individual plaintiff's trip-and-fall premises-liability suit against the Port Authority as out-of-possession landlord of a JFK hangar leased to American Airlines; ruling only reverses a motion-to-dismiss (case proceeds), no merits holding or dollar figure, individual-plaintiff personal-injury posture"
+    },
+    "opinion:11423458": {
+      "at": "2026-12-10",
+      "action": "skipped: not CRE -- In re N.J. Housing and Mortgage Finance Agency Housing Affordability Controls (NJ App Div), municipalities/mayors challenging state affordable-housing (residential) regulatory rules, no commercial real estate dispute"
+    },
+    "opinion:11423386": {
+      "at": "2026-12-10",
+      "action": "skipped: too thin -- Darby Borough v. A. Shahid and H. Ansari (Pa. Commonwealth Ct.), tax-lien enforcement on a commercial warehouse for $13,092.65 unpaid 2022 taxes, but the ruling only quashes the owners' appeal as untimely (procedural, no merits ruling); self-represented individual owners, dollar amount and posture too thin to clear the bar"
+    },
+    "petition:https://www.courtlistener.com/docket/75477824/detail-empire-realty-group-llc/": {
+      "at": "2026-12-10",
+      "action": "skipped: no coverage found explaining the filing (Detail Empire Realty Group LLC, 26-19039, filed 2026-12-09; only unrelated similarly-named entities found)"
+    },
+    "petition:https://www.courtlistener.com/docket/75482525/arya-properties-llc/": {
+      "at": "2026-12-10",
+      "action": "skipped: no coverage found explaining the filing (Arya Properties, LLC, 26-52002, S.D. Miss., filed 2026-12-09)"
+    },
+    "petition:https://www.courtlistener.com/docket/75478301/965-college-ave-llc/": {
+      "at": "2026-12-10",
+      "action": "skipped: no coverage found explaining the filing (965 College Ave LLC, 26-12882, S.D.N.Y., filed 2026-12-09)"
+    },
+    "petition:https://www.courtlistener.com/docket/75482120/414-w-ridgecrest-rd-llc/": {
+      "at": "2026-12-10",
+      "action": "skipped: no coverage found explaining the filing (414 W Ridgecrest Rd, LLC, 2:26-bk-12580, D. Ariz., filed 2026-12-09)"
+    },
     "beat:2026-12-08-17utc": {
       "at": "2026-12-08",
       "action": "17:00 UTC leasing-and-development beat (PM run). CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json, never writes js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts. Step 0 freshness floor: max(date) in js/data.js is 2026-12-08 (today), well within floor. Step 1A/1C/1D: re-checked ops/fresh-filings.json (0 unhandled by docket ID), ops/federal-suits.json (0 unhandled by docket ID), ops/sec-litigation-leads.json and ops/securities-suit-leads.json (0 unhandled by key), ops/opinion-leads.json (0 of 40 unhandled by key) and ops/docket-activity.json (0 of 27 events unhandled) -- all already fully cleared by today's 06:00 and 12:00 UTC runs; nothing new to research or to add as a docket-text timeline entry. Beat research (commercial landlord-tenant fights, ground leases, data center/warehouse zoning, moratoria, eminent domain, construction/mechanics'-lien suits on commercial projects), ~14 WebSearch rounds: Quantum Park LLC/Ox LLC v. Loudoun County data center-zoning suit already tracked in js/data.js (confirmed by grep, not re-added). Evaluated and rejected as stale on closer dating: STK Union Square (ABS Partners) rent/Yellowstone-injunction dispute at 200 Park Ave S (details point to roughly September-October 2026, not fresh); SL Green v. Tennor Holding B.V. One Vanderbilt back-rent suit (filed April 23, 2025, over a year old, resurfacing in search only via a dateless CRE Daily brief); Taft Stettinius & Hollister v. Arkham Tower LLC (Stratacache-tied, Dayton office-renovation/habitability suit, filed ~2024, Taft has since relocated out); Arcolo Hackensack LLC et al. v. City of Hackensack Sears-building eminent domain suit -- initially looked promising (fresh commercial eminent domain, business entity v. city, no individuals) but an extended search confirmed the filing date is November 26, **2025**, not 2026 as first assumed from an IJ.org PDF upload-path date, so it fails the freshness bar by over a year and was not queued. Also checked and found nothing freshly dated in: commercial construction-defect suits (newest commercial-adjacent hit was a 2024 Mealey's item), general zoning-denial developer suits (all 2009-2024), and several data-center-moratorium suits (Nashville/DC Blox, Gibraltar MI, DeKalb County GA, Eagan MN, Hill County TX) -- all filed June-September 2026 and already stale relative to this evening's run, several likely already tracked. No market-wide CRE data report worth a Market Signal came up this run. Zero leads queued to ops/digest-leads.json this run -- every candidate found was either already tracked or failed verification/freshness on closer check."

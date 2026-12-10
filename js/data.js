@@ -10303,7 +10303,8 @@ const RELAW_DATA = {
         { when: "December 23, 2025", label: "Ninth Circuit certifies the fortuity question to the Arizona Supreme Court" },
         { when: "September 1, 2026", label: "Arizona Supreme Court adopts a test based on what the insured knew when coverage attached" },
         { when: "October 16, 2026", label: "Ninth Circuit vacates the summary judgment and fee award and remands" },
-        { when: "November 17, 2026", label: "Ninth Circuit issues its mandate, formally returning the case to the district court on remand (docket entry 136)", current: true }
+        { when: "November 17, 2026", label: "Ninth Circuit issues its mandate, formally returning the case to the district court on remand (docket entry 136)" },
+        { when: "December 9, 2026", label: "District court rules on summary judgment on remand (docket entry 143)", current: true }
       ],
       docketUrl: "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
       docketLabel: "CourtListener docket"
