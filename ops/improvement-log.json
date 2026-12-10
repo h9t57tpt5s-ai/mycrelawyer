@@ -2958,6 +2958,26 @@
       },
       "checkAfter": "2026-12-24",
       "status": "watching"
+    },
+    {
+      "id": "imp-126",
+      "date": "2026-12-10",
+      "track": "calculator",
+      "title": "bank-cre-stress.html and the 3 build_trackers.ts topic trackers: add a Case Value Calculator CTA (cta-photo-card)",
+      "why": "Step 2: no watching entry had a checkAfter on or before today besides imp-121/imp-124, both already judged by the first run today (see imp-125's why). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.646)/conversion (0.25), traffic/news on track. Last 2 log entries (imp-124 subscription, imp-125 subscription) left calculator, first in mostBehind order and untouched in those 2 runs, due for work. calculatorViews7 had fallen to 0 today (was 4-6/day through Dec 2-9, per ops/metrics/history/) while remaining the goal's largest single gap alongside finalRangeHitRate (Jeff-gated). Rather than add a 5th inbound-link experiment to an already-tested page, checked ops/metrics/latest.json's last7Days.topPages for high-traffic pages that still only carry the calculator's standard nav-dropdown link, no body CTA: bank-cre-stress.html (14 of 549 7-day visits, 4th-highest-traffic page site-wide) and data-center-litigation-tracker.html (18 of 549 7-day visits, built by scripts/build_trackers.ts alongside office-foreclosure-tracker.html and cmbs-litigation-tracker.html, which share the same gap). Added the proven cta-photo-card promo pattern (already live on index.html/litigation.html/distress-radar.html via imp-008/imp-014/imp-059) to all four pages, two of the three trackers deep-linking to case-valuation.html?category=lending-foreclosure#cv-form (js/case-valuation.js already reads this query param; lending-foreclosure is a real calculator category) since their matters are scoped to that category; data-center-litigation-tracker.html spans more than one calculator category so its CTA links case-valuation.html plain. deno unavailable this session; type-checked build_trackers.ts with tsc --noEmit (--moduleDetection force, against a throwaway Deno ambient d.ts shim in the scratchpad, no filesystem writes) instead of hand-running the builder -- clean, no errors. Left data-center/office-foreclosure/cmbs-litigation-tracker.html themselves untouched for prerender.yml to regenerate from the changed builder, per CLAUDE.md's deno-unavailable fallback; bank-cre-stress.html has no builder, so edited directly. HTML tag-balance check on bank-cre-stress.html clean; check_case_fields.py and site_audit.py --print both re-run clean after a rebase onto origin/main picked up the day's other commits, no count regressed (missingDescription 3 and staleFeeds 1 unchanged, both pre-existing and already tracked in the backlog/G32).",
+      "files": [
+        "bank-cre-stress.html",
+        "scripts/build_trackers.ts"
+      ],
+      "commit": "3f057fd71fbb72dd059080175e28b7f44851cbc8",
+      "metric": "ops/metrics/goals.json goals.calculator.metrics.calculatorViews7 (also last7Days.toolViews['case-valuation'] in ops/metrics/latest.json)",
+      "window": "7-day and 28-day calculatorViews7, per the playbook's judging rule",
+      "baseline": {
+        "calculatorViews7": 0,
+        "date": "2026-12-10"
+      },
+      "checkAfter": "2026-12-17",
+      "status": "watching"
     }
   ]
 }
