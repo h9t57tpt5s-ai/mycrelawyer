@@ -1,15 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": true,
-      "title": "One Hanson, LLC v. Ashland G.U., LLC — NY Appellate Division modifies ruling in commercial lease/rent-arrears dispute, affirms disqualification of landlord's attorney",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11425938/one-hanson-llc-v-ashland-gu-llc/",
-        "https://storage.courtlistener.com/html/2026/12/09/one_hanson_llc_v._ashland_g.u._llc.html"
-      ],
-      "why": "Appellate Division, Second Department (2026 NY Slip Op 07272, Dec. 9, 2026) modified a Kings County Supreme Court order in One Hanson, LLC v. Ashland G.U., LLC, Index No. 512933/21 — an action by landlord One Hanson, LLC to recover rent arrears from commercial tenant Ashland G.U., LLC after a dispute over repairs to a leak-damaged leased unit and a settlement agreement that was never countersigned. The panel affirmed the lower court's disqualification of the landlord's own attorney (who had also acted as trustee and personally negotiated/executed the lease amendment and settlement), while granting dismissal of two of the tenant's counterclaims/defenses. Borderline lead: primary source is the opinion itself (no secondary press coverage found), it's a motion-practice/procedural ruling with no dollar figure stated, but the real-property facts (commercial lease, rent arrears, attorney-conflict disqualification) are concrete and verifiable from the opinion text. Flagging for newsroom judgment on whether it clears the bar for a write-up.",
-      "eventDate": "2026-12-09"
-    }
-  ]
+  "leads": []
 }

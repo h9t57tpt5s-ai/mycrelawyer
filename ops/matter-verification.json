@@ -1360,6 +1360,23 @@
      "https://www.courtlistener.com/?type=r&case_name=%22AIG+Specialty%22+%22SITE+Centers%22&court=ohnd"
     ]
    }
+  },
+  "live-491": {
+   "verifiedOn": "2026-12-10",
+   "sourceUrl": "https://storage.courtlistener.com/html/2026/12/09/one_hanson_llc_v._ashland_g.u._llc.html",
+   "urls": [
+    "https://storage.courtlistener.com/html/2026/12/09/one_hanson_llc_v._ashland_g.u._llc.html"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/html/2026/12/09/one_hanson_llc_v._ashland_g.u._llc.html",
+     "https://www.courtlistener.com/opinion/11425938/one-hanson-llc-v-ashland-gu-llc/ (opened; returned no readable text through WebFetch, so the sourceUrl text copy, which matched the local copy at .task-tmp/one-hanson.html, was the basis for the check)"
+    ]
+   }
   }
  }
 }

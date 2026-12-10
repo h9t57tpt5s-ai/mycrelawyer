@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-09",
+  lastUpdatedDate: "2026-12-10",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16409,6 +16409,40 @@ const RELAW_DATA = {
         { when: "March 4, 2022", label: "AIG Specialty Insurance Company v. SITE Centers Corp. filed in the Northern District of Ohio (No. 1:22-cv-00361)" },
         { when: "December 1, 2026", label: "After a four-day bench trial, the court orders AIG Specialty to pay $2.5 million plus interest and costs", current: true },
         { when: "December 3, 2026", label: "Business Insurance reports the ruling" }
+      ]
+    },
+    {
+      id: "live-491",
+      seoTitle: "One Hanson v. Ashland G.U.: Commercial Lease Appeal Ruling",
+      seoDescription: "Second Department rules in One Hanson, LLC v. Ashland G.U., LLC, a Kings County commercial rent arrears suit: no binding settlement shown; tenant's other counterclaims stay.",
+      addedDate: "2026-12-10",
+      title: "One Hanson, LLC v. Ashland G.U., LLC: Second Department Dismisses Commercial Tenant's Settlement Counterclaim, Keeps Its Other Counterclaims",
+      brief: "In a landlord's rent arrears suit over leased commercial property, the Second Department held there was no binding settlement, dismissing the tenant's settlement counterclaim while its other counterclaims go forward.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-09",
+      jurisdiction: "New York Supreme Court, Appellate Division, Second Department",
+      state: "NY",
+      amount: "Rental arrears (amount not stated)",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/html/2026/12/09/one_hanson_llc_v._ashland_g.u._llc.html",
+      summary: "One Hanson, LLC sued its commercial tenant, Ashland G.U., LLC, in Supreme Court, Kings County, for rental arrears under an amendment to their lease. On December 9, 2026, the Appellate Division, Second Department, modified the trial court's May 19, 2025 order: holding that the landlord's submissions showed the parties did not enter into a binding settlement agreement, it dismissed the tenant's counterclaim for breach of a settlement agreement and a related affirmative defense, but left the tenant's remaining counterclaims in place and upheld the disqualification of the landlord's counsel.",
+      significance: "The court held that the landlord's submissions showed the parties did not enter into a binding settlement agreement, so the tenant's claim and defense that were predicated on one were dismissed, while its other counterclaims go forward. It also upheld disqualifying the landlord's attorney, who had executed the lease amendment for the landlord, because his testimony is necessary on the tenant's remaining counterclaims.",
+      body: [
+        "According to the Appellate Division's decision, Ashland G.U., LLC leased commercial property from One Hanson, LLC. When the leased unit was damaged by a leak, the parties entered into a second amendment of the lease that let the tenant occupy a different unit at reduced rent until repairs were completed. The landlord's attorney and trustee executed that amendment on the landlord's behalf. The parties then disagreed over whether the unit had been sufficiently repaired, and the landlord's amended complaint sought rental arrears, an order requiring the tenant to vacate the unit it was occupying, and attorneys' fees.",
+        "The decision says the landlord's attorney and the tenant's counsel reached a settlement agreement in principle, the tenant paid rental arrears to be held in escrow, and the tenant signed a draft of the settlement, but the landlord never countersigned it. The tenant answered with an affirmative defense alleging the landlord acted in bad faith in inducing it to enter the settlement, and counterclaims for breach of the lease, breach of the settlement agreement, unjust enrichment, fraud and bad faith.",
+        "Supreme Court, Kings County (Justice Carolyn E. Wade) denied the landlord's motion to dismiss the counterclaims and that defense and granted the tenant's cross-motion to disqualify the landlord's counsel. The Second Department held that the landlord's submissions showed no binding settlement was made, so the settlement counterclaim and the bad-faith defense should have been dismissed. It held that the remaining counterclaims did not depend on the settlement and stated valid causes of action, affirmed the disqualification, and affirmed the denial of the landlord's request for sanctions against the tenant's counsel. The decision states no dollar amount."
+      ],
+      tags: ["commercial lease", "rent arrears", "settlement", "attorney disqualification", "new york"],
+      parties: [
+        { name: "One Hanson, LLC", role: "Plaintiff-Appellant (Landlord)" },
+        { name: "Ashland G.U., LLC", role: "Defendant-Respondent (Tenant)" }
+      ],
+      judge: "Carolyn E. Wade",
+      amountUsd: null,
+      timeline: [
+        { when: "May 19, 2025", label: "Supreme Court, Kings County denies the landlord's motion to dismiss the counterclaims and grants the tenant's cross-motion to disqualify the landlord's counsel" },
+        { when: "December 9, 2026", label: "Appellate Division, Second Department dismisses the settlement counterclaim and bad-faith defense and otherwise affirms", current: true }
       ]
     }
   ],
