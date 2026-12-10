@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-09T07:02:56+00:00",
+ "updatedAt": "2026-12-10T01:44:22+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Detail Empire Realty Group LLC",
+   "court": "United States Bankruptcy Court, D. Colorado",
+   "courtId": "cob",
+   "docketNumber": "26-19039",
+   "dateFiled": "2026-12-09",
+   "docketUrl": "https://www.courtlistener.com/docket/75477824/detail-empire-realty-group-llc/",
+   "docketId": 75477824,
+   "slug": "detail-empire-realty-group-llc-cob-26-19039",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Arya Properties, LLC",
+   "court": "United States Bankruptcy Court, S.D. Mississippi",
+   "courtId": "mssb",
+   "docketNumber": "26-52002",
+   "dateFiled": "2026-12-09",
+   "docketUrl": "https://www.courtlistener.com/docket/75482525/arya-properties-llc/",
+   "docketId": 75482525,
+   "slug": "arya-properties-llc-mssb-26-52002",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "965 College Ave LLC",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-12882",
+   "dateFiled": "2026-12-09",
+   "docketUrl": "https://www.courtlistener.com/docket/75478301/965-college-ave-llc/",
+   "docketId": 75478301,
+   "slug": "965-college-ave-llc-nysb-26-12882",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "414 W RIDGECREST RD, LLC",
+   "court": "United States Bankruptcy Court, D. Arizona",
+   "courtId": "arb",
+   "docketNumber": "2:26-bk-12580",
+   "dateFiled": "2026-12-09",
+   "docketUrl": "https://www.courtlistener.com/docket/75482120/414-w-ridgecrest-rd-llc/",
+   "docketId": 75482120,
+   "slug": "414-w-ridgecrest-rd-llc-arb-2-26-bk-12580",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "S.L.N.P. Properties, LLC",
    "court": "United States Bankruptcy Court, E.D. Pennsylvania",

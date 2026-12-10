@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:03:40+00:00",
+ "updatedAt": "2026-12-10T01:45:06+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
   {
