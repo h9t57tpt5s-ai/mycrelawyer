@@ -3003,6 +3003,23 @@
       },
       "checkAfter": "2026-12-18",
       "status": "watching"
+    },
+    {
+      "id": "imp-128",
+      "date": "2026-12-11",
+      "track": "traffic",
+      "title": "Refresh LinkedIn drafts for 12 new matters (backlog G5)",
+      "why": "Step 2: no watching entry had a checkAfter on or before today (all judged in the earlier run today, imp-111). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.576)/conversion (0.25), traffic/news on track. Last 2 log entries (imp-126 calculator, imp-127 conversion) excluded both from the last-2-runs tiebreak, leaving traffic next in mostBehind order -- but traffic itself already has two open watchers (imp-113 until 2026-12-19, imp-117 until 2026-12-21), so per the backlog's \"one open experiment per goal\" rule no new traffic-track site change could ship either. Checked every remaining goal the same way before falling back: news (imp-110 until 2026-12-17, imp-119 until 2026-12-22) and subscription (imp-125 until 2026-12-24) are also both/fully blocked -- every single scored goal has an open experiment right now, not just the usual gridlocked subset. Per the backlog's own instruction for exactly this case (\"if every goal has an open experiment, fix something from the audit or the backlog that is not measured by a goal metric\"), checked site_audit.py first for real breakage: none (missingDescription 3 and staleFeeds 1 are both pre-existing, already-explained/already-logged gaps, not new). Picked up G5's standing fallback instead: ops/social-drafts/'s newest file was 2026-12-05.md, 6 days stale against js/data.js's newest addedDate (2026-12-11) -- 12 new sourced matters had piled up (live-481 through live-492). Picked 5 for diversity across category/state/dollar figure/stage (GA zoning suit over Project Camellia; the $925 million Markwell venture/CMBS office give-back in IL; JPMorgan's $74 million+ SoLa Impact multifamily foreclosure suit in CA; AIG's $2.5 million environmental-coverage loss in OH; SouthPark Mall's eviction suit against CAMP in NC), screening all 12 for an individual named as a case-caption party first -- none found (live-487 names Zack Markwell only in prose as the venture's principal, the same exception imp-061 already established).",
+      "files": [
+        "ops/social-drafts/2026-12-11.md",
+        "ops/improvement-playbook.md"
+      ],
+      "commit": "141e2b7791ff903b392e59afa93b8da051aad8b0",
+      "metric": "none (backlog item not measured by a goal metric)",
+      "window": "n/a",
+      "baseline": "n/a",
+      "checkAfter": "2026-12-11",
+      "status": "helped"
     }
   ]
 }
