@@ -17011,6 +17011,19 @@ const RELAW_DATA = {
       summary: "The Mortgage Bankers Association's Commercial Delinquency Report, released December 3, 2026, found that 7.22% of CMBS loan balances were 30 or more days delinquent or in REO at the end of the third quarter, up 0.69 percentage points from the second quarter. MBA said that is the highest CMBS rate since late 2020 and the largest quarterly increase since 2023. Other capital sources moved only slightly: banks and thrifts 1.23% (90+ days or non-accrual, up 0.03 points), Fannie Mae 0.62% (up 0.02), Freddie Mac 0.58% (up 0.07) and life insurance companies 0.44% (down 0.04). MBA's Reggie Booker attributed most of the CMBS stress to office borrowers with loans nearing maturity who cannot refinance at current interest rates. The five sources hold more than 80% of commercial mortgage debt, though MBA notes their delinquency measures are not directly comparable.",
       significance: "Maturity-driven CMBS defaults go to special servicers bound by pooling and servicing agreements, which tends to push files toward foreclosure, receivership and note sales rather than negotiated extensions. That pattern produces disputes over extension conditions, receivers' authority, and enforcement of non-recourse carve-out guaranties against sponsors. Office owners with 2027 maturities, CMBS borrowers in workout talks, and agency apartment borrowers watching Freddie Mac's rising rate should review guaranty triggers and document servicer decisions early.",
       tags: ["cmbs", "delinquency", "office", "maturity default", "mba"]
+    },
+    {
+      id: "trend-044",
+      title: "Trepp: Unresolved Past-Maturity CMBS Loans Rise to 117 on Its Index as Payoffs on 2026 Hard Maturities Hold at 99",
+      category: "lending-foreclosure",
+      date: "2026-12-08",
+      scope: "921 CMBS loans with $24.4B of debt and no extension option left, 2026 hard maturities (Trepp analysis reported by CRE Daily)",
+      metric: "Trepp index (2025 = 100): payoffs 99; unresolved past-maturity loans 117, with special servicers holding 94% of that balance; office 83, mixed-use 44, industrial 145",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/more-cmbs-loans-sit-past-maturity-as-payoffs-hold-up/",
+      summary: "CRE Daily reported on Dec. 8, 2026 that Trepp tracked 921 CMBS loans with $24.4 billion of debt and no extension option left that came due as 2026 hard maturities. On Trepp's index, with 2025 set at 100, payoffs scored 99 while unresolved past-maturity loans rose to 117, and special servicers hold 94% of that unresolved balance. Industrial scored 145, multifamily 126, lodging 118 and retail 109, while office (83) and mixed-use (44) fell short. Loss liquidations fell to 57, versus 186 for the 2024 class, though CRE Daily notes only five loans sit behind that figure. A separate $26.2 billion, mostly floating-rate single-asset debt, matured with extension options still available, and about 85% of it used the option and remains outstanding.",
+      significance: "A maturing loan that is neither repaid nor extended sits with the special servicer, where the outcome is a modification, a sale or an enforcement action. CRE Daily notes that workouts can take 12 months or more, so some loans now past maturity may still end in liquidation. Office and mixed-use borrowers facing hard maturities, and lenders weighing extensions against enforcement, can use the property-type scores as a reference point.",
+      tags: ["cmbs", "maturity default", "special servicing", "trepp", "office"]
     }
   ],
 
