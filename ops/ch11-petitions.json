@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-10T10:44:16+00:00",
+ "updatedAt": "2026-12-11T04:42:47+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last year, from federal court records via CourtListener; is_cre_debtor in scripts/ingest_court_filings.py decides which. Business debtors only. Builds bankruptcy-watch.html and chapter-11/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Penthouse Real Estate LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "1-26-45703",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75493369/penthouse-real-estate-llc/",
+   "docketId": 75493369,
+   "slug": "penthouse-real-estate-llc-nyeb-1-26-45703",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "CAB Properties, LLC",
+   "court": "United States Bankruptcy Court, E.D. Tennessee",
+   "courtId": "tneb",
+   "docketNumber": "2:26-bk-51654",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75489877/cab-properties-llc/",
+   "docketId": 75489877,
+   "slug": "cab-properties-llc-tneb-2-26-bk-51654",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "5901 West Ave Properties LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "1-26-45697",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75492188/5901-west-ave-properties-llc/",
+   "docketId": 75492188,
+   "slug": "5901-west-ave-properties-llc-nyeb-1-26-45697",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "28 BSJ LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "1-26-45706",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75495991/28-bsj-llc/",
+   "docketId": 75495991,
+   "slug": "28-bsj-llc-nyeb-1-26-45706",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Detail Empire Realty Group LLC",
    "court": "United States Bankruptcy Court, D. Colorado",

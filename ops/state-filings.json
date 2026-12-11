@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-10T01:45:06+00:00",
+ "updatedAt": "2026-12-11T04:43:38+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-061016",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-09",
+   "caseName": "B&B Cash Grocery Stores, Inc v. West Coast Imports Enterprises, LLC",
+   "plaintiffs": [
+    "B&B Cash Grocery Stores, Inc"
+   ],
+   "defendants": [
+    "West Coast Imports Enterprises, LLC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-09",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261209.csv",
+   "slug": "b-b-cash-grocery-stores-inc-v-west-coast-imports-enterprises-llc-fl-hillsborough-26-cc-061016"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",
