@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-11",
+      "title": "Maverick Real Estate Partners blocked from foreclosing on Red Hook, Brooklyn industrial property over one-day-late payment",
+      "urls": [
+        "https://propmodo.com/24-percent-default-interest-rates-return-as-distressed-debt-funds-test-limits/",
+        "https://propmodo.com/?p=182231"
+      ],
+      "why": "Propmodo (reported 2026-11-24) says Kings County Supreme Court Justice Genine Edwards issued a temporary order barring Maverick Real Estate Partners from accelerating, foreclosing on, or transferring 160 and 168 Van Brunt Street, a Red Hook industrial property, after Maverick declared a $45M loan to borrower David Brecher/FM Capital in default over an August loan payment wired hours after the deadline and then imposed 24% default interest. Not yet in js/data.js (no 'Maverick Real Estate' or 'Van Brunt' hits). Event is ~2.5 weeks old (outside the 7-day fresh window) but is a genuine, sourced ruling on a live-money commercial lending dispute -- the newsroom should judge whether it still clears the freshness bar, and should try to pin down the actual case caption/index number (not found by WebSearch) before publishing. CourtListener has no NY state-court coverage, so no docketUrl is available; this would need a NYSCEF index number confirmed via a second source per CLAUDE.md's docket-link rules.",
+      "eventDate": "2026-11-24"
+    }
+  ]
 }
