@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-11T04:43:38+00:00",
+ "updatedAt": "2026-12-11T11:46:39+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-061189",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-10",
+   "caseName": "WHLR-TAMPA FESTIVAL, LLC v. SHOETIME HILLSBORO, INC et al.",
+   "plaintiffs": [
+    "WHLR-TAMPA FESTIVAL, LLC"
+   ],
+   "defendants": [
+    "SHOETIME HILLSBORO, INC",
+    "SHOETIME HILLSBORO INC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-10",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261210.csv",
+   "slug": "whlr-tampa-festival-llc-v-shoetime-hillsboro-inc-et-al-fl-hillsborough-26-cc-061189"
+  },
+  {
+   "source": "hillsborough_fl",
+   "state": "FL",
+   "county": "Hillsborough",
+   "court": "Thirteenth Judicial Circuit, Hillsborough County, Florida",
+   "caseNumber": "26-CC-061354",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-10",
+   "caseName": "HENDERSON NEPTUNE, LLC v. SUITABLE COLLECTION, LLC",
+   "plaintiffs": [
+    "HENDERSON NEPTUNE, LLC"
+   ],
+   "defendants": [
+    "SUITABLE COLLECTION, LLC"
+   ],
+   "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-10",
+   "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261210.csv",
+   "slug": "henderson-neptune-llc-v-suitable-collection-llc-fl-hillsborough-26-cc-061354"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",
