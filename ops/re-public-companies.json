@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T08:58:56+00:00",
+ "updatedAt": "2026-12-11T00:03:50+00:00",
  "about": "Listed companies filing under real estate SIC codes 6798, 6500, 6510, 6512, 6513, 6519, 6531, 6552, 7011 (EDGAR). Used to pick real estate companies out of press-release feeds.",
  "companies": [
   {
@@ -147,12 +147,6 @@
    "sic": "6500"
   },
   {
-   "cik": 1932470,
-   "ticker": "AGII",
-   "name": "AgiiPlus Inc.",
-   "sic": "6500"
-  },
-  {
    "cik": 1423689,
    "ticker": "AGNC",
    "name": "AGNC Investment Corp.",
@@ -251,6 +245,12 @@
   {
    "cik": 1232582,
    "ticker": "AHT-PI",
+   "name": "ASHFORD HOSPITALITY TRUST INC",
+   "sic": "6798"
+  },
+  {
+   "cik": 1232582,
+   "ticker": "AHTR",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
@@ -513,9 +513,9 @@
    "sic": "6798"
   },
   {
-   "cik": 1001085,
+   "cik": 2161815,
    "ticker": "BN",
-   "name": "BROOKFIELD Corp /ON/",
+   "name": "Brookfield Corp Ltd.",
    "sic": "6512"
   },
   {
@@ -1377,6 +1377,12 @@
    "sic": "6798"
   },
   {
+   "cik": 1703644,
+   "ticker": "GPMTP",
+   "name": "Granite Point Mortgage Trust Inc.",
+   "sic": "6798"
+  },
+  {
    "cik": 1564538,
    "ticker": "GRTUF",
    "name": "GRANITE REAL ESTATE INVESTMENT TRUST",
@@ -2127,6 +2133,12 @@
    "sic": "6531"
   },
   {
+   "cik": 1944902,
+   "ticker": "OMSW",
+   "name": "Ohmyswift Ltd",
+   "sic": "6531"
+  },
+  {
    "cik": 1873923,
    "ticker": "ONL",
    "name": "Orion Properties Inc.",
@@ -2581,6 +2593,12 @@
    "ticker": "RITM-PF",
    "name": "Rithm Capital Corp.",
    "sic": "6798"
+  },
+  {
+   "cik": 1951229,
+   "ticker": "RITR",
+   "name": "Reitar Logtech Holdings Ltd",
+   "sic": "6510"
   },
   {
    "cik": 1951229,
