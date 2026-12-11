@@ -1377,6 +1377,22 @@
      "https://www.courtlistener.com/opinion/11425938/one-hanson-llc-v-ashland-gu-llc/ (opened; returned no readable text through WebFetch, so the sourceUrl text copy, which matched the local copy at .task-tmp/one-hanson.html, was the basis for the check)"
     ]
    }
+  },
+  "live-492": {
+   "verifiedOn": "2026-12-11",
+   "sourceUrl": "https://finance.yahoo.com/real-estate/articles/southpark-mall-tenant-faces-eviction-150823454.html",
+   "urls": [
+    "https://finance.yahoo.com/real-estate/articles/southpark-mall-tenant-faces-eviction-150823454.html"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://finance.yahoo.com/real-estate/articles/southpark-mall-tenant-faces-eviction-150823454.html"
+    ]
+   }
   }
  }
 }

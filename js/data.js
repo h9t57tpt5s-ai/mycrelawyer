@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-10",
+  lastUpdatedDate: "2026-12-11",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16443,6 +16443,44 @@ const RELAW_DATA = {
       timeline: [
         { when: "May 19, 2025", label: "Supreme Court, Kings County denies the landlord's motion to dismiss the counterclaims and grants the tenant's cross-motion to disqualify the landlord's counsel" },
         { when: "December 9, 2026", label: "Appellate Division, Second Department dismisses the settlement counterclaim and bad-faith defense and otherwise affirms", current: true }
+      ]
+    },
+    {
+      id: "live-492",
+      seoTitle: "SouthPark Mall Charlotte: Landlord Seeks to Evict CAMP Store",
+      seoDescription: "Simon-affiliated SouthPark Mall Limited Partnership filed to evict CAMP in Charlotte; a court filing says CAMP is more than $237,000 behind on rent.",
+      property: {"name": "SouthPark", "address": null, "city": "Charlotte", "state": "NC"},
+      addedDate: "2026-12-11",
+      title: "SouthPark Mall Limited Partnership v. CAMP STORES CLT LLC: Simon-Affiliated Landlord Seeks to Evict CAMP at Charlotte's SouthPark",
+      brief: "SouthPark Mall Limited Partnership, affiliated with Simon Property Group, filed to evict CAMP from its Charlotte store, saying it is more than $237,000 behind on rent and related charges. A hearing was set for Dec. 9.",
+      category: "lease-disputes",
+      status: "pending",
+      date: "2026-11-16",
+      jurisdiction: "Mecklenburg County, North Carolina (magistrate)",
+      state: "NC",
+      amount: "More than $237,000 in rent and related charges (alleged)",
+      source: "live",
+      sourceUrl: "https://finance.yahoo.com/real-estate/articles/southpark-mall-tenant-faces-eviction-150823454.html",
+      propertyType: "Retail",
+      summary: "The Charlotte Business Journal reported on Dec. 9 that SouthPark Mall Limited Partnership filed an eviction action against CAMP STORES CLT LLC on Nov. 16, according to a Mecklenburg County court filing. The landlord alleges the tenant breached its lease and fell more than $237,000 behind on rent and related charges. A magistrate continued the case in November, noting the parties appeared to be discussing a settlement, and a hearing was scheduled for Dec. 9.",
+      significance: "The landlord is seeking possession of the space and has reserved the right to pursue monetary damages in a separate proceeding, according to the report. The report does not give the outcome of the Dec. 9 hearing or a response from either side.",
+      body: [
+        "SouthPark Mall Limited Partnership, which the Charlotte Business Journal describes as affiliated with mall owner and operator Simon Property Group Inc., filed the eviction action against CAMP STORES CLT LLC on Nov. 16, the Business Journal reported on Dec. 9 in a story republished by Yahoo Finance. According to the Mecklenburg County court filing cited in the report, CAMP is more than $237,000 behind on rent and related charges. CAMP opened its store of about 9,200 square feet at SouthPark in late September 2025.",
+        "The landlord alleges CAMP breached its lease, which was signed in November 2024. It is seeking possession of the space and has reserved the right to pursue monetary damages in a separate proceeding.",
+        "A Mecklenburg County magistrate continued the case in November, noting the parties appeared to be discussing a potential settlement, and a hearing was scheduled for Dec. 9. The report does not include a response from CAMP or the landlord and does not say what happened at the hearing."
+      ],
+      tags: ["retail", "commercial eviction", "mall", "unpaid rent", "charlotte"],
+      parties: [
+        { name: "SouthPark Mall Limited Partnership", role: "Landlord / Plaintiff" },
+        { name: "CAMP STORES CLT LLC", role: "Tenant / Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 2024", label: "Lease signed, according to the landlord's filing as reported" },
+        { when: "November 16, 2026", label: "SouthPark Mall Limited Partnership files the eviction action against CAMP STORES CLT LLC" },
+        { when: "November 2026", label: "A Mecklenburg County magistrate continues the case, noting the parties appeared to be discussing a potential settlement" },
+        { when: "December 9, 2026", label: "Hearing scheduled; the Charlotte Business Journal's report of the filing is published the same day and does not give the outcome", current: true }
       ]
     }
   ],
