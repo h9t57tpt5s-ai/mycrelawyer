@@ -2692,7 +2692,12 @@
         "note": "results-v6.1 standalone: final hits 14/23 (60.9%), held out 3/7 (42.9%), best guess within 25% 4/23, median error +12% (2026-12-04)"
       },
       "checkAfter": "2026-12-11",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-11",
+        "value": "n/a",
+        "note": "This entry never shipped a live-site or metric change (prose-only correction to ops/calculator-proposals.md); its own 'metric' field said so explicitly ('none directly'). No sign Jeff has reviewed or ruled on the v6/v6.1 correction since (ops/calculator-proposals.md unchanged past this entry's own addition). Calling it no clear effect rather than helped/hurt since there is nothing measurable to confirm either way; not reverted (the correction is accurate and should stand regardless of Jeff's eventual ruling)."
+      }
     },
     {
       "id": "imp-112",
@@ -2977,6 +2982,26 @@
         "date": "2026-12-10"
       },
       "checkAfter": "2026-12-17",
+      "status": "watching"
+    },
+    {
+      "id": "imp-127",
+      "date": "2026-12-11",
+      "track": "conversion",
+      "title": "bank-cre-stress.html: add the missing newsletter signup form right after the hero (the page loaded js/newsletter-form.js but had no form for it to wire up)",
+      "why": "Step 2: judged imp-111 (checkAfter today) -- no clear effect, see verdict note (prose-only correction, nothing measurable). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.646)/conversion (0.25), traffic/news on track. Last 2 log entries (imp-125 subscription, imp-126 calculator) excluded both from the last-2-runs tiebreak, leaving conversion next. Re-verified conversion's own 4 scored metrics before picking work (same discipline as 2026-12-10's entry): follows7 (1/target 3) is G17's reconfirmed structural NEEDS JEFF (js/auth.js off-limits, re-confirmed 2026-10-26/11-07/11-22/12-06/12-10 with no new angle); signUps7 (7/5), newsletterSignups7 (2/3) and multiPageRate7 (0.1348/0.08) all already sit inside imp-116's open watcher (until 2026-12-13) -- full gridlock on conversion's own tracked metrics, same pattern as several prior runs. Rather than default to a confounding re-test or a non-conversion fallback, looked for a genuinely new, not-yet-tried, high-traffic conversion gap instead of repeating an existing hypothesis: ops/metrics/latest.json's topPages shows bank-cre-stress.html as the 6th highest-traffic page site-wide (14 of 549 7-day visits) -- the same page imp-126 (last run) just added a calculator CTA to. Checked whether it had the site's other proven conversion surface (the newsletter form) and found it did not: the page includes <script src=\"js/newsletter-form.js\"> but has zero <form data-newsletter-form> elements anywhere in its 371 lines -- a dead script include, unlike the three build_trackers.ts-generated topic trackers (data-center-litigation-tracker.html etc.), which all bake in the newsletter() helper's form. bank-cre-stress.html is hand-maintained (no builder covers it, confirmed in imp-126's own log entry), so this gap was never caught by a template. Added the same gate-form markup build_trackers.ts already uses elsewhere (card.matter-cta, data-newsletter-source=\"bank-cre-stress\"), placed right after the hero -- the same above-the-fold placement G13/G29/G34 already validated works at least as well as burying it, never tried on this specific page before. This does touch the same aggregate newsletterSignups7 metric imp-116 is still watching (caveat: any movement by 2026-12-13 cannot be cleanly separated between the two), but unlike a copy/placement re-test this fills an actual missing feature on a top-6-traffic page, not a repeat of an already-tested hypothesis -- closer in kind to imp-072's measurement-gap fix than to imp-007/010/013's placement experiments. Also investigated whether js/distress-radar.js's hero vs. filtered alert forms could be tagged with distinct source values per G34's open note (the next flagged step for reading imp-116 more cleanly): read supabase/functions/newsletter/index.ts's subscribe() (read-only, not edited) and found the POST body's source field is always overridden server-side by encodePrefs(prefs) whenever radar prefs are sent (which both radar forms always do) -- so a frontend-only source/detail change cannot actually distinguish hero-vs-filtered signups at the database level; closing that as a dead end for this routine rather than leaving it open, and noting it in the backlog so a future run does not repeat the investigation.",
+      "files": [
+        "bank-cre-stress.html"
+      ],
+      "commit": "26deaff8887591e9aa917f052e1f5195f7bc31c4",
+      "metric": "ops/metrics/goals.json conversion.metrics.newsletterSignups7 (also conversion.metrics.signUps7 as a secondary read)",
+      "window": "7 days",
+      "baseline": {
+        "newsletterSignups7": 2,
+        "signUps7": 7,
+        "note": "2026-12-11 snapshot; imp-116 (baseline 8/4, shipped 2026-12-06) is also still open on this exact metric through 2026-12-13 -- read any movement as a joint effect, not attributable to imp-127 alone"
+      },
+      "checkAfter": "2026-12-18",
       "status": "watching"
     }
   ]
