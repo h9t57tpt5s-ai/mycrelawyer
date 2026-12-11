@@ -16482,6 +16482,44 @@ const RELAW_DATA = {
         { when: "November 2026", label: "A Mecklenburg County magistrate continues the case, noting the parties appeared to be discussing a potential settlement" },
         { when: "December 9, 2026", label: "Hearing scheduled; the Charlotte Business Journal's report of the filing is published the same day and does not give the outcome", current: true }
       ]
+    },
+    {
+      id: "live-493",
+      seoTitle: "6137 Airline Drive: Jefferson Parish Storage Permit Suit Revived",
+      seoDescription: "La. Fifth Circuit revives Investment Holdings' suit over Jefferson Parish's denial of a temporary use permit for outdoor storage at 6137 Airline Drive.",
+      property: {"name": null, "address": "6137 Airline Drive", "city": null, "state": "LA"},
+      addedDate: "2026-12-11",
+      title: "Investment Holdings, LLC v. Parish of Jefferson: Louisiana Appeals Court Revives Suit Over Denied Temporary Use Permit for Airline Drive Outdoor Self-Storage Site",
+      brief: "Louisiana's Fifth Circuit reversed the dismissal of Investment Holdings' suit over Jefferson Parish's denial of a temporary use permit for an outdoor self-storage facility for large commercial and recreational vehicles at 6137 Airline Drive.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-10",
+      jurisdiction: "Louisiana Fifth Circuit Court of Appeal",
+      state: "LA",
+      amount: "Permit denial; no dollar figure stated",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf",
+      propertyType: "Self-Storage",
+      summary: "On December 10, 2026, Louisiana's Fifth Circuit Court of Appeal reversed a trial court judgment that had dismissed Investment Holdings, LLC's amended petition against the Parish of Jefferson with prejudice. The petition challenges the Parish Council's denial of a temporary use permit to operate 6137 Airline Drive as an outdoor self-storage facility of large commercial and recreational vehicles. The appeals court held the petition states a cause of action and remanded the case for further proceedings.",
+      significance: "The ruling decides only that the amended petition is legally sufficient to go forward; the court did not decide whether the denial was arbitrary. The Parish's argument that its planning staff report showed a reasonable denial was held to go to the merits, which the trial court must now take up.",
+      body: [
+        "Investment Holdings, LLC filed a petition on February 15, 2024 appealing the Jefferson Parish Council's denial of its request for a temporary use permit to operate its property at 6137 Airline Drive as an outdoor self-storage facility of large commercial and recreational vehicles. It alleged the denial was arbitrary and capricious, an abuse of discretion and a violation of its due process rights. According to the amended petition as summarized by the court, the company had previously obtained temporary use approval in 2021 for a nearby property, and the Planning Department improperly put its application through site plan review and issued a staff report it says misrepresented its cooperation with the Parish. The application went before the Council on January 17, 2024 and was ultimately denied.",
+        "The Parish filed an exception of no cause of action. It asserted that in denying the application it followed the Planning Department's recommendation, and that the staff report shows the denial served the health, safety and welfare of its citizens. The trial court sustained the exception on September 26, 2025 and dismissed the amended petition with prejudice.",
+        "On de novo review, the Fifth Circuit accepted the petition's well-pleaded facts as true and concluded the amended petition sufficiently states a cause of action. It said the Parish's argument about the staff report addresses the merits of the allegations, and that the proper approval process for a temporary use permit and the circumstances of the earlier approval and the company's alleged efforts to cooperate are factual issues for the merits. It reversed and remanded."
+      ],
+      tags: ["zoning", "self-storage", "temporary use permit", "louisiana", "jefferson parish"],
+      parties: [
+        { name: "Investment Holdings, LLC", role: "Plaintiff/Appellant" },
+        { name: "Parish of Jefferson", role: "Defendant/Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "January 17, 2024", label: "Application goes before the Jefferson Parish Council and is ultimately denied (the court's opinion does not give a separate denial date)" },
+        { when: "February 15, 2024", label: "Investment Holdings files a petition appealing the Council's decision" },
+        { when: "September 26, 2025", label: "Trial court sustains the Parish's exception of no cause of action and dismisses the amended petition with prejudice" },
+        { when: "December 10, 2026", label: "Louisiana Fifth Circuit reverses and remands for further proceedings", current: true }
+      ]
     }
   ],
 

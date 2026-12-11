@@ -1393,6 +1393,22 @@
      "https://finance.yahoo.com/real-estate/articles/southpark-mall-tenant-faces-eviction-150823454.html"
     ]
    }
+  },
+  "live-493": {
+   "verifiedOn": "2026-12-11",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 12,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf"
+    ]
+   }
   }
  }
 }

@@ -1,25 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-11",
-      "title": "Maverick Real Estate Partners blocked from foreclosing on Red Hook, Brooklyn industrial property over one-day-late payment",
-      "urls": [
-        "https://propmodo.com/24-percent-default-interest-rates-return-as-distressed-debt-funds-test-limits/",
-        "https://propmodo.com/?p=182231"
-      ],
-      "why": "Propmodo (reported 2026-11-24) says Kings County Supreme Court Justice Genine Edwards issued a temporary order barring Maverick Real Estate Partners from accelerating, foreclosing on, or transferring 160 and 168 Van Brunt Street, a Red Hook industrial property, after Maverick declared a $45M loan to borrower David Brecher/FM Capital in default over an August loan payment wired hours after the deadline and then imposed 24% default interest. Not yet in js/data.js (no 'Maverick Real Estate' or 'Van Brunt' hits). Event is ~2.5 weeks old (outside the 7-day fresh window) but is a genuine, sourced ruling on a live-money commercial lending dispute -- the newsroom should judge whether it still clears the freshness bar, and should try to pin down the actual case caption/index number (not found by WebSearch) before publishing. CourtListener has no NY state-court coverage, so no docketUrl is available; this would need a NYSCEF index number confirmed via a second source per CLAUDE.md's docket-link rules.",
-      "eventDate": "2026-11-24"
-    },
-    {
-      "found": "2026-12-11",
-      "title": "Louisiana appeals court revives Investment Holdings LLC's suit over Jefferson Parish's denial of a self-storage facility permit",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11431415/investment-holdings-llc-versus-the-parish-of-jefferson-the-jefferson/",
-        "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf"
-      ],
-      "why": "Louisiana Fifth Circuit Court of Appeal (Investment Holdings, L.L.C. v. Parish of Jefferson, et al., No. 26-CA-101, decided Dec. 10, 2026) reversed and remanded a trial court judgment that had dismissed, on an exception of no cause of action, Investment Holdings LLC's suit challenging the Jefferson Parish Council's denial of a temporary-use permit to operate its property at 6137 Airline Drive (Metairie, LA) as an outdoor self-storage facility for large commercial and recreational vehicles. The opinion recounts that the Parish's Planning Department had routed the application through site-plan review (which Investment Holdings disputes was proper for a temporary-use permit), that the Planning Advisory Board recommended denial over unaddressed landscaping/parking variances, and that the Council denied the application citing only Investment Holdings' perceived lack of cooperation, with no public opposition on the record. The appellate court held the amended petition adequately pleaded that the Council's denial was arbitrary and capricious and violated due process, so the case returns to the trial court for further proceedings on the merits -- it is not a final ruling on whether the permit denial itself was lawful. This is a primary-source opinion (full text captured in ops/opinion-leads.json, key 11431415); no secondary press coverage was found or needed since the opinion states the facts and holding directly. Likely category: zoning-land-use. Parties: Investment Holdings, L.L.C. (Plaintiff/Appellant) and the Parish of Jefferson, the Jefferson Parish Council and the Jefferson Parish Planning Department (Defendants/Appellees, all government bodies) -- no individuals named in the caption. docketUrl note: this is a Louisiana state appellate opinion, not in CourtListener's RECAP federal-docket system, so there is no CourtListener docket link in the usual sense -- the opinionUrl above IS the primary document.",
-      "eventDate": "2026-12-10"
-    }
-  ]
+  "leads": []
 }
