@@ -2306,7 +2306,7 @@
     },
     "0002071778-26-000058:frmi-20260930.htm": {
       "at": "2026-11-13",
-      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Pe\u00f1a and Summers) is an equity/employment dispute with individual parties, not CRE"
+      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Peña and Summers) is an equity/employment dispute with individual parties, not CRE"
     },
     "opinion:11060461": {
       "at": "2026-11-13",
@@ -2634,7 +2634,7 @@
     },
     "opinion:11064355": {
       "at": "2026-11-18",
-      "action": "skipped: borderline scope \u2014 DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
+      "action": "skipped: borderline scope — DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
     },
     "opinion:11065705": {
       "at": "2026-11-19",
@@ -2958,7 +2958,7 @@
     },
     "opinion:11067772": {
       "at": "2026-11-20",
-      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. \u2014 individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
+      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. — individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
     },
     "petition:https://www.courtlistener.com/docket/75149152/roque-estate-development-llc/": {
       "at": "2026-11-24",
@@ -4319,6 +4319,46 @@
     "beat:2026-12-11-06utc": {
       "at": "2026-12-11",
       "action": "06:00 UTC lending-and-distress beat (cloud routine, started ~06:07 UTC). Repo CLAUDE.md overrides the digest prompt's Steps 2-4/4A/4B/4C/4E -- this run only (1) added one docket-text-only timeline entry to an existing matter (live-333, Step 1C) and (2) queued one lead to ops/digest-leads.json for the local newsroom; no js/data.js matters, articles, profile pages, quarterly.html refresh, or Market Signal drafts written. Step 1A: all 13 ops/fresh-filings.json petitions checked, none had secondary coverage explaining the filing (9 were already logged by an earlier run today; 4 new ones logged here). Step 1D: federal-suits.json had 3 new (<=3 day) leads, none had coverage or were CRE; sec-litigation-leads.json and securities-suit-leads.json had zero leads within the 3-day window. Step 1 lending/distress beat search found one solid lead (Maverick Real Estate Partners Red Hook foreclosure injunction, queued) and confirmed the Foshay Tower/Dec. 18 foreclosure sale and Colorado condo/$22.3M default stories are already covered (live-100) or too stale (May 2026) to queue."
+    },
+    "opinion:11431508": {
+      "at": "2026-12-11",
+      "action": "skipped: not CRE -- Titan Logistics Group LLC v. Beth Tischler (6th Cir., Dec. 10, 2026) is a dormant Commerce Clause challenge by hemp/marijuana businesses to Ohio's expanded marijuana-licensing definition; 'foreclos'/'industrial'/'warehouse' matched incidentally, no real estate dispute at all."
+    },
+    "opinion:11431196": {
+      "at": "2026-12-11",
+      "action": "skipped: not CRE -- Mayausky v. Nemecek (Ohio 8th App. Dist., Dec. 10, 2026) is a jury verdict for fraudulent concealment/misrepresentation and punitive damages between individuals (Mayausky v. Nemecek, McCann, Discenza); 'hotel' matched incidentally, no business entities or property dispute."
+    },
+    "opinion:11431167": {
+      "at": "2026-12-11",
+      "action": "skipped: residential mortgage foreclosure (caseName pattern) -- Onewest Bank, FSB v. Colt (App. Div., 1st Dept., Dec. 10, 2026), matchedTerms exactly {foreclos, mortgage}, bank plaintiff v. individual borrower (deceased, no heirs substituted), not read per digest-playbook.md's confirmed-pattern rule."
+    },
+    "opinion:11430843": {
+      "at": "2026-12-11",
+      "action": "skipped: residential zoning / procedural only -- Nordgren v. County Board of Arlington (Va. Sup. Ct., Dec. 10, 2026) is residents' challenge to Arlington's Expanded Housing Option (single-family-to-duplex/multifamily) upzoning ordinance; the opinion itself decides only whether a modified stay order reset the appeal clock (notice of appeal held untimely), no merits holding on zoning, and the underlying dispute is residential upzoning, not a commercial owner/developer matter."
+    },
+    "opinion:11430840": {
+      "at": "2026-12-11",
+      "action": "skipped: residential rental property, not CRE -- N. Canton Dept. of Dev. Servs. v. CF Homes, L.L.C. (Ohio Supreme Court, Dec. 10, 2026) holds the city failed to show probable cause for an administrative inspection warrant on a rental property under R.C. 2933.22(B); a code-enforcement/4th-Amendment ruling about residential rental housing, not a commercial real estate dispute."
+    },
+    "opinion:11431418": {
+      "at": "2026-12-11",
+      "action": "skipped: residential landlord-tenant, out of scope -- 524 Riverdale LLC v. Hassell (Civil Court, Kings County, Dec. 9, 2026) is a summary nonpayment (eviction) proceeding; respondent represented by Riseboro Community Partnership (a tenant-services nonprofit), confirming a residential rental, not commercial."
+    },
+    "opinion:11431415": {
+      "at": "2026-12-11",
+      "action": "lead queued to ops/digest-leads.json -- Investment Holdings, L.L.C. v. Parish of Jefferson (La. 5th Cir. Ct. App., Dec. 10, 2026), reversing dismissal of an LLC's challenge to the Parish's denial of a temporary-use permit for an outdoor commercial-vehicle self-storage facility on Airline Drive, Metairie; primary-source opinion text, zoning-land-use."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75493189/creative-realty-partners-inc-v-michaelson-real-estate-group-llc/": {
+      "at": "2026-12-11",
+      "action": "skipped: no coverage found explaining this Dec. 10, 2026 N.D. Tex. filing (Creative Realty Partners, Inc. v. Michaelson Real Estate Group, LLC, docket 3:26-mc-00085 -- a 'miscellaneous case' docket type, likely an arbitration-award confirmation; WebSearch for both party names together returned no matching result)."
+    },
+    "federal-suit:https://www.courtlistener.com/docket/75490094/american-hotel-lodging-association-v-mcneill-group-inc/": {
+      "at": "2026-12-11",
+      "action": "skipped: no coverage found explaining this Dec. 10, 2026 E.D. Pa. filing (American Hotel & Lodging Association v. McNeill Group, Inc., docket 2:26-cv-09347, nature 'Other Statutes: Arbitration' under the U.S. Arbitration Act -- likely a petition to confirm or vacate an arbitration award; WebSearch for both party names together returned no matching result)."
+    },
+    "beat:2026-12-11-12utc": {
+      "at": "2026-12-11",
+      "action": "12:00 UTC court-rulings beat (cloud routine). Repo CLAUDE.md's rule overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json for the local newsroom; no js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts written (and no docket-text-only Step 1C edit either, since 0 of 29 ops/docket-activity.json events were unhandled -- the 06:00 run already cleared the one outstanding event today). Step 0 freshness floor: max(date) in js/data.js is 2026-12-08 (Tue), within the 2-weekday floor as of today (Fri -- no, Thu 2026-12-11), no fire-drill needed. Step 1A: all 13 current ops/fresh-filings.json petitions already handled by docket ID (the 06:00 run and an earlier pass today already cleared them, all skipped as no-coverage single-asset LLC petitions) -- nothing new. Step 1C: 0 of 29 docket-activity events unhandled -- nothing to do. Step 1D: ops/federal-suits.json refreshed at 11:45 UTC added 2 new filings in the last 3 days (Creative Realty Partners v. Michaelson Real Estate Group, N.D. Tex.; American Hotel & Lodging Assn. v. McNeill Group, E.D. Pa.) -- both searched, no coverage found, skipped (see entries above); ops/sec-litigation-leads.json and ops/securities-suit-leads.json unchanged since 00:04 UTC, already fully handled. Step 0/beat (opinion leads, this run's primary source): 7 of 36 ops/opinion-leads.json leads were unhandled (all filed/decided Dec. 9-10, 2026) -- read the opinion text for each: 1 genuine CRE zoning ruling found and queued as a lead (Investment Holdings, L.L.C. v. Parish of Jefferson, self-storage permit denial reversed and remanded), the other 6 screened out as not-CRE or out-of-scope (see individual opinion: entries above for reasons -- a marijuana-licensing Commerce Clause case misflagged on 'foreclos'/'industrial'/'warehouse', an individual-party fraud verdict misflagged on 'hotel', a confirmed-pattern residential mortgage foreclosure, a residential-upzoning procedural-only ruling, a residential rental-property code-enforcement warrant case, and a residential nonpayment eviction proceeding). General beat research (state supreme courts, courts of appeals, federal and business courts on leases, guaranties, foreclosure, liens, condemnation, zoning, tax appeals and property insurance), ~9 WebSearch rounds: found only stale or already-superseded items -- 285 Madison Ave/Aby Rosen $18M mezzanine judgment is from October 2024, not December 2026, despite 'this week' language in an older Bisnow headline; NJ Center City Mall/Paterson parking-garage appellate dismissal is from June 2026 and the underlying dispute is already well represented in js/data.js (12 'parking garage' + 4 'Paterson'/'Center City Mall' hits); Texas warehouse cold-storage property-tax case is still pending at the Texas Supreme Court (argued Nov. 2026, no decision yet); various commercial landlord-tenant suits (Vornado/1540 Broadway, J. Safra/Faneuil Hall, SL Green/Tennor One Vanderbilt, Vanbarton/L'Occitane) are all from 2024-2025, already stale. Checked and rejected two eminent domain candidates: Hackensack, NJ Sears-building suit (Arcolo Hackensack LLC et al. v. City of Hackensack) -- multiple earlier runs this week already confirmed the Nov. 26 filing date is 2025, not 2026 (an Oct. 2025 contract-termination reference in the complaint and surrounding coverage all point to 2025), re-confirmed stale, not re-queued; Sparta, GA railroad condemnation (Sandersville Railroad Co., emergency motion to Georgia Supreme Court, Dec. 9, 2026) -- genuinely fresh but borderline out of scope (a private railroad's eminent domain taking of rural/agricultural land for a quarry spur, not a commercial real estate ownership/development/leasing dispute on its face), left out per the 'if borderline, leave it out' scope rule. Step 1B geographic diversity: state tally confirms VT and ND remain the only zero-count states (both already tried by the 06:00 run today); ran a differently-angled search on Rhode Island (1 tracked matter) for this run's court-rulings beat specifically -- found only the Johnston, RI eminent domain/affordable-housing dispute (SCLS Realty, LLC v. Town of Johnston), which is from July 2026 and not newly reported, so it fails the 14-day-plus 'significant and newly reported' bar; no RI candidate cleared it. One market-wide CRE data item already flagged by the 06:00 run (CMBS $4.88B hard maturity in December 2026, CRED iQ/CRE Daily) stays flagged, not re-drafted per CLAUDE.md. One lead queued to ops/digest-leads.json this run."
     }
   }
 }
