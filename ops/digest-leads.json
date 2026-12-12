@@ -58,6 +58,25 @@
       ],
       "why": "BusinessDen's 'The Docket' real-estate lawsuit roundup (Dec. 3, 2026 edition) reportedly lists a mechanic's-lien foreclosure filed Nov. 24, 2026 over $230,819 in unpaid work on a commercial property in Westminster, Colorado. The WebSearch summary could not directly retrieve the full article text to confirm the parties' names -- a verifying session with web access should open the BusinessDen roundup directly to get the case name, parties and docket before deciding whether to publish. Flagged mainly to serve the geographic-diversity goal (Colorado is underrepresented on the tracker). Not yet in js/data.js.",
       "eventDate": "2026-11-24"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "KHLB Properties, LLC v. Fosco, LLC (Kentucky Court of Appeals affirms receiver appointment, Kentucky Home Life Building foreclosure)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11433169/khlb-properties-llc-v-fosco-llc/",
+        "https://www.wdrb.com/news/historic-kentucky-home-life-building-sold-at-auction-for-nearly-5-million/article_add75da2-da90-4473-b6a5-37ad050a79d4.html"
+      ],
+      "why": "Kentucky Court of Appeals opinion (Dec. 11, 2026, consolidated Appeal Nos. 2025-CA-1018-MR and 2025-CA-1241-MR, Jefferson Circuit Court Action No. 24-CI-008894) affirming two orders in a commercial mortgage foreclosure: a July 14, 2025 order appointing a receiver, and an August 28, 2025 order denying KHLB's motion to set that aside. KHLB Properties, LLC owned the historic Kentucky Home Life Building at 237-247 South Fifth Street in downtown Louisville. B1Bank made two promissory notes to KHLB totaling $10.5 million (2021 and 2022), secured by mortgages on the property; B1Bank later transferred the notes and liens to Fosco, LLC (tied to Mississippi-based Thrash Group), which sued to foreclose on Dec. 12, 2024 after KHLB defaulted. Fosco said KHLB owed about $12.5 million including interest and fees and sought a receiver, citing the building's deteriorating condition and a lien from Louisville Metro code enforcement; the circuit court appointed Brian Puryear of PDG Realty as receiver. KHLB's appeal argued the court lacked personal jurisdiction (it says it is a Delaware LLC, not the Texas LLC the complaint named) and that it never got proper notice of the receiver motion; the Court of Appeals rejected both arguments and affirmed. WDRB/Louisville Business First separately reported the building was sold at auction to Thrash Group for $4.67 million, which appears related to this receivership but whose exact connection to the case was not independently confirmed from available search results -- the newsroom should check the docket for a sale order before tying the two together. This is a primary-source published opinion (no additional outcome-stage press coverage checked beyond the auction-sale story). Not yet in js/data.js.",
+      "eventDate": "2026-12-11"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Update to live-371: Clipper Realty reports apparent discounted-payoff settlement resolving the 250 Livingston Street foreclosure",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr20261211_8k.htm"
+      ],
+      "why": "Clipper Realty Inc.'s Form 8-K filed Dec. 11, 2026 describes a lender-escrow arrangement under a discounted payoff (DPO) of the $125 million CMBS loan on 250 Livingston Street in Brooklyn -- the subject of the already-tracked matter live-371 (Wells Fargo Bank v. 250 Livingston Owner LLC, Clipper Realty Inc. and Clipper Realty L.P.). The excerpt captured by ops/sec-litigation-leads.json states the lender will deliver into escrow a release/satisfaction of the loan documents, the original note, 'the documentation needed to discharge the receiver, cancel the lis pendens and discontinue the foreclosure action,' and a notice terminating the deposit account control agreement -- plus a clawback if the property is sold, financed or otherwise disposed of within 6 months of the DPO payment for proceeds exceeding the DPO amount plus certain costs. This reads as a resolution of the foreclosure (receiver discharged, case discontinued), but the captured excerpt does not state the DPO dollar amount, the payment date, or whether payment has actually been made yet (only the escrow mechanics upon payment) -- a WebSearch for secondary coverage of a December 2026 DPO/settlement turned up nothing newer than Clipper's Q1 2026 results describing the dispute as unresolved. The newsroom should pull the full 8-K text (and any settlement/DPO agreement exhibit) to confirm the amount and status before updating live-371's status/timeline/summary. This is an SEC-filing primary source (Step 1D), not a docket-activity update, so it is queued here rather than written directly into js/data.js.",
+      "eventDate": "2026-12-11"
     }
   ]
 }

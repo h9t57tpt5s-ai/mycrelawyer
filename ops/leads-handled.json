@@ -2306,7 +2306,7 @@
     },
     "0002071778-26-000058:frmi-20260930.htm": {
       "at": "2026-11-13",
-      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Pe\u00f1a and Summers) is an equity/employment dispute with individual parties, not CRE"
+      "action": "skipped: Fermi Inc./Bayonne Plant Holding dispute is an equipment purchase-and-removal contract fight, not a commercial real estate matter on its face; other disclosed matter (Class B Unit Reclamation/Peña and Summers) is an equity/employment dispute with individual parties, not CRE"
     },
     "opinion:11060461": {
       "at": "2026-11-13",
@@ -2634,7 +2634,7 @@
     },
     "opinion:11064355": {
       "at": "2026-11-18",
-      "action": "skipped: borderline scope \u2014 DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
+      "action": "skipped: borderline scope — DTE Electric/Portside Solar v. St. Clair County, MI is a solar-energy-facility zoning preemption fight between a utility/solar developer and a county health department, not clearly a commercial real estate ownership/development/leasing dispute on its face; left out per CLAUDE.md borderline-scope rule"
     },
     "opinion:11065705": {
       "at": "2026-11-19",
@@ -2958,7 +2958,7 @@
     },
     "opinion:11067772": {
       "at": "2026-11-20",
-      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. \u2014 individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
+      "action": "skipped: not commercial real estate (Iseman v. Coffey County Board of Zoning Appeals, Kan. Ct. App. — individual landowners dispute over special-use permit for a deer hunting facility on agricultural land; individual parties on both sides, not a CRE matter on its face)"
     },
     "petition:https://www.courtlistener.com/docket/75149152/roque-estate-development-llc/": {
       "at": "2026-11-24",
@@ -4447,6 +4447,22 @@
     "beat:2026-12-12-06utc": {
       "at": "2026-12-12",
       "action": "06:00 UTC lending-and-distress beat (cloud routine, started ~06:07 UTC). Repo CLAUDE.md overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json for the local newsroom; no js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts written. Freshness floor: max(date) in js/data.js was 2026-12-10 (Thu), within the 2-weekday floor on Sat 2026-12-12 (only Fri elapsed) -- no fire-drill. Worked opinion-leads.json (12 unhandled of 40; 2 queued as leads, 1 duplicate CourtListener entry, 9 skipped as out-of-scope/residential/not-real-estate), fresh-filings.json (4 new Ch11 petitions, all skipped -- no coverage, two look like small residential properties), federal-suits.json (4 new filings, all skipped -- no coverage found via WebSearch), docket-activity.json (1 unhandled event for live-265, handled via ops/docket-activity-handled.json as a docket-text-only timeline addition -- no status/summary change). sec-litigation-leads.json and securities-suit-leads.json unchanged since the 2026-12-11 16:20 UTC pull, already fully worked by the 22:00 UTC run. Also ran a general lending/distress-beat WebSearch sweep plus one geographic-diversity search; see Step 5 report for results."
+    },
+    "opinion:11433169": {
+      "at": "2026-12-12",
+      "action": "lead queued in ops/digest-leads.json (KHLB Properties, LLC v. Fosco, LLC -- Kentucky Court of Appeals affirms receiver appointment, Kentucky Home Life Building foreclosure, Louisville)"
+    },
+    "opinion:11433170": {
+      "at": "2026-12-12",
+      "action": "duplicate of the same consolidated appeal already queued under opinion:11433169 (same opinion text, second docket entry for the companion appeal number)"
+    },
+    "0001437749-26-039502:clpr20261211_8k.htm": {
+      "at": "2026-12-12",
+      "action": "lead queued in ops/digest-leads.json (update to live-371 -- Clipper Realty 250 Livingston St. apparent DPO settlement)"
+    },
+    "beat:2026-12-12-12utc": {
+      "at": "2026-12-12",
+      "action": "12:00 UTC court-rulings beat (cloud routine, started ~12:08 UTC). Repo CLAUDE.md overrides the digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json for the local newsroom; no js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts written. Freshness floor: max(date) in js/data.js is 2026-12-10 (Thu); only Friday has elapsed as a weekday before today (Sat) -- within the 2-weekday floor, no fire-drill needed. Re-checked all lead sources by docket ID/key against this file: fresh-filings.json (12, 0 unhandled), federal-suits.json (184, 0 unhandled), securities-suit-leads.json (6, 0 unhandled) -- all already fully cleared by the 06:00 run today. opinion-leads.json (refreshed 10:47 UTC, 40 entries): 2 unhandled, both the same consolidated Kentucky Court of Appeals opinion under two docket IDs (11433169/11433170) -- KHLB Properties, LLC v. Fosco, LLC, Dec. 11, 2026, affirming a receiver's appointment in a $10.5-12.5M commercial foreclosure over the Kentucky Home Life Building in Louisville; confirmed by a secondary WDRB/Louisville Business First source identifying Fosco LLC's principal (Thrash Group) and the building. Queued as one lead (11433169); 11433170 recorded as duplicate. sec-litigation-leads.json (refreshed, 75 entries): 1 unhandled, Clipper Realty Inc.'s Dec. 11, 2026 8-K describing an apparent discounted-payoff settlement of the already-tracked live-371 250 Livingston Street foreclosure (receiver discharge, lis pendens cancellation, foreclosure discontinuance per the escrow mechanics). WebSearch found no secondary coverage of a Dec. 2026 settlement and the excerpt doesn't state the DPO amount or payment date, so queued as an update-lead for live-371 rather than edited into js/data.js directly (not a docket-activity-sourced update, so outside the Step 1C carve-out). docket-activity.json (71 dockets, re-checked for ruling:true entries and terminated dockets): 0 unhandled -- all 12 ruling entries and all terminated dockets already recorded; nothing to add as a timeline entry this run. Beat research (this run's focus: state supreme courts/courts of appeals/federal/business courts on leases, guaranties, foreclosure, liens, condemnation, zoning, tax appeals, property insurance, last 3 days): ~6 WebSearch rounds turned up nothing new and verifiable beyond the KHLB opinion already queued above -- general 'commercial real estate lawsuit ruling Dec 11 2026' and 'commercial landlord tenant lawsuit court of appeals Dec 2026' searches surfaced only undated or months-stale items (CBRE dual-representation dismissal, Wells Fargo v. JPMorgan $481M loan suit, East Harlem debt case, California/Indiana/Ontario appellate rulings from earlier in 2026). REIT securities sweep: confirmed Arbor Realty Trust's Nov. 9, 2026 shareholder suit is already live (live-394); no new REIT securities filing found. Step 1B geographic diversity: state tally confirms Vermont and North Dakota remain the only zero-count states; ran two targeted VT searches (general 'Vermont commercial real estate lawsuit developer landlord' and a follow-up on 'Vermont commercial foreclosure lawsuit 2026') -- the only substantive VT commercial matter found, Burlington v. BTC Mall Associates (CityPlace developers), was filed in September 2020 and reportedly settled years ago; a Hermitage Club ski-resort receivership/foreclosure also surfaced but with no confirmed 2026 filing date. Neither cleared the freshness bar; not queued. Two leads queued to ops/digest-leads.json this run."
     }
   }
 }
