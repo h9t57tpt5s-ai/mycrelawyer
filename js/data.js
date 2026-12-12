@@ -7605,7 +7605,8 @@ const RELAW_DATA = {
         { when: "November 19, 2026", label: "Court enters order on motion for relief from stay/co-debtor stay (docket entry 92)" },
         { when: "November 19, 2026", label: "Court enters order on the motion to use cash collateral (docket entry 93)" },
         { when: "November 19, 2026", label: "Court enters order on the motion to strike (docket entry 94)" },
-        { when: "November 19, 2026", label: "Court enters order on the motion to sell (docket entry 95)", current: true }
+        { when: "November 19, 2026", label: "Court enters order on the motion to sell (docket entry 95)" },
+        { when: "December 11, 2026", label: "Court enters order on motion for relief from stay/co-debtor stay (docket entry 112)", current: true }
       ]
     },
     {

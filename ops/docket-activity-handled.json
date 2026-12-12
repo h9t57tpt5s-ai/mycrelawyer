@@ -329,6 +329,11 @@
       "caseId": "live-333",
       "at": "2026-12-11",
       "action": "docket text only -- a second same-day docket entry (144) captioned \"Summary Judgment\" on the same docket as the already-handled entry 143 (Industrial Park Center LLC v. Great Northern Insurance Company, remand summary judgment ruling); WebSearch found no secondary reporting on either entry's outcome beyond the already-reported Oct. 16, 2026 Ninth Circuit remand. No separate timeline entry added since entry 143 already has one covering the Dec. 9, 2026 ruling; status/summary left unchanged because no source states who moved or how the court ruled on remand."
+    },
+    "74927117:112:2026-12-11:order on motion for relief from stay/co-debtor stay": {
+      "caseId": "live-265",
+      "at": "2026-12-12",
+      "action": "docket text only -- WebSearch found no secondary reporting on this Dec 11, 2026 order on the motion for relief from stay/co-debtor stay (entry 112); added a timeline entry restating the docket text without changing status or summary"
     }
   }
 }

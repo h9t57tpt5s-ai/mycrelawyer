@@ -10,6 +10,54 @@
       ],
       "why": "Four affiliated ownership entities (Arcolo Hackensack LLC, Sugensteve Hackensack LLC, Sugencole Hackensack LLC, Sugengran Hackensack LLC) that own the former Sears building at 440-68 Main Street in Hackensack, NJ filed suit in Bergen County Superior Court on Nov. 26, 2026 challenging the city's designation of the property as an 'area in need of redevelopment with condemnation,' arguing the building is economically viable and doesn't meet the legal standard for eminent domain, and that the city used the threat of condemnation to force private redevelopment. Not yet in js/data.js. This is a second round of litigation over the same property (a 2022 suit by a prior leaseholder/owner over zoning was separately settled with the city in January 2026), so a verifying session should confirm these are distinct plaintiffs/claims from that earlier case before writing it up.",
       "eventDate": "2026-11-26"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Dixon Management Group, LLC v. Glen Oaks SNF Realty, LLC (mechanic's-lien priority fight over a skilled nursing facility)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11433094/dixon-management-group-llc-v-glen-oaks-snf-realty-llc/",
+        "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf"
+      ],
+      "why": "Tennessee Court of Appeals opinion (Dec. 10, 2026, No. M2024-01631-COA-R3-CV, Bedford County Chancery Court) reversing and remanding a trial court's denial of a motion to intervene. Dixon Management Group, LLC (d/b/a SERVPRO of Belle Meade/West Nashville) recorded a mechanic's lien against Glen Oaks SNF Realty, LLC's property (a skilled nursing facility) for $344,280.11 in unpaid water-mitigation work, sued to enforce the lien, and won a default judgment giving its lien priority over a deed of trust held by Webster Financial Corporation f/k/a Sterling National Bank. Momentum III, LLC -- which says it is the real current beneficiary of that deed of trust -- moved to intervene after the property was slated for a lien-satisfaction sale, arguing the default judgment is void because it names the wrong party. The trial court denied intervention as untimely and found Momentum III lacked standing; the Court of Appeals reversed on both points and remanded. This is a primary-source court opinion (no secondary press coverage checked/found), significant to CRE lenders because it holds that an actual deed-of-trust beneficiary can intervene to challenge a lien-priority default judgment even after judgment and a scheduled sale, when it wasn't properly named as a party. Not yet in js/data.js.",
+      "eventDate": "2026-12-10"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC (commercial lease termination/notice-and-cure dispute)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11432379/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/",
+        "https://www.jud.ct.gov/external/supapp/Cases/AROap/AP243/AP243.390.pdf"
+      ],
+      "why": "Connecticut Appellate Court opinion (AC 47904, Dec. 8, 2026) in a commercial lease dispute. Nest Arts Factory, LLC (tenant) and two guarantors appealed a trial court judgment for landlord Langdon & Batcheller Lofts, LLC on its breach-of-contract counterclaim; the landlord cross-appealed a judgment against it for tortious interference with the tenant's business relationships. The Appellate Court held the trial court erred in finding for the landlord on the breach-of-contract counterclaim because the landlord's purported lease termination was ineffective -- the record didn't show the landlord complied with the lease's notice-and-cure provision before terminating. Primary-source court opinion (no secondary press coverage checked/found); relevant to commercial landlords and tenants on the consequences of skipping a lease's default-notice/cure-period procedure before terminating. Not yet in js/data.js.",
+      "eventDate": "2026-12-08"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Shanghai Commercial Bank Ltd. v. Yihe Forbes LLC (Mass. SJC upholds receiver's forced sale of defaulted industrial site)",
+      "urls": [
+        "https://www.mass.gov/doc/shanghai-community-bank-limited-v-yihe-forbes-llc-sjc-13879/download",
+        "https://hinshawlaw.com/en/insights/blogs/consumer-crossroads-where-financial-services-and-litigation-intersect/massachusetts-receivers-appointed-under-the-state-sanitary-code-need-not-maximize-sale-price"
+      ],
+      "why": "Massachusetts Supreme Judicial Court ruling (SJC-13879, Nov. 30, 2026) affirming a Sanitary Code receiver's forced sale of an 18-acre former industrial site (1 Forbes St. and 353/405/413 Crescent Ave., Chelsea, MA) for $8.36 million to Mass Audubon, after owner Yihe Forbes LLC defaulted on its loan from Shanghai Commercial Bank, Ltd. The SJC held the receiver's duty runs from the statute and appointment order rather than a separate duty to maximize sale price, and rejected the owner's argument that Sanitary Code receivers may be appointed only for residential property -- holding the statute reaches this commercial/industrial site. A verifying session should confirm whether any trade press covered the ruling and check the opinion itself for the loan amount and procedural history. Significant to CRE lenders and owners on receiver authority and duties in commercial loan defaults. Not yet in js/data.js.",
+      "eventDate": "2026-11-30"
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Sunflower Public Finance, LLC v. Double Bowler (foreclosure judgment against Wright State University's real estate arm)",
+      "urls": [
+        "https://www.daytondailynews.com/local/wright-states-real-estate-arm-sued-for-foreclosure-of-four-buildings/"
+      ],
+      "why": "Dayton Daily News coverage of a Greene County, Ohio Common Pleas Court case: Sunflower Public Finance, LLC sought (and per the WebSearch summary, won a roughly $10.77 million judgment on) foreclosure of a defaulted mortgage/bond against Double Bowler, the nonprofit real-estate arm tied to Wright State University, over four office buildings near the WSU campus (including 3100 Presidential Drive, Fairborn, OH). A receiver has operated the properties since September 2024; Sunflower alleges Double Bowler fell $10.56 million behind. The exact 2026 judgment date was not confirmed from available search snippets -- a verifying session with web access should pull the article and docket to confirm the judgment date and figures before publishing. Not yet in js/data.js.",
+      "eventDate": null
+    },
+    {
+      "found": "2026-12-12",
+      "title": "Colorado mechanic's-lien foreclosure, commercial property in Westminster, CO ($230,819)",
+      "urls": [
+        "https://businessden.com/the-docket-real-estate-lawsuit-roundup-for-12-3-26/"
+      ],
+      "why": "BusinessDen's 'The Docket' real-estate lawsuit roundup (Dec. 3, 2026 edition) reportedly lists a mechanic's-lien foreclosure filed Nov. 24, 2026 over $230,819 in unpaid work on a commercial property in Westminster, Colorado. The WebSearch summary could not directly retrieve the full article text to confirm the parties' names -- a verifying session with web access should open the BusinessDen roundup directly to get the case name, parties and docket before deciding whether to publish. Flagged mainly to serve the geographic-diversity goal (Colorado is underrepresented on the tracker). Not yet in js/data.js.",
+      "eventDate": "2026-11-24"
     }
   ]
 }
