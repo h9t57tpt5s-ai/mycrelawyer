@@ -31,6 +31,7 @@
   "jetall/croix properties": "/parties/jetall-croix-properties-lp.html",
   "zap realty": "/parties/zap-realty-corp.html",
   "lesam realty": "/parties/lesam-realty-llc.html",
+  "creative realty partners": "/parties/creative-realty-partners-inc.html",
   "state farm fire and casualty": "/parties/state-farm-fire-and-casualty-company.html",
   "aberdeen developers": "/parties/aberdeen-developers-llc.html",
   "byblos development": "/parties/byblos-development-inc.html",
@@ -60,6 +61,7 @@
   "principal financial group": "/parties/aberdeen-developers-llc.html",
   "oak tree executive center a": "/parties/t-mobile-central-llc.html",
   "endeavor real estate group": "/parties/endeavor-group-real-estate-llc.html",
+  "michaelson real estate group": "/parties/creative-realty-partners-inc.html",
   "first-citizens bank and trust": "/parties/byblos-development-inc.html",
   "redbird capital partners management": "/parties/cooperstown-properties-llc.html",
   "costar group": "/company-costar-group.html",
@@ -344,6 +346,18 @@
    {
     "name": "Lesam Realty LLC",
     "page": "/parties/lesam-realty-llc.html"
+   }
+  ],
+  "/federal-cases/creative-realty-partners-inc-v-michaelson-real-estate-group-llc-flmd-3-26-mc-00024.html": [
+   {
+    "name": "Creative Realty Partners Inc.",
+    "page": "/parties/creative-realty-partners-inc.html"
+   }
+  ],
+  "/federal-cases/creative-realty-partners-inc-v-michaelson-real-estate-group-llc-txnd-3-26-mc-00085.html": [
+   {
+    "name": "Creative Realty Partners Inc.",
+    "page": "/parties/creative-realty-partners-inc.html"
    }
   ],
   "/federal-cases/state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106.html": [
