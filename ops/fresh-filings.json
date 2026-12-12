@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-11T11:45:51+00:00",
+ "updatedAt": "2026-12-12T04:30:07+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Weisser Real Estate Holdings, LLC",
+   "court": "United States Bankruptcy Court, S.D. Florida.",
+   "courtId": "flsb",
+   "docketNumber": "26-26432",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75501589/weisser-real-estate-holdings-llc/",
+   "docketId": 75501589,
+   "slug": "weisser-real-estate-holdings-llc-flsb-26-26432",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "8825-27 Plum, LLC",
+   "court": "United States Bankruptcy Court, E.D. Louisiana",
+   "courtId": "laeb",
+   "docketNumber": "26-13085",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75501913/8825-27-plum-llc/",
+   "docketId": 75501913,
+   "slug": "8825-27-plum-llc-laeb-26-13085",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "763 East 217 St LLC",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-12901",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75497518/763-east-217-st-llc/",
+   "docketId": 75497518,
+   "slug": "763-east-217-st-llc-nysb-26-12901",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "1662 Hammersley Ave Corp.",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-12902",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75497609/1662-hammersley-ave-corp/",
+   "docketId": 75497609,
+   "slug": "1662-hammersley-ave-corp-nysb-26-12902",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Penthouse Real Estate LLC",
    "court": "United States Bankruptcy Court, E.D. New York",
@@ -88,61 +132,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75482120/414-w-ridgecrest-rd-llc/",
    "docketId": 75482120,
    "slug": "414-w-ridgecrest-rd-llc-arb-2-26-bk-12580",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "S.L.N.P. Properties, LLC",
-   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
-   "courtId": "paeb",
-   "docketNumber": "26-15169",
-   "dateFiled": "2026-12-07",
-   "docketUrl": "https://www.courtlistener.com/docket/75385519/slnp-properties-llc/",
-   "docketId": 75385519,
-   "slug": "s-l-n-p-properties-llc-paeb-26-15169",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Birmingham Real Property Development Inc",
-   "court": "United States Bankruptcy Court, N.D. Alabama",
-   "courtId": "alnb",
-   "docketNumber": "26-04067",
-   "dateFiled": "2026-12-07",
-   "docketUrl": "https://www.courtlistener.com/docket/75398181/birmingham-real-property-development-inc/",
-   "docketId": 75398181,
-   "slug": "birmingham-real-property-development-inc-alnb-26-04067",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "458 Bridgehampton Sag Harbor, LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "8-26-74733",
-   "dateFiled": "2026-12-07",
-   "docketUrl": "https://www.courtlistener.com/docket/75389698/458-bridgehampton-sag-harbor-llc/",
-   "docketId": 75389698,
-   "slug": "458-bridgehampton-sag-harbor-llc-nyeb-8-26-74733",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "275 HYW Holdings, LLC",
-   "court": "United States Bankruptcy Court, M.D. Florida",
-   "courtId": "flmb",
-   "docketNumber": "8:26-bk-11131",
-   "dateFiled": "2026-12-07",
-   "docketUrl": "https://www.courtlistener.com/docket/75398666/275-hyw-holdings-llc/",
-   "docketId": 75398666,
-   "slug": "275-hyw-holdings-llc-flmb-8-26-bk-11131",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "2727 Thompson Webb, LLC",
-   "court": "United States Bankruptcy Court, E.D. Pennsylvania",
-   "courtId": "paeb",
-   "docketNumber": "26-15167",
-   "dateFiled": "2026-12-07",
-   "docketUrl": "https://www.courtlistener.com/docket/75385163/2727-thompson-webb-llc/",
-   "docketId": 75385163,
-   "slug": "2727-thompson-webb-llc-paeb-26-15167",
    "type": "Chapter 11 petition"
   }
  ]

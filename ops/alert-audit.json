@@ -1,47 +1,42 @@
 {
  "ok": true,
- "generatedAt": "2026-12-11T11:45:52.562Z",
+ "generatedAt": "2026-12-12T04:30:09.401Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 610,
+   "stored": 627,
    "liveSince": "2026-09-19",
-   "lagSample": 610,
+   "lagSample": 627,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
   "hillsborough_fl": {
-   "stored": 76,
+   "stored": 73,
    "liveSince": "2026-09-20",
-   "lagSample": 76,
+   "lagSample": 73,
    "medianLagDays": 2,
    "p90LagDays": 2
   },
   "harris_jp_tx": {
-   "stored": 28,
+   "stored": 29,
    "liveSince": "2026-09-20",
-   "lagSample": 28,
+   "lagSample": 29,
    "medianLagDays": 2,
    "p90LagDays": 3
   },
   "sec_edgar": {
-   "stored": 188,
+   "stored": 205,
    "liveSince": "2026-09-19",
-   "lagSample": 188,
+   "lagSample": 205,
    "medianLagDays": 1,
    "p90LagDays": 2
   }
  },
  "byDay": {
-  "2026-11-11": {
-   "stored": 6,
-   "alerts": 0,
-   "emailed": 0
-  },
   "2026-11-12": {
-   "stored": 35,
+   "stored": 22,
    "alerts": 0,
    "emailed": 0
   },
@@ -187,6 +182,11 @@
   },
   "2026-12-11": {
    "stored": 47,
+   "alerts": 0,
+   "emailed": 0
+  },
+  "2026-12-12": {
+   "stored": 51,
    "alerts": 0,
    "emailed": 0
   }

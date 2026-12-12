@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-11T11:45:51+00:00",
+ "updatedAt": "2026-12-12T04:30:07+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "JEFFERSON REALTY LLC v. TOKIO MARINE SPECIALTY INSURANCE COMPANY",
+   "court": "District Court, D. New Jersey",
+   "courtId": "njd",
+   "docketNumber": "2:26-cv-15825",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75496718/jefferson-realty-llc-v-tokio-marine-specialty-insurance-company/",
+   "docketId": 75496718,
+   "suitNature": "",
+   "cause": "",
+   "slug": "jefferson-realty-llc-v-tokio-marine-specialty-insurance-company-njd-2-26-cv-15825",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "FOREST PARK PROPERTY OWNERS COOPERATIVE ASSOCIATION v. THE 3M COMPANY",
+   "court": "District Court, D. South Carolina",
+   "courtId": "scd",
+   "docketNumber": "2:26-cv-06337",
+   "dateFiled": "2026-12-11",
+   "docketUrl": "https://www.courtlistener.com/docket/75497418/forest-park-property-owners-cooperative-association-v-the-3m-company/",
+   "docketId": 75497418,
+   "suitNature": "",
+   "cause": "",
+   "slug": "forest-park-property-owners-cooperative-association-v-the-3m-company-scd-2-26-cv-06337",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Madison Square Garden Entertainment Corp. v. People for the Ethical Treatment of Animals, Inc.",
    "court": "District Court, S.D. New York",
@@ -16,6 +42,19 @@
    "type": "Federal civil case"
   },
   {
+   "caseName": "MCCAULEY PROPERTIES, LLC v. United States",
+   "court": "United States Court of Federal Claims",
+   "courtId": "uscfc",
+   "docketNumber": "1:26-cv-01939",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75496534/mccauley-properties-llc-v-united-states/",
+   "docketId": 75496534,
+   "suitNature": "",
+   "cause": "",
+   "slug": "mccauley-properties-llc-v-united-states-uscfc-1-26-cv-01939",
+   "type": "Federal civil case"
+  },
+  {
    "caseName": "Creative Realty Partners, Inc. v. Michaelson Real Estate Group, LLC",
    "court": "District Court, N.D. Texas",
    "courtId": "txnd",
@@ -26,6 +65,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "creative-realty-partners-inc-v-michaelson-real-estate-group-llc-txnd-3-26-mc-00085",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Creative Realty Partners Inc. v. Michaelson Real Estate Group, LLC",
+   "court": "District Court, M.D. Florida",
+   "courtId": "flmd",
+   "docketNumber": "3:26-mc-00024",
+   "dateFiled": "2026-12-10",
+   "docketUrl": "https://www.courtlistener.com/docket/75498668/creative-realty-partners-inc-v-michaelson-real-estate-group-llc/",
+   "docketId": 75498668,
+   "suitNature": "",
+   "cause": "",
+   "slug": "creative-realty-partners-inc-v-michaelson-real-estate-group-llc-flmd-3-26-mc-00024",
    "type": "Federal civil case"
   },
   {
