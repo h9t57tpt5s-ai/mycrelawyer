@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-11T07:16:39+00:00",
- "pagesChecked": 1068,
+ "generatedAt": "2026-12-12T07:13:12+00:00",
+ "pagesChecked": 1077,
  "pagesByFolder": {
   "root": 240,
-  "matters": 402,
-  "chapter-11": 247,
-  "federal-cases": 179
+  "matters": 403,
+  "chapter-11": 251,
+  "federal-cases": 183
  },
  "summary": {
   "zeroStatCounters": 0,
@@ -26,14 +26,14 @@
   "staleFeeds": 1
  },
  "freshness": {
-  "matters": 402,
+  "matters": 403,
   "newestMatterAdded": "2026-12-11",
-  "daysSinceNewestMatter": 0,
-  "ch11Petitions": 247,
-  "newestCh11Petition": "2026-12-10",
+  "daysSinceNewestMatter": 1,
+  "ch11Petitions": 251,
+  "newestCh11Petition": "2026-12-11",
   "daysSinceNewestCh11": 1,
-  "federalSuits": 180,
-  "newestFederalSuit": "2026-12-10",
+  "federalSuits": 184,
+  "newestFederalSuit": "2026-12-11",
   "daysSinceNewestSuit": 1
  },
  "findings": {
@@ -61,7 +61,7 @@
     "file": "ops/tx-foreclosures.json",
     "label": "Texas foreclosure-sale notices",
     "lastUpdated": "2026-11-12",
-    "daysStale": 29
+    "daysStale": 30
    }
   ]
  }

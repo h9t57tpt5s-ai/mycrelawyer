@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T07:16:39+00:00",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T07:13:12+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 822,
-    "googleLandings7": 254,
-    "visits28": 2115,
-    "visits7Adjusted": 822
+    "visits7": 941,
+    "googleLandings7": 280,
+    "visits28": 2230,
+    "visits7Adjusted": 951
    },
    "targets": {
     "visits7": 350,
@@ -34,9 +34,9 @@
     "signUps7": 8,
     "follows7": 1,
     "newsletterSignups7": 2,
-    "multiPageRate7": 0.0827,
+    "multiPageRate7": 0.0871,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0815,
+    "multiPageRate7Adjusted": 0.0873,
     "botFlaggedDays7": []
    },
    "targets": {
@@ -51,14 +51,14 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 17,
-    "freshSourcedMatters7": 13,
-    "medianDaysEventToAdded": 3,
-    "leadsReviewedTotal": 1080,
+    "sourcedMatters7": 18,
+    "freshSourcedMatters7": 14,
+    "medianDaysEventToAdded": 2.0,
+    "leadsReviewedTotal": 1112,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 134,
-    "leadsToMattersWindow7": 9,
-    "leadsToMattersRatio7": 0.0672
+    "leadsReviewedWindow7": 143,
+    "leadsToMattersWindow7": 7,
+    "leadsToMattersRatio7": 0.049
    },
    "targets": {
     "freshSourcedMatters7": 7,
@@ -72,14 +72,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.576,
+   "gap": 0.566,
    "metrics": {
     "version": "v4.3",
     "finalRangeHitRate": 0.531,
     "casesScored": 39,
     "medianBestGuessError": -0.008,
     "resultsGeneratedAt": "2026-09-26T05:11:43+00:00",
-    "calculatorViews7": 7
+    "calculatorViews7": 8
    },
    "targets": {
     "finalRangeHitRate": 0.75,
