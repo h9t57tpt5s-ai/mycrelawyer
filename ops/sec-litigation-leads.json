@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-11T16:20:47+00:00",
+ "updatedAt": "2026-12-12T10:06:05+00:00",
  "about": "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "0001437749-26-039502:clpr20261211_8k.htm",
+   "company": "Clipper Realty Inc.  (CLPR)",
+   "cik": "1649096",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-11",
+   "periodEnding": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr20261211_8k.htm",
+   "phrases": [
+    "foreclosure action"
+   ],
+   "excerpts": [
+    "The Lender will deliver into escrow (i) a release or satisfaction of the recorded Loan documents (or, at the Borrower\u2019s request, assignments of those documents without recourse or any representation or warranty), (ii) the original Note and allonges in the Lender\u2019s possession (or a lost note affidavit for any it does not hold), (iii) the documentation needed to discharge the receiver, cancel the lis pendens and discontinue the foreclosure action, and (iv) a notice terminating the deposit account control agreement for the restricted account. If there is a sale, financing, transfer, lease, license, occupancy agreement, conveyance or encumbrance of the Property or of any direct or indirect interest in the Borrower or any Guarantor following the date that is 6 months following the payment of the DPO that results in the receipt of net proceeds exceeding the sum of the DPO and certain costs and expenses incurred by the Borrower with respect to the Property and/or the related transaction, the Borrower is required to pay to the Lender an amount equal to such excess."
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-12"
+  },
   {
    "key": "0001628280-26-077489:freitxpantheracquisitionex.htm",
    "company": "Nuveen Farmland REIT",
