@@ -327,6 +327,14 @@
   // run. Fixed here too, reusing this IIFE's row()/esc() and RELAW_DATA.categories
   // (the live tracker category labels, same source scripts/prerender.ts's own
   // cat() helper reads) instead of a second copy of the same helpers.
+  // 2026-12-12: the radar "last generated" date here was shown as plain text
+  // with no staleness check, unlike alert-log.html's al-flagship-freshness
+  // table which already flags this exact field (radar.generated) past 2
+  // days old. Added the same threshold/color here so a silent radar-build
+  // failure shows on this subscription-facing page too, not only on
+  // alert-log.html. Not applied to the Bank CRE or Court Outcomes lines
+  // below: both refresh quarterly/periodically by design, so a 2-day
+  // threshold would mislabel normal data as stale.
   (function () {
     var radarEl = document.getElementById("cov-radar");
     var statesEl = document.getElementById("cov-radar-states");
@@ -398,7 +406,9 @@
         row("Texas foreclosure-sale postings", String(countOf("foreclosure")), "Bexar, Collin, Dallas, Fort Bend, Harris and Williamson counties only") +
         row("NYC recorded distress deeds", String(countOf("nyc")), "ACRIS; Manhattan and Brooklyn only so far &mdash; Queens, the Bronx and Staten Island are not yet covered") +
         "</tbody></table>";
-      statesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">Radar records exist in <strong>" + stateCount + " states, D.C. and Puerto Rico</strong> combined. Radar data last generated " + esc(String(radar.generated).slice(0, 10)) + ".</p>";
+      var radarDays = Math.round((Date.now() - new Date(String(radar.generated).slice(0, 10) + "T00:00:00Z").getTime()) / 86400000);
+      var radarStale = isFinite(radarDays) && radarDays > 2;
+      statesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">Radar records exist in <strong>" + stateCount + " states, D.C. and Puerto Rico</strong> combined. Radar data last generated " + esc(String(radar.generated).slice(0, 10)) + (radarStale ? " <span style=\"color:#b45309;\">&mdash; " + radarDays + " days ago, longer than usual</span>" : "") + ".</p>";
       bankEl.innerHTML = "<p style=\"font-size:14px; line-height:1.7; margin:0;\">Separately, <strong>" + bankData.banks.length + " FDIC-insured banks</strong> over $1 billion in assets with at least $100 million of commercial real estate loans are ranked every quarter (most recent: " + esc(bankData.quarter) + ", as of " + esc(bankData.asOf) + "); <strong>" + hot + " of them</strong> are both CRE-concentrated and 3%+ noncurrent. See <a href=\"bank-cre-stress.html\">Bank CRE Stress</a> for the full ranking.</p>";
     }).catch(function () { /* leave the prerendered card in place */ });
   })();

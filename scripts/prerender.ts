@@ -425,7 +425,9 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
       row("NYC recorded distress deeds", String(countOf("nyc")), "ACRIS; Manhattan and Brooklyn only so far &mdash; Queens, the Bronx and Staten Island are not yet covered") +
       `</tbody></table>`;
     h = fill(h, "cov-radar", table, f);
-    h = fill(h, "cov-radar-states", `<p style="font-size:14px; margin:0;">Radar records exist in <strong>${radarStates.size} states, D.C. and Puerto Rico</strong> combined. Radar data last generated ${esc(radar.generated.slice(0, 10))}.</p>`, f);
+    const radarDays = Math.round((Date.now() - new Date(`${radar.generated.slice(0, 10)}T00:00:00Z`).getTime()) / 86400000);
+    const radarStale = Number.isFinite(radarDays) && radarDays > 2;
+    h = fill(h, "cov-radar-states", `<p style="font-size:14px; margin:0;">Radar records exist in <strong>${radarStates.size} states, D.C. and Puerto Rico</strong> combined. Radar data last generated ${esc(radar.generated.slice(0, 10))}${radarStale ? ` <span style="color:#b45309;">&mdash; ${radarDays} days ago, longer than usual</span>` : ""}.</p>`, f);
     h = fill(h, "cov-bank", `<p style="font-size:14px; line-height:1.7; margin:0;">Separately, <strong>${bankData.banks.length} FDIC-insured banks</strong> over $1 billion in assets with at least $100 million of commercial real estate loans are ranked every quarter (most recent: ${esc(bankData.quarter)}, as of ${esc(bankData.asOf)}); <strong>${hot} of them</strong> are both CRE-concentrated and 3%+ noncurrent. See <a href="bank-cre-stress.html">Bank CRE Stress</a> for the full ranking.</p>`, f);
     await Deno.writeTextFile(f, h); written.push(f);
   } catch { /* radar or bank-cre data not present in this checkout */ }
