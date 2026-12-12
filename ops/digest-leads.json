@@ -2,6 +2,16 @@
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
   "leads": [
     {
+      "found": "2026-12-12",
+      "title": "UPDATE to live-422: federal judge denies AVAIO/ADP Little Rock Data Hub's preliminary injunction against Pulaski County's data center ordinance",
+      "urls": [
+        "https://katv.com/news/judge-denies-data-center-developers-request-to-block-new-pulaski-co-regulations",
+        "https://www.arkansasbusiness.com/article/data-center-files-federal-suit-against-pulaski-county/"
+      ],
+      "why": "This is an update to the already-tracked matter live-422 (ADP Little Rock Data Hub LLC v. Pulaski County), not a new matter. KATV reports U.S. District Judge Lee P. Rudofsky (E.D. Ark.) denied ADP Little Rock Data Hub LLC's (AVAIO Digital Partners affiliate) motion for a preliminary injunction on Monday, Dec. 7, 2026, finding the company had not shown irreparable harm from Pulaski County's new data-center ordinance -- noting AVAIO had already secured all final county approvals for its existing project before the ordinance took effect, and that it could seek another injunction motion on that basis. The underlying case (challenging the ordinance as intruding on federal authority over interstate electrical transmission/commerce) continues on an expedited schedule, with discovery capped at three months and trial expected June/July 2027. A separate order in the same ruling also denied incoming County Judge Wendell Griffen's bid to join the suit (not news -- this was already captured in live-422's Nov. 17 timeline entry). This run found this via its own beat research (leasing/zoning), not via ops/docket-activity.json's tracker feed, so per CLAUDE.md it is queued here rather than edited directly into live-422 -- add a timeline entry (when: 'December 7, 2026', label describing the injunction denial, current: true), remove current from the Nov. 17 entry, and add a sentence to the summary. Status should probably stay 'pending' (the underlying ordinance challenge is unresolved; only the injunction request was denied) unless the newsroom's own read of the order concludes otherwise.",
+      "eventDate": "2026-12-07"
+    },
+    {
       "found": "2026-12-11",
       "title": "Arcolo Hackensack LLC, et al. v. City of Hackensack (former Sears building eminent domain suit)",
       "urls": [
