@@ -3036,6 +3036,23 @@
       "baseline": 7,
       "checkAfter": "2026-12-19",
       "status": "watching"
+    },
+    {
+      "id": "imp-130",
+      "date": "2026-12-12",
+      "track": "subscription",
+      "title": "coverage.html: flag the Distress Radar \"last generated\" date as stale past 2 days (checklist item 4)",
+      "why": "Every scored goal already had an open watching experiment covering its behind metrics today (calculator: imp-115/118/123/126/129; conversion: imp-116/127; traffic: imp-113/117; news: imp-110/119), so per the one-open-experiment-per-goal rule this run worked subscription checklist item 4 instead. alert-log.html already flags js/radar-data.json.generated as stale past 2 days (al-flagship-freshness); coverage.html cov-radar-states showed the identical field as plain text with no staleness check, so a silent radar-build failure would not show on this page.",
+      "files": [
+        "scripts/prerender.ts",
+        "coverage.html"
+      ],
+      "commit": "0f6e9c382f50b6db8525c17cb2e51db6c4890b23",
+      "metric": "n/a (subscription checklist item, not a goals.json number; judged by whether the staleness flag renders correctly and matches alert-log.html if/when radar-data.json ever goes stale)",
+      "window": "next run",
+      "baseline": "radar.generated = 2026-12-12 (0 days stale) at time of change",
+      "checkAfter": "2026-12-13",
+      "status": "watching"
     }
   ]
 }
