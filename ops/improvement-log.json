@@ -3020,6 +3020,22 @@
       "baseline": "n/a",
       "checkAfter": "2026-12-11",
       "status": "helped"
+    },
+    {
+      "id": "imp-129",
+      "date": "2026-12-12",
+      "track": "calculator",
+      "title": "Add a 5th worked example (eminent domain) to case-valuation-worked-examples.html",
+      "why": "No watching entry had a checkAfter on or before today (earliest open is imp-102, 2026-12-13), so nothing to judge this run. goal_scoreboard.py mostBehind: calculator (gap 0.576), conversion (0.25), traffic/news on track; subscription not numeric. Last 2 log entries (imp-127 conversion, imp-128 traffic) excluded both from the last-2-runs tiebreak, leaving calculator as the correct pick. site_audit.py showed no breakage to fix first. Within calculator, the backlog (G2) already called the 'add one more inbound link to case-valuation.html' lever exhausted (imp-059/073/089 all no-clear-effect; imp-126 reopened it once more on 2026-12-10 as a flagged exception) -- the content/examples branch (adding worked examples) is the other live, not-yet-exhausted lever, already used by imp-118 and imp-123 to add 2 of the page's 4 examples. Added a 5th example for eminent-domain (previously uncovered of the 8 calculator categories), reusing an already-published, already-verified v4.3 backtest case -- Piedmont Natural Gas Co. v. BlueRoad Fontanel, LLC (Tenn. Ct. App., decided 2026-04-01) -- whose figures and outcome are already public via js/backtest-results-data.js and case-valuation-calibration.html, so no new research or sourcing risk. This case is also the page's first 'hit' example (actual $13,896,800 landed inside the predicted range, ~2% from the best-guess), balancing the first four examples, which were all chosen to show the range missing. Updated the page's 'four'->'five' copy throughout (meta/og/twitter description, schema description, lede, intro card). Validated before committing: HTML tag-balance check passed, scripts/check_case_fields.py OK, scripts/site_audit.py showed no regression (missingDescription 3 and staleFeeds 1 unchanged pre-existing gaps, all other counters still 0) -- noted and reverted an incidental ops/metrics/goals.json diff from running goal_scoreboard.py for inspection (today's real 14:41 UTC metrics job hadn't run yet) so it wasn't committed under this change.",
+      "files": [
+        "case-valuation-worked-examples.html"
+      ],
+      "commit": "4a09d77b61bcb4c7afe343e757184491eaa05fe8",
+      "metric": "ops/metrics/goals.json goals.calculator.metrics.calculatorViews7",
+      "window": "7-day",
+      "baseline": 7,
+      "checkAfter": "2026-12-19",
+      "status": "watching"
     }
   ]
 }
