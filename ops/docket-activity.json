@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11T02:48:05+00:00",
+ "updatedAt": "2026-12-12T02:40:40+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 25,
+ "requestsUsed": 24,
  "errors": [],
  "dockets": {
   "14669317": {
@@ -583,6 +583,13 @@
   "69929611": {
    "entries": [
     {
+     "date": "2026-12-11",
+     "number": null,
+     "text": "Text Order AND ~Util - Set Hearings",
+     "url": "https://www.courtlistener.com/docket/69929611/platkin-v-realpage-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-01",
      "number": 271,
      "text": "Notice (Other)",
@@ -630,13 +637,6 @@
      "text": "Order",
      "url": "https://www.courtlistener.com/docket/69929611/265/platkin-v-realpage-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-13",
-     "number": 264,
-     "text": "Letter",
-     "url": "https://www.courtlistener.com/docket/69929611/264/platkin-v-realpage-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -646,7 +646,7 @@
    "docketNumber": "2:25-cv-03057",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69929611/platkin-v-realpage-inc/",
-   "lastEntryDate": "2026-12-01"
+   "lastEntryDate": "2026-12-11"
   },
   "70189262": {
    "entries": [
@@ -741,6 +741,13 @@
   "70867976": {
    "entries": [
     {
+     "date": "2026-12-11",
+     "number": 102,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/70867976/102/fannie-mae-v-reserve-apartments-ltd/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-03",
      "number": 101,
      "text": "Order",
@@ -797,7 +804,7 @@
    "docketNumber": "1:25-cv-01510",
    "dateTerminated": "2026-04-14",
    "url": "https://www.courtlistener.com/docket/70867976/fannie-mae-v-reserve-apartments-ltd/",
-   "lastEntryDate": "2026-12-03"
+   "lastEntryDate": "2026-12-11"
   },
   "71746386": {
    "entries": [
@@ -1289,6 +1296,13 @@
   "73509496": {
    "entries": [
     {
+     "date": "2026-12-11",
+     "number": 40,
+     "text": "Notice (Other)",
+     "url": "https://www.courtlistener.com/docket/73509496/40/thor-equities-llc-v-city-of-urbana-ohio/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-08",
      "number": 39,
      "text": "Amend/Correct",
@@ -1310,7 +1324,7 @@
    "docketNumber": "3:26-cv-00196",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73509496/thor-equities-llc-v-city-of-urbana-ohio/",
-   "lastEntryDate": "2026-12-08"
+   "lastEntryDate": "2026-12-11"
   },
   "73568530": {
    "entries": [
@@ -1914,6 +1928,34 @@
   "74914151": {
    "entries": [
     {
+     "date": "2026-12-11",
+     "number": 239,
+     "text": "Notice (generic)",
+     "url": "https://www.courtlistener.com/docket/74914151/239/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-11",
+     "number": 238,
+     "text": "Employ",
+     "url": "https://www.courtlistener.com/docket/74914151/238/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-11",
+     "number": 237,
+     "text": "Employ",
+     "url": "https://www.courtlistener.com/docket/74914151/237/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-11",
+     "number": 236,
+     "text": "Employ",
+     "url": "https://www.courtlistener.com/docket/74914151/236/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-10",
      "number": 235,
      "text": "Certificate of no objection",
@@ -1940,34 +1982,6 @@
      "text": "Notice of hearing",
      "url": "https://www.courtlistener.com/docket/74914151/231/american-hospitality-properties-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 230,
-     "text": "Certificate of service",
-     "url": "https://www.courtlistener.com/docket/74914151/230/american-hospitality-properties-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 229,
-     "text": "Certificate of service",
-     "url": "https://www.courtlistener.com/docket/74914151/229/american-hospitality-properties-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": null,
-     "text": "Meeting of creditors held",
-     "url": "https://www.courtlistener.com/docket/74914151/american-hospitality-properties-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-30",
-     "number": 228,
-     "text": "Certificate of service",
-     "url": "https://www.courtlistener.com/docket/74914151/228/american-hospitality-properties-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1977,7 +1991,7 @@
    "docketNumber": "26-80071",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74914151/american-hospitality-properties-reit-inc/",
-   "lastEntryDate": "2026-12-10"
+   "lastEntryDate": "2026-12-11"
   },
   "74922581": {
    "entries": [
@@ -2050,6 +2064,20 @@
   "74927117": {
    "entries": [
     {
+     "date": "2026-12-11",
+     "number": 113,
+     "text": "Order on Motion to Strike",
+     "url": "https://www.courtlistener.com/docket/74927117/113/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-11",
+     "number": 112,
+     "text": "Order on Motion For Relief From Stay/Co-Debtor Stay",
+     "url": "https://www.courtlistener.com/docket/74927117/112/southbridge-associates-llc/",
+     "ruling": true
+    },
+    {
      "date": "2026-12-10",
      "number": 111,
      "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
@@ -2090,20 +2118,6 @@
      "text": "Certificate of Service",
      "url": "https://www.courtlistener.com/docket/74927117/106/southbridge-associates-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 105,
-     "text": "Certificate of Service",
-     "url": "https://www.courtlistener.com/docket/74927117/105/southbridge-associates-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 104,
-     "text": "Certificate of Service",
-     "url": "https://www.courtlistener.com/docket/74927117/104/southbridge-associates-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2113,7 +2127,7 @@
    "docketNumber": "26-41208",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74927117/southbridge-associates-llc/",
-   "lastEntryDate": "2026-12-10"
+   "lastEntryDate": "2026-12-11"
   },
   "74945850": {
    "entries": [
@@ -2428,6 +2442,19 @@
   }
  },
  "events": [
+  {
+   "key": "74927117:112:2026-12-11:order on motion for relief from stay/co-debtor stay",
+   "docketId": "74927117",
+   "caseIds": [
+    "live-265"
+   ],
+   "date": "2026-12-11",
+   "kind": "ruling",
+   "text": "Order on Motion For Relief From Stay/Co-Debtor Stay",
+   "entry": 112,
+   "url": "https://www.courtlistener.com/docket/74927117/112/southbridge-associates-llc/",
+   "firstSeen": "2026-12-12"
+  },
   {
    "key": "63600354:143:2026-12-09:summary judgment",
    "docketId": "63600354",
