@@ -139,9 +139,10 @@ function pageHtml(p: typeof PAGES[number]): { file: string; html: string } {
   const title = `What Is a ${titleCase((p as { titleNoun?: string }).titleNoun || p.noun)} Worth?`;
   const desc = `How damages are measured in a ${p.noun}, what drives the number, and how CREdocket's free calculator did on real cases with known outcomes. Estimate your own dispute.`;
   const qs = (questions[p.cat] || []).slice(0, 10);
+  const liveNote = LIVE !== VERSION ? `; the live tool is now ${LIVE}` : "";
   const statLine = stat && stat.finalScorable
-    ? `In CREdocket's published backtest (${VERSION}), the calculator's range contained the final outcome in ${stat.finalHits} of ${stat.finalScorable} ${p.noun} cases, and in ${overall.finalHits} of ${overall.finalScorable} cases across all categories.`
-    : `The published backtest (${VERSION}) has no scored ${p.noun} case yet; across all categories the calculator's range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} cases.`;
+    ? `In CREdocket's published backtest (${VERSION}${liveNote}), the calculator's range contained the final outcome in ${stat.finalHits} of ${stat.finalScorable} ${p.noun} cases, and in ${overall.finalHits} of ${overall.finalScorable} cases across all categories.`
+    : `The published backtest (${VERSION}${liveNote}) has no scored ${p.noun} case yet; across all categories the calculator's range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} cases.`;
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", headline: title, description: desc, url, author: { "@type": "Organization", name: "CREdocket", url: SITE },
       publisher: { "@type": "Organization", name: "CREdocket", url: SITE } },
