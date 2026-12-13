@@ -12,36 +12,6 @@
       "eventDate": "2026-12-07"
     },
     {
-      "found": "2026-12-11",
-      "title": "Arcolo Hackensack LLC, et al. v. City of Hackensack (former Sears building eminent domain suit)",
-      "urls": [
-        "https://www.aol.com/news/former-sears-building-hackensack-sparks-185353034.html",
-        "https://www.yahoo.com/news/articles/n-j-city-wants-turn-145610239.html"
-      ],
-      "why": "Four affiliated ownership entities (Arcolo Hackensack LLC, Sugensteve Hackensack LLC, Sugencole Hackensack LLC, Sugengran Hackensack LLC) that own the former Sears building at 440-68 Main Street in Hackensack, NJ filed suit in Bergen County Superior Court on Nov. 26, 2026 challenging the city's designation of the property as an 'area in need of redevelopment with condemnation,' arguing the building is economically viable and doesn't meet the legal standard for eminent domain, and that the city used the threat of condemnation to force private redevelopment. Not yet in js/data.js. This is a second round of litigation over the same property (a 2022 suit by a prior leaseholder/owner over zoning was separately settled with the city in January 2026), so a verifying session should confirm these are distinct plaintiffs/claims from that earlier case before writing it up.",
-      "eventDate": "2026-11-26"
-    },
-    {
-      "found": "2026-12-12",
-      "title": "Dixon Management Group, LLC v. Glen Oaks SNF Realty, LLC (mechanic's-lien priority fight over a skilled nursing facility)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11433094/dixon-management-group-llc-v-glen-oaks-snf-realty-llc/",
-        "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf"
-      ],
-      "why": "Tennessee Court of Appeals opinion (Dec. 10, 2026, No. M2024-01631-COA-R3-CV, Bedford County Chancery Court) reversing and remanding a trial court's denial of a motion to intervene. Dixon Management Group, LLC (d/b/a SERVPRO of Belle Meade/West Nashville) recorded a mechanic's lien against Glen Oaks SNF Realty, LLC's property (a skilled nursing facility) for $344,280.11 in unpaid water-mitigation work, sued to enforce the lien, and won a default judgment giving its lien priority over a deed of trust held by Webster Financial Corporation f/k/a Sterling National Bank. Momentum III, LLC -- which says it is the real current beneficiary of that deed of trust -- moved to intervene after the property was slated for a lien-satisfaction sale, arguing the default judgment is void because it names the wrong party. The trial court denied intervention as untimely and found Momentum III lacked standing; the Court of Appeals reversed on both points and remanded. This is a primary-source court opinion (no secondary press coverage checked/found), significant to CRE lenders because it holds that an actual deed-of-trust beneficiary can intervene to challenge a lien-priority default judgment even after judgment and a scheduled sale, when it wasn't properly named as a party. Not yet in js/data.js.",
-      "eventDate": "2026-12-10"
-    },
-    {
-      "found": "2026-12-12",
-      "title": "Nest Arts Factory, LLC v. Langdon & Batcheller Lofts, LLC (commercial lease termination/notice-and-cure dispute)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11432379/nest-arts-factory-llc-v-langdon-batcheller-lofts-llc/",
-        "https://www.jud.ct.gov/external/supapp/Cases/AROap/AP243/AP243.390.pdf"
-      ],
-      "why": "Connecticut Appellate Court opinion (AC 47904, Dec. 8, 2026) in a commercial lease dispute. Nest Arts Factory, LLC (tenant) and two guarantors appealed a trial court judgment for landlord Langdon & Batcheller Lofts, LLC on its breach-of-contract counterclaim; the landlord cross-appealed a judgment against it for tortious interference with the tenant's business relationships. The Appellate Court held the trial court erred in finding for the landlord on the breach-of-contract counterclaim because the landlord's purported lease termination was ineffective -- the record didn't show the landlord complied with the lease's notice-and-cure provision before terminating. Primary-source court opinion (no secondary press coverage checked/found); relevant to commercial landlords and tenants on the consequences of skipping a lease's default-notice/cure-period procedure before terminating. Not yet in js/data.js.",
-      "eventDate": "2026-12-08"
-    },
-    {
       "found": "2026-12-12",
       "title": "Shanghai Commercial Bank Ltd. v. Yihe Forbes LLC (Mass. SJC upholds receiver's forced sale of defaulted industrial site)",
       "urls": [
@@ -68,16 +38,6 @@
       ],
       "why": "BusinessDen's 'The Docket' real-estate lawsuit roundup (Dec. 3, 2026 edition) reportedly lists a mechanic's-lien foreclosure filed Nov. 24, 2026 over $230,819 in unpaid work on a commercial property in Westminster, Colorado. The WebSearch summary could not directly retrieve the full article text to confirm the parties' names -- a verifying session with web access should open the BusinessDen roundup directly to get the case name, parties and docket before deciding whether to publish. Flagged mainly to serve the geographic-diversity goal (Colorado is underrepresented on the tracker). Not yet in js/data.js.",
       "eventDate": "2026-11-24"
-    },
-    {
-      "found": "2026-12-12",
-      "title": "KHLB Properties, LLC v. Fosco, LLC (Kentucky Court of Appeals affirms receiver appointment, Kentucky Home Life Building foreclosure)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11433169/khlb-properties-llc-v-fosco-llc/",
-        "https://www.wdrb.com/news/historic-kentucky-home-life-building-sold-at-auction-for-nearly-5-million/article_add75da2-da90-4473-b6a5-37ad050a79d4.html"
-      ],
-      "why": "Kentucky Court of Appeals opinion (Dec. 11, 2026, consolidated Appeal Nos. 2025-CA-1018-MR and 2025-CA-1241-MR, Jefferson Circuit Court Action No. 24-CI-008894) affirming two orders in a commercial mortgage foreclosure: a July 14, 2025 order appointing a receiver, and an August 28, 2025 order denying KHLB's motion to set that aside. KHLB Properties, LLC owned the historic Kentucky Home Life Building at 237-247 South Fifth Street in downtown Louisville. B1Bank made two promissory notes to KHLB totaling $10.5 million (2021 and 2022), secured by mortgages on the property; B1Bank later transferred the notes and liens to Fosco, LLC (tied to Mississippi-based Thrash Group), which sued to foreclose on Dec. 12, 2024 after KHLB defaulted. Fosco said KHLB owed about $12.5 million including interest and fees and sought a receiver, citing the building's deteriorating condition and a lien from Louisville Metro code enforcement; the circuit court appointed Brian Puryear of PDG Realty as receiver. KHLB's appeal argued the court lacked personal jurisdiction (it says it is a Delaware LLC, not the Texas LLC the complaint named) and that it never got proper notice of the receiver motion; the Court of Appeals rejected both arguments and affirmed. WDRB/Louisville Business First separately reported the building was sold at auction to Thrash Group for $4.67 million, which appears related to this receivership but whose exact connection to the case was not independently confirmed from available search results -- the newsroom should check the docket for a sale order before tying the two together. This is a primary-source published opinion (no additional outcome-stage press coverage checked beyond the auction-sale story). Not yet in js/data.js.",
-      "eventDate": "2026-12-11"
     },
     {
       "found": "2026-12-12",

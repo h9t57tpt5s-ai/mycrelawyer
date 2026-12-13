@@ -1409,6 +1409,38 @@
      "https://storage.courtlistener.com/pdf/2026/12/10/investment_holdings_l.l.c._versus_the_parish_of_jefferson_the_jefferson.pdf"
     ]
    }
+  },
+  "live-494": {
+   "verifiedOn": "2026-12-13",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/11/khlb_properties_llc_v._fosco_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/11/khlb_properties_llc_v._fosco_llc.pdf"
+   ],
+   "quotes": 21,
+   "confirmedByChecker": 21,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/11/khlb_properties_llc_v._fosco_llc.pdf"
+    ]
+   }
+  },
+  "live-495": {
+   "verifiedOn": "2026-12-13",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf"
+   ],
+   "quotes": 24,
+   "confirmedByChecker": 23,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf"
+    ]
+   }
   }
  }
 }

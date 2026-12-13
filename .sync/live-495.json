@@ -1,0 +1,22 @@
+{
+ "id": "live-495",
+ "title": "Dixon Management Group, LLC v. Glen Oaks SNF Realty, LLC: Tennessee Court of Appeals Lets Deed-of-Trust Assignee Intervene Against Lien-Priority Default Judgment",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-12-10",
+ "jurisdiction": "Court of Appeals of Tennessee at Nashville (appeal from Bedford County Chancery Court)",
+ "state": "TN",
+ "amount": "$344,280.11 lien claim; deed of trust securing an $18,000,000.00 loan",
+ "source": "live",
+ "source_url": "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf",
+ "summary": "On December 10, 2026, the Court of Appeals of Tennessee reversed a Bedford County Chancery Court order denying Momentum III, LLC's motion to intervene in a lien-enforcement suit brought by Dixon Management Group, LLC against property owner Glen Oaks SNF Realty, LLC. A default judgment had held Dixon's lien superior to a deed of trust that Momentum says it now holds. The appeals court held Momentum's motion was timely and that it claimed a substantial interest in the property, and remanded.",
+ "significance": "The court allowed a deed-of-trust assignee to intervene after a default judgment and an attempted sheriff's sale, where its assignor had not been a party and it moved less than a month after actual notice of the judgment. The court did not decide the priority of the liens or whether the default judgment must be set aside.",
+ "judge": "J. Steven Stafford",
+ "tags": [
+  "lien priority",
+  "deed of trust",
+  "intervention",
+  "tennessee",
+  "default judgment"
+ ]
+}

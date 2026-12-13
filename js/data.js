@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-11",
+  lastUpdatedDate: "2026-12-13",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16520,6 +16520,87 @@ const RELAW_DATA = {
         { when: "February 15, 2024", label: "Investment Holdings files a petition appealing the Council's decision" },
         { when: "September 26, 2025", label: "Trial court sustains the Parish's exception of no cause of action and dismisses the amended petition with prejudice" },
         { when: "December 10, 2026", label: "Louisiana Fifth Circuit reverses and remands for further proceedings", current: true }
+      ]
+    },
+    {
+      id: "live-494",
+      seoTitle: "Kentucky Home Life Building, Louisville: Receivership Upheld",
+      seoDescription: "Kentucky Court of Appeals affirms a receiver for the Kentucky Home Life Building in Louisville in FOSCO, LLC's foreclosure against KHLB Properties, LLC.",
+      property: {"name": "Kentucky Home Life Building", "address": "239 South Fifth Street", "city": "Louisville", "state": "KY"},
+      addedDate: "2026-12-13",
+      title: "KHLB Properties, LLC v. FOSCO, LLC: Kentucky Court of Appeals Upholds Receiver for Louisville's Kentucky Home Life Building in Foreclosure",
+      brief: "Kentucky's Court of Appeals affirmed a receivership over the Kentucky Home Life Building on Fifth Street in Louisville, sought by FOSCO, LLC, which claims owner KHLB Properties, LLC owes about $12.5 million on two notes.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-11",
+      jurisdiction: "Kentucky Court of Appeals (appeal from Jefferson Circuit Court)",
+      state: "KY",
+      amount: "About $12.5 million claimed on two promissory notes",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/11/khlb_properties_llc_v._fosco_llc.pdf",
+      summary: "On December 11, 2026, the Kentucky Court of Appeals affirmed a Jefferson Circuit Court order appointing a receiver for property owned by KHLB Properties, LLC, including the Kentucky Home Life Building, in a foreclosure brought by FOSCO, LLC. It also affirmed the circuit court's refusal to rule on KHLB's motion to set the appointment aside once KHLB had appealed. The court rejected KHLB's arguments that errors in the complaint about its state of organization and the property's address defeated jurisdiction and notice.",
+      significance: "The court upheld a receiver appointed on a lender's motion, for a building that a news report in the record described as vacant, after the trial court had denied that lender's default judgment motion over missing assignment documents. It also held that misstating the borrower's state of organization was a nonjurisdictional error where the borrower was correctly named and served through its registered agent.",
+      body: [
+        "According to the opinion, KHLB Properties, LLC signed an $8.5 million promissory note to B1Bank on November 3, 2021, and a $2 million note on November 17, 2022, both secured by mortgages on its property at 237-247 South Fifth Street in Louisville. The opinion says the action's primary focus is the Kentucky Home Life Building, whose actual address is 239 South Fifth Street. The opinion says B1Bank purportedly transferred the notes and liens to FOSCO, LLC and KHLB purportedly defaulted, and that FOSCO then filed a foreclosure action in Jefferson Circuit Court on December 12, 2024. KHLB did not appear, and the court denied FOSCO's motion for default judgment after a master commissioner concluded FOSCO had not supplied documents establishing the assignment.",
+        "FOSCO then moved for a receiver, claiming KHLB owed approximately $12.5 million on the notes plus interest and attorney's fees, that KHLB had ceased operations, and that the property was in danger of deterioration. KHLB did not respond, and the circuit court appointed a receiver on July 14, 2025. KHLB then moved to set the order aside, arguing that the complaint described it as a Texas company when it is a Delaware company, so it was never properly named or served, and that it never received proper notice of the receiver motion. On appeal it also argued the complaint misstated the property's address. On August 28, 2025, the circuit court denied that motion, concluding KHLB's notice of appeal had divested it of authority to rule.",
+        "In an opinion by Judge Jeff S. Taylor, the Court of Appeals affirmed both orders. It held the place-of-incorporation mistake was a nonjurisdictional descriptive error because KHLB was correctly named and served through its registered agent, and that the address error did not deprive KHLB of notice because both addresses fall in the same mortgaged block. The court found FOSCO appeared to hold the two mortgage liens, and that unrefuted evidence, including a news article FOSCO attached reporting metal theft and a gas leak at the building, showed the property was in danger of being materially affected."
+      ],
+      tags: ["receivership", "foreclosure", "louisville", "kentucky", "commercial mortgage"],
+      parties: [
+        { name: "KHLB Properties, LLC", role: "Appellant/Borrower" },
+        { name: "FOSCO, LLC", role: "Appellee/Lender" },
+        { name: "B1Bank", role: "Original lender" }
+      ],
+      judge: "Jeff S. Taylor",
+      amountUsd: null,
+      timeline: [
+        { when: "November 3, 2021", label: "KHLB signs $8.5 million note to B1Bank, secured by a mortgage on the property" },
+        { when: "November 17, 2022", label: "KHLB signs second note, for $2 million, to B1Bank" },
+        { when: "December 12, 2024", label: "FOSCO files foreclosure action in Jefferson Circuit Court" },
+        { when: "July 14, 2025", label: "Circuit court appoints a receiver on FOSCO's motion" },
+        { when: "August 28, 2025", label: "Circuit court denies KHLB's motion to set the appointment aside, citing the pending appeal" },
+        { when: "December 11, 2026", label: "Kentucky Court of Appeals affirms both orders", current: true }
+      ]
+    },
+    {
+      id: "live-495",
+      seoTitle: "Bedford County, Tenn. Lien Fight: Loan Assignee May Intervene",
+      seoDescription: "Tennessee Court of Appeals reverses a Bedford County ruling, letting Momentum III, LLC challenge a default judgment that ranked Dixon Management's lien first.",
+      addedDate: "2026-12-13",
+      title: "Dixon Management Group, LLC v. Glen Oaks SNF Realty, LLC: Tennessee Court of Appeals Lets Deed-of-Trust Assignee Intervene Against Lien-Priority Default Judgment",
+      brief: "Tennessee's Court of Appeals reversed a Bedford County ruling that barred Momentum III, LLC, assignee of a deed of trust, from intervening to challenge a default judgment giving a repair contractor's $344,280.11 lien priority.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-10",
+      jurisdiction: "Court of Appeals of Tennessee at Nashville (appeal from Bedford County Chancery Court)",
+      state: "TN",
+      amount: "$344,280.11 lien claim; deed of trust securing an $18,000,000.00 loan",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf",
+      summary: "On December 10, 2026, the Court of Appeals of Tennessee reversed a Bedford County Chancery Court order denying Momentum III, LLC's motion to intervene in a lien-enforcement suit brought by Dixon Management Group, LLC against property owner Glen Oaks SNF Realty, LLC. A default judgment had held Dixon's lien superior to a deed of trust that Momentum says it now holds. The appeals court held Momentum's motion was timely and that it claimed a substantial interest in the property, and remanded.",
+      significance: "The court allowed a deed-of-trust assignee to intervene after a default judgment and an attempted sheriff's sale, where its assignor had not been a party and it moved less than a month after actual notice of the judgment. The court did not decide the priority of the liens or whether the default judgment must be set aside.",
+      body: [
+        "According to the opinion, Dixon Management Group, LLC, doing business as SERVPRO of Belle Meade/West Nashville, filed suit in Bedford County Chancery Court on April 17, 2023, alleging that Glen Oaks SNF Realty, LLC hired it for water mitigation repair work and left a balance of $344,280.11 unpaid. Dixon amended its complaint to add Webster Financial Corporation f/k/a Sterling National Bank, which it alleged was the beneficiary of a recorded deed of trust on the property. Neither defendant appeared, and on June 23, 2023, the trial court granted a default judgment holding Dixon's lien valid and prior to that defendant's interest, and later ordered a sheriff's sale.",
+        "No bid was entered during the July 31, 2024 sheriff's sale; a $750,000.00 bid tendered after the sale closed was later denied. On September 13, 2024, Momentum III, LLC moved to intervene, arguing that Sterling had merged into Webster Bank, N.A., that Webster Bank assigned it the May 2021 deed of trust, and that the default judgment was void because it was entered against the wrong party. Momentum's exhibits described that deed of trust as security for an $18,000,000.00 loan. Dixon argued Momentum had record notice of its lien and took only a subordinate interest. On September 27, 2024, the trial court denied intervention, finding Momentum had record notice of the judgment and was not a real party in interest.",
+        "In an opinion by Judge J. Steven Stafford, the Court of Appeals reversed. It held the motion was timely, noting the judgment came by default and that Momentum filed less than one month after actual notice, and that Momentum had claimed a substantial interest in the property that would be impaired without intervention and was not adequately represented by the existing parties. The court said it was not deciding the exact interest Momentum holds or whether to set aside the default judgment, and remanded for further proceedings."
+      ],
+      tags: ["lien priority", "deed of trust", "intervention", "tennessee", "default judgment"],
+      parties: [
+        { name: "Dixon Management Group, LLC", role: "Plaintiff/Appellee" },
+        { name: "Glen Oaks SNF Realty, LLC", role: "Defendant/Property owner" },
+        { name: "Momentum III, LLC", role: "Proposed intervenor/Appellant" },
+        { name: "Webster Financial Corporation f/k/a Sterling National Bank", role: "Defendant" }
+      ],
+      judge: "J. Steven Stafford",
+      amountUsd: 344280.11,
+      amountBasis: "claim",
+      timeline: [
+        { when: "April 17, 2023", label: "Dixon files suit in Bedford County Chancery Court to enforce its lien" },
+        { when: "June 23, 2023", label: "Trial court grants default judgment giving Dixon's lien priority" },
+        { when: "July 31, 2024", label: "Sheriff's sale held; no bid entered during the sale" },
+        { when: "September 13, 2024", label: "Momentum III moves to intervene, alleging the default judgment is void" },
+        { when: "September 27, 2024", label: "Trial court denies intervention" },
+        { when: "December 10, 2026", label: "Court of Appeals reverses and remands", current: true }
       ]
     }
   ],
