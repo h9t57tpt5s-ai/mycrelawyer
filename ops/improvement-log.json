@@ -2513,7 +2513,12 @@
         "date": "2026-11-29"
       },
       "checkAfter": "2026-12-13",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-13",
+        "value": "calculatorViews7=8 (28d toolViews 7->17 since baseline), but none of the 4 explainer pages appear in latest.json topPages (no organic landings this change could plausibly drive), and the same window contains 4 other calculator-track changes targeting the identical metric (imp-118/123/126/129) -- the 0->7/8 jump lines up with imp-126 (new promo links, shipped 2026-12-10) and imp-129 (new worked example, 2026-12-11), not with a 14-day Google-indexing lag.",
+        "note": "Not attributable to this change; no revert (not harmful, just unproven)."
+      }
     },
     {
       "id": "imp-103",
@@ -2794,7 +2799,12 @@
       "window": "7 days",
       "baseline": "signUps7=8, newsletterSignups7=4 (2026-12-06, ops/metrics/goals.json)",
       "checkAfter": "2026-12-13",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-13",
+        "value": "signUps7=8 (flat vs baseline 8); newsletterSignups7=2 (vs baseline 4, a 50% drop that clears the mechanical threshold on its own)",
+        "note": "28-day trend does not agree (last28Days.newsletterSignups held 10-11 from 2026-12-06 through 2026-12-12), and the day-by-day last1Day series shows the drop is the Nov-29-Dec-6 signup burst (already credited to imp-105) aging out of the trailing 7-day window, not a falloff since imp-116 shipped. Consistent with G34 (2026-12-11) finding this metric structurally too diluted to read for this form. No revert."
+      }
     },
     {
       "id": "imp-117",
@@ -3052,6 +3062,27 @@
       "window": "next run",
       "baseline": "radar.generated = 2026-12-12 (0 days stale) at time of change",
       "checkAfter": "2026-12-13",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-13",
+        "value": "radar.generated = 2026-12-13 (0 days stale)",
+        "note": "coverage.html live card correctly shows the plain date with no amber flag; threshold (>2 days) and color (#b45309) confirmed identical to alert-log.html logic. Working as designed."
+      }
+    },
+    {
+      "id": "imp-131",
+      "date": "2026-12-13",
+      "track": "news",
+      "title": "digest-playbook.md: fallback party-name-slug match for leads whose URL has no numeric docket ID",
+      "why": "Step 2: judged imp-102/116/130 (see verdicts). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.566)/conversion (gap 0.25), traffic/news on track; no goal 7 days untouched. Last 2 log entries (imp-129 calculator, imp-130 subscription) excluded calculator; conversion was fully gridlocked (follows7 structurally blocked per G17, newsletterSignups7/signUps7 inside imp-127 until 2026-12-18, G34 already called the hero-placement lever a dead end) and the \"missing newsletter form\" lever is now exhausted on every top-10 7-day and top-10 28-day traffic page (all already carry a working data-newsletter-form, checked directly). Traffic also fully gridlocked (imp-113/117 cover its only two tracked metrics until 2026-12-19/21; G12 lever in a confirmed 4-in-a-row cooldown). Checked the standing operational-correctness sweep on monitor.html/data-security.html/procurement.html/account.html/outcomes.html/email-preview.html/quarterly.html for the same unprotected live date/count shape imp-130 just fixed -- none found. ops/social-drafts/ already current. Sampled the 54 ops/leads-handled.json entries since imp-119 (2026-12-11) and found American Hotel & Lodging Association v. McNeill Group, Inc. independently researched twice (2026-12-11/12) under two keys for the same filing because one key's URL had no numeric docket ID for imp-110's existing dedup check to match against. Confirmed rare today (1 of ~1,100 entries) but a real, verified gap.",
+      "files": [
+        "ops/digest-playbook.md"
+      ],
+      "commit": "29a4dba",
+      "metric": "ops/leads-handled.json (whether this exact no-docket-ID-in-one-of-two-keys shape recurs); no goals.json metric moves directly from a dedup-text fix this narrow (imp-110/119 read the same way)",
+      "window": "14 days (search-effort-allocation shape, same choice imp-110/041/052 used)",
+      "baseline": "1 confirmed occurrence (American Hotel & Lodging Association v. McNeill Group, Inc.) as of 2026-12-13; 0 of ~1,100 ops/leads-handled.json entries had this exact no-ID-URL shape cause a confirmed duplicate before this",
+      "checkAfter": "2026-12-27",
       "status": "watching"
     }
   ]
