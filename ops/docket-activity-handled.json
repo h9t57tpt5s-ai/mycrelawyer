@@ -1,5 +1,10 @@
 {
   "handled": {
+    "71746386:None:2026-10-04:dismiss and motion hearing": {
+      "caseId": "live-125",
+      "at": "2026-12-14",
+      "action": "skipped: superseded duplicate -- this unnumbered Oct. 4, 2026 'Dismiss AND Motion Hearing' placeholder entry on The Mission LLC v. State of California (docket 71746386) describes the same renewed motion to dismiss (filed July 24, 2026) that later received numbered entry 37 ('Dismiss', Nov. 2, 2026), which was already handled on 2026-11-08 and is already reflected in live-125's timeline; no new timeline entry added to avoid a duplicate/confusing entry"
+    },
     "74927117:93:2026-11-19:order on motion to use cash collateral": {
       "caseId": "live-265",
       "at": "2026-11-22",
