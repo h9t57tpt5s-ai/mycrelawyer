@@ -1,76 +1,73 @@
 {
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T05:42:59+00:00",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T05:17:48+00:00",
  "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
  "last1Day": {
-  "visits": 48,
-  "pageViews": 67,
-  "multiPageVisits": 6,
-  "multiPageRate": 0.125,
+  "visits": 98,
+  "pageViews": 135,
+  "multiPageVisits": 13,
+  "multiPageRate": 0.1327,
   "funnel": {
-   "viewedAMatter": 17,
+   "viewedAMatter": 35,
    "sawSignInPrompt": 0,
-   "openedSignIn": 0,
-   "signedUpOrIn": 1,
-   "readFullWriteUp": 17,
-   "clickedWatchlist": 2,
+   "openedSignIn": 1,
+   "signedUpOrIn": 0,
+   "readFullWriteUp": 34,
+   "clickedWatchlist": 0,
    "shared": 0
   },
-  "signUps": 2,
+  "signUps": 0,
   "follows": 0,
-  "newsletterSignups": 2,
+  "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 2,
-  "searches": 1,
+  "sourceClicks": 4,
+  "searches": 0,
   "byEvent": {
-   "page_view": 49,
-   "full_read": 19,
-   "matter_page_view": 18,
-   "watchlist_cta": 3,
-   "source_click": 2,
-   "signup": 2,
-   "search": 1,
-   "panel_open": 1
+   "page_view": 100,
+   "matter_page_view": 35,
+   "full_read": 34,
+   "source_click": 4,
+   "signin_open": 1
   },
   "topPages": [
    [
-    "/matters/live-489.html",
-    9
-   ],
-   [
     "/litigation.html",
-    6
+    17
    ],
    [
-    "/newsletter.html",
+    "/distress-radar.html",
+    13
+   ],
+   [
+    "/matters/live-489.html",
+    10
+   ],
+   [
+    "/texas-foreclosures.html",
+    7
+   ],
+   [
+    "/",
+    4
+   ],
+   [
+    "/matters/live-465.html",
     3
    ],
    [
-    "/matters/live-307.html",
+    "/matters/live-066.html",
     3
    ],
    [
-    "/account.html",
+    "/cmbs/norwood-court-apartments-st-louis-mo-foreclosure-2026-10.html",
+    3
+   ],
+   [
+    "/brief-2026-10-12.html",
     2
    ],
    [
     "/lease-clause-redline.html",
-    2
-   ],
-   [
-    "/markets/houston.html",
-    2
-   ],
-   [
-    "/markets/los-angeles.html",
-    2
-   ],
-   [
-    "/contact.html",
-    2
-   ],
-   [
-    "/",
     2
    ]
   ],
@@ -78,13 +75,13 @@
    "case-valuation": 0,
    "lease-clause-redline": 2,
    "settlement-benchmarks": 0,
-   "litigation-index": 0,
-   "-tracker": 1
+   "litigation-index": 4,
+   "-tracker": 2
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    24
+    69
    ],
    [
     "google.com",
@@ -92,63 +89,67 @@
    ],
    [
     "utm:chatgpt.com",
-    5
+    10
    ],
    [
-    "utm:credocket",
+    "duckduckgo.com",
     1
    ]
   ],
   "topMatters": [
    [
     "live-489",
-    9
+    10
    ],
    [
-    "live-307",
+    "live-465",
     3
    ],
    [
-    "live-436",
+    "live-066",
+    3
+   ],
+   [
+    "live-210",
+    2
+   ],
+   [
+    "live-304",
     1
    ],
    [
-    "live-474",
+    "live-208",
     1
    ],
    [
-    "live-403",
+    "live-174",
+    1
+   ],
+   [
+    "live-446",
+    1
+   ],
+   [
+    "live-432",
     1
    ],
    [
     "live-024",
     1
-   ],
-   [
-    "live-114",
-    1
-   ],
-   [
-    "live-364",
-    1
-   ],
-   [
-    "live-092",
-    1
    ]
   ]
  },
  "last7Days": {
-  "visits": 949,
-  "pageViews": 1180,
-  "multiPageVisits": 81,
-  "multiPageRate": 0.0854,
+  "visits": 1014,
+  "pageViews": 1271,
+  "multiPageVisits": 86,
+  "multiPageRate": 0.0848,
   "funnel": {
-   "viewedAMatter": 330,
+   "viewedAMatter": 353,
    "sawSignInPrompt": 0,
-   "openedSignIn": 10,
+   "openedSignIn": 11,
    "signedUpOrIn": 11,
-   "readFullWriteUp": 332,
+   "readFullWriteUp": 354,
    "clickedWatchlist": 4,
    "shared": 0
   },
@@ -156,16 +157,16 @@
   "follows": 1,
   "newsletterSignups": 3,
   "contactSends": 0,
-  "sourceClicks": 50,
+  "sourceClicks": 49,
   "searches": 20,
   "byEvent": {
-   "page_view": 853,
-   "full_read": 370,
-   "matter_page_view": 327,
-   "source_click": 50,
+   "page_view": 923,
+   "full_read": 390,
+   "matter_page_view": 348,
+   "source_click": 49,
    "panel_open": 42,
    "search": 20,
-   "signin_open": 14,
+   "signin_open": 15,
    "signup": 9,
    "watchlist_cta": 9,
    "magic_link_sent": 5,
@@ -174,24 +175,24 @@
   },
   "topPages": [
    [
-    "/matters/live-489.html",
-    86
+    "/litigation.html",
+    98
    ],
    [
-    "/litigation.html",
-    81
+    "/matters/live-489.html",
+    96
    ],
    [
     "/",
-    36
+    40
+   ],
+   [
+    "/distress-radar.html",
+    37
    ],
    [
     "/contact.html",
     31
-   ],
-   [
-    "/distress-radar.html",
-    27
    ],
    [
     "/compare-companies.html",
@@ -206,33 +207,33 @@
     16
    ],
    [
-    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
-    13
+    "/cmbs-watch.html",
+    15
    ],
    [
-    "/cmbs-watch.html",
+    "/matters/live-272.html",
     13
    ]
   ],
   "toolViews": {
    "case-valuation": 8,
-   "lease-clause-redline": 2,
+   "lease-clause-redline": 4,
    "settlement-benchmarks": 2,
-   "litigation-index": 9,
-   "-tracker": 16
+   "litigation-index": 13,
+   "-tracker": 18
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    556
+    608
    ],
    [
     "google.com",
-    282
+    286
    ],
    [
     "utm:chatgpt.com",
-    57
+    65
    ],
    [
     "bing.com",
@@ -240,7 +241,7 @@
    ],
    [
     "duckduckgo.com",
-    8
+    9
    ],
    [
     "search.yahoo.com",
@@ -266,7 +267,7 @@
   "topMatters": [
    [
     "live-489",
-    86
+    96
    ],
    [
     "live-272",
@@ -285,56 +286,56 @@
     10
    ],
    [
-    "live-109",
-    8
-   ],
-   [
     "live-453",
     8
    ],
    [
-    "live-208",
+    "live-109",
     7
    ],
    [
-    "live-474",
+    "live-173",
     7
    ],
    [
     "live-477",
-    7
+    6
+   ],
+   [
+    "live-208",
+    6
    ]
   ]
  },
  "last28Days": {
-  "visits": 2242,
-  "pageViews": 2988,
-  "multiPageVisits": 251,
-  "multiPageRate": 0.112,
+  "visits": 2279,
+  "pageViews": 3027,
+  "multiPageVisits": 254,
+  "multiPageRate": 0.1115,
   "funnel": {
    "viewedAMatter": 866,
    "sawSignInPrompt": 3,
-   "openedSignIn": 28,
-   "signedUpOrIn": 27,
-   "readFullWriteUp": 866,
+   "openedSignIn": 29,
+   "signedUpOrIn": 26,
+   "readFullWriteUp": 865,
    "clickedWatchlist": 4,
    "shared": 2
   },
-  "signUps": 24,
+  "signUps": 23,
   "follows": 1,
-  "newsletterSignups": 12,
+  "newsletterSignups": 11,
   "contactSends": 2,
-  "sourceClicks": 126,
+  "sourceClicks": 129,
   "searches": 42,
   "byEvent": {
-   "page_view": 2100,
-   "full_read": 1068,
+   "page_view": 2139,
+   "full_read": 1060,
    "matter_page_view": 888,
-   "panel_open": 183,
-   "source_click": 126,
+   "panel_open": 176,
+   "source_click": 129,
    "search": 42,
-   "signin_open": 32,
-   "signup": 24,
+   "signin_open": 33,
+   "signup": 23,
    "magic_link_sent": 11,
    "watchlist_cta": 9,
    "gate_shown": 3,
@@ -347,76 +348,76 @@
   "topPages": [
    [
     "/litigation.html",
-    280
+    294
    ],
    [
     "/",
-    144
+    140
    ],
    [
     "/distress-radar.html",
-    101
+    108
    ],
    [
     "/matters/live-489.html",
-    86
-   ],
-   [
-    "/matters/live-221.html",
-    52
+    96
    ],
    [
     "/data-center-litigation-tracker.html",
-    47
-   ],
-   [
-    "/matters/live-265.html",
-    43
-   ],
-   [
-    "/updates.html",
-    42
+    48
    ],
    [
     "/texas-foreclosures.html",
-    40
+    47
+   ],
+   [
+    "/updates.html",
+    41
+   ],
+   [
+    "/matters/live-265.html",
+    41
    ],
    [
     "/cmbs-watch.html",
-    39
+    38
+   ],
+   [
+    "/matters/live-221.html",
+    37
    ]
   ],
   "toolViews": {
-   "case-valuation": 17,
-   "lease-clause-redline": 4,
-   "settlement-benchmarks": 4,
-   "litigation-index": 15,
-   "-tracker": 64
+   "case-valuation": 16,
+   "lease-clause-redline": 6,
+   "settlement-benchmarks": 3,
+   "litigation-index": 19,
+   "-tracker": 66
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    1027
+    1070
    ],
    [
     "google.com",
-    840
+    828
    ],
    [
     "utm:chatgpt.com",
-    230
+    238
    ],
    [
     "bing.com",
-    63
+    61
    ],
    [
     "duckduckgo.com",
-    21
+    22
    ],
    [
     "search.yahoo.com",
-    17
+    16
    ],
    [
     "utm:defebdxfg",
@@ -438,39 +439,39 @@
   "topMatters": [
    [
     "live-489",
-    86
+    96
    ],
    [
     "live-050",
     71
    ],
    [
-    "live-221",
-    52
+    "live-266",
+    41
    ],
    [
     "live-265",
-    43
+    41
    ],
    [
-    "live-266",
-    42
+    "live-221",
+    37
    ],
    [
     "live-376",
-    29
-   ],
-   [
-    "live-109",
-    25
+    28
    ],
    [
     "live-208",
     23
    ],
    [
+    "live-109",
+    19
+   ],
+   [
     "live-272",
-    20
+    19
    ],
    [
     "live-173",
@@ -498,23 +499,23 @@
    "staleFeeds": 1
   },
   "freshness": {
-   "matters": 403,
-   "newestMatterAdded": "2026-12-11",
-   "daysSinceNewestMatter": 2,
+   "matters": 406,
+   "newestMatterAdded": "2026-12-14",
+   "daysSinceNewestMatter": 0,
    "ch11Petitions": 251,
    "newestCh11Petition": "2026-12-11",
-   "daysSinceNewestCh11": 2,
+   "daysSinceNewestCh11": 3,
    "federalSuits": 184,
    "newestFederalSuit": "2026-12-11",
-   "daysSinceNewestSuit": 2
+   "daysSinceNewestSuit": 3
   },
-  "pagesChecked": 1077
+  "pagesChecked": 1080
  },
  "pipelines": {
   "chapter11Petitions": 251,
   "federalSuits": 184,
   "secLeads": 75,
   "wireLeads": 6,
-  "leadsHandled": 1125
+  "leadsHandled": 1130
  }
 }
