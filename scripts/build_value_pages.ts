@@ -37,6 +37,11 @@ const versions = Object.keys(bt.versions).sort((a, b) => a.localeCompare(b, unde
 const fnText = await Deno.readTextFile("supabase/functions/case-valuation-analyze/index.ts");
 const LIVE = /const ANALYSIS_VERSION = "([^"]+)"/.exec(fnText)?.[1] ?? versions.at(-1)!;
 const VERSION = versions.filter((v) => v.localeCompare(LIVE, undefined, { numeric: true }) <= 0).at(-1) ?? versions.at(-1)!;
+// Shared by every place on the site that cites VERSION, so the live-tool
+// caveat can't drift out of sync between them the way case-valuation.html's
+// own "Tested on real cases" block did until 2026-12-14 (it quoted VERSION
+// with no caveat while the 8 category pages' statLine already had one).
+const liveNote = LIVE !== VERSION ? `; the live tool is now ${LIVE}` : "";
 const btCases: BtCase[] = bt.versions[VERSION].cases;
 const byCategory: Record<string, { finalHits: number; finalScorable: number }> = bt.versions[VERSION].byCategory || {};
 const overall = bt.versions[VERSION].summary as { finalHits: number; finalScorable: number };
@@ -139,7 +144,6 @@ function pageHtml(p: typeof PAGES[number]): { file: string; html: string } {
   const title = `What Is a ${titleCase((p as { titleNoun?: string }).titleNoun || p.noun)} Worth?`;
   const desc = `How damages are measured in a ${p.noun}, what drives the number, and how CREdocket's free calculator did on real cases with known outcomes. Estimate your own dispute.`;
   const qs = (questions[p.cat] || []).slice(0, 10);
-  const liveNote = LIVE !== VERSION ? `; the live tool is now ${LIVE}` : "";
   const statLine = stat && stat.finalScorable
     ? `In CREdocket's published backtest (${VERSION}${liveNote}), the calculator's range contained the final outcome in ${stat.finalHits} of ${stat.finalScorable} ${p.noun} cases, and in ${overall.finalHits} of ${overall.finalScorable} cases across all categories.`
     : `The published backtest (${VERSION}${liveNote}) has no scored ${p.noun} case yet; across all categories the calculator's range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} cases.`;
@@ -254,7 +258,7 @@ for (const p of PAGES) {
       </div>
     </div>
     ${CSS}
-    <p class="body-text" style="max-width:760px;">We ran the live calculator on real commercial real estate cases from published appellate opinions, giving it only the opinion's facts and each side's contentions with every statement of the award or holding removed, then compared its range with the final result after any appeal. Its range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} scored cases (${VERSION}). Three recent examples:</p>
+    <p class="body-text" style="max-width:760px;">We ran the live calculator on real commercial real estate cases from published appellate opinions, giving it only the opinion's facts and each side's contentions with every statement of the award or holding removed, then compared its range with the final result after any appeal. Its range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} scored cases (${VERSION}${liveNote}). Three recent examples:</p>
     <ul class="vp-cases" style="max-width:860px;">${picks.map(caseItem).join("")}
     </ul>
     <p style="margin-top:14px;"><a href="/case-valuation-calibration.html">Every case, hits and misses →</a></p>
