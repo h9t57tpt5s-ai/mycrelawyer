@@ -1,0 +1,62 @@
+{
+ "trend": {
+  "id": "trend-045",
+  "title": "Trepp: CMBS Special Servicing Rate Dips to 11.65% in November, Still 79 Basis Points Above a Year Earlier",
+  "category": "lending-foreclosure",
+  "date": "2026-12-10",
+  "scope": "U.S. CMBS loans in special servicing, November 2026 (Trepp monthly report, as reported by CRE Daily)",
+  "metric": "Special servicing rate 11.65% (from 11.74% in October; 10.86% in November 2025); office 16.47%; retail 14.04%; multifamily 9.31%; 35 whole loans transferred in November",
+  "sourceUrl": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/",
+  "summary": "CRE Daily reported on Dec. 10, 2026, citing Trepp's latest monthly report, that the CMBS special servicing rate fell to 11.65% in November from 11.74% in October. The rate is still 79 basis points above November 2025, when it stood at 10.86%. Only 35 whole loans moved into special servicing during the month, and office accounted for 60% of the balance of new transfers. By property type, office improved 13 basis points to 16.47% and remains the worst-performing major type, retail rose 33 basis points to 14.04%, and multifamily rose to 9.31% from 8.15% a year earlier. CRE Daily notes that both of the month's two largest new transfers involved maturity defaults.",
+  "significance": "Special servicing is where modification, receivership and foreclosure decisions on CMBS loans are made, so the rate measures how many borrowers are in that process. November's dip was small and the rate remains above its level a year earlier, with the largest new transfers tied to maturity defaults. Office and retail borrowers with maturing CMBS loans can use the property-type rates as a reference point when weighing extension or workout talks.",
+  "tags": [
+   "cmbs",
+   "special servicing",
+   "trepp",
+   "office",
+   "maturity default"
+  ]
+ },
+ "verification": [
+  {
+   "claim": "Special servicing rate fell to 11.65% from 11.74%, per Trepp's monthly report",
+   "quote": "Fewer loans landed with special servicers in November, and that pulled the CMBS special servicing rate to 11.65% from 11.74%, according to Trepp’s latest monthly report.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Rate is 79 bp above November 2025's 10.86%",
+   "quote": "The dip is small, and the rate is still 79 basis points higher than in November 2025, when it stood at 10.86%.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "35 whole loans transferred in November",
+   "quote": "Only 35 whole loans moved into special servicing last month.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Office was 60% of the balance of new transfers",
+   "quote": "Office still dominated the new transfers, accounting for 60% of the balance.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Office rate 16.47%, down 13 bp, worst-performing major type",
+   "quote": "Office improved slightly to 16.47%, down 13 basis points. Still, it remains the worst-performing major property type.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Retail rate 14.04%, up 33 bp",
+   "quote": "Its rate jumped to 14.04%, up 33 basis points in one month.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Multifamily rate 9.31% vs 8.15% a year earlier",
+   "quote": "Multifamily rose to 9.31%, compared with 8.15% a year earlier.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  },
+  {
+   "claim": "Both of the month's two largest new transfers involved maturity defaults",
+   "quote": "Both of the month’s two largest new arrivals involved maturity defaults.",
+   "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
+  }
+ ]
+}
