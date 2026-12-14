@@ -17184,6 +17184,19 @@ const RELAW_DATA = {
       summary: "CRE Daily reported on Dec. 8, 2026 that Trepp tracked 921 CMBS loans with $24.4 billion of debt and no extension option left that came due as 2026 hard maturities. On Trepp's index, with 2025 set at 100, payoffs scored 99 while unresolved past-maturity loans rose to 117, and special servicers hold 94% of that unresolved balance. Industrial scored 145, multifamily 126, lodging 118 and retail 109, while office (83) and mixed-use (44) fell short. Loss liquidations fell to 57, versus 186 for the 2024 class, though CRE Daily notes only five loans sit behind that figure. A separate $26.2 billion, mostly floating-rate single-asset debt, matured with extension options still available, and about 85% of it used the option and remains outstanding.",
       significance: "A maturing loan that is neither repaid nor extended sits with the special servicer, where the outcome is a modification, a sale or an enforcement action. CRE Daily notes that workouts can take 12 months or more, so some loans now past maturity may still end in liquidation. Office and mixed-use borrowers facing hard maturities, and lenders weighing extensions against enforcement, can use the property-type scores as a reference point.",
       tags: ["cmbs", "maturity default", "special servicing", "trepp", "office"]
+    },
+    {
+      id: "trend-045",
+      title: "Trepp: CMBS Special Servicing Rate Eases to 11.65% in November as Transfers Halve, but Retail and Multifamily Rates Keep Climbing",
+      category: "lending-foreclosure",
+      date: "2026-12-10",
+      scope: "U.S. CMBS loans (Trepp November 2026 special servicing report, as reported by CRE Daily)",
+      metric: "11.65% overall (down 9 bps; up 79 bps year over year); $1.5B newly transferred across 35 loans, 60% office; retail 14.04% (+33 bps), multifamily 9.31% (8.15% a year ago), office 16.47% (-13 bps)",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/",
+      summary: "CRE Daily reported on Dec. 10, 2026 that Trepp's CMBS special servicing rate eased 9 basis points to 11.65% in November, from October's 11.74%, the highest since December 2012. It remains 79 basis points above November 2025's 10.86%. New transfers fell to $1.5 billion across 35 loans, about half of October's $3.01 billion, and office made up 60% of that balance. The largest was the $250 million loan on 101 Hudson Street in Jersey City, which hit a balloon default at its October maturity. Bridgewater Commons ($235.4 million), 191 Peachtree in Atlanta ($175.5 million) and 123 William Street in Manhattan ($140 million) also transferred. Retail rose 33 basis points to 14.04% and multifamily reached 9.31%, while office eased to 16.47%. Of the 31 loans ($1.1 billion) that exited, 1384 Broadway paid off at $67.6 million on an $88 million loan, a $21.57 million loss to the trust.",
+      significance: "The lower headline rate reflects fewer new transfers. Retail and multifamily borrowers are under more pressure than before, which spreads special-servicer disputes beyond office. These include cash-trap and lockbox fights like the one at Bridgewater Commons, maturity-default enforcement, receiverships and guarantor carve-out claims. Discounted payoffs and liquidations also set loss-severity benchmarks that bondholders may use to challenge servicer decisions. Mall owners, apartment sponsors with 2027 maturities and their lenders should review covenant triggers and extension tests now.",
+      tags: ["cmbs", "special servicing", "trepp", "retail", "multifamily"]
     }
   ],
 
