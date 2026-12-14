@@ -58,5 +58,9 @@
    "quote": "Both of the month’s two largest new arrivals involved maturity defaults.",
    "url": "https://www.credaily.com/briefs/cmbs-special-servicing-rate-dips-to-11-65-in-november/"
   }
- ]
+ ],
+ "reviewed": {
+  "decision": "dropped",
+  "reason": "duplicate of trend-045, already published"
+ }
 }
