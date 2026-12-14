@@ -16642,6 +16642,47 @@ const RELAW_DATA = {
         { when: "October 2026", label: "Building declared stable; more stabilization work still needed before tenants can return" },
         { when: "December 10, 2026", label: "Tenants' complaint, dated this day, against the ownership in Anne Arundel Circuit Court; reported by The Daily Record Dec. 11", current: true }
       ]
+    },
+    {
+      id: "live-497",
+      seoTitle: "827 Madison Ave: Dolce & Gabbana Sues Landlord L&M 825 Over Rent",
+      seoDescription: "Dolce & Gabbana sued L&M 825 LLC in Manhattan Supreme Court over nearly $307,000 in September rent kept after its 827 Madison Ave. lease expired Aug. 31.",
+      property: {"name": null, "address": "827 Madison Ave.", "city": "New York", "state": "NY"},
+      addedDate: "2026-12-14",
+      title: "Dolce & Gabbana v. L&M 825 LLC: Retailer Sues Madison Avenue Landlord to Recover September Rent After Lease Expired",
+      brief: "Dolce & Gabbana sued L&M 825 LLC, its landlord at 827 Madison Ave., to recover September rent it says the landlord kept by delaying key-return instructions after the 20-year lease ended Aug. 31.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-10",
+      jurisdiction: "New York Supreme Court, New York County",
+      state: "NY",
+      amount: "Nearly $307,000 (one month's rent), plus interest, damages and attorneys' fees",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/dolce-gabbana-blasts-nyc-landlord-211916093.html",
+      propertyType: "Retail",
+      summary: "Dolce & Gabbana filed a complaint on Thursday, Dec. 10, in Manhattan Supreme Court against L&M 825 LLC, the landlord of its former boutique at 827 Madison Ave., the New York Post reported. The retailer says it paid rent for both September and October after its 20-year tenancy expired Aug. 31; the landlord refunded October but kept September, contending the retailer remained in possession because it still held the keys. The landlord's attorney told the Post her clients do not comment on pending litigation.",
+      significance: "The complaint turns on whether holding the keys after a lease expires, when the tenant says it repeatedly asked where to return them, makes the tenant a holdover owing another month's rent. Landlords and departing retail tenants can see how surrender logistics became the basis of a rent claim at a monthly rent of $306,863.56.",
+      body: [
+        "The New York Post reported, in a story republished by Yahoo News on Dec. 11, 2026, that Dolce & Gabbana filed a complaint on Thursday in Manhattan Supreme Court against L&M 825 LLC over its former ground-floor boutique at 827 Madison Ave. The Post reported that the retailer first signed a 15-year lease for the space in April 2006 and that a 2016 agreement extended the tenancy by five years, bringing the monthly rent to $306,863.56 by 2026. The 20-year tenancy expired Aug. 31, according to the complaint.",
+        "According to the complaint as the Post describes it, representatives of the retailer and the property manager, Friedland Properties, held a final walkthrough on July 15, and the property manager raised no issues about the space but did not answer questions about where to return the keys. The lawsuit alleges the property manager did not give instructions until Sept. 11, and the retailer hand-delivered the keys four days later. Dolce & Gabbana says it inadvertently paid rent for both September and October; the landlord refunded October but refused to return September, arguing the retailer remained in possession because it still held the keys. \"Landlord and its Property Manager cannot manufacture a basis to claim Plaintiff was holding over,\" the complaint states.",
+        "The retailer also alleges the landlord took out its frustration on the company for declining to renew, and that the practice may extend beyond its own tenancy. It seeks the disputed rent with interest, additional damages and attorneys' fees. The attorney for the landlord and Friedland Properties told the Post her clients do not comment on pending litigation; Dolce & Gabbana did not immediately respond to the Post's request for comment."
+      ],
+      tags: ["retail lease", "holdover", "madison avenue", "rent dispute", "manhattan"],
+      parties: [
+        { name: "Dolce & Gabbana", role: "Plaintiff/Tenant" },
+        { name: "L&M 825 LLC", role: "Defendant/Landlord" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "April 2006", label: "Dolce & Gabbana signs a 15-year lease for the ground-floor retail space, per the New York Post" },
+        { when: "2016", label: "Agreement extends the tenancy by five years, per the Post" },
+        { when: "July 15, 2026", label: "Final walkthrough of the store, according to the complaint" },
+        { when: "August 31, 2026", label: "20-year tenancy at 827 Madison Ave. expires, according to the complaint" },
+        { when: "September 11, 2026", label: "Property manager provides key-return instructions, the lawsuit alleges; keys hand-delivered four days later" },
+        { when: "December 10, 2026", label: "Dolce & Gabbana files its complaint in Manhattan Supreme Court", current: true },
+        { when: "December 11, 2026", label: "New York Post reports the suit; landlord's attorney declines comment on pending litigation" }
+      ]
     }
   ],
 

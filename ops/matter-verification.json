@@ -1457,6 +1457,23 @@
      "https://thedailyrecord.com/2026/12/11/empire-towers-collapse-lawsuit-glen-burnie/"
     ]
    }
+  },
+  "live-497": {
+   "verifiedOn": "2026-12-14",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/dolce-gabbana-blasts-nyc-landlord-211916093.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/dolce-gabbana-blasts-nyc-landlord-211916093.html"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/dolce-gabbana-blasts-nyc-landlord-211916093.html",
+     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/11/dolce-gabbana-sues-landlord-disputed-rent"
+    ]
+   }
   }
  }
 }
