@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-13",
+  lastUpdatedDate: "2026-12-14",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16601,6 +16601,46 @@ const RELAW_DATA = {
         { when: "September 13, 2024", label: "Momentum III moves to intervene, alleging the default judgment is void" },
         { when: "September 27, 2024", label: "Trial court denies intervention" },
         { when: "December 10, 2026", label: "Court of Appeals reverses and remands", current: true }
+      ]
+    },
+    {
+      id: "live-496",
+      seoTitle: "Empire Towers Glen Burnie: Tenants Sue Over Partial Collapse",
+      seoDescription: "Law practices and other tenants of Empire Towers, a 10-story Glen Burnie office building, sued its owners over the July partial collapse that has kept them out.",
+      property: {"name": "Empire Towers", "address": null, "city": "Glen Burnie", "state": "MD"},
+      addedDate: "2026-12-14",
+      title: "Empire Towers Tenants v. Sawhney Commercial LLC: Glen Burnie Office Tenants Sue Owners Over July Partial Collapse",
+      brief: "Ten law practices and nine other tenants of Empire Towers, a 10-story Glen Burnie, Md. office building, sued its ownership in Anne Arundel Circuit Court over the July partial collapse, seeking unstated money damages.",
+      category: "landlord-tenant",
+      status: "filed",
+      date: "2026-12-10",
+      jurisdiction: "Maryland Circuit Court, Anne Arundel County",
+      state: "MD",
+      amount: "Unspecified money damages",
+      source: "live",
+      sourceUrl: "https://thedailyrecord.com/2026/12/11/empire-towers-collapse-lawsuit-glen-burnie/",
+      propertyType: "Office",
+      summary: "Tenants of Empire Towers in Glen Burnie, Md., have sued the building's ownership in Anne Arundel Circuit Court for gross negligence, private nuisance and breach of contract, The Daily Record reported, citing a complaint dated Thursday, Dec. 10. The complaint says structural repairs in the building's underground garage were done without a permit in July and caused a partial collapse. The Daily Record said the case did not yet appear in online court records as of Friday morning.",
+      significance: "Business tenants of an office building are pressing contract and tort claims against its owner and property manager after a structural failure kept them out of their space. The claims are allegations; the article reports no response filed in court and no ruling.",
+      body: [
+        "The Daily Record reported on Dec. 11 that the plaintiffs include 10 law practices that had offices in the building and nine other tenants that have not been able to operate there since the partial collapse. The businesses outside the legal profession include Rewind Tattoo and Bare Halo Esthetics. The defendants are the building's owner and its property manager, along with Sawhney Commercial LLC and Active Property Management LLC. The suit seeks money damages for gross negligence, private nuisance and breach of contract; the article states no dollar figure.",
+        "According to the complaint as the Daily Record describes it, the defendants performed structural repairs in the underground garage without a permit in July, and the work caused a partial collapse during working hours. County officials found the building unsafe for occupancy, and tenants were rushed out of their offices on July 9. The building was declared stable in October, but more stabilization work was still needed before tenants could return, the Daily Record reported.",
+        "The complaint also says county officials opened four code-enforcement cases against Sawhney Commercial in 2016 over work done in the building without permits, and the suit alleges that concerns about the garage's condition were raised in a 311 complaint in 2021. The owner eventually obtained a permit for the 2016 work, the article says.",
+        "Lawyers who have represented the building's ownership since the collapse did not immediately return the Daily Record's request for comment on Friday. The tenants' lawyer said the complaint sets out who the tenants believe is responsible and that they intend to hold them accountable."
+      ],
+      tags: ["office tenants", "partial collapse", "maryland", "breach of contract", "gross negligence"],
+      parties: [
+        { name: "Rewind Tattoo", role: "Plaintiff (tenant)" },
+        { name: "Bare Halo Esthetics", role: "Plaintiff (tenant)" },
+        { name: "Sawhney Commercial LLC", role: "Defendant" },
+        { name: "Active Property Management LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "July 9, 2026", label: "Tenants rushed out after a partial collapse during garage repair work; county finds the building unsafe" },
+        { when: "October 2026", label: "Building declared stable; more stabilization work still needed before tenants can return" },
+        { when: "December 10, 2026", label: "Tenants' complaint, dated this day, against the ownership in Anne Arundel Circuit Court; reported by The Daily Record Dec. 11", current: true }
       ]
     }
   ],

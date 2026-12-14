@@ -1441,6 +1441,22 @@
      "https://storage.courtlistener.com/pdf/2026/12/10/dixon_management_group_llc_v._glen_oaks_snf_realty_llc.pdf"
     ]
    }
+  },
+  "live-496": {
+   "verifiedOn": "2026-12-14",
+   "sourceUrl": "https://thedailyrecord.com/2026/12/11/empire-towers-collapse-lawsuit-glen-burnie/",
+   "urls": [
+    "https://thedailyrecord.com/2026/12/11/empire-towers-collapse-lawsuit-glen-burnie/"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://thedailyrecord.com/2026/12/11/empire-towers-collapse-lawsuit-glen-burnie/"
+    ]
+   }
   }
  }
 }
