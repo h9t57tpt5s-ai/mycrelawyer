@@ -3147,6 +3147,23 @@
       "baseline": "newsletterSignups7 3, signUps7 9 (2026-12-14)",
       "checkAfter": "2026-12-21",
       "status": "watching"
+    },
+    {
+      "id": "imp-135",
+      "date": "2026-12-14",
+      "track": "calculator",
+      "title": "scripts/build_value_pages.ts: add the missing live-tool-version caveat to case-valuation.html's own 'Tested on real cases' stat (completes imp-115/imp-132's disclosure)",
+      "why": "Step 0-2: no watching entries due today (confirmed against ops/improvement-log.json); nothing to judge. Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news], calculator behind (gap 0.566) on finalRangeHitRate/calculatorViews7, conversion behind (gap 0.167) on follows7, traffic/news on track. Last 2 log entries (imp-133 subscription, imp-134 conversion) excluded both from the last-2-runs tiebreak, leaving calculator (mostBehind #1) as the pick. calculatorViews7 itself already carries three open watchers (imp-123 checkAfter 2026-12-16, imp-126 2026-12-17, imp-129 2026-12-19) -- imp-132/imp-133's own notes already warned against piling a 4th confound onto that metric -- and G15's nine-decision summary (imp-083, 2026-11-19) still has no Jeff annotation (grepped ops/calculator-proposals.md; only the two already-known 2026-12-02 approvals exist), and every results-v4.4/-v4.4-si/-v4.4.1/-v4.4.2 backtest directory still has exactly 1 scored case (confirmed again, a 5th null check after imp-111/112/121/122), so no new G15 evidence to add either. Rather than add a fourth calculatorViews7 experiment or a 10th unreviewed G15 decision, re-checked imp-115/imp-132's own disclosure fix (the live tool is v4.4.2 while every public backtest number still shows v4.3) for completeness: grepped every HTML file for 'v4.3' and found case-valuation.html's own 'Tested on real cases' block ('Its range contained the final outcome in 17 of 32 scored cases (v4.3). Three recent examples:') was missing the exact '; the live tool is now v4.4.2' caveat imp-132 had already added to the 8 category pages' statLine and imp-115 to case-valuation.html's separate liability-calibration stat. Traced it to scripts/build_value_pages.ts: the cv-real-cases block (lines ~249-261, a different code path from pageHtml()'s statLine) quoted VERSION with no liveNote at all -- a duplicated-ternary gap, not a different intentional choice. Promoted liveNote (LIVE !== VERSION ? ...) from a local const inside pageHtml() to a module-level const, used it in both places, so the two can't drift apart again the way this one did since imp-115 (2026-12-06). Checked for any other HTML page quoting a bare 'v4.3'/'v4.4' without the caveat -- none left; all 9 pages that cite a version now carry it.",
+      "files": [
+        "scripts/build_value_pages.ts",
+        "case-valuation.html"
+      ],
+      "commit": "a4b6203a01fa8b59f2726baf36cca6dc91544740",
+      "metric": "none directly -- same as imp-115/imp-132, this does not move any goals.json number. What to check next time: that prerender.yml's next rebuild of case-valuation.html from this builder reproduces the exact hand-baked text (deno was unavailable to verify locally), and whether Jeff has reviewed G15's nine-decision summary or any of the open NEEDS JEFF items (G20/G22/G27/G28/G32/G33) before re-deriving this same calculator-track gridlock again.",
+      "window": "n/a (disclosure completeness fix, not a tracked experiment)",
+      "baseline": "n/a",
+      "checkAfter": "2026-12-15",
+      "status": "watching"
     }
   ]
 }
