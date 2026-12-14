@@ -3126,6 +3126,27 @@
       "baseline": "n/a",
       "checkAfter": "2026-12-28",
       "status": "watching"
+    },
+    {
+      "id": "imp-134",
+      "date": "2026-12-14",
+      "track": "conversion",
+      "title": "Add the footer newsletter-band to alert-log.html/coverage.html/monitor.html/procurement.html and to build_value_pages.ts/build_outcome_pages.ts's own shell (51 generated pages)",
+      "why": "This run's own tiebreak (last-2-runs: imp-132 calculator, imp-133 subscription, so conversion was next untouched in mostBehind order; calculator/traffic/news all still gridlocked on open watchers per imp-133's own check). conversion's only behind metric, follows7, is G17's reconfirmed structural NEEDS JEFF; the other three metrics (signUps7 9, newsletterSignups7 3, multiPageRate7 0.0848) already meet target, and the one open conversion watcher (imp-127, checkAfter 2026-12-18) covers a different page (bank-cre-stress.html). Rather than stack a 4th placement test on an already-saturated metric, checked every hand-maintained page outside build_trackers.ts/build_matter_pages.ts's own coverage for the exact 'script loaded, no capture element' shape G34/G36 found on distress-radar.html/bank-cre-stress.html: `grep` for pages loading js/newsletter-form.js with zero [data-newsletter-form] elements turned up 12 root pages. Of those, distress-radar.html and the 8 build_market_pages.ts/cre-distress-report pages already nudge toward a working capture surface (their own alert-signup form or a styled CTA link to one), so those were left alone. The rest had nothing: alert-log.html, coverage.html, monitor.html and procurement.html (all subscription-relevant, read closely by a buyer) are hand-written and load the script with no form; build_value_pages.ts's 8 Case Value Calculator category pages and build_outcome_pages.ts's outcomes.html + 42 state/category pages (51 pages total) inherit their page shell from alert-log.html's own template tail and so inherited the same gap. Added the identical, unmodified nl-inline/newsletter-band form already proven on index.html/litigation.html since imp-013 (same markup, same default footer:<path> source) directly to the 4 hand-written pages, and into build_value_pages.ts's per-page body and build_outcome_pages.ts's shared shell() so all 51 builder-owned pages get it on the next prerender run.",
+      "files": [
+        "alert-log.html",
+        "coverage.html",
+        "monitor.html",
+        "procurement.html",
+        "scripts/build_value_pages.ts",
+        "scripts/build_outcome_pages.ts"
+      ],
+      "commit": "f3958dec14d46698d0973743751df69eef01fdcc",
+      "metric": "goals.json conversion.metrics.newsletterSignups7 / signUps7",
+      "window": "7 days",
+      "baseline": "newsletterSignups7 3, signUps7 9 (2026-12-14)",
+      "checkAfter": "2026-12-21",
+      "status": "watching"
     }
   ]
 }
