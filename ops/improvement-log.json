@@ -2839,7 +2839,12 @@
       "window": "7 days (page/content change, not Google-dependent)",
       "baseline": "calculatorViews7=6 (2026-12-07 snapshot, ops/metrics/goals.json)",
       "checkAfter": "2026-12-14",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-14",
+        "value": "calculatorViews7=8 (28-day toolViews['case-valuation']=17)",
+        "note": "+33% vs baseline 6 (2026-12-07), and 28-day trend agrees in direction (11 on 2026-12-06/09 -> 17 today), clearing the mechanical threshold on its face -- but not attributable to imp-118 specifically: identical reading (8/17) to imp-102's 2026-12-13 verdict one day earlier, already judged 'no clear effect' for the same reason, and calculatorViews7 still carries three other open calculator-track watchers (imp-123, imp-126, imp-129) on the identical metric. No new signal (topPages, referrers, day-by-day series) distinguishes this specific change's contribution from the others piled on the same window."
+      }
     },
     {
       "id": "imp-119",
@@ -3099,6 +3104,27 @@
       "window": "n/a",
       "baseline": "n/a",
       "checkAfter": "2026-12-14",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-14",
+        "value": "all 8 per-category value pages confirmed rebuilt",
+        "note": "Read the live committed HTML directly for all 8 pages scripts/build_value_pages.ts builds (commercial-lease-dispute-damages.html, commercial-foreclosure-guaranty-damages.html, construction-defect-damages.html, land-use-litigation-damages.html, commercial-premises-liability-damages.html, reit-securities-claim-value.html, environmental-cleanup-cost-claims.html, condemnation-compensation.html): every one now reads '(v4.3; the live tool is now v4.4.2)' instead of the stale '(v4.3)' alone. prerender.yml rebuilt them from imp-132's push exactly as intended; the gap imp-132 found (missed statLine) is closed."
+      }
+    },
+    {
+      "id": "imp-133",
+      "date": "2026-12-14",
+      "track": "subscription",
+      "title": "coverage.html: add client-side fallback for the cov-corrections card (mirrors imp-094/imp-099/imp-125's pattern)",
+      "why": "Judged imp-118 (no clear effect) and imp-132 (helped) first -- see verdicts on those entries. goal_scoreboard.py: mostBehind calculator (gap 0.566)/conversion (gap 0.167, behind on follows7 only -- signUps7/newsletterSignups7 both already at/above target)/traffic, news on track. site_audit.py clean (1079 pages, missingDescription 3 / staleFeeds 1, both pre-existing). Checked every scored goal for real headroom before picking: conversion's only behind metric, follows7, is G17's repeatedly reconfirmed structural NEEDS JEFF (anonymous follows can't complete without js/auth.js, off-limits); traffic already has two open watchers on its only metrics (imp-113 checkAfter 2026-12-19, imp-117 checkAfter 2026-12-21); news already has three open watchers on its leads/dedup metrics (imp-110, imp-119, imp-131) and was also excluded by the last-2-runs rule along with calculator (imp-131/imp-132 were the last two entries). Calculator itself still has imp-123/126/129 open against calculatorViews7 -- adding a sixth confound to that pile was exactly what imp-132 warned against yesterday. With all four scored goals genuinely gridlocked, picked a subscription-track fix with no open watcher on this specific block (imp-125's open subscription watcher targets cov-outcomes' freshness, not cov-corrections): coverage.html's cov-corrections card (subscription checklist item 4, monitoring reliability shown publicly) read js/corrections.json only at prerender time, with none of the client-side-fetch protection imp-094 (alert-log.html) and imp-125 (cov-outcomes, same page) already gave the other blocks subject to the same G22 ordering-race bug (build_distress_radar.ts runs after prerender.ts in the same workflow) or a future git-add omission. Added the identical pattern: fetch js/corrections.json client-side, rebuild the same count/date sentence scripts/prerender.ts's own logic produces (verbatim-matched, including the singular/zero-entries branches), fall back to the prerendered card on fetch failure. Preventive, not a correction: corrections.json isn't currently stale (358 entries, most recent 2026-12-07, matches the live baked card exactly). Replayed the new JS logic in Node against the live js/corrections.json -- output is byte-identical to the currently baked text. HTML tag-balance check clean; check_case_fields.py OK (405 matters, unchanged); site_audit.py --print shows no count worse.",
+      "files": [
+        "coverage.html"
+      ],
+      "commit": "b76d9229764ad90148746417b52d76d8f66d7473",
+      "metric": "none directly -- subscription has no goals.json metric for this card (same as imp-125). What to check next time: that the cov-corrections card still renders correctly client-side and self-corrects if js/corrections.json's count/date ever drifts from the baked HTML (the same G22/ordering-race class of bug this is meant to guard against), and whether the actual git-add/step-order fix (G22, NEEDS JEFF) has landed, which would make this and imp-094/imp-099/imp-125's fixes redundant but still harmless.",
+      "window": "n/a (preventive, not reacting to a current incident)",
+      "baseline": "n/a",
+      "checkAfter": "2026-12-28",
       "status": "watching"
     }
   ]
