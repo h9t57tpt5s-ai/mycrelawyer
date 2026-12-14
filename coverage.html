@@ -341,6 +341,7 @@
     var bankEl = document.getElementById("cov-bank");
     var outcomesEl = document.getElementById("cov-outcomes");
     var outcomesStatesEl = document.getElementById("cov-outcomes-states");
+    var corrEl = document.getElementById("cov-corrections");
     if (!radarEl || !statesEl || !bankEl) return;
     function esc(s) {
       return String(s).replace(/[&<>"']/g, function (c) {
@@ -375,6 +376,15 @@
         table += "</tbody></table>";
         outcomesEl.innerHTML = table;
         outcomesStatesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">At least one opinion exists in <strong>" + Object.keys(stateSet).length + " states</strong>; a state/category only gets its own page at " + oo.minN + "+ opinions. Outcome data last generated " + esc(String(oo.generated).slice(0, 10)) + ".</p>";
+      }).catch(function () { /* leave the prerendered card in place */ });
+    }
+    if (corrEl) {
+      fetch("js/corrections.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (corr) {
+        var n = corr.entries.length;
+        var note = n > 0
+          ? "When a published fact turns out wrong, it is corrected and logged publicly, not just quietly fixed: <strong>" + n + " correction" + (n === 1 ? "" : "s") + "</strong> logged since " + esc(corr.startedOn) + ", most recent " + esc(corr.entries[0].date) + ". See the full <a href=\"corrections.html\">corrections log</a>."
+          : "No corrections have been logged since " + esc(corr.startedOn) + ". See the <a href=\"corrections.html\">corrections log</a>.";
+        corrEl.innerHTML = "<p class=\"text-secondary\" style=\"font-size:14px; line-height:1.7; margin:0;\">" + note + "</p>";
       }).catch(function () { /* leave the prerendered card in place */ });
     }
     Promise.all([
