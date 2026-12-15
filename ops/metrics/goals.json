@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T05:17:48+00:00",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T11:39:59+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 1014,
-    "googleLandings7": 286,
-    "visits28": 2279,
-    "visits7Adjusted": 1023
+    "visits7": 1061,
+    "googleLandings7": 285,
+    "visits28": 2354,
+    "visits7Adjusted": 1059
    },
    "targets": {
     "visits7": 350,
@@ -26,16 +26,17 @@
   "conversion": {
    "status": "behind",
    "behind": [
-    "follows7"
+    "follows7",
+    "multiPageRate7"
    ],
-   "gap": 0.167,
+   "gap": 0.187,
    "metrics": {
-    "signUps7": 9,
+    "signUps7": 6,
     "follows7": 1,
     "newsletterSignups7": 3,
-    "multiPageRate7": 0.0848,
+    "multiPageRate7": 0.0735,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.086,
+    "multiPageRate7Adjusted": 0.0746,
     "botFlaggedDays7": []
    },
    "targets": {
@@ -51,13 +52,13 @@
    "gap": 0.0,
    "metrics": {
     "sourcedMatters7": 16,
-    "freshSourcedMatters7": 13,
-    "medianDaysEventToAdded": 3.0,
-    "leadsReviewedTotal": 1130,
+    "freshSourcedMatters7": 12,
+    "medianDaysEventToAdded": 2.5,
+    "leadsReviewedTotal": 1139,
     "leadsToMattersTotal": 79,
     "leadsReviewedWindow7": 126,
-    "leadsToMattersWindow7": 5,
-    "leadsToMattersRatio7": 0.0397
+    "leadsToMattersWindow7": 2,
+    "leadsToMattersRatio7": 0.0159
    },
    "targets": {
     "freshSourcedMatters7": 7,
@@ -71,14 +72,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.566,
+   "gap": 0.546,
    "metrics": {
     "version": "v4.3",
     "finalRangeHitRate": 0.531,
     "casesScored": 39,
     "medianBestGuessError": -0.008,
     "resultsGeneratedAt": "2026-09-26T05:11:43+00:00",
-    "calculatorViews7": 8
+    "calculatorViews7": 10
    },
    "targets": {
     "finalRangeHitRate": 0.75,

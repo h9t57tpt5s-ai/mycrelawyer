@@ -1,18 +1,18 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T05:17:48+00:00",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T11:39:59+00:00",
  "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
  "last1Day": {
-  "visits": 98,
-  "pageViews": 135,
-  "multiPageVisits": 13,
-  "multiPageRate": 0.1327,
+  "visits": 165,
+  "pageViews": 178,
+  "multiPageVisits": 10,
+  "multiPageRate": 0.0606,
   "funnel": {
-   "viewedAMatter": 35,
+   "viewedAMatter": 58,
    "sawSignInPrompt": 0,
-   "openedSignIn": 1,
+   "openedSignIn": 0,
    "signedUpOrIn": 0,
-   "readFullWriteUp": 34,
+   "readFullWriteUp": 57,
    "clickedWatchlist": 0,
    "shared": 0
   },
@@ -20,179 +20,195 @@
   "follows": 0,
   "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 4,
-  "searches": 0,
+  "sourceClicks": 7,
+  "searches": 1,
   "byEvent": {
-   "page_view": 100,
-   "matter_page_view": 35,
-   "full_read": 34,
-   "source_click": 4,
-   "signin_open": 1
+   "page_view": 120,
+   "matter_page_view": 58,
+   "full_read": 58,
+   "source_click": 7,
+   "search": 1,
+   "panel_open": 1
   },
   "topPages": [
    [
-    "/litigation.html",
-    17
-   ],
-   [
-    "/distress-radar.html",
-    13
-   ],
-   [
     "/matters/live-489.html",
-    10
+    26
    ],
    [
-    "/texas-foreclosures.html",
+    "/litigation.html",
+    21
+   ],
+   [
+    "/matters/live-026.html",
     7
    ],
    [
     "/",
+    6
+   ],
+   [
+    "/cmbs/650-madison-avenue-new-york-ny-foreclosure-2026-11.html",
+    6
+   ],
+   [
+    "/cmbs/63-spring-street-new-york-ny-bankruptcy-2026-11.html",
     4
    ],
    [
-    "/matters/live-465.html",
+    "/markets/ohio.html",
+    4
+   ],
+   [
+    "/markets/pennsylvania.html",
     3
    ],
    [
-    "/matters/live-066.html",
+    "/matters/live-424.html",
     3
    ],
    [
-    "/cmbs/norwood-court-apartments-st-louis-mo-foreclosure-2026-10.html",
+    "/matters/live-276.html",
     3
-   ],
-   [
-    "/brief-2026-10-12.html",
-    2
-   ],
-   [
-    "/lease-clause-redline.html",
-    2
    ]
   ],
   "toolViews": {
-   "case-valuation": 0,
-   "lease-clause-redline": 2,
+   "case-valuation": 2,
+   "lease-clause-redline": 0,
    "settlement-benchmarks": 0,
-   "litigation-index": 4,
-   "-tracker": 2
+   "litigation-index": 2,
+   "-tracker": 3
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    69
+    104
    ],
    [
     "google.com",
-    18
+    47
    ],
    [
     "utm:chatgpt.com",
-    10
+    5
+   ],
+   [
+    "bing.com",
+    4
    ],
    [
     "duckduckgo.com",
+    2
+   ],
+   [
+    "chatgpt.com",
+    1
+   ],
+   [
+    "search.yahoo.com",
+    1
+   ],
+   [
+    "google.com.hk",
     1
    ]
   ],
   "topMatters": [
    [
     "live-489",
-    10
+    26
    ],
    [
-    "live-465",
+    "live-026",
+    7
+   ],
+   [
+    "live-424",
     3
    ],
    [
-    "live-066",
+    "live-276",
     3
-   ],
-   [
-    "live-210",
-    2
-   ],
-   [
-    "live-304",
-    1
-   ],
-   [
-    "live-208",
-    1
-   ],
-   [
-    "live-174",
-    1
-   ],
-   [
-    "live-446",
-    1
    ],
    [
     "live-432",
+    2
+   ],
+   [
+    "live-155",
+    2
+   ],
+   [
+    "live-494",
     1
    ],
    [
-    "live-024",
+    "live-381",
+    1
+   ],
+   [
+    "live-055",
+    1
+   ],
+   [
+    "live-213",
     1
    ]
   ]
  },
  "last7Days": {
-  "visits": 1014,
-  "pageViews": 1271,
-  "multiPageVisits": 86,
-  "multiPageRate": 0.0848,
+  "visits": 1061,
+  "pageViews": 1247,
+  "multiPageVisits": 78,
+  "multiPageRate": 0.0735,
   "funnel": {
-   "viewedAMatter": 353,
+   "viewedAMatter": 366,
    "sawSignInPrompt": 0,
-   "openedSignIn": 11,
-   "signedUpOrIn": 11,
-   "readFullWriteUp": 354,
+   "openedSignIn": 8,
+   "signedUpOrIn": 7,
+   "readFullWriteUp": 366,
    "clickedWatchlist": 4,
    "shared": 0
   },
-  "signUps": 9,
+  "signUps": 6,
   "follows": 1,
   "newsletterSignups": 3,
   "contactSends": 0,
-  "sourceClicks": 49,
-  "searches": 20,
+  "sourceClicks": 47,
+  "searches": 13,
   "byEvent": {
-   "page_view": 923,
+   "page_view": 885,
    "full_read": 390,
-   "matter_page_view": 348,
-   "source_click": 49,
-   "panel_open": 42,
-   "search": 20,
-   "signin_open": 15,
-   "signup": 9,
+   "matter_page_view": 362,
+   "source_click": 47,
+   "panel_open": 29,
+   "search": 13,
+   "signin_open": 10,
    "watchlist_cta": 9,
-   "magic_link_sent": 5,
-   "permalink": 1,
+   "signup": 6,
+   "magic_link_sent": 4,
    "docket_follow": 1
   },
   "topPages": [
    [
-    "/litigation.html",
-    98
-   ],
-   [
     "/matters/live-489.html",
-    96
+    122
    ],
    [
-    "/",
-    40
-   ],
-   [
-    "/distress-radar.html",
-    37
+    "/litigation.html",
+    109
    ],
    [
     "/contact.html",
     31
+   ],
+   [
+    "/distress-radar.html",
+    29
+   ],
+   [
+    "/",
+    28
    ],
    [
     "/compare-companies.html",
@@ -200,48 +216,48 @@
    ],
    [
     "/chapter-11/birmingham-real-property-development-inc-alnb-26-04067.html",
-    19
+    20
    ],
    [
-    "/bank-cre-stress.html",
-    16
+    "/cmbs/650-madison-avenue-new-york-ny-foreclosure-2026-11.html",
+    17
    ],
    [
-    "/cmbs-watch.html",
-    15
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    14
    ],
    [
-    "/matters/live-272.html",
-    13
+    "/matters/live-487.html",
+    11
    ]
   ],
   "toolViews": {
-   "case-valuation": 8,
+   "case-valuation": 10,
    "lease-clause-redline": 4,
    "settlement-benchmarks": 2,
-   "litigation-index": 13,
-   "-tracker": 18
+   "litigation-index": 11,
+   "-tracker": 15
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    608
+    665
    ],
    [
     "google.com",
-    286
+    285
    ],
    [
     "utm:chatgpt.com",
-    65
+    56
    ],
    [
     "bing.com",
-    26
+    25
    ],
    [
     "duckduckgo.com",
-    9
+    10
    ],
    [
     "search.yahoo.com",
@@ -253,175 +269,171 @@
    ],
    [
     "noai.duckduckgo.com",
-    3
-   ],
-   [
-    "status.internal.bluedd.com",
-    1
+    2
    ],
    [
     "aocr.org",
+    1
+   ],
+   [
+    "ecosia.org",
     1
    ]
   ],
   "topMatters": [
    [
     "live-489",
-    96
-   ],
-   [
-    "live-272",
-    13
-   ],
-   [
-    "live-376",
-    12
+    122
    ],
    [
     "live-264",
-    12
+    13
    ],
    [
     "live-487",
-    10
+    11
    ],
    [
     "live-453",
     8
    ],
    [
-    "live-109",
-    7
-   ],
-   [
     "live-173",
     7
    ],
    [
-    "live-477",
+    "live-424",
+    7
+   ],
+   [
+    "live-026",
+    7
+   ],
+   [
+    "live-272",
     6
    ],
    [
-    "live-208",
+    "live-394",
     6
+   ],
+   [
+    "live-440",
+    5
    ]
   ]
  },
  "last28Days": {
-  "visits": 2279,
-  "pageViews": 3027,
-  "multiPageVisits": 254,
-  "multiPageRate": 0.1115,
+  "visits": 2354,
+  "pageViews": 3012,
+  "multiPageVisits": 249,
+  "multiPageRate": 0.1058,
   "funnel": {
-   "viewedAMatter": 866,
-   "sawSignInPrompt": 3,
-   "openedSignIn": 29,
-   "signedUpOrIn": 26,
-   "readFullWriteUp": 865,
+   "viewedAMatter": 884,
+   "sawSignInPrompt": 1,
+   "openedSignIn": 26,
+   "signedUpOrIn": 23,
+   "readFullWriteUp": 883,
    "clickedWatchlist": 4,
    "shared": 2
   },
-  "signUps": 23,
+  "signUps": 20,
   "follows": 1,
-  "newsletterSignups": 11,
+  "newsletterSignups": 9,
   "contactSends": 2,
-  "sourceClicks": 129,
-  "searches": 42,
+  "sourceClicks": 131,
+  "searches": 40,
   "byEvent": {
-   "page_view": 2139,
-   "full_read": 1060,
-   "matter_page_view": 888,
-   "panel_open": 176,
-   "source_click": 129,
-   "search": 42,
-   "signin_open": 33,
-   "signup": 23,
-   "magic_link_sent": 11,
+   "page_view": 2108,
+   "full_read": 1000,
+   "matter_page_view": 904,
+   "source_click": 131,
+   "panel_open": 99,
+   "search": 40,
+   "signin_open": 30,
+   "signup": 20,
+   "magic_link_sent": 10,
    "watchlist_cta": 9,
-   "gate_shown": 3,
    "contact_submit": 2,
    "share": 2,
    "permalink": 2,
+   "gate_shown": 1,
    "signin": 1,
    "docket_follow": 1
   },
   "topPages": [
    [
     "/litigation.html",
-    294
+    295
    ],
    [
     "/",
-    140
-   ],
-   [
-    "/distress-radar.html",
-    108
+    138
    ],
    [
     "/matters/live-489.html",
-    96
+    122
+   ],
+   [
+    "/distress-radar.html",
+    104
    ],
    [
     "/data-center-litigation-tracker.html",
-    48
+    44
    ],
    [
     "/texas-foreclosures.html",
-    47
-   ],
-   [
-    "/updates.html",
-    41
+    43
    ],
    [
     "/matters/live-265.html",
     41
    ],
    [
-    "/cmbs-watch.html",
-    38
+    "/contact.html",
+    37
    ],
    [
-    "/matters/live-221.html",
-    37
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    35
+   ],
+   [
+    "/matters/live-266.html",
+    34
    ]
   ],
   "toolViews": {
    "case-valuation": 16,
    "lease-clause-redline": 6,
    "settlement-benchmarks": 3,
-   "litigation-index": 19,
-   "-tracker": 66
+   "litigation-index": 20,
+   "-tracker": 56
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    1070
+    1144
    ],
    [
     "google.com",
-    828
+    853
    ],
    [
     "utm:chatgpt.com",
-    238
+    223
    ],
    [
     "bing.com",
-    61
+    64
    ],
    [
     "duckduckgo.com",
-    22
+    20
    ],
    [
     "search.yahoo.com",
-    16
-   ],
-   [
-    "utm:defebdxfg",
-    9
+    15
    ],
    [
     "utm:credocket",
@@ -434,48 +446,52 @@
    [
     "ecosia.org",
     3
+   ],
+   [
+    "utm:perplexity",
+    2
    ]
   ],
   "topMatters": [
    [
     "live-489",
-    96
-   ],
-   [
-    "live-050",
-    71
-   ],
-   [
-    "live-266",
-    41
+    122
    ],
    [
     "live-265",
     41
    ],
    [
+    "live-266",
+    41
+   ],
+   [
     "live-221",
-    37
+    27
    ],
    [
     "live-376",
-    28
+    27
    ],
    [
     "live-208",
-    23
-   ],
-   [
-    "live-109",
-    19
+    21
    ],
    [
     "live-272",
     19
    ],
    [
-    "live-173",
+    "live-109",
     18
+   ],
+   [
+    "live-173",
+    17
+   ],
+   [
+    "live-379",
+    16
    ]
   ]
  },
@@ -499,23 +515,23 @@
    "staleFeeds": 1
   },
   "freshness": {
-   "matters": 406,
-   "newestMatterAdded": "2026-12-14",
+   "matters": 410,
+   "newestMatterAdded": "2026-12-15",
    "daysSinceNewestMatter": 0,
-   "ch11Petitions": 251,
-   "newestCh11Petition": "2026-12-11",
-   "daysSinceNewestCh11": 3,
-   "federalSuits": 184,
-   "newestFederalSuit": "2026-12-11",
-   "daysSinceNewestSuit": 3
+   "ch11Petitions": 253,
+   "newestCh11Petition": "2026-12-14",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 186,
+   "newestFederalSuit": "2026-12-14",
+   "daysSinceNewestSuit": 1
   },
-  "pagesChecked": 1080
+  "pagesChecked": 1089
  },
  "pipelines": {
-  "chapter11Petitions": 251,
-  "federalSuits": 184,
+  "chapter11Petitions": 253,
+  "federalSuits": 186,
   "secLeads": 75,
   "wireLeads": 6,
-  "leadsHandled": 1130
+  "leadsHandled": 1139
  }
 }
