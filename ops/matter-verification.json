@@ -1474,6 +1474,54 @@
      "https://wisevoter.com/world/us/ny/new-york-city/2026/12/11/dolce-gabbana-sues-landlord-disputed-rent"
     ]
    }
+  },
+  "live-498": {
+   "verifiedOn": "2026-12-15",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/14/hanover_community_bank_v._ocean_bay_holdings_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/14/hanover_community_bank_v._ocean_bay_holdings_llc.pdf"
+   ],
+   "quotes": 18,
+   "confirmedByChecker": 18,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/14/hanover_community_bank_v._ocean_bay_holdings_llc.pdf"
+    ]
+   }
+  },
+  "live-499": {
+   "verifiedOn": "2026-12-15",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/14/logistic_realty_llc_v._tree_realty_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/14/logistic_realty_llc_v._tree_realty_llc.pdf"
+   ],
+   "quotes": 16,
+   "confirmedByChecker": 16,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/14/logistic_realty_llc_v._tree_realty_llc.pdf"
+    ]
+   }
+  },
+  "live-500": {
+   "verifiedOn": "2026-12-15",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 17,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf"
+    ]
+   }
   }
  }
 }

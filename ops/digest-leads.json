@@ -1,14 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-14",
-      "title": "TCFC sues Summit Water Distribution Co. and its board over alleged self-dealing amid a foreclosure threat on TCFC's water shares (Park City, Utah)",
-      "urls": [
-        "https://www.kpcw.org/summit-county/2026-12-11/park-city-mountains-landlord-sues-summit-water-over-alleged-self-dealing"
-      ],
-      "why": "TCFC, which owns most of the land under Canyons Village and is Park City Mountain Resort's landlord, sued Summit Water Distribution Company and its current and former board members, reported by KPCW on Dec. 11, 2026. TCFC alleges it is overcharged by Summit Water while the Saunders and Knowles families, who control the board, are undercharged and are not paying required assessments; the suit follows Summit Water's move to foreclose on TCFC's water shares at a public sale. A Spanish-language companion KPCW article describes the suit as a derivative action. Real commercial real-estate dispute (a ground landlord/master developer vs. its water utility and controlling shareholders) in Utah, a state with almost no tracker coverage (2 matters). Likely filed in Utah's Third District Court (Summit County), not federal -- no CourtListener docket found; the newsroom should pull the actual complaint/case number and confirm the caption, court and derivative-suit framing before publishing.",
-      "eventDate": "2026-12-11"
-    }
-  ]
+  "leads": []
 }

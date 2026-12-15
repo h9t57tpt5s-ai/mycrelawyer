@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-14",
+  lastUpdatedDate: "2026-12-15",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16682,6 +16682,134 @@ const RELAW_DATA = {
         { when: "September 11, 2026", label: "Property manager provides key-return instructions, the lawsuit alleges; keys hand-delivered four days later" },
         { when: "December 10, 2026", label: "Dolce & Gabbana files its complaint in Manhattan Supreme Court", current: true },
         { when: "December 11, 2026", label: "New York Post reports the suit; landlord's attorney declines comment on pending litigation" }
+      ]
+    },
+    {
+      id: "live-498",
+      seoTitle: "Ocean Bay Holdings Foreclosure: N.J. Court Upholds Sheriff's Sale",
+      seoDescription: "A New Jersey appeals court upheld the $4,801,000 sheriff's sale of five Lavallette properties securing a loan to Ocean Bay Holdings, LLC.",
+      property: {"name": null, "address": null, "city": "Lavallette", "state": "NJ"},
+      addedDate: "2026-12-15",
+      title: "Hanover Community Bank v. Ocean Bay Holdings, LLC: New Jersey Appeals Court Affirms Sheriff's Sale of Five Mortgaged Properties as One Parcel",
+      brief: "A New Jersey appeals court affirmed the sheriff's sale, as a single parcel, of five Lavallette properties that secured a $5,300,000 commercial loan. The bank's assignee bought them for $4,801,000.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-14",
+      jurisdiction: "New Jersey Superior Court, Appellate Division",
+      state: "NJ",
+      amount: "$5,300,000 commercial loan",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/14/hanover_community_bank_v._ocean_bay_holdings_llc.pdf",
+      summary: "The Appellate Division on December 14, 2026 affirmed two Chancery Division orders in the foreclosure of five properties owned by Ocean Bay Holdings, LLC. One denied the borrower's motion to adjourn or stay the January 20, 2026 sheriff's sale; the other denied its motion to set the sale aside or extend the redemption period, and confirmed the sale. Kittiwake Avenue LLC, to which Hanover Community Bank had assigned its judgments and the loan documents, acquired the properties for $4,801,000. The panel left the borrower free to seek a fair-market-value credit in the separate action on the money judgment.",
+      significance: "The panel said that selling distinct parcels separately in a New Jersey foreclosure is not an absolute right, and that a request for separate sales should be made by motion before the sheriff's sale or at least at the sale itself. The opinion is marked not for publication and states that it is binding only on the parties in the case.",
+      body: [
+        "The Appellate Division of the New Jersey Superior Court on December 14, 2026 affirmed two Ocean County Chancery Division orders that allowed a sheriff's sale of five properties in Lavallette (spelled \"Lavalette\" in the opinion) to go forward and then confirmed it. The unsigned opinion came from Judges Firko and Vanek.",
+        "According to the opinion, Savoy Bank made Ocean Bay Holdings, LLC a commercial loan in the original principal amount of $5,300,000 in August 2019, secured by one mortgage on the five properties. Hanover Community Bank later acquired Savoy Bank. The opinion says Ocean Bay defaulted on January 1, 2022 under an Eighth Forbearance Agreement. Hanover sued for a money judgment and filed a separate foreclosure action, in which a receiver was appointed in October 2022 to collect rents. The Law Division entered judgment for $7,319,117.04 in February 2023, and the Chancery Division entered a final judgment of foreclosure in June 2023 based on non-payment of $6,037,594.56. Hanover assigned both judgments and the loan documents to Kittiwake Avenue LLC on or about July 2, 2024. Ocean Bay filed a Chapter 11 petition on the adjourned sale date of March 4, 2025; that case was dismissed in September 2025.",
+        "Six days before the rescheduled sale, Ocean Bay asked the court to adjourn or stay it. After the sale it moved to set the sale aside, arguing that the sheriff should have auctioned the five properties individually. Its appraisals valued the properties at $10,820,000 as of March 31, 2025 and at $11,020,000 in a February 2026 update; the first assumed that subdivision approvals and zoning variances for a proposed redevelopment would be granted. The panel recognized that New Jersey equitable principles favor selling distinct properties separately when practicable. It found no abuse of discretion in refusing to undo the sale, pointing to the length of the foreclosure litigation, the extensions Ocean Bay had received and its \"dilatory pursuit\" of an order for separate sales. It also accepted the trial judge's finding that the claim that separate sales would have brought a higher price was speculative.",
+        "The lender side argued that Ocean Bay had waived its objections to the manner of sale in its forbearance agreements; the panel said it did not need to reach that question. Ocean Bay's remaining remedy, the panel said, is to seek a fair-market-value credit by asking to amend the Law Division judgment, \"depending on its proofs.\""
+      ],
+      tags: ["foreclosure", "sheriff's sale", "forbearance", "new jersey"],
+      parties: [
+        { name: "Hanover Community Bank", role: "Plaintiff-Respondent (Lender)" },
+        { name: "Ocean Bay Holdings, LLC", role: "Defendant-Appellant (Borrower)" },
+        { name: "Kittiwake Avenue LLC", role: "Assignee of the lender; buyer at the sheriff's sale" },
+        { name: "Savoy Bank", role: "Original lender" }
+      ],
+      judge: null,
+      amountUsd: 5300000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "August 2019", label: "Savoy Bank makes a $5,300,000 commercial loan to Ocean Bay Holdings, LLC" },
+        { when: "July 19, 2022", label: "Hanover Community Bank files the foreclosure complaint" },
+        { when: "June 20, 2023", label: "Chancery Division enters final judgment of foreclosure" },
+        { when: "March 4, 2025", label: "Ocean Bay files a Chapter 11 petition on the adjourned sale date; the case is dismissed in September 2025" },
+        { when: "January 20, 2026", label: "Sheriff's sale; Kittiwake Avenue LLC acquires the five properties as a single parcel for $4,801,000" },
+        { when: "December 14, 2026", label: "Appellate Division affirms the orders refusing to stay the sale and confirming it", current: true }
+      ]
+    },
+    {
+      id: "live-499",
+      seoTitle: "Elizabeth, N.J. Warehouse: Broker Loses Lease Commission Appeal",
+      seoDescription: "A New Jersey appeals court rejected Logistic Realty's claim to a commission from Tree Realty and NAI James E. Hanson on a warehouse lease expansion.",
+      property: {"name": null, "address": null, "city": "Elizabeth", "state": "NJ"},
+      addedDate: "2026-12-15",
+      title: "Logistic Realty, LLC v. Tree Realty, LLC: New Jersey Appeals Court Rejects Broker's Commission Claim on Warehouse Lease Expansion",
+      brief: "A New Jersey appeals court ruled that broker Logistic Realty cannot recover the $94,540.70 commission it claimed on a tenant's expansion at an Elizabeth warehouse, because no signed writing stated its amount or rate.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-14",
+      jurisdiction: "New Jersey Superior Court, Appellate Division",
+      state: "NJ",
+      amount: "$94,540.70 commission claim",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/14/logistic_realty_llc_v._tree_realty_llc.pdf",
+      propertyType: "Industrial",
+      summary: "The Appellate Division on December 14, 2026 affirmed summary judgment for Tree Realty, LLC, which owns a warehouse in Elizabeth, and its leasing agent, NAI James E. Hanson. Logistic Realty, LLC, the broker that introduced the tenant, Cara-Van Inc., claimed a commission when the tenant later leased additional space. The panel held that the claim fails under New Jersey's Statute of Frauds and, independently, under the terms of the agreements.",
+      significance: "The panel said the statute requires a writing signed by the principal that states the specific amount or rate of commission owed to the broker, and that neither prior commission payments nor the leasing agent's own commission schedule cured the lack of one. The opinion is marked not for publication and states that it is binding only on the parties in the case.",
+      body: [
+        "The Appellate Division of the New Jersey Superior Court on December 14, 2026 affirmed a Union County judge's June 13, 2025 order granting summary judgment to Tree Realty, LLC and NAI James E. Hanson, and an August 1, 2025 order denying reconsideration. The unsigned opinion came from Judges Vanek and Bergman.",
+        "According to the opinion, Tree appointed NAI in 2017 as its sole leasing agent for Unit 5-7 at the warehouse. Their Leasing Agreement provided that if another broker was the effective procuring cause of a lease, Tree would pay NAI one full commission and NAI would pay the cooperating broker \"an equitable distribution\" under a separate agreement between the two brokers. Logistic introduced Cara-Van Inc. in December 2018 and proposed that the lease include an option to expand; Tree rejected that option. After the lease was signed in May 2019, NAI paid Logistic fifty percent of the commission it received. Cara-Van exercised its renewal option in May 2022; NAI paid Logistic $46,437.36 on the renewal, at a date the opinion does not give. Cara-Van and Tree also signed a separate Lease Expansion Agreement for additional space, and Logistic claimed another $94,540.70 for it.",
+        "Logistic argued that it was an intended beneficiary of the Leasing Agreement and that the writings and earlier payments satisfied the Statute of Frauds. The panel disagreed. It said the phrase \"equitable distribution\" is undefined and not specific enough, that no written agreement set Logistic's commission, and that third-party beneficiary status cannot be used to get around the statute.",
+        "The panel also gave a second ground. The Leasing Agreement calls for a commission on an expansion only if the tenant takes the space under an option contained in the lease, and the original lease had no expansion option. It added that NAI's obligation to pay Logistic depended on NAI being paid by Tree, and no payment was made to NAI for the expansion."
+      ],
+      tags: ["broker commission", "warehouse lease", "statute of frauds", "new jersey"],
+      parties: [
+        { name: "Logistic Realty, LLC", role: "Plaintiff-Appellant (Cooperating broker)" },
+        { name: "Tree Realty, LLC", role: "Defendant-Respondent (Warehouse owner)" },
+        { name: "NAI James E. Hanson", role: "Defendant-Respondent (Leasing agent)" },
+        { name: "Cara-Van Inc.", role: "Tenant (not a party to the suit)" }
+      ],
+      judge: null,
+      amountUsd: 94540.7,
+      amountBasis: "claim",
+      timeline: [
+        { when: "October 31, 2017", label: "Tree Realty and NAI James E. Hanson sign the Leasing Agreement" },
+        { when: "May 6, 2019", label: "Tree Realty and Cara-Van Inc. sign the original lease" },
+        { when: "September 28, 2023", label: "Logistic Realty files its complaint" },
+        { when: "June 13, 2025", label: "Trial judge grants summary judgment to Tree Realty and NAI James E. Hanson" },
+        { when: "December 14, 2026", label: "Appellate Division affirms", current: true }
+      ]
+    },
+    {
+      id: "live-500",
+      seoTitle: "Sound Transit Auburn Garage Taking: $4,958,586.50 Award Vacated",
+      seoDescription: "A Washington appeals court ordered publication of its ruling vacating Lexi, LLC's $4,958,586.50 judgment for Sound Transit's taking of an Auburn lot.",
+      property: {"name": "Mel's Lot", "address": null, "city": "Auburn", "state": "WA"},
+      addedDate: "2026-12-15",
+      title: "Sound Transit v. Lexi, LLC: Washington Appeals Court Publishes Ruling Vacating $4,958,586.50 Judgment for Auburn Garage Site",
+      brief: "A Washington appeals court ordered publication of its September ruling vacating a $4,958,586.50 judgment for Lexi, LLC. The Auburn lot Sound Transit took for a garage must be revalued with a parking easement in place.",
+      category: "eminent-domain",
+      status: "ruling",
+      date: "2026-12-07",
+      jurisdiction: "Washington Court of Appeals, Division One",
+      state: "WA",
+      amount: "$4,958,586.50 judgment (vacated)",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf",
+      propertyType: "Land/Development",
+      summary: "On December 7, 2026, Division One of the Washington Court of Appeals granted Lexi, LLC's motion to publish an opinion it had filed as unpublished on September 28, 2026. The opinion reversed the compensation award for a lot in Auburn that Sound Transit took for a station parking garage. The court held that the trial court was wrong to value the lot as if the city's parking easement did not burden it, vacated the $4,958,586.50 judgment, and sent the case back for a new valuation.",
+      significance: "The opinion addresses what it calls the project influence rule, under which a change in value caused by the planned public project is disregarded in setting compensation. The court held that the rule did not apply where the owner chose to give up its right to move the easement, and the agency's activities before condemnation did not prevent the owner from using that right. The court noted that no Washington case uses the term, though its principles appear in Washington and federal cases.",
+      body: [
+        "Division One of the Washington Court of Appeals on December 7, 2026 ordered that its September 28, 2026 opinion in Central Puget Sound Regional Transit Authority v. Lexi, LLC be published in the Washington Appellate Reports. Lexi, the property owner, asked for publication; the transit authority, which does business as Sound Transit, filed an answer. Judge Bui wrote the opinion.",
+        "Sound Transit petitioned in April 2022 to take the property, known as Mel's Lot, for a parking garage near the Auburn station, and took possession on July 21, 2022, the valuation date the parties agreed on. The City of Auburn held an easement to park on part of the lot. An agreement between the city and Auburn Professional Plaza, LLC let that company develop the lot if it moved the city's 120 parking spaces to a nearby location; it assigned its development rights to Lexi in January 2019. Amended agreements recorded in January 2020, after Sound Transit told the city it would accommodate the spaces in the garage, removed that relocation right.",
+        "At trial, Lexi's appraiser testified that the lot should be valued without the easement because Lexi gave up the relocation right on account of the garage project. Sound Transit's appraiser testified that the lot, with the easement, \"really had no market value\" because relocating the parking would cost more than the property was worth. The trial court disregarded the easement under the project influence rule and entered judgment for $4,958,586.50 plus interest. It later awarded Lexi attorney fees and expert witness fees.",
+        "The appeals court reversed. It said Lexi chose to relinquish its development and relocation rights rather than use them, and that Sound Transit's activities before condemnation did not stop Lexi from exercising its business judgment or relocating the easement. The court vacated the judgment, the appropriation decree and the fee award, and told the trial court to value the lot as of July 21, 2022 as burdened by the easement. It did not address Lexi's cross-appeal on post-judgment interest."
+      ],
+      tags: ["eminent domain", "just compensation", "parking easement", "sound transit", "washington"],
+      parties: [
+        { name: "Central Puget Sound Regional Transit Authority", role: "Condemning authority (Appellant/Cross-Respondent), doing business as Sound Transit" },
+        { name: "Lexi, LLC", role: "Property owner (Respondent/Cross-Appellant)" },
+        { name: "Auburn Professional Plaza, LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 4958586.5,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "April 13, 2022", label: "Sound Transit files a petition to take Mel's Lot" },
+        { when: "July 21, 2022", label: "Sound Transit takes possession; the agreed valuation date" },
+        { when: "October 18, 2024", label: "Trial court enters judgment for $4,958,586.50 plus interest" },
+        { when: "September 28, 2026", label: "Court of Appeals files an unpublished opinion reversing and vacating the judgment" },
+        { when: "December 7, 2026", label: "Court of Appeals grants Lexi's motion to publish the opinion", current: true }
       ]
     }
   ],

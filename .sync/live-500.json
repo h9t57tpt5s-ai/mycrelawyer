@@ -1,0 +1,22 @@
+{
+ "id": "live-500",
+ "title": "Sound Transit v. Lexi, LLC: Washington Appeals Court Publishes Ruling Vacating $4,958,586.50 Judgment for Auburn Garage Site",
+ "category": "eminent-domain",
+ "status": "ruling",
+ "date": "2026-12-07",
+ "jurisdiction": "Washington Court of Appeals, Division One",
+ "state": "WA",
+ "amount": "$4,958,586.50 judgment (vacated)",
+ "source": "live",
+ "source_url": "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf",
+ "summary": "On December 7, 2026, Division One of the Washington Court of Appeals granted Lexi, LLC's motion to publish an opinion it had filed as unpublished on September 28, 2026. The opinion reversed the compensation award for a lot in Auburn that Sound Transit took for a station parking garage. The court held that the trial court was wrong to value the lot as if the city's parking easement did not burden it, vacated the $4,958,586.50 judgment, and sent the case back for a new valuation.",
+ "significance": "The opinion addresses what it calls the project influence rule, under which a change in value caused by the planned public project is disregarded in setting compensation. The court held that the rule did not apply where the owner chose to give up its right to move the easement, and the agency's activities before condemnation did not prevent the owner from using that right. The court noted that no Washington case uses the term, though its principles appear in Washington and federal cases.",
+ "judge": null,
+ "tags": [
+  "eminent domain",
+  "just compensation",
+  "parking easement",
+  "sound transit",
+  "washington"
+ ]
+}
