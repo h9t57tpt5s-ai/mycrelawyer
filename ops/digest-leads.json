@@ -1,4 +1,35 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "opinion-leads.json (key 11434784)",
+      "title": "NJ Appellate Division affirms sheriff's sale in Hanover Community Bank's $5.3M commercial foreclosure against Ocean Bay Holdings, LLC",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11434784/hanover-community-bank-v-ocean-bay-holdings-llc/",
+        "https://storage.courtlistener.com/pdf/2026/12/14/hanover_community_bank_v._ocean_bay_holdings_llc.pdf"
+      ],
+      "why": "Published Dec. 14, 2026 per curiam opinion, Superior Court of New Jersey Appellate Division (Docket No. A-1972-25), on appeal from the Chancery Division, Ocean County. Savoy Bank (later acquired by Hanover Community Bank) made a $5.3M commercial loan to Ocean Bay Holdings, LLC in 2019, secured by a mortgage on five properties in Lavalette, NJ, plus personal guaranties. After default, the Law Division entered a $7,319,117.04 judgment and the Chancery Division entered a foreclosure judgment for non-payment of $6,037,594.56. Ocean Bay filed Chapter 11 (dismissed Sept. 2025), then sought to stay/set aside the Jan. 20, 2026 sheriff's sale, at which an assignee (Kittiwake Avenue LLC) bought the five properties as one parcel for $4,801,000 despite Ocean Bay's competing appraisals valuing them at $10.8-11M. The Appellate Division affirmed denial of both the stay motion and the motion to set aside the sale, leaving Ocean Bay only its right to seek a fair-market-value credit against the Law Division judgment. Real commercial lender, real guarantors, real dollar figures, decided this week -- strong fit for the lending/distress beat and a plausible featured candidate (event date within 7 days).",
+      "eventDate": "2026-12-14"
+    },
+    {
+      "found": "opinion-leads.json (key 11434780)",
+      "title": "NJ Appellate Division affirms summary judgment against broker Logistic Realty in warehouse leasing-commission dispute with Tree Realty",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11434780/logistic-realty-llc-v-tree-realty-llc/",
+        "https://storage.courtlistener.com/pdf/2026/12/14/logistic_realty_llc_v._tree_realty_llc.pdf"
+      ],
+      "why": "Published Dec. 14, 2026 per curiam opinion, Superior Court of New Jersey Appellate Division (Docket No. A-0140-25), on appeal from the Law Division, Union County. Tree Realty, LLC owns a warehouse in Elizabeth, NJ and retained NAI James E. Hanson as exclusive leasing agent under a commission-sharing agreement with cooperating broker Logistic Realty, LLC. After introducing tenant Cara-Van Inc. in 2018, Logistic was paid 50% of the commission (via NAI) on the original lease and a 2022 renewal (about $46,437), but Tree refused to pay any commission on a separate 2022 Lease Expansion Agreement (claimed at $94,540.70) because it wasn't executed under an option in the original lease. The trial court granted summary judgment to Tree and NAI, finding Logistic's claim barred by the Statute of Frauds (N.J.S.A. 25:1-16(b)) for lack of a signed writing specifying Logistic's own commission rate; the Appellate Division affirmed. A genuine commercial-property leasing-commission dispute with real dollar figures, decided this week.",
+      "eventDate": "2026-12-14"
+    },
+    {
+      "found": "opinion-leads.json (key 11435067)",
+      "title": "Washington Court of Appeals orders publication of ruling against Sound Transit's use of the 'project influence rule' in Auburn office-site condemnation",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11435067/central-puget-sound-regional-transit-authority-appcr-resp-v-lexi-llc/",
+        "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf"
+      ],
+      "why": "Dec. 14, 2026 order granting a motion to publish the Sept. 28, 2026 opinion (Court of Appeals of Washington, Division One, No. 87458-6-I), making it a citable published decision. Sound Transit condemned 'Mel's Lot' in Auburn, WA -- owned by Lexi, LLC (an entity tied to developer Jeffrey Oliphant and affiliate Auburn Professional Plaza, LLC) -- to build a parking garage near a Sounder light-rail station, after years of negotiations over relocating 120 parking spaces tied to Oliphant's planned office/condo redevelopment (One Main Street Professional Plaza). At trial, the superior court applied the 'project influence rule' to value the property as unencumbered by a parking easement that predated the garage announcement. The Court of Appeals found error in that application, reversing, vacating the just-compensation judgment, and remanding with instructions. Worth a write-up on the valuation doctrine itself even though the underlying ruling is from September -- the publication order is what makes it precedential and newly significant to eminent-domain/condemnation practitioners; the newsroom should treat the September decision date, not the December publication date, as the matter's own event date, and this should not be the featured flagship given that gap.",
+      "eventDate": "2026-09-28"
+    }
+  ]
 }
