@@ -3188,6 +3188,29 @@
       },
       "checkAfter": "2026-12-22",
       "status": "watching"
+    },
+    {
+      "id": "imp-137",
+      "date": "2026-12-15",
+      "track": "conversion",
+      "title": "Add the returning-visitor banner (#returning-visitor-banner) to distress-radar.html, bank-cre-stress.html, cmbs-watch.html and texas-foreclosures.html",
+      "why": "Step 2: nothing due to judge this run (checked ops/improvement-log.json directly -- all 14 'watching' entries have a checkAfter later than today, earliest is imp-123's 2026-12-16). Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news]. Last 2 log entries (imp-135 calculator, imp-136 news) excluded both from the last-2-runs tiebreak, leaving conversion (next in mostBehind order, gap 0.187, behind on follows7/multiPageRate7). follows7 is G17's repeatedly-reconfirmed structural dead end (js/auth.js's two-step magic-link friction, off-limits to this routine). multiPageRate7 (0.0735, target 0.08) currently has no open watcher at all -- conversion's two open entries (imp-127 checkAfter 2026-12-18, imp-134 checkAfter 2026-12-21) both watch newsletterSignups7/signUps7 on different pages, so a multiPageRate7-targeted change is genuinely unblocked, per the 'one open experiment per goal, by metric' practice (2026-10-25 learned entry). The matter-page/litigation.html/index.html internal-linking levers for this metric already look thoroughly built out (matter pages carry a 'Read next' block plus four separate related-matter lists -- same parties, same category+state, same category, same state, recently added -- and a search box; litigation.html is itself a 24-card grid; record pages carry their own related/same-court/recent lists) and the two prior direct attempts on this exact metric (imp-006, imp-010) were both 'no clear effect' long ago, so repeating that shape again seemed low-value. Instead checked whether a feature already proven to move this metric (G11's 'N new matters since your last visit' banner, imp-010/imp-056, built on js/main.js + css/styles.css, judged helped on 2026-11-05) had reached every high-traffic page it could reach. It hadn't: distress-radar.html (the site's #2-4 highest-traffic page depending on the week, per G34/G36's own notes), bank-cre-stress.html, cmbs-watch.html and texas-foreclosures.html all already load js/data-lite.js and js/main.js (so RELAW_DATA and the banner's own gated JS logic -- document.getElementById(\"returning-visitor-banner\") -- are already present and already running on every page load) but never got the single <div id=\"returning-visitor-banner\"> element index.html/litigation.html carry, so the banner's JS silently no-ops on all four. Added the identical, unmodified markup (<div id=\"returning-visitor-banner\" class=\"returning-banner\" hidden></div>) right after each page's <main id=\"main-content\"> open tag, the same position index.html/litigation.html use. No JS or CSS changed -- reuses js/main.js's existing logic and css/styles.css's existing .returning-banner rules verbatim, so there is no new code path to introduce a bug, only a new place an already-tested feature now reaches. Separate finding, not acted on this run to keep this change small and single-purpose: the three topic-tracker pages scripts/build_trackers.ts generates (data-center-litigation-tracker.html, office-foreclosure-tracker.html, cmbs-litigation-tracker.html) load neither js/data-lite.js nor js/search.js at all (unlike every other topic/tracker page, including the four fixed this run), so they have no RELAW_DATA, no sitewide Cmd/Ctrl+K search trigger, and could not carry this banner either without that script dependency first -- added to the backlog below as a new item for a future run (a builder-template fix, not a hand-edit, since it would need to touch scripts/build_trackers.ts itself).",
+      "files": [
+        "distress-radar.html",
+        "bank-cre-stress.html",
+        "cmbs-watch.html",
+        "texas-foreclosures.html"
+      ],
+      "commit": "e2b628047ce4dc3e027165e02f1bf38214999682",
+      "metric": "ops/metrics/goals.json conversion.metrics.multiPageRate7 (primary; also multiPageRate7Adjusted as secondary context, and conversion.metrics.follows7/newsletterSignups7/signUps7 as weak secondary signals since a returning visitor who clicks through may also convert)",
+      "window": "7 days",
+      "baseline": {
+        "multiPageRate7": 0.0735,
+        "multiPageRate7Adjusted": 0.0746,
+        "visits7": 1061
+      },
+      "checkAfter": "2026-12-22",
+      "status": "watching"
     }
   ]
 }
