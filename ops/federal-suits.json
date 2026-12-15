@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-14T10:09:41+00:00",
+ "updatedAt": "2026-12-15T08:55:38+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Scannell Properties v. Chickasaw Utility Services, LLC",
+   "court": "District Court, N.D. Mississippi",
+   "courtId": "msnd",
+   "docketNumber": "3:26-cv-00409",
+   "dateFiled": "2026-12-14",
+   "docketUrl": "https://www.courtlistener.com/docket/75509729/scannell-properties-v-chickasaw-utility-services-llc/",
+   "docketId": 75509729,
+   "suitNature": "",
+   "cause": "",
+   "slug": "scannell-properties-v-chickasaw-utility-services-llc-msnd-3-26-cv-00409",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "SOUTHERN NATURAL GAS COMPANY LLC v. BIG BEND PROPERTIES LLC",
+   "court": "District Court, M.D. Georgia",
+   "courtId": "gamd",
+   "docketNumber": "4:26-cv-01507",
+   "dateFiled": "2026-12-14",
+   "docketUrl": "https://www.courtlistener.com/docket/75506680/southern-natural-gas-company-llc-v-big-bend-properties-llc/",
+   "docketId": 75506680,
+   "suitNature": "",
+   "cause": "",
+   "slug": "southern-natural-gas-company-llc-v-big-bend-properties-llc-gamd-4-26-cv-01507",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "JEFFERSON REALTY LLC v. TOKIO MARINE SPECIALTY INSURANCE COMPANY",
    "court": "District Court, D. New Jersey",
