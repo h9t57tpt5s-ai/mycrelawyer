@@ -3163,6 +3163,30 @@
       "window": "n/a (disclosure completeness fix, not a tracked experiment)",
       "baseline": "n/a",
       "checkAfter": "2026-12-15",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-15",
+        "value": "scripts/build_value_pages.ts's liveNote is confirmed computed once at module level (line 44) and read by both call sites (pageHtml()'s statLine and the cv-real-cases block); the committed case-valuation.html shows the identical '(version v4.3; the live tool is now v4.4.2)' text in both places (lines 198, 324), and the live ANALYSIS_VERSION in supabase/functions/case-valuation-analyze/index.ts is still 'v4.4.2' -- no drift between the two code paths or against the live backend",
+        "note": "completeness fix confirmed; closed"
+      }
+    },
+    {
+      "id": "imp-136",
+      "date": "2026-12-15",
+      "track": "news",
+      "title": "ops/digest-playbook.md: name the short list of data-center-moratorium suits the 17:00 UTC beat keeps re-confirming stale",
+      "why": "Step 2: judged imp-135 above (helped). Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news]; calculator behind (gap 0.566) and conversion behind (gap 0.167) both excluded by the last-2-runs tiebreak (imp-134 conversion, imp-135 calculator, both 2026-12-14); traffic next in mostBehind order but fully gridlocked on both its only two tracked metrics (visits7/googleLandings7 inside both imp-113's and imp-117's open watchers until 2026-12-19/2026-12-21); news -- on track (gap 0.0) but with no open watcher on its real metrics (sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded; imp-110/119/131 all cover leads-to-matters/dedup metrics only, not these three) -- got this run's work. The usual per-lead sampling of ops/leads-handled.json (the method G16 through G38 all used) came up thin: the file has shifted, almost entirely by 2026-12-13/14, from one entry per individual lead to one consolidated narrative entry per scheduled 'beat' (four digest runs a day); only 8 entries exist since imp-131 shipped (2026-12-13), 7 of them whole-beat summaries. Read the beat narratives directly instead and found a real, well-evidenced pattern: 9 of the last 14 logged '17:00 UTC' (leasing-and-development) beats, 2026-11-23 through 2026-12-14, independently re-search and re-confirm stale the same ~10 named data-center/warehouse-zoning-moratorium suits (Gibraltar MI, Cave City KY, DeKalb County GA, Hill County TX, Eagan MN, Wixom MI, Urbana OH/Thor Equities, Camden County NC, New Windsor NY, Monroe Township NJ, Nashville/DC Blox), every one filed mid-2026 and already reconfirmed stale by an earlier run per that run's own text. Also checked whether the beats' repeated North Dakota/Vermont geo-diversity mentions were a similar waste -- they aren't: each beat tries a different new low-count state (Wyoming, Montana, Rhode Island, Utah) rather than re-trying the same dead ones, which is working as intended, so left that alone.",
+      "files": [
+        "ops/digest-playbook.md"
+      ],
+      "commit": "aa8ff949d69721b646222155d060b9bc035d7de0",
+      "metric": "ops/metrics/goals.json news.metrics.sourcedMatters7 / freshSourcedMatters7 / medianDaysEventToAdded (weak proxy; the more direct check is simply whether this exact list of named data-center-moratorium suits stops being independently re-verified in future ops/leads-handled.json 'beat:*-17utc' entries)",
+      "window": "7 days",
+      "baseline": {
+        "sourcedMatters7": "see ops/metrics/goals.json as of 2026-12-15",
+        "note": "this is a reading-effort fix, not expected to move these numbers much on its own -- freed search time could plausibly find one more real lead per beat, but a clean read needs the direct check (named suits no longer independently re-verified) more than the goals.json numbers"
+      },
+      "checkAfter": "2026-12-22",
       "status": "watching"
     }
   ]
