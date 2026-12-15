@@ -1,7 +1,45 @@
 {
- "updatedAt": "2026-12-14T02:39:22+00:00",
+ "updatedAt": "2026-12-15T16:13:56+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "265200548648",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-14",
+   "caseName": "American Savings Life Insurance Company v. Bader Incorporated",
+   "plaintiffs": [
+    "American Savings Life Insurance Company"
+   ],
+   "defendants": [
+    "Bader Incorporated"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "american-savings-life-insurance-company-v-bader-incorporated-tx-harris-265200548648"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "261100548845",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-14",
+   "caseName": "29sc Highbank Owner LLC as agent for 29TH Street Communities v. Jordan Bank",
+   "plaintiffs": [
+    "29sc Highbank Owner LLC as agent for 29TH Street Communities"
+   ],
+   "defendants": [
+    "Jordan Bank"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "29sc-highbank-owner-llc-as-agent-for-29th-street-communities-v-jordan-tx-harris-261100548845"
+  },
   {
    "source": "hillsborough_fl",
    "state": "FL",
