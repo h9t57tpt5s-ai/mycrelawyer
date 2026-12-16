@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T06:53:22+00:00",
+ "updatedAt": "2026-12-16T04:27:31+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 22,
  "errors": [],
@@ -343,6 +343,13 @@
   "69074245": {
    "entries": [
     {
+     "date": "2026-12-15",
+     "number": 237,
+     "text": "Judgment",
+     "url": "https://www.courtlistener.com/docket/69074245/237/united-states-of-america-v-realpage-inc/",
+     "ruling": true
+    },
+    {
      "date": "2026-12-07",
      "number": null,
      "text": "Motions Submitted",
@@ -390,13 +397,6 @@
      "text": "Answer to Complaint",
      "url": "https://www.courtlistener.com/docket/69074245/233/united-states-of-america-v-realpage-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-11",
-     "number": 232,
-     "text": "Answer to Amended Complaint",
-     "url": "https://www.courtlistener.com/docket/69074245/232/united-states-of-america-v-realpage-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -406,7 +406,7 @@
    "docketNumber": "1:24-cv-00710",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69074245/united-states-of-america-v-realpage-inc/",
-   "lastEntryDate": "2026-12-07"
+   "lastEntryDate": "2026-12-15"
   },
   "69353264": {
    "entries": [
@@ -1304,6 +1304,13 @@
   "73509496": {
    "entries": [
     {
+     "date": "2026-12-15",
+     "number": 42,
+     "text": "Amended Document (NOT Motion)",
+     "url": "https://www.courtlistener.com/docket/73509496/42/thor-equities-llc-v-city-of-urbana-ohio/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-14",
      "number": 41,
      "text": "Notice of Non-Compliance of Local Rule 5.1(c) (Clerk's Notice)",
@@ -1353,7 +1360,7 @@
    "docketNumber": "3:26-cv-00196",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73509496/thor-equities-llc-v-city-of-urbana-ohio/",
-   "lastEntryDate": "2026-12-14"
+   "lastEntryDate": "2026-12-15"
   },
   "73568530": {
    "entries": [
@@ -1515,6 +1522,13 @@
   "73687065": {
    "entries": [
     {
+     "date": "2026-12-15",
+     "number": 37,
+     "text": "Extension of Time to File Answer / Respond to Complaint",
+     "url": "https://www.courtlistener.com/docket/73687065/37/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-14",
      "number": 36,
      "text": "Extension of Time to File",
@@ -1562,13 +1576,6 @@
      "text": "Notice to Counsel of Local Rule",
      "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-18",
-     "number": 29,
-     "text": "Answer to Complaint",
-     "url": "https://www.courtlistener.com/docket/73687065/29/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1578,7 +1585,7 @@
    "docketNumber": "8:26-cv-02186",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-   "lastEntryDate": "2026-12-14"
+   "lastEntryDate": "2026-12-15"
   },
   "73737749": {
    "entries": [
@@ -2093,6 +2100,13 @@
   "74927117": {
    "entries": [
     {
+     "date": "2026-12-15",
+     "number": 116,
+     "text": "Certificate of Service of Notice of Hearing",
+     "url": "https://www.courtlistener.com/docket/74927117/116/southbridge-associates-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-14",
      "number": 114,
      "text": "Approve",
@@ -2140,13 +2154,6 @@
      "text": "Notice",
      "url": "https://www.courtlistener.com/docket/74927117/108/southbridge-associates-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-07",
-     "number": 107,
-     "text": "Order (Generic)",
-     "url": "https://www.courtlistener.com/docket/74927117/107/southbridge-associates-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2156,7 +2163,7 @@
    "docketNumber": "26-41208",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74927117/southbridge-associates-llc/",
-   "lastEntryDate": "2026-12-14"
+   "lastEntryDate": "2026-12-15"
   },
   "74945850": {
    "entries": [
@@ -2371,6 +2378,13 @@
   "75047315": {
    "entries": [
     {
+     "date": "2026-12-15",
+     "number": 139,
+     "text": "Report (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/139/zom-holding-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-14",
      "number": 138,
      "text": "Proof of Service (BK)",
@@ -2418,13 +2432,6 @@
      "text": "Proof of Service (BK)",
      "url": "https://www.courtlistener.com/docket/75047315/132/zom-holding-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-09",
-     "number": 131,
-     "text": "Order (Generic)",
-     "url": "https://www.courtlistener.com/docket/75047315/131/zom-holding-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2434,7 +2441,7 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-14"
+   "lastEntryDate": "2026-12-15"
   },
   "75308949": {
    "entries": [
@@ -2471,6 +2478,19 @@
   }
  },
  "events": [
+  {
+   "key": "69074245:237:2026-12-15:judgment",
+   "docketId": "69074245",
+   "caseIds": [
+    "live-062"
+   ],
+   "date": "2026-12-15",
+   "kind": "ruling",
+   "text": "Judgment",
+   "entry": 237,
+   "url": "https://www.courtlistener.com/docket/69074245/237/united-states-of-america-v-realpage-inc/",
+   "firstSeen": "2026-12-16"
+  },
   {
    "key": "74927117:112:2026-12-11:order on motion for relief from stay/co-debtor stay",
    "docketId": "74927117",
