@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-503.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>In re Lundy's Management Corp.: Federal Judge Dismisses Bankruptcy Appeal Cited by Subtenant Fighting Eviction From 1901 Emmons Avenue, Brooklyn</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-502.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Equistone Development Sues Four Ten Properties Over 19.99 Percent Stake in Fort Lauderdale Jewelry Store Project</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-501.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Bally's and Tropicana Las Vegas Sue Athletics Holdings in Delaware Over Ballpark Construction at Former Tropicana Site</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-500.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
@@ -38,22 +62,6 @@
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14</news:publication_date>
       <news:title>Empire Towers Tenants v. Sawhney Commercial LLC: Glen Burnie Office Tenants Sue Owners Over July Partial Collapse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-495.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>Dixon Management Group, LLC v. Glen Oaks SNF Realty, LLC: Tennessee Court of Appeals Lets Deed-of-Trust Assignee Intervene Against Lien-Priority Default Judgment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-494.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>KHLB Properties, LLC v. FOSCO, LLC: Kentucky Court of Appeals Upholds Receiver for Louisville's Kentucky Home Life Building in Foreclosure</news:title>
     </news:news>
   </url>
 </urlset>
