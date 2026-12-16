@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-15",
+  lastUpdatedDate: "2026-12-16",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -16810,6 +16810,126 @@ const RELAW_DATA = {
         { when: "October 18, 2024", label: "Trial court enters judgment for $4,958,586.50 plus interest" },
         { when: "September 28, 2026", label: "Court of Appeals files an unpublished opinion reversing and vacating the judgment" },
         { when: "December 7, 2026", label: "Court of Appeals grants Lexi's motion to publish the opinion", current: true }
+      ]
+    },
+    {
+      id: "live-501",
+      seoTitle: "Bally's Sues Athletics Over Las Vegas Ballpark at Tropicana Site",
+      seoDescription: "Bally's Corporation sued Athletics Holdings LLC in Delaware Superior Court, alleging ballpark work continued after a construction license expired.",
+      property: {"name": "Former Tropicana site", "address": null, "city": "Las Vegas", "state": "NV"},
+      addedDate: "2026-12-16",
+      title: "Bally's and Tropicana Las Vegas Sue Athletics Holdings in Delaware Over Ballpark Construction at Former Tropicana Site",
+      brief: "Bally's, which holds a ground lease on the former Tropicana site in Las Vegas, alleges the Athletics kept building their ballpark after a temporary construction license expired Nov. 13. The A's said they are reviewing the complaint.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-11",
+      jurisdiction: "Delaware Superior Court",
+      state: "DE",
+      amount: "Damages (amount not reported) and rulings on the parties' rights to the site",
+      source: "live",
+      sourceUrl: "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/",
+      propertyType: "Land/Development",
+      summary: "Bally's Corporation and Tropicana Las Vegas Inc. sued Athletics Holdings LLC over development of the team's planned Las Vegas stadium and the property around it, FOX5 reported. The public version of the complaint, with portions redacted, was filed December 11, 2026 in Delaware Superior Court. Bally's alleges the team's temporary construction license expired November 13 and that the team has continued building without one. An A's spokesperson said the team had received the complaint and was reviewing it.",
+      significance: "The suit asks a court to clarify what a ground tenant and a developer building on part of the same site may each do with the rest of it. Bally's also alleges that prolonged negotiations with the Athletics kept it from obtaining funding from the landowner for work around the stadium. Those are Bally's allegations, and the Athletics have not yet responded to them in the reports reviewed.",
+      body: [
+        "Bally's holds a ground lease for the former Tropicana site, according to FOX5. The Nevada Independent reported that Bally's leases the 35-acre property from Gaming and Leisure Properties and provided the A's with 9 acres for the stadium. Casino.org, which described the complaint as 118 pages with 15 counts, reported that the team's use of land outside the stadium footprint has depended, according to the complaint, on a series of temporary construction licenses issued by Bally's.",
+        "Bally's says it offered an extension that would have let stadium construction continue through May 2028, and alleges the Athletics refused because they wanted broader rights to develop other parts of the property, FOX5 reported. Bally's also disputes the team's claimed right to build a parking garage, an interim plaza and other shared infrastructure on the surrounding land, and accuses the team of interfering with business relationships and making false statements that harmed its reputation. It seeks damages and rulings clarifying the parties' rights.",
+        "The Nevada Independent reported that Bally's had said a week earlier it could not reach a financial agreement to build a $250 million plaza entrance for the $2.1 billion stadium. The A's told the outlet they were reviewing the complaint and had no further comment. Gaming and Leisure said it was aware of the lawsuit but declined to comment. Las Vegas Stadium Authority Chairman Steve Hill said disputes are expected to be decided \"to the side\" and ballpark construction to proceed on schedule. The Nevada Independent credited LasVegasSportsBiz.com with first reporting the suit on December 8, 2026."
+      ],
+      tags: ["ground lease", "construction license", "stadium development", "las vegas strip"],
+      parties: [
+        { name: "Bally's Corporation", role: "Plaintiff" },
+        { name: "Tropicana Las Vegas Inc.", role: "Plaintiff" },
+        { name: "Athletics Holdings LLC", role: "Defendant" },
+        { name: "Gaming and Leisure Properties", role: "Landowner (not reported as a party)" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 13, 2026", label: "Date the Athletics' temporary construction license expired, according to Bally's" },
+        { when: "December 8, 2026", label: "LasVegasSportsBiz.com first reports the lawsuit, according to The Nevada Independent" },
+        { when: "December 11, 2026", label: "Public version of the complaint filed in Delaware Superior Court, with portions redacted", current: true }
+      ]
+    },
+    {
+      id: "live-502",
+      seoTitle: "1117 East Las Olas: Equistone Sues Over Weston Jewelers Project",
+      seoDescription: "Equistone Development seeks $2.77 million and a 19.99 percent stake in the owner of the planned Weston Jewelers store at 1117 East Las Olas Boulevard.",
+      property: {"name": "Planned Weston Jewelers store", "address": "1117 East Las Olas Boulevard", "city": "Fort Lauderdale", "state": "FL"},
+      addedDate: "2026-12-16",
+      title: "Equistone Development Sues Four Ten Properties Over 19.99 Percent Stake in Fort Lauderdale Jewelry Store Project",
+      brief: "A Boca Raton developer seeks $2.77 million and recognition of a 19.99 percent stake in the company that owns a planned five-story jewelry store site on Las Olas Boulevard. The owner says it was hired as a consultant, not a partner.",
+      category: "construction-defect",
+      status: "filed",
+      date: "2026-12-14",
+      jurisdiction: "Broward County Circuit Court",
+      state: "FL",
+      amount: "$2.77 million in damages sought, plus a claimed 19.99 percent ownership stake",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/miami/2026/12/14/equistone-development-sues-weston-jewelers-over-ownership/",
+      propertyType: "Retail",
+      summary: "Equistone Development sued Four Ten Properties LLC, Tred Holdings LLC and the chief executive of Weston Jewelers in Broward County Circuit Court over a planned jewelry store in Fort Lauderdale, The Real Deal reported on December 14, 2026. Equistone says it deferred roughly $1.2 million in developer fees in exchange for a 19.99 percent ownership stake in Four Ten. It seeks $2.77 million in damages and recognition of the stake. The chief executive, through counsel, denied the claims. The report says the suit was filed in December 2026 and does not give the day.",
+      significance: "The case is a dispute over whether a developer that says it deferred fees for equity holds a stake when the other side says no document granting one was finalized or executed. Each side has also accused the other of breaching or defaulting under the consulting agreement.",
+      body: [
+        "Four Ten owns the property at 1117 East Las Olas Boulevard and 221 Southeast 12th Avenue, where Weston Jewelers plans a five-story store, The Real Deal reported, citing records. The project received unanimous site plan approval in June. Equistone says in its complaint that it negotiated a deal to provide development and consulting services, and cites an amended operating agreement circulated in June that allegedly lists it as a member of Four Ten with the 19.99 percent interest.",
+        "The complaint alleges that by August Four Ten and the Weston Jewelers chief executive had removed Equistone from the project and refused to recognize its ownership interest. Equistone alleges breach of contract, unpaid developer fees and fraudulent inducement. The damages it seeks include $1 million in liquidated damages.",
+        "Equistone says it sent Four Ten a formal notice on September 15 claiming violations of the consulting agreement. Ten days later Four Ten sent its own notice of default, according to the report. Four Ten's side accused the developer of six defaults, sought to rescind the consulting agreement on the grounds of alleged fraud in the inducement and demanded repayment of $803,863. Equistone's attorney called the assertions baseless.",
+        "In a statement to The Real Deal, counsel for the chief executive and Four Ten said the lawsuit attempts to convert a paid consulting engagement into an ownership stake that was never granted. The statement said no document granting Equistone any interest in Four Ten was ever finalized or executed, and that the agreement Equistone refers to is an unsigned, incomplete draft."
+      ],
+      tags: ["developer fees", "ownership dispute", "retail development", "fort lauderdale"],
+      parties: [
+        { name: "Equistone Development", role: "Plaintiff" },
+        { name: "Four Ten Properties LLC", role: "Defendant (property owner)" },
+        { name: "Tred Holdings LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 2770000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "September 15, 2026", label: "Date Equistone says it sent Four Ten a formal notice claiming violations of the consulting agreement" },
+        { when: "September 25, 2026", label: "Four Ten sends its own notice of default (the report says ten days later)" },
+        { when: "December 2026", label: "Equistone files suit in Broward County Circuit Court (day not reported); The Real Deal reports the suit on December 14", current: true }
+      ]
+    },
+    {
+      id: "live-503",
+      seoTitle: "1901 Emmons Avenue Brooklyn: Lundy's Bankruptcy Appeal Dismissed",
+      seoDescription: "A federal judge dismissed the Lundy's Management Corp. bankruptcy appeal that Cherry Hill Gourmet cited in fighting eviction at 1901 Emmons Avenue.",
+      property: {"name": null, "address": "1901 Emmons Avenue", "city": "Brooklyn", "state": "NY"},
+      addedDate: "2026-12-16",
+      title: "In re Lundy's Management Corp.: Federal Judge Dismisses Bankruptcy Appeal Cited by Subtenant Fighting Eviction From 1901 Emmons Avenue, Brooklyn",
+      brief: "A federal judge dismissed an appeal in the Chapter 7 case of net tenant Lundy's Management Corp. Subtenant Cherry Hill Gourmet had cited the appeal in asking to stay its eviction; a Brooklyn court refused on November 30.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-11",
+      jurisdiction: "U.S. District Court, Eastern District of New York",
+      state: "NY",
+      amount: "Possession of the subleased premises",
+      source: "live",
+      sourceUrl: "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_26-cv-04641/pdf/USCOURTS-nyed-1_26-cv-04641-0.pdf",
+      summary: "On December 11, 2026, a federal judge in Brooklyn denied leave to appeal and dismissed, for lack of jurisdiction, an appeal seeking to undo the Chapter 7 case of Lundy's Management Corp., the former net tenant of 1901 Emmons Avenue. On November 30, Brooklyn's Civil Court had refused to stay the eviction of subtenant Cherry Hill Gourmet Inc. while that appeal was pending. The Civil Court relied on federal decisions holding that dismissing a bankruptcy case does not revive a lease rejected in it.",
+      significance: "The Civil Court wrote that no New York state cases discuss the effect of a rejected lease when a bankruptcy has been dismissed, and it followed federal decisions on the point. It also held that a non-disturbance agreement between the owner and the subtenant did not cover subleases that did not exist when the agreement was signed.",
+      body: [
+        "Sheepshead Restaurant Associates Inc. owns the property and entered into a triple net lease with Lundy's in 1994, according to the Civil Court decision. Lundy's subleased to Cherry Hill Gourmet in July 2011. A member of Lundy's filed a Chapter 11 petition for it on May 13, 2025, the case was converted to Chapter 7, and the Bankruptcy Court authorized rejection of the net lease on October 6, 2025. The owner then told the subtenant to leave by November 30, 2025 and began a holdover proceeding when it did not. The Civil Court granted the owner summary judgment on July 1, 2026.",
+        "Another member of Lundy's moved to dismiss the bankruptcy case on the ground that the petition was unauthorized. The Bankruptcy Court denied the motion on July 10, 2026, finding he had ratified the filing, and he appealed. Cherry Hill Gourmet argued that a successful appeal would reinstate the lease and the subleases, and asked the Civil Court to stay any eviction until the appeal was decided. Judge Mark Kagan denied the request, writing that a reversal would not resolve the subtenant's arguments and would prolong any possible eviction while the bankruptcy matter was litigated.",
+        "The subtenant also asked the court to reconsider its ruling on a 2007 non-disturbance agreement with the owner. The court denied that request, holding that an agreement concerning one lease cannot be extended to other leases that were not in existence when it was executed.",
+        "In the federal appeal, Senior U.S. District Judge Frederic Block held that an order denying a motion to dismiss a Chapter 7 case is not final, that the collateral-order doctrine did not apply, and that the bankruptcy court's \"fact-bound ruling\" did not warrant leave to appeal. The order does not address the sublease or the eviction."
+      ],
+      tags: ["sublease", "lease rejection", "non-disturbance agreement", "commercial eviction", "chapter 7"],
+      parties: [
+        { name: "Lundy's Management Corp.", role: "Debtor (former net tenant)" },
+        { name: "Sheepshead Restaurant Associates Inc.", role: "Owner; petitioner in the Civil Court case" },
+        { name: "Cherry Hill Gourmet Inc.", role: "Subtenant; respondent in the Civil Court case" }
+      ],
+      judge: "Frederic Block",
+      amountUsd: null,
+      timeline: [
+        { when: "May 13, 2025", label: "Chapter 11 petition filed for Lundy's Management Corp.; the case is later converted to Chapter 7" },
+        { when: "October 6, 2025", label: "Bankruptcy Court authorizes rejection of the net lease" },
+        { when: "July 1, 2026", label: "Civil Court grants the owner summary judgment against the subtenant" },
+        { when: "July 10, 2026", label: "Bankruptcy Court denies a Lundy's member's motion to dismiss the bankruptcy case" },
+        { when: "November 30, 2026", label: "Civil Court refuses to stay the eviction or revisit its ruling" },
+        { when: "December 11, 2026", label: "Federal district judge dismisses the bankruptcy appeal", current: true }
       ]
     }
   ],

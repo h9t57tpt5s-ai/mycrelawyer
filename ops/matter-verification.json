@@ -1522,6 +1522,62 @@
      "https://storage.courtlistener.com/pdf/2026/12/14/central_puget_sound_regional_transit_authority_appcr-resp_v._lexi_llc..pdf"
     ]
    }
+  },
+  "live-501": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/",
+   "urls": [
+    "https://thenevadaindependent.com/article/ballys-files-lawsuit-against-the-as-over-stadium-issues",
+    "https://www.casino.org/news/ballys-lawsuit-accuses-as-of-building-vegas-ballpark-under-an-expired-temporary-construction-license/",
+    "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/"
+   ],
+   "quotes": 19,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/",
+     "https://thenevadaindependent.com/article/ballys-files-lawsuit-against-the-as-over-stadium-issues",
+     "https://www.casino.org/news/ballys-lawsuit-accuses-as-of-building-vegas-ballpark-under-an-expired-temporary-construction-license/",
+     "https://thenevadaindependent.com/article/lawsuit-ballys-says-as-falsely-blames-the-company-for-impeding-vegas-stadium-construction",
+     "https://igamingbusiness.com/casino/ballys-lawsuit-as-stadium/"
+    ]
+   }
+  },
+  "live-502": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://therealdeal.com/miami/2026/12/14/equistone-development-sues-weston-jewelers-over-ownership/",
+   "urls": [
+    "https://therealdeal.com/miami/2026/12/14/equistone-development-sues-weston-jewelers-over-ownership/"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/miami/2026/12/14/equistone-development-sues-weston-jewelers-over-ownership/"
+    ]
+   }
+  },
+  "live-503": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_26-cv-04641/pdf/USCOURTS-nyed-1_26-cv-04641-0.pdf",
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_26-cv-04641/pdf/USCOURTS-nyed-1_26-cv-04641-0.pdf",
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26246.shtml"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 14,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_26-cv-04641/pdf/USCOURTS-nyed-1_26-cv-04641-0.pdf",
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26246.shtml"
+    ]
+   }
   }
  }
 }

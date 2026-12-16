@@ -1,0 +1,22 @@
+{
+ "id": "live-503",
+ "title": "In re Lundy's Management Corp.: Federal Judge Dismisses Bankruptcy Appeal Cited by Subtenant Fighting Eviction From 1901 Emmons Avenue, Brooklyn",
+ "category": "lease-disputes",
+ "status": "ruling",
+ "date": "2026-12-11",
+ "jurisdiction": "U.S. District Court, Eastern District of New York",
+ "state": "NY",
+ "amount": "Possession of the subleased premises",
+ "source": "live",
+ "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_26-cv-04641/pdf/USCOURTS-nyed-1_26-cv-04641-0.pdf",
+ "summary": "On December 11, 2026, a federal judge in Brooklyn denied leave to appeal and dismissed, for lack of jurisdiction, an appeal seeking to undo the Chapter 7 case of Lundy's Management Corp., the former net tenant of 1901 Emmons Avenue. On November 30, Brooklyn's Civil Court had refused to stay the eviction of subtenant Cherry Hill Gourmet Inc. while that appeal was pending. The Civil Court relied on federal decisions holding that dismissing a bankruptcy case does not revive a lease rejected in it.",
+ "significance": "The Civil Court wrote that no New York state cases discuss the effect of a rejected lease when a bankruptcy has been dismissed, and it followed federal decisions on the point. It also held that a non-disturbance agreement between the owner and the subtenant did not cover subleases that did not exist when the agreement was signed.",
+ "judge": "Frederic Block",
+ "tags": [
+  "sublease",
+  "lease rejection",
+  "non-disturbance agreement",
+  "commercial eviction",
+  "chapter 7"
+ ]
+}
