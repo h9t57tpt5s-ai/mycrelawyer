@@ -84,11 +84,17 @@ const tpl = await Deno.readTextFile("alert-log.html");
 const absolutize = (h: string) => h.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:|data:)([^"]+)"/g, '$1="/$2"');
 const head = absolutize(tpl.slice(0, tpl.indexOf('<main id="main-content"')));
 let tail = tpl.slice(tpl.indexOf("</main>") + "</main>".length);
-tail = tail.replace(/<script src="js\/data(?:-lite)?\.js"><\/script>\s*<script>[\s\S]*?<\/script>/, "")
-  .replace(/<script src="js\/(glossary-tooltip|trending|search)\.js"><\/script>\s*/g, "")
+// Keep js/data-lite.js (and its load-retry guard) and js/search.js: every
+// other topic/tracker page on the site loads both, and without RELAW_DATA
+// the sitewide Cmd/Ctrl+K search trigger (js/search.js) never initializes
+// here (found 2026-12-15, G43). glossary-tooltip.js (in-article term
+// tooltips) and trending.js (🔥 badges) genuinely don't apply to a plain
+// table page, so those two stay stripped.
+tail = tail.replace(/<script src="js\/(glossary-tooltip|trending)\.js"><\/script>\s*/g, "")
   .replace(/\s*<a href="alert-log\.html" class="active">/, '\n        <a href="alert-log.html">')
   .replace('<script src="js/main.js"></script>', '<script src="js/main.js"></script>\n<script src="js/newsletter-form.js"></script>');
-if (/js\/data(?:-lite)?\.js/.test(tail)) throw new Error("template tail still loads the dataset");
+if (!/<script src="js\/data-lite\.js"><\/script>/.test(tail)) throw new Error("template tail lost js/data-lite.js");
+if (!/<script src="js\/search\.js"><\/script>/.test(tail)) throw new Error("template tail lost js/search.js");
 tail = absolutize(tail);
 
 function page(file: string, title: string, desc: string, crumb: string, body: string, ld: unknown[]): string {
