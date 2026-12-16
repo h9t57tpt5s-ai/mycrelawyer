@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:29:29+00:00",
+ "updatedAt": "2026-12-16T19:45:16+00:00",
  "source": "CourtListener RECAP archive (federal courts only): orders, judgments, dismissals and closings on recent commercial real estate Chapter 11 dockets. Entries appear when CourtListener receives them, so some are late or missing.",
  "errors": [],
  "dockets": {
@@ -5667,6 +5667,13 @@
   "75497609": {
    "entries": [
     {
+     "date": "2026-12-16",
+     "number": 4,
+     "text": "Motion, Dismiss Case",
+     "url": "https://www.courtlistener.com/docket/75497609/4/1662-hammersley-ave-corp/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-15",
      "number": 3,
      "text": "Notice of Hearing on Dismissal (BNC)",
@@ -5680,17 +5687,25 @@
    "docketNumber": "26-12902",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75497609/1662-hammersley-ave-corp/",
-   "lastEntryDate": "2026-12-15"
+   "lastEntryDate": "2026-12-16"
   },
   "75501589": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-16",
+     "number": 13,
+     "text": "Order Setting Subchapter V Status Conference",
+     "url": "https://www.courtlistener.com/docket/75501589/13/weisser-real-estate-holdings-llc/",
+     "ruling": false
+    }
+   ],
    "checkedAt": "2026-12-16",
    "slug": "weisser-real-estate-holdings-llc-flsb-26-26432",
    "court": "Bankr. S.D. Florida",
    "docketNumber": "26-26432",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75501589/weisser-real-estate-holdings-llc/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-16"
   },
   "75501913": {
    "entries": [
@@ -5737,6 +5752,70 @@
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75511248/943-normandie-llc/",
    "lastEntryDate": "2026-12-15"
+  },
+  "75514689": {
+   "entries": [],
+   "checkedAt": "2026-12-16",
+   "slug": "126-holding-llc-njb-26-23966",
+   "court": "Bankr. D.N.J.",
+   "docketNumber": "26-23966",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75514689/126-holding-llc/",
+   "lastEntryDate": null
+  },
+  "75517155": {
+   "entries": [
+    {
+     "date": "2026-12-16",
+     "number": 11,
+     "text": "Subchapter V Scheduling Order and Notice",
+     "url": "https://www.courtlistener.com/docket/75517155/11/depuy-house-property-owners-association/",
+     "ruling": false
+    }
+   ],
+   "checkedAt": "2026-12-16",
+   "slug": "depuy-house-property-owners-association-pamb-5-26-bk-03582",
+   "court": "Bankr. M.D. Penn.",
+   "docketNumber": "5:26-bk-03582",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75517155/depuy-house-property-owners-association/",
+   "lastEntryDate": "2026-12-16"
+  },
+  "75517675": {
+   "entries": [
+    {
+     "date": "2026-12-16",
+     "number": 8,
+     "text": "Subchapter V Scheduling Order and Notice",
+     "url": "https://www.courtlistener.com/docket/75517675/8/fairway-house-property-owners-association/",
+     "ruling": false
+    }
+   ],
+   "checkedAt": "2026-12-16",
+   "slug": "fairway-house-property-owners-association-pamb-5-26-bk-03586",
+   "court": "Bankr. M.D. Penn.",
+   "docketNumber": "5:26-bk-03586",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75517675/fairway-house-property-owners-association/",
+   "lastEntryDate": "2026-12-16"
+  },
+  "75518748": {
+   "entries": [
+    {
+     "date": "2026-12-16",
+     "number": 8,
+     "text": "Lodging Proposed Order (Notice of)",
+     "url": "https://www.courtlistener.com/docket/75518748/8/mountain-valley-realty-llc/",
+     "ruling": false
+    }
+   ],
+   "checkedAt": "2026-12-16",
+   "slug": "mountain-valley-realty-llc-arb-0-26-bk-12837",
+   "court": "Bankr. D. Ariz.",
+   "docketNumber": "0:26-bk-12837",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75518748/mountain-valley-realty-llc/",
+   "lastEntryDate": "2026-12-16"
   }
  },
  "events": [
