@@ -1,24 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": true,
-      "title": "State of Delaware (DelDOT) v. PITB, LLC and Stafford Street Capital, LLC -- Delaware Supreme Court affirms $3.18M+ condemnation award over DelDOT's evidentiary challenge",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11435680/the-state-of-delaware-upon-the-relation-of-the-secretary-of-transportation/",
-        "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf"
-      ],
-      "why": "Delaware Supreme Court order (No. 46, 2026), decided Dec. 15, 2026, affirming a Superior Court jury-of-commissioners award in a DelDOT condemnation of a 4.262-acre Sussex County commercial property owned by PITB, LLC and burdened by a billboard easement held by Stafford Street Capital, LLC. Commissioners awarded $4,670,000 to PITB and $345,000 to Stafford on top of DelDOT's initial $1,483,300/$144,700 deposits -- DelDOT owed a $3,186,700 'Difference' plus interest. DelDOT's appeal (arguing the trial court improperly admitted a prior comparable appraisal) failed entirely on waiver grounds; the Court also addressed interest-on-deposit mechanics under 10 Del. C. 6113/6108(g). Primary source is the opinion itself (full text in ops/opinion-leads.json, key 11435680); a WebSearch did not find secondary trade-press coverage yet (decided the day before this run) but confirmed the underlying docket (No. 46, 2026, Superior Court C.A. No. S21C-07-016) is real and was listed on the Supreme Court's calendar. Category fit: eminent-domain. No individual names involved -- both real parties are LLCs plus the state DOT.",
-      "eventDate": "2026-12-15"
-    },
-    {
-      "found": true,
-      "title": "Daper Realty, Inc. v. Pizzimenti -- NY Appellate Division affirms denial of commercial landlord's bid to reopen guarantor judgment, addressing NYC's pandemic-era Guaranty Law",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11435510/daper-realty-inc-v-pizzimenti/"
-      ],
-      "why": "Appellate Division, First Department (2026 NY Slip Op 07368), decided Dec. 15, 2026, unanimously affirming Supreme Court, New York County's denial of commercial landlord Daper Realty, Inc.'s CPLR 5015 motion to vacate a Dec. 12, 2023 money judgment against a commercial lease guarantor (Christopher Pizzimenti) and for leave to amend/conform the pleadings to match a later, larger judgment entered in a separate action against the tenant. The court held the guarantor's liability for the additional amounts was never litigated in either action, and discussed NYC Administrative Code 22-1005 (the COVID-era commercial guaranty liability law) and the original complaint's deliberate decision not to seek post-March 7, 2020 guaranty amounts. Primary source is the opinion itself (full text in ops/opinion-leads.json, key 11435510); this is the second appeal in the same underlying guaranty dispute (citing Daper Realty, Inc. v Pizzimenti, 234 AD3d 405 [1st Dept 2025]). Category fit: lease-disputes or lending-foreclosure (commercial guaranty). One individual named (the guarantor-defendant) -- the newsroom may want to confirm whether CLAUDE.md's no-individuals rule allows naming a guarantor-defendant in a commercial lease guaranty matter the way other published guaranty matters on the site already do (e.g. Hanover Community Bank v. Ocean Bay Holdings' personal guaranties), or whether this should be written up without his name.",
-      "eventDate": "2026-12-15"
-    }
-  ]
+  "leads": []
 }

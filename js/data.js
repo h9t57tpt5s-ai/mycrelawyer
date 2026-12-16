@@ -17044,6 +17044,45 @@ const RELAW_DATA = {
         { when: "June 3, 2026", label: "Trial court enters order naming a different receiver" },
         { when: "December 10, 2026", label: "Eighth District reverses and remands", current: true }
       ]
+    },
+    {
+      id: "live-507",
+      seoTitle: "PITB, LLC: Delaware Supreme Court Affirms DelDOT Taking Award",
+      seoDescription: "Delaware's Supreme Court affirmed a $5,015,000.00 condemnation award against DelDOT for a 4.262-acre Sussex County property and its billboard easement.",
+      property: {"name": null, "address": null, "city": null, "state": "DE"},
+      addedDate: "2026-12-16",
+      title: "Delaware DOT v. PITB, LLC: Delaware Supreme Court Affirms Condemnation Award for Sussex County Property",
+      brief: "The Delaware Supreme Court affirmed a $5,015,000.00 award for DelDOT's taking of a 4.262-acre Sussex County property, and held the owner cannot collect interest on deposited funds it waited to withdraw.",
+      category: "eminent-domain",
+      status: "ruling",
+      date: "2026-12-15",
+      jurisdiction: "Delaware Supreme Court",
+      state: "DE",
+      amount: "$5,015,000.00 condemnation award",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf",
+      summary: "On December 15, 2026, the Delaware Supreme Court affirmed a jury of commissioners' award of $5,015,000.00 for a 4.262-acre Sussex County property condemned by the Delaware Department of Transportation. The award gave $4,670,000 to the owner, PITB, LLC, and $345,000 to Stafford Street Capital, LLC, which held a billboard easement. The court rejected DelDOT's challenge to appraisal evidence and PITB's cross-appeal over interest.",
+      significance: "The order addresses two points in valuing a taking. DelDOT could not challenge on appeal the use of its expert's appraisal of another property, because it had stipulated to that use at trial. And under the court's earlier decisions, an owner that could have withdrawn a condemnation deposit but did not is entitled to interest only on the part of the award above the deposit.",
+      body: [
+        "DelDOT filed its condemnation complaint on July 23, 2021, and deposited its estimates of just compensation: $1,483,300 for the property and $144,700 for the easement. After a four-day trial, the commissioners awarded $5,015,000.00 in total. The order says DelDOT owes PITB $3,186,700 on top of the deposit.",
+        "DelDOT argued on appeal that the trial court wrongly admitted, as evidence of the property's value, an appraisal its expert had performed for a different condemnation project. The Supreme Court held that DelDOT had stipulated at trial to exploring the other property's value and waived the issue. It also said the trial court had not admitted the appraisal as evidence of the PITB property's value, only to allow questions about why the expert did not use its underlying comparables.",
+        "PITB did not withdraw its deposit until March 13, 2024, and its check included $49,907.75 in accrued interest. The trial court credited that interest against the interest DelDOT owed on the rest of the award, which the parties agreed was $628,869.02 as of May 22, 2025. PITB argued that the result punished it and rewarded DelDOT. The Supreme Court disagreed, holding that PITB was not entitled to interest on the deposit and had received the full amount it was owed."
+      ],
+      tags: ["condemnation", "just compensation", "appraisal evidence", "billboard easement"],
+      parties: [
+        { name: "State of Delaware Department of Transportation", role: "Condemnor/Appellant" },
+        { name: "PITB, LLC", role: "Property owner/Appellee and Cross-Appellant" },
+        { name: "Stafford Street Capital, LLC", role: "Easement holder/Appellee" }
+      ],
+      judge: "Morgan T. Zurn",
+      amountUsd: 5015000,
+      amountBasis: "award",
+      timeline: [
+        { when: "July 23, 2021", label: "DelDOT files condemnation complaint and deposits its estimates" },
+        { when: "March 13, 2024", label: "PITB withdraws its deposit" },
+        { when: "May 30, 2025", label: "DelDOT objects to confirmation of the award" },
+        { when: "December 15, 2026", label: "Delaware Supreme Court affirms", current: true }
+      ]
     }
   ],
 

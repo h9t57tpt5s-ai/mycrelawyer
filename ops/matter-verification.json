@@ -1626,6 +1626,22 @@
      "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf"
     ]
    }
+  },
+  "live-507": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 10,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf"
+    ]
+   }
   }
  }
 }
