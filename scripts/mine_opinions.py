@@ -22,7 +22,16 @@ the outcome database is proprietary and must never enter the public repo).
   # pass 4 (local): one opinion per case, 2000 or later, state and federal courts
   python3 scripts/mine_opinions.py prepare OUT OUT/prepared.jsonl.gz
 
+  # later snapshots: keep only cases the earlier set does not already have
+  python3 scripts/mine_opinions.py new OLD/prepared.jsonl.gz OUT/prepared.jsonl.gz OUT/prepared-new.jsonl.gz
+
 The mine-opinions.yml workflow runs passes 1-3 on a runner.
+
+From the 2026-12-31 snapshot the files include Free Law Project's book scans:
+every opinion in West's federal and regional reporters from 2018 (where
+Harvard's collection stops) to October 2026, 535,000+ decisions. Their text
+is in the opinion's `xml_scan` field and their cluster `source` contains "S".
+Publisher headnotes were removed before the text was made.
 """
 import csv
 import gzip
@@ -51,7 +60,7 @@ DOLLARS = re.compile(r"\$\s?\d{1,3}(?:,\d{3})+")          # $1,000 and up
 OUTCOME = re.compile(r"\b(?:judgment|awarded|verdict|damages)\b", re.I)
 MODERN = re.compile(r"\b(?:199\d|20[0-2]\d)\b")           # cites a 1990+ year
 TAGS = re.compile(r"<[^>]+>")
-TEXT_FIELDS = ("plain_text", "html_with_citations", "html_columbia", "html_lawbox", "xml_harvard", "html", "html_anon_2020")
+TEXT_FIELDS = ("plain_text", "html_with_citations", "xml_scan", "html_columbia", "html_lawbox", "xml_harvard", "html", "html_anon_2020")
 
 
 def _check(item):
@@ -72,7 +81,9 @@ def cmd_filter(out: str) -> None:
     r = csv.reader(sys.stdin, escapechar="\\", doublequote=False)
     head = next(r)
     idx = {h: i for i, h in enumerate(head)}
-    fields = [(f, idx[f]) for f in TEXT_FIELDS]
+    fields = [(f, idx[f]) for f in TEXT_FIELDS if f in idx]  # xml_scan is absent before 2026-12-31
+    if not fields:
+        sys.exit(f"no known text field in the opinions file; columns: {head}")
     counts = {"read": 0, "kept": 0}
     t0 = time.time()
 
@@ -104,7 +115,7 @@ def cmd_clusters(cands: str, out: str) -> None:
     r = csv.reader(sys.stdin, escapechar="\\", doublequote=False)
     head = next(r)
     idx = {h: i for i, h in enumerate(head)}
-    keep = ("docket_id", "date_filed", "case_name", "case_name_full", "precedential_status", "disposition", "posture", "syllabus", "judges")
+    keep = ("docket_id", "date_filed", "case_name", "case_name_full", "precedential_status", "disposition", "posture", "syllabus", "judges", "source")
     found = {}
     for rec in r:
         if len(rec) == len(head) and rec[idx["id"]] in want:
@@ -165,7 +176,7 @@ def cmd_prepare(src: str, out: str) -> None:
                 continue
             c.update({"date_filed": cl["date_filed"], "case_name": cl.get("case_name") or dk.get("case_name", ""),
                       "court_id": dk.get("court_id"), "court": court.get("full_name"),
-                      "jurisdiction": JURISDICTIONS[court["jurisdiction"]], "docket_number": dk.get("docket_number", "")})
+                      "jurisdiction": JURISDICTIONS[court["jurisdiction"]], "docket_number": dk.get("docket_number", ""), "source": cl.get("source", "")})
             prev = best.get(c["cluster_id"])
             if prev:
                 skip["second opinion in the same case"] += 1
@@ -181,6 +192,55 @@ def cmd_prepare(src: str, out: str) -> None:
     print(f"{chars/1e6:,.0f}M characters (about {chars/4/1e6:,.0f}M tokens)", file=sys.stderr)
 
 
+_SUFFIX = re.compile(r"\b(inc|incorporated|llc|l l c|lp|llp|ltd|corp|corporation|co|company|et al|the|of|and|a|an)\b")
+
+
+def _name_key(name: str) -> str:
+    n = re.sub(r"[^a-z0-9 ]", " ", (name or "").lower().replace("&", " and "))
+    return " ".join(_SUFFIX.sub(" ", n).split())
+
+
+def _case_keys(r: dict) -> list:
+    """Keys that identify one ruling however CourtListener filed it. A scanned
+    copy can sit in its own cluster beside the court's slip opinion."""
+    court, day = r.get("court_id") or "", r.get("date_filed") or ""
+    keys = [("id", r["id"]), ("cluster", r["cluster_id"])]
+    docket = re.sub(r"[^a-z0-9]", "", (r.get("docket_number") or "").lower().replace("no.", ""))
+    if len(docket) >= 5:
+        keys.append(("docket", court, docket, day))
+    name = _name_key(r.get("case_name"))
+    if len(name) >= 8:
+        keys.append(("name", court, name, day))
+    return keys
+
+
+def cmd_new(old: str, new: str, out: str) -> None:
+    import collections
+    seen = {}
+    with gzip.open(old, "rt") as f:
+        for line in f:
+            for k in _case_keys(json.loads(line)):
+                seen[k] = "already had"
+    n = collections.Counter()
+    years = collections.Counter()
+    with gzip.open(new, "rt") as f, gzip.open(out, "wt") as fo:
+        for line in f:
+            r = json.loads(line)
+            keys = _case_keys(r)
+            hit = next((k for k in keys if k in seen), None)
+            if hit:
+                n[f"{seen[hit]} (by {hit[0]})"] += 1
+                continue
+            for k in keys:
+                seen[k] = "second copy in this file"
+            n["new"] += 1
+            n["new, from the book scans"] += "S" in (r.get("source") or "")
+            years[r["date_filed"][:4]] += 1
+            fo.write(line)
+    print(dict(n), file=sys.stderr)
+    print("new by year:", dict(sorted(years.items())), file=sys.stderr)
+
+
 if __name__ == "__main__":
     cmd, *a = sys.argv[1:]
-    {"filter": cmd_filter, "clusters": cmd_clusters, "dockets": cmd_dockets, "prepare": cmd_prepare}[cmd](*a)
+    {"filter": cmd_filter, "clusters": cmd_clusters, "dockets": cmd_dockets, "prepare": cmd_prepare, "new": cmd_new}[cmd](*a)

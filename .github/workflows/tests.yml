@@ -14,6 +14,7 @@ on:
       - "scripts/tests/**"
       - "js/data.js"
       - "scripts/check_case_fields.py"
+      - "scripts/mine_opinions.py"
       - ".github/workflows/tests.yml"
   workflow_dispatch:
 
@@ -32,3 +33,4 @@ jobs:
       # Tracker entries added from Oct 1 must record parties, judge and
       # amount; the research routine runs this before it pushes.
       - run: python3 scripts/check_case_fields.py
+      - run: python3 scripts/tests/test_mine_opinions.py

@@ -6,6 +6,10 @@ by Opus or already staged. Writes subagent/in<N>/pNN/<id>.txt (14 packets of 20)
 MANIFEST.list per packet, and out<N>/ folders. Private research data (gitignored).
 
   python3 -I scripts/stage_opinion_batches.py OPINIONS_DIR first_batch n_batches
+
+Cases from later snapshots (prepared-new*.jsonl.gz, screened yes by
+scripts/screen_new_opinions.py) are staged first: they are the 2018+ book-scan
+rulings the earlier set was missing. Ingest a batch once per prepared file.
 """
 import json,gzip,sys,pathlib,random,collections,glob
 O=pathlib.Path(sys.argv[1]); W=O/'subagent'; first=int(sys.argv[2]); n=int(sys.argv[3])
@@ -19,13 +23,18 @@ for l in open(O/'screen-haiku.jsonl'):
     r=json.loads(l); x=r.get('extraction')
     if x and x.get('is_commercial_real_estate') and not x.get('residential_or_consumer') and not x.get('debt_collection') and x.get('category')!='other' and r['id'] not in done:
         cre[r['id']]=1
+new=set()
+if (O/'screen-local.jsonl').exists():
+    new={r['id'] for r in map(json.loads,open(O/'screen-local.jsonl')) if r['cre'] and r['id'] not in done}
 texts={}
-with gzip.open(O/'prepared.jsonl.gz','rt') as f:
-    for l in f:
-        r=json.loads(l)
-        if r['id'] in cre and len(r['text'])<=40000: texts[r['id']]=r
+for p in [O/'prepared.jsonl.gz',*sorted(O.glob('prepared-new*.jsonl.gz'))]:
+    with gzip.open(p,'rt') as f:
+        for l in f:
+            r=json.loads(l)
+            if (r['id'] in cre or r['id'] in new) and len(r['text'])<=40000: texts[r['id']]=r
 ids=sorted(texts); random.Random(20261123).shuffle(ids)
-print('remaining eligible',len(ids))
+ids.sort(key=lambda i: i not in new)  # stable: new cases first, seeded order kept within each group
+print('remaining eligible',len(ids),'of which new',sum(i in new for i in ids))
 lists={}
 for k in range(n):
     b=first+k; pick=ids[k*280:(k+1)*280]
