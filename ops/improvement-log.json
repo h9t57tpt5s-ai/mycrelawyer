@@ -3233,7 +3233,12 @@
         "note": "checkAfter is just confirming prerender.yml's next rebuild of the 3 topic-tracker pages and the litigation-index-*.html pages actually carries js/data-lite.js and js/search.js, and that the search trigger initializes on them"
       },
       "checkAfter": "2026-12-17",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-16",
+        "value": "confirmed same-day",
+        "note": "prerender.yml's own catch-up commit (be83dc3, triggered by this push) landed within minutes and rebuilt all 3 topic-tracker pages plus litigation-index-2026-12.html from the fixed build_trackers.ts; grepped each live file and confirmed js/data-lite.js and js/search.js are both present (2 matches each, the expected count: one script tag plus one mention of js/data.js in the absolutize-exempt data: scheme regex -- visually confirmed the actual <script src> tags are there). site_audit.py re-run clean after the rebuild, no count regressed. The only remaining open question (does the search trigger actually initialize in a real browser) can't be checked from this cloud environment, which has no live-page access -- a local/Jeff session confirming the Cmd/Ctrl+K overlay actually opens on one of these pages would close the loop fully."
+      }
     }
   ]
 }
