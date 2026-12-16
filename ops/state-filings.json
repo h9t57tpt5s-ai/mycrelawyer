@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-15T16:13:56+00:00",
+ "updatedAt": "2026-12-16T05:15:01+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "264200550711",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-15",
+   "caseName": "American Point Realty LTD v. IIC & MJ Properties LLC, a Texas Limited Liability Company &",
+   "plaintiffs": [
+    "American Point Realty LTD"
+   ],
+   "defendants": [
+    "IIC & MJ Properties LLC, a Texas Limited Liability Company &"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "american-point-realty-ltd-v-iic-mj-properties-llc-a-texas-limited-liab-tx-harris-264200550711",
+   "relatedCaseNumbers": [
+    "264200550709"
+   ]
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",
