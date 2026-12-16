@@ -3239,6 +3239,29 @@
         "value": "confirmed same-day",
         "note": "prerender.yml's own catch-up commit (be83dc3, triggered by this push) landed within minutes and rebuilt all 3 topic-tracker pages plus litigation-index-2026-12.html from the fixed build_trackers.ts; grepped each live file and confirmed js/data-lite.js and js/search.js are both present (2 matches each, the expected count: one script tag plus one mention of js/data.js in the absolutize-exempt data: scheme regex -- visually confirmed the actual <script src> tags are there). site_audit.py re-run clean after the rebuild, no count regressed. The only remaining open question (does the search trigger actually initialize in a real browser) can't be checked from this cloud environment, which has no live-page access -- a local/Jeff session confirming the Cmd/Ctrl+K overlay actually opens on one of these pages would close the loop fully."
       }
+    },
+    {
+      "id": "imp-139",
+      "date": "2026-12-16",
+      "track": "traffic",
+      "title": "ops/social-drafts/2026-12-16.md: draft LinkedIn posts for 5 of 14 new matters (G5)",
+      "why": "Second run today. Step 2: no watching entry has a checkAfter on or before today (confirmed against ops/improvement-log.json: imp-110/imp-126 are earliest, both 2026-12-17). Audit clean (1092 pages; missingDescription 3, same already-explained noindex set; staleFeeds 1, the same pre-existing tx-foreclosures.json/G32 gap, now 34 days stale -- checked `gh run list --workflow=court-filings-ingest.yml` and found another G33 recurrence (run 49769295255, 09:56 UTC today, the identical already-filed Harris JP `AttributeError: 'list' object has no attribute 'strip'`) but this is not new information (G33 has recurred repeatedly since 2026-12-02 and is already NEEDS JEFF/outside this routine's editable scope), so not re-flagging again this run; ops/cmbs-distress.json is fresh today (2026-12-16T05:15), so no cascade this time). check_case_fields.py OK (417 matters). Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news] (gaps 0.546/0.268/0.0/0.0). Checked every goal's open-experiment status by metric: calculator's calculatorViews7 has two open watchers (imp-126 until 2026-12-17, imp-129 until 2026-12-19) and finalRangeHitRate is Jeff-gated (re-confirmed via ops/calculator-proposals.md/git log -- still no review of the 2026-11-19 nine-decision summary); conversion's newsletterSignups7/signUps7 sit inside imp-127 (until 2026-12-18) and imp-134 (until 2026-12-21), multiPageRate7 sits inside imp-137 (until 2026-12-22), and follows7 is G17's structural NEEDS JEFF (js/auth.js off-limits); traffic's visits7/googleLandings7 sit inside imp-113 (until 2026-12-19) and imp-117 (until 2026-12-21); news is on track (gap 0.0) and its own sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded sit inside imp-136's open watcher (until 2026-12-22). Full gridlock on every scored goal's real lever, the same recurring G20 shape (last 2 log entries, imp-137 and imp-138, were both track conversion anyway, which would have excluded conversion regardless). Checked ops/social-drafts/ against js/data.js's newest addedDate per G5's own standing instruction: last refresh was imp-128's 2026-12-11 run (ops/social-drafts/2026-12-11.md, through live-492) -- 14 new eligible matters had piled up since (live-493 through live-507, addedDate 2026-12-11 through 2026-12-16). Drafted 5 for diversity (Bally's/Athletics Las Vegas ballpark ground-lease dispute, a Delaware Supreme Court eminent-domain affirmance with a split interest ruling, a Washington eminent-domain reversal over a parking easement, a Kentucky foreclosure receivership upheld despite a denied default judgment, and a Maryland office-building partial-collapse tenant suit), screening all 14 for a case-caption individual first -- none found (every party is a company, LLC, government department, or unincorporated tenant group). No code/HTML touched (markdown-only), so tag-balance/deno checks don't apply; check_case_fields.py and site_audit.py both re-run clean before committing, no count regressed; `git status --short` showed exactly the one intended file (reverted this run's own goal_scoreboard.py regeneration of ops/metrics/goals.json before committing, per the established rule); nothing under case_valuation_project/data/ touched; no upstream drift (`git fetch` showed nothing to rebase onto).",
+      "files": [
+        "ops/social-drafts/2026-12-16.md"
+      ],
+      "commit": "1ed66af2e196970f6b1732dcac7096b2e88177e3",
+      "metric": "none directly -- this is a draft for Jeff, not a goals.json-tracked visitor action",
+      "window": "N/A",
+      "baseline": {
+        "note": "no goals.json metric watches this; it's a draft, not a shipped site change"
+      },
+      "checkAfter": "2026-12-17",
+      "status": "no-op",
+      "verdict": {
+        "date": "2026-12-16",
+        "value": "N/A",
+        "note": "Logged as a draft deliverable, not a tracked experiment -- status recorded as no-op since nothing on the live site changed; ops/social-drafts/2026-12-16.md exists and is Jeff's to post, edit or skip."
+      }
     }
   ]
 }
