@@ -1,4 +1,14 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-16",
+      "title": "Cellular Plus & Accessories, Inc. v. BH South Dixie SL Mall, LLC",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11436353/cellular-plus-accessories-inc-v-bh-south-dixie-sl-mall-llc/"
+      ],
+      "why": "Florida's Third District Court of Appeal (Miami-Dade), opinion filed Dec. 16, 2026, affirms a final judgment for BH South Dixie SL Mall, LLC against former tenant Cellular Plus & Accessories, Inc. for rent that accrued on a kiosk/storage-unit lease at Southland Mall before the mall was sold at a foreclosure sale. The court holds the successor mall buyer (via special warranty deed after the Feb. 16, 2021 foreclosure sale of predecessor owner Southland Mall Properties, LLC) acquired the right to sue for the predecessor's past-due accrued rent. Clean landlord-tenant/lease-assignment holding relevant to any CRE buyer taking title via foreclosure or deed who wants to collect a predecessor's unpaid rent -- category landlord-tenant, status ruling, jurisdiction Fla. 3d DCA (case No. 3D25-0689), docketUrl/opinion above as a CourtListener primary source.",
+      "eventDate": "2026-12-16"
+    }
+  ]
 }
