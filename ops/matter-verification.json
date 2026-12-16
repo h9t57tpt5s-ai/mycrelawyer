@@ -1578,6 +1578,54 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26246.shtml"
     ]
    }
+  },
+  "live-504": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52166.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52166.shtml"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 7,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52166.shtml"
+    ]
+   }
+  },
+  "live-505": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07396.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07396.shtml"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 7,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07396.shtml"
+    ]
+   }
+  },
+  "live-506": {
+   "verifiedOn": "2026-12-16",
+   "sourceUrl": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf",
+   "urls": [
+    "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 9,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf"
+    ]
+   }
   }
  }
 }

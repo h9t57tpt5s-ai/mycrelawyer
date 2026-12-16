@@ -16932,6 +16932,118 @@ const RELAW_DATA = {
         { when: "November 30, 2026", label: "Civil Court refuses to stay the eviction or revisit its ruling" },
         { when: "December 11, 2026", label: "Federal district judge dismisses the bankruptcy appeal", current: true }
       ]
+    },
+    {
+      id: "live-504",
+      seoTitle: "585 Route 303, Blauvelt: Court Ends Diner Parking Easement",
+      seoDescription: "A Rockland County judge declared a 2017 parking easement over 585 Route 303 in Blauvelt, N.Y., terminated because the neighboring diner business ended.",
+      property: {"name": null, "address": "585 Route 303", "city": "Blauvelt", "state": "NY"},
+      addedDate: "2026-12-16",
+      title: "Hamptonburgh Distribution, LLC v. 587 Route 303 LLC: Court Ends Blauvelt Parking Easement Tied to Closed Diner",
+      brief: "A Rockland County judge granted the owner of 585 Route 303 in Blauvelt a default judgment declaring that a neighbor's 2017 parking easement ended when the diner business it served ceased.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-14",
+      jurisdiction: "New York Supreme Court, Rockland County",
+      state: "NY",
+      amount: "Declaratory judgment and injunction",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52166.shtml",
+      propertyType: "Land/Development",
+      summary: "On December 14, 2026, New York Supreme Court, Rockland County, granted Hamptonburgh Distribution, LLC a default judgment, in part, against 587 Route 303 LLC, the owner of the adjoining parcel. The court declared that a recorded 2017 parking easement over Hamptonburgh's commercial parcel terminated by its own terms when the diner restaurant business next door ceased, and quieted title free of that easement. It denied the request for attorney's fees and a broader injunction.",
+      significance: "The court distinguished between an easement lost through nonuse, which it said is not enough to extinguish one, and an easement that ends because the recorded grant limits its own duration. The easement here lasted only as long as the neighboring property was running a diner restaurant business, and the company that took that property by referee's deed after a foreclosure received no greater right than its predecessor held.",
+      body: [
+        "Hamptonburgh Distribution, LLC owns a commercial parcel at 585 Route 303 in Blauvelt, New York, which it acquired by a deed executed in March 2026. The adjoining parcel at 587 Route 303 belongs to 587 Route 303 LLC, which acquired it by referee's deed dated July 2022 after a foreclosure judgment. Under an agreement recorded in May 2017, a prior owner of the Hamptonburgh parcel had granted the then-owner of the neighboring parcel parking, ingress and egress rights. Hamptonburgh alleges that the recorded easement clouds its title and impairs its efforts to obtain site-plan approvals to redevelop its parcel.",
+        "Hamptonburgh sued on July 1, 2026. The court found that 587 Route 303 LLC defaulted. A handwritten letter captioned \"Written Answer\" was filed on its behalf in August, asking for time to retain an attorney and reserving all defenses. The court said it was untimely, responded to none of the allegations and came from a non-attorney, although a limited liability company may appear only by an attorney. A second letter in November asked for additional time to resolve the matter. The court directed the company to file a proper application, and it did not.",
+        "The court held that the easement ended under its own terms, because the agreement ran only as long as the neighboring property was running a diner restaurant business that required the spaces for zoning approval. No such business has operated there under the current owner, the court found, and the premises are vacant and offered for sale. It did not reach the alternative theories of abandonment, changed conditions and nonpayment.",
+        "The decision bars 587 Route 303 LLC from using the parcel for parking or access under the 2017 easement. The court denied costs and attorney's fees and declined to enjoin other interference with the property. It also said it was not ruling on a separate, earlier recorded parking agreement affecting the same parcel, and directed Hamptonburgh to settle a judgment on notice within 30 days."
+      ],
+      tags: ["parking easement", "quiet title", "default judgment", "redevelopment"],
+      parties: [
+        { name: "Hamptonburgh Distribution, LLC", role: "Plaintiff" },
+        { name: "587 Route 303 LLC", role: "Defendant" }
+      ],
+      judge: "John P. Collins, Jr.",
+      amountUsd: null,
+      timeline: [
+        { when: "May 18, 2017", label: "Parking easement recorded" },
+        { when: "July 1, 2026", label: "Hamptonburgh Distribution files suit" },
+        { when: "December 14, 2026", label: "Court grants default judgment in part and declares the easement terminated", current: true }
+      ]
+    },
+    {
+      id: "live-505",
+      seoTitle: "Gator Coastal Shopping Centre Loses Sears Insurance Appeal",
+      seoDescription: "New York's First Department ruled Gator Coastal Shopping Centre cannot recover under Sears Holdings insurance policies and that the deductible applies.",
+      addedDate: "2026-12-16",
+      title: "Westport Insurance v. Gator Coastal Shopping Centre: New York Appeals Court Rejects Claim Under Sears Policies",
+      brief: "A New York appeals court affirmed that Gator Coastal Shopping Centre, LLC is not entitled to recover under policies whose primary insured was Sears Holdings, finding no lease term cited that required coverage without a deductible.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-15",
+      jurisdiction: "New York Supreme Court, Appellate Division, First Department",
+      state: "NY",
+      amount: "Declaration of no insurance recovery",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07396.shtml",
+      propertyType: "Retail",
+      summary: "On December 15, 2026, the Appellate Division, First Department, unanimously affirmed a ruling for Westport Insurance Corporation and its co-plaintiffs against Gator Coastal Shopping Centre, LLC. The lower court had dismissed Gator's counterclaims and declared that it was not entitled to recover under the insurance policies at issue. The appeals court agreed that the policies' deductible applies to the claim.",
+      significance: "The deductible ruling rested on the lease terms Gator cited. The court noted that the policies may require payment without regard to the deductible when a lease requires coverage \"without deductibles,\" but said Gator had identified no such lease provision. It also held that the absence of a deductible on the certificate of insurance did not negate one.",
+      body: [
+        "The First Department affirmed a May 2025 order of Supreme Court, New York County, that denied Gator Coastal Shopping Centre, LLC's motion for partial summary judgment and granted summary judgment to Westport Insurance Corporation and its co-plaintiffs. That order dismissed Gator's counterclaims and declared that it was not entitled to recover under the insurance policies at issue.",
+        "The appeals court held that the policies' deductible applies. Gator had identified no lease provision stating that the primary insured, Sears Holdings Corporation, was required to obtain coverage without a deductible, the court said. The provision Gator relied on addressed the amount of coverage and said nothing about deductibles. The court rejected Gator's argument that the relevant lease terms were ambiguous.",
+        "The court also rejected Gator's argument that a certificate of insurance listing no deductible negated one, saying the certificate was not proof of insurance and contained a broad disclaimer. It agreed that Gator did not qualify as an insured and was not entitled to payment under the policy's loss payable provision, and said the record did not establish that Sears Holdings ever submitted a claim and directed that the proceeds be paid to Gator. Gator's appeal from a February 2026 order denying reargument was dismissed as taken from a nonappealable order."
+      ],
+      tags: ["property insurance", "shopping center", "lease insurance clause", "deductible"],
+      parties: [
+        { name: "Westport Insurance Corporation", role: "Plaintiff/Respondent" },
+        { name: "Gator Coastal Shopping Centre, LLC", role: "Defendant/Appellant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "May 27, 2025", label: "Order granting the insurers summary judgment entered" },
+        { when: "February 4, 2026", label: "Order denying reargument entered" },
+        { when: "December 15, 2026", label: "First Department affirms", current: true }
+      ]
+    },
+    {
+      id: "live-506",
+      seoTitle: "Skylight Office Tower: Ohio Court Reverses Receiver Order",
+      seoDescription: "Ohio's Eighth District reversed an order naming a different receiver than the one agreed on in Wilmington Trust's Skylight Office Tower foreclosure.",
+      property: {"name": "Skylight Office Tower", "address": null, "city": null, "state": "OH"},
+      addedDate: "2026-12-16",
+      title: "Wilmington Trust v. Skylight Office Tower Holdings, LLC: Ohio Court Reverses Order Replacing Agreed Receiver",
+      brief: "An Ohio appeals court reversed an order in the Skylight Office Tower foreclosure that named a different receiver, at a higher hourly rate, than the one the CMBS trustee and the borrower had agreed on.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-10",
+      jurisdiction: "Ohio Court of Appeals, Eighth Appellate District, Cuyahoga County",
+      state: "OH",
+      amount: "Receiver appointment",
+      source: "live",
+      sourceUrl: "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf",
+      propertyType: "Office",
+      summary: "On December 10, 2026, Ohio's Eighth District Court of Appeals reversed a Cuyahoga County order appointing a receiver in Wilmington Trust's foreclosure action against Skylight Office Tower Holdings, LLC. The parties had submitted an agreed order naming a receiver, but the order the trial court entered named someone else on different terms. The appeals court held that Ohio law requires a court to consider the nominated receiver first, and it sent the case back.",
+      significance: "The court called the question one of first impression in Ohio. It read the amended receivership statute to mean that a trial court does not have to appoint the receiver nominated by the party seeking the receivership, but must evaluate that nominee before considering anyone else. It said that priority carries even more weight when the parties have agreed on the nominee.",
+      body: [
+        "Wilmington Trust, National Association, as trustee of a commercial mortgage pass-through trust and acting through its special servicer, LNR Partners, LLC, filed a commercial foreclosure action against Skylight Office Tower Holdings, LLC on May 6, 2026. The same day it filed an agreed motion to appoint a receiver at a rate of $350 per hour. The motion indicated that Skylight consented to a receivership.",
+        "The trial court did not hold a hearing or request more briefing. On June 3, 2026, it entered an order captioned as granting the agreed motion. That order named a different receiver at $425 per hour, named the receiver's law firm as counsel at a blended rate of $425 per hour and left out language naming a property manager. It still carried the lines indicating it was submitted by Wilmington's counsel and consented to by a Skylight representative.",
+        "Wilmington appealed. The Eighth District said nothing in the record explained why the nominated receiver was not appointed or showed that the trial court had considered that nominee first. It also found that the entered order was neither submitted by nor consented to by the parties, and that the differences were not a clerical error that could be cured by correcting the record. The court reversed the order and remanded the case for further proceedings."
+      ],
+      tags: ["receivership", "cmbs", "foreclosure", "special servicer"],
+      parties: [
+        { name: "Wilmington Trust, National Association", role: "Plaintiff/Appellant (trustee)" },
+        { name: "LNR Partners, LLC", role: "Special servicer" },
+        { name: "Skylight Office Tower Holdings, LLC", role: "Defendant/Appellee" }
+      ],
+      judge: "Deena R. Calabrese",
+      amountUsd: null,
+      timeline: [
+        { when: "May 6, 2026", label: "Wilmington Trust files foreclosure action and agreed receiver motion" },
+        { when: "June 3, 2026", label: "Trial court enters order naming a different receiver" },
+        { when: "December 10, 2026", label: "Eighth District reverses and remands", current: true }
+      ]
     }
   ],
 

@@ -1,0 +1,21 @@
+{
+ "id": "live-506",
+ "title": "Wilmington Trust v. Skylight Office Tower Holdings, LLC: Ohio Court Reverses Order Replacing Agreed Receiver",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-12-10",
+ "jurisdiction": "Ohio Court of Appeals, Eighth Appellate District, Cuyahoga County",
+ "state": "OH",
+ "amount": "Receiver appointment",
+ "source": "live",
+ "source_url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2026/2026-Ohio-4902.pdf",
+ "summary": "On December 10, 2026, Ohio's Eighth District Court of Appeals reversed a Cuyahoga County order appointing a receiver in Wilmington Trust's foreclosure action against Skylight Office Tower Holdings, LLC. The parties had submitted an agreed order naming a receiver, but the order the trial court entered named someone else on different terms. The appeals court held that Ohio law requires a court to consider the nominated receiver first, and it sent the case back.",
+ "significance": "The court called the question one of first impression in Ohio. It read the amended receivership statute to mean that a trial court does not have to appoint the receiver nominated by the party seeking the receivership, but must evaluate that nominee before considering anyone else. It said that priority carries even more weight when the parties have agreed on the nominee.",
+ "judge": "Deena R. Calabrese",
+ "tags": [
+  "receivership",
+  "cmbs",
+  "foreclosure",
+  "special servicer"
+ ]
+}
