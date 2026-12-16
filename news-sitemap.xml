@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-506.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Wilmington Trust v. Skylight Office Tower Holdings, LLC: Ohio Court Reverses Order Replacing Agreed Receiver</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-505.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Westport Insurance v. Gator Coastal Shopping Centre: New York Appeals Court Rejects Claim Under Sears Policies</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-504.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>Hamptonburgh Distribution, LLC v. 587 Route 303 LLC: Court Ends Blauvelt Parking Easement Tied to Closed Diner</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-503.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
