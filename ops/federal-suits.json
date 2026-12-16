@@ -1,7 +1,59 @@
 {
- "updatedAt": "2026-12-16T10:03:42+00:00",
+ "updatedAt": "2026-12-16T20:28:08+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Terrace Ridge Medical Plaza, LLC v. West Bend Mutual Insurance Company",
+   "court": "District Court, S.D. Iowa",
+   "courtId": "iasd",
+   "docketNumber": "3:26-cv-00125",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75522284/terrace-ridge-medical-plaza-llc-v-west-bend-mutual-insurance-company/",
+   "docketId": 75522284,
+   "suitNature": "",
+   "cause": "",
+   "slug": "terrace-ridge-medical-plaza-llc-v-west-bend-mutual-insurance-company-iasd-3-26-cv-00125",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "STABILE BROTHERS, L.L.C. n/k/a JEROME G. STABILE, III REALTY, L.L.C. v. KINGS CAPITAL REAL ESTATE LLC",
+   "court": "District Court, S.D. New York",
+   "courtId": "nysd",
+   "docketNumber": "1:26-cv-11089",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75523370/stabile-brothers-llc-nka-jerome-g-stabile-iii-realty-llc-v/",
+   "docketId": 75523370,
+   "suitNature": "",
+   "cause": "",
+   "slug": "stabile-brothers-l-l-c-n-k-a-jerome-g-stabile-iii-realty-l-l-c-v-kings-nysd-1-26-cv-11089",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Mission Properties Development LLC-Series 22 v. OLD REPUBLIC NATIONAL TITLE INSURANCE COMPANY",
+   "court": "District Court, D. New Jersey",
+   "courtId": "njd",
+   "docketNumber": "2:26-cv-15993",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75521352/mission-properties-development-llc-series-22-v-old-republic-national-title/",
+   "docketId": 75521352,
+   "suitNature": "",
+   "cause": "",
+   "slug": "mission-properties-development-llc-series-22-v-old-republic-national-t-njd-2-26-cv-15993",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Dillard's, Inc. v. Stonecrest Mall SPE II. LLC",
+   "court": "District Court, N.D. Georgia",
+   "courtId": "gand",
+   "docketNumber": "1:26-cv-07687",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75524027/dillards-inc-v-stonecrest-mall-spe-ii-llc/",
+   "docketId": 75524027,
+   "suitNature": "190 Contract: Other",
+   "cause": "28:1332 Diversity-Breach of Contract",
+   "slug": "dillard-s-inc-v-stonecrest-mall-spe-ii-llc-gand-1-26-cv-07687",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Scannell Properties v. Chickasaw Utility Services, LLC",
    "court": "District Court, N.D. Mississippi",

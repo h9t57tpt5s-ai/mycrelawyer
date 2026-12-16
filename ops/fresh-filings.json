@@ -1,7 +1,51 @@
 {
- "updatedAt": "2026-12-16T10:03:42+00:00",
+ "updatedAt": "2026-12-16T20:28:08+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "RP Real Estate Investment, LLC",
+   "court": "United States Bankruptcy Court, D. New Jersey",
+   "courtId": "njb",
+   "docketNumber": "26-24013",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75521383/rp-real-estate-investment-llc/",
+   "docketId": 75521383,
+   "slug": "rp-real-estate-investment-llc-njb-26-24013",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Property A10 LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "8-26-74847",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75521661/property-a10-llc/",
+   "docketId": 75521661,
+   "slug": "property-a10-llc-nyeb-8-26-74847",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "First City Realty, LLC",
+   "court": "United States Bankruptcy Court, D. New Hampshire",
+   "courtId": "nhb",
+   "docketNumber": "26-11118",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75522243/first-city-realty-llc/",
+   "docketId": 75522243,
+   "slug": "first-city-realty-llc-nhb-26-11118",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "2 Hillard Ave LLC",
+   "court": "United States Bankruptcy Court, D. New Jersey",
+   "courtId": "njb",
+   "docketNumber": "26-24024",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75522369/2-hillard-ave-llc/",
+   "docketId": 75522369,
+   "slug": "2-hillard-ave-llc-njb-26-24024",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Mountain Valley Realty, LLC",
    "court": "United States Bankruptcy Court, D. Arizona",
