@@ -339,6 +339,11 @@
       "caseId": "live-265",
       "at": "2026-12-12",
       "action": "docket text only -- WebSearch found no secondary reporting on this Dec 11, 2026 order on the motion for relief from stay/co-debtor stay (entry 112); added a timeline entry restating the docket text without changing status or summary"
+    },
+    "69074245:237:2026-12-15:judgment": {
+      "caseId": "live-062",
+      "at": "2026-12-16",
+      "action": "docket text only -- a bare \"Judgment\" docket entry (237) in United States v. RealPage, Inc., following the Dec. 4, 2026 motion for entry of consent decree and proposed final judgment re Willow Bridge Property Company, LLC (entry 236); the docket text alone does not say which party or parties the judgment resolves, so added a timeline entry restating the docket text only, without changing status or summary"
     }
   }
 }
