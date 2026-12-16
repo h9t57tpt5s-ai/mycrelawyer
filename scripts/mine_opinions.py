@@ -23,6 +23,7 @@ the outcome database is proprietary and must never enter the public repo).
   python3 scripts/mine_opinions.py prepare OUT OUT/prepared.jsonl.gz
 
   # later snapshots: keep only cases the earlier set does not already have
+  # (OLD may be several files joined with commas)
   python3 scripts/mine_opinions.py new OLD/prepared.jsonl.gz OUT/prepared.jsonl.gz OUT/prepared-new.jsonl.gz
 
 The mine-opinions.yml workflow runs passes 1-3 on a runner.
@@ -60,6 +61,40 @@ DOLLARS = re.compile(r"\$\s?\d{1,3}(?:,\d{3})+")          # $1,000 and up
 OUTCOME = re.compile(r"\b(?:judgment|awarded|verdict|damages)\b", re.I)
 MODERN = re.compile(r"\b(?:199\d|20[0-2]\d)\b")           # cites a 1990+ year
 TAGS = re.compile(r"<[^>]+>")
+
+# Second way in (2026-12-16), for the case types the terms above miss. By then
+# 4,602 opinions had been read and only 1 securities, 12 environmental, 15
+# premises and 18 zoning cases gave both the amount asked for and the final
+# amount. A cleanup-cost or fund dispute rarely says "shopping center" twice.
+# These routes are strict on money instead: the opinion must state an amount
+# someone asked for and an amount a court gave.
+_AMT = r"[^.;]{0,120}\$\s?\d[\d,.]*(?:\s?(?:million|billion)|(?<=,\d{3})|(?<=\.\d{2}))"
+ASKED = re.compile(r"\b(?:sought|seeks?|seeking|request(?:ed|s|ing)|demand(?:ed|s|ing)|claim(?:ed|s|ing)|asked (?:the (?:jury|court) )?for"
+                   r"|testified|opined|estimated|calculated|damages (?:of|totaling))\b" + _AMT, re.I)
+GIVEN = re.compile(r"\b(?:award(?:ed|ing|s)?|verdict|judgment|found damages)\b" + _AMT, re.I)
+THIN = {
+    "environmental": (re.compile(
+        r"\bCERCLA\b|response costs|hazardous (?:substances?|wastes?)|Spill (?:Act|Fund|Compensation)|underground storage tanks?"
+        r"|(?:groundwater|soil|petroleum|environmental) contaminat\w+|contaminated (?:soil|property|site|groundwater)|environmental (?:remediation|cleanup|indemnity)"), 5),
+    "reit-securities": (re.compile(
+        r"\bREITs?\b|real estate investment trust|real estate (?:fund|syndicat\w+|limited partnership|partnership|investment)|limited partnership (?:interests?|units?)"
+        r"|tenants?[- ]in[- ]common (?:interests?|investments?|investors?)|private placement|securities (?:act|fraud)|fair value of (?:the|his|her|their|its) (?:shares|interest)", re.I), 5),
+    "premises-liability": (re.compile(
+        r"premises liability|slip(?:ped)?[- ]and[- ]f[ae]ll|trip(?:ped)?[- ]and[- ]f[ae]ll|business invitee|invitees?|negligent security|inadequate security|wet floor"
+        r"|dangerous condition|constructive notice|remittitur", re.I), 5),
+    "zoning-land-use": (re.compile(
+        r"inverse condemnation|regulatory taking|development agreement|zoning|rezon\w+|land use|building permit|site plan|vested rights?", re.I), 6),
+}
+REALTY = re.compile(r"\b(?:real estate|real property|property|premises|store|hotel|building|site|land)\b", re.I)
+
+
+def thin_route(t: str):
+    """Name of the thin case type this opinion fits, or None."""
+    if not GIVEN.search(t) or not ASKED.search(t) or len(REALTY.findall(t)) < 5:
+        return None
+    score = {k: len(rx.findall(t)) / need for k, (rx, need) in THIN.items()}
+    best = max(score, key=score.get)
+    return best if score[best] >= 1 else None
 TEXT_FIELDS = ("plain_text", "html_with_citations", "xml_scan", "html_columbia", "html_lawbox", "xml_harvard", "html", "html_anon_2020")
 
 
@@ -68,12 +103,13 @@ def _check(item):
     oid, cluster, url, field, raw = item
     t = raw if field == "plain_text" else html.unescape(TAGS.sub(" ", raw))
     t = re.sub(r"[ \t]+", " ", t)
-    if len(t) < 1500 or not MODERN.search(t) or not DOLLARS.search(t):
+    if len(t) < 1500 or "$" not in t or not MODERN.search(t) or not OUTCOME.search(t):
         return None
     terms = {m.lower() for m in CRE.findall(t)}
-    if len(terms) < 2 or not OUTCOME.search(t):
+    route = "cre" if len(terms) >= 2 and DOLLARS.search(t) else thin_route(t)
+    if not route:
         return None
-    return {"id": oid, "cluster_id": cluster, "download_url": url, "terms": sorted(terms), "text": t}
+    return {"id": oid, "cluster_id": cluster, "download_url": url, "terms": sorted(terms), "route": route, "text": t}
 
 
 def cmd_filter(out: str) -> None:
@@ -217,10 +253,11 @@ def _case_keys(r: dict) -> list:
 def cmd_new(old: str, new: str, out: str) -> None:
     import collections
     seen = {}
-    with gzip.open(old, "rt") as f:
-        for line in f:
-            for k in _case_keys(json.loads(line)):
-                seen[k] = "already had"
+    for path in old.split(","):
+        with gzip.open(path, "rt") as f:
+            for line in f:
+                for k in _case_keys(json.loads(line)):
+                    seen[k] = "already had"
     n = collections.Counter()
     years = collections.Counter()
     with gzip.open(new, "rt") as f, gzip.open(out, "wt") as fo:
@@ -235,6 +272,7 @@ def cmd_new(old: str, new: str, out: str) -> None:
                 seen[k] = "second copy in this file"
             n["new"] += 1
             n["new, from the book scans"] += "S" in (r.get("source") or "")
+            n[f"new, route {r.get('route', 'cre')}"] += 1
             years[r["date_filed"][:4]] += 1
             fo.write(line)
     print(dict(n), file=sys.stderr)

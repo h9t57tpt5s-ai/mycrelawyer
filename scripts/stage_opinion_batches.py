@@ -5,7 +5,10 @@ Seeded random order (20261123) over Haiku-screened CRE opinions <=40K chars not 
 by Opus or already staged. Writes subagent/in<N>/pNN/<id>.txt (14 packets of 20) plus a
 MANIFEST.list per packet, and out<N>/ folders. Private research data (gitignored).
 
-  python3 -I scripts/stage_opinion_batches.py OPINIONS_DIR first_batch n_batches
+  python3 -I scripts/stage_opinion_batches.py OPINIONS_DIR first_batch n_batches [IDS.txt]
+
+With IDS.txt (one opinion id a line), stages exactly those unread opinions, in
+that order and at any length: used for the thin case types.
 
 Cases from later snapshots (prepared-new*.jsonl.gz, screened yes by
 scripts/screen_new_opinions.py) are staged first: they are the 2018+ book-scan
@@ -13,6 +16,7 @@ rulings the earlier set was missing. Ingest a batch once per prepared file.
 """
 import json,gzip,sys,pathlib,random,collections,glob
 O=pathlib.Path(sys.argv[1]); W=O/'subagent'; first=int(sys.argv[2]); n=int(sys.argv[3])
+picked=pathlib.Path(sys.argv[4]).read_text().split() if len(sys.argv)>4 else None
 done=set()
 for p in O.glob('opus-set*.jsonl'):
     done|={json.loads(l)['id'] for l in open(p)}
@@ -31,9 +35,14 @@ for p in [O/'prepared.jsonl.gz',*sorted(O.glob('prepared-new*.jsonl.gz'))]:
     with gzip.open(p,'rt') as f:
         for l in f:
             r=json.loads(l)
-            if (r['id'] in cre or r['id'] in new) and len(r['text'])<=40000: texts[r['id']]=r
-ids=sorted(texts); random.Random(20261123).shuffle(ids)
-ids.sort(key=lambda i: i not in new)  # stable: new cases first, seeded order kept within each group
+            if picked is not None:
+                if r['id'] in picked and r['id'] not in done: texts[r['id']]=r
+            elif (r['id'] in cre or r['id'] in new) and len(r['text'])<=40000: texts[r['id']]=r
+if picked is not None:
+    ids=[i for i in dict.fromkeys(picked) if i in texts]
+else:
+    ids=sorted(texts); random.Random(20261123).shuffle(ids)
+    ids.sort(key=lambda i: i not in new)  # stable: new cases first, seeded order kept within each group
 print('remaining eligible',len(ids),'of which new',sum(i in new for i in ids))
 lists={}
 for k in range(n):

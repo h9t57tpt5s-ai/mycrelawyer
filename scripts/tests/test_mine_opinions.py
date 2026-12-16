@@ -42,6 +42,21 @@ def test_filter(tmp, with_scan_column):
         assert "base64" not in got["2"] and "<p>" not in got["2"] and "$1,250,000" in got["2"]
 
 
+def test_thin_routes():
+    sys.path.insert(0, str(pathlib.Path(SCRIPT).parent))
+    import mine_opinions as m
+    cleanup = ("The current owner of the property sought $4,200,000 in response costs under CERCLA for contaminated soil at the site. "
+               "The court awarded $1.9 million in 2019. ") * 12
+    fund = ("Investors in the real estate fund claimed damages of $12 million from the sale of the property. The fund sponsor sold "
+            "limited partnership units. In 2021 the court entered judgment for $3,500,000. ") * 12
+    assert m.thin_route(cleanup) == "environmental"
+    assert m.thin_route(fund) == "reit-securities"
+    assert m.thin_route(cleanup.replace("sought $4,200,000 in", "sought its")) is None   # no amount asked for
+    assert m.thin_route(fund.replace("judgment for $3,500,000", "judgment")) is None      # no amount given
+    assert m._check(("9", "90", "", "plain_text", cleanup))["route"] == "environmental"
+    assert m._check(("1", "10", "", "plain_text", BODY))["route"] == "cre"
+
+
 def test_new(tmp):
     def row(i, cl, name, docket, day="2021-05-04", court="texapp", source="C"):
         return {"id": i, "cluster_id": cl, "case_name": name, "docket_number": docket, "date_filed": day, "court_id": court, "source": source, "text": "x"}
@@ -57,6 +72,10 @@ def test_new(tmp):
             f.writelines(json.dumps(r) + "\n" for r in rows)
     run("new", str(tmp / "old.gz"), str(tmp / "new.gz"), str(tmp / "out.gz"))
     assert [r["id"] for r in read(tmp / "out.gz")] == ["4", "5"]
+    with gzip.open(tmp / "older.gz", "wt") as f:
+        f.write(json.dumps(new[4]) + "\n")
+    run("new", f"{tmp / 'old.gz'},{tmp / 'older.gz'}", str(tmp / "new.gz"), str(tmp / "out.gz"))
+    assert [r["id"] for r in read(tmp / "out.gz")] == ["4"]
 
 
 if __name__ == "__main__":
@@ -65,4 +84,5 @@ if __name__ == "__main__":
         test_filter(t, True)
         test_filter(t, False)
         test_new(t)
+    test_thin_routes()
     print("ok")
