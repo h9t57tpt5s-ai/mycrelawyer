@@ -320,6 +320,66 @@ same filing and skip re-researching it. If a later run or a human session
 learns the lead's real docket ID, update the key to the full numeric form
 per the section above rather than leaving the no-ID key in place.
 
+### The docket-ID check still misses some duplicates, and a same-ID collision between two unrelated cases (added 2026-12-17)
+
+Re-ran the 2026-12-03 check against the full current ops/leads-handled.json
+(1,190 entries, 332 distinct numeric docket IDs across every key format, not
+just `petition:`/`federal-suit:`-prefixed ones): 97 docket IDs still carry
+two or more keys. Almost all of these pre-date the 2026-12-03 fix (the bare
+Chapter-11-petition backlog it was written to clean up) and most of the
+rest sit right at the 2026-12-01/03 rollover, so they're not new evidence of
+a live problem. But two clean, entirely-post-fix cases are:
+
+1. **A real, still-current miss, one day after the fix shipped.** Docket
+   75292586 (Equity & Trust Realty, Inc., N.D. Fla. Ch. 11, filed
+   2026-12-02) was independently researched and skipped twice under the
+   *same* `petition:` prefix convention this section already standardized
+   on: `petition:.../75292586/equity-and-trust-realty-inc/` (2026-12-03) and
+   `petition:.../75292586/equity-trust-realty-inc/` (2026-12-04) -- two full
+   WebSearches reaching the same "no coverage found" conclusion a day apart,
+   with no "already handled" cross-reference either time. The only
+   difference between the keys is how the ampersand in "Equity & Trust
+   Realty" got slugged (once as "and", once dropped) -- this is not the
+   bare-URL-vs-prefix shape the 2026-12-03 fix targeted; it's the same
+   numeric-ID check simply not being applied before researching, even one
+   day after this section told future runs to apply it. Don't read the
+   94/269 -> this-isn't-recurring picture as "fixed and done" -- treat the
+   docket-ID check as something to actively re-apply every single lead, not
+   a one-time cleanup, and if this shape resurfaces again, that's the
+   confirmation it needs to move from prose guidance to something checked
+   mechanically (e.g. a pre-commit grep of ops/leads-handled.json for a
+   repeated `/docket/(\d+)/` before a run ends).
+
+2. **A real risk in the check itself: two unrelated cases, identical
+   numeric docket ID.** Docket 75495163 appears in two keys logged a day
+   apart: `.../75495163/madison-square-garden-entertainment-corp-v-people-
+   for-the-ethical/` (2026-12-12, correctly skipped as not CRE -- an
+   MSG-vs-PETA animal-rights dispute) and `.../75495163/creative-realty-
+   partners-inc-v-michaelson-real-estate-group/` (2026-12-11, a genuine
+   candidate CRE federal suit, independently skipped for lack of coverage).
+   These are obviously two different lawsuits with nothing in common but
+   the digits in the URL -- whether that's a CourtListener ID genuinely
+   being reused, or a lead-pulling glitch on one side, isn't something this
+   environment can check further (no live CourtListener access), but the
+   practical risk is real either way: **a future run that sees a docket-ID
+   match and treats it as automatically "already handled" without reading
+   the case name could silently drop a genuinely new, newsworthy, unrelated
+   filing.** Tightening the rule above: a docket-ID match is grounds to
+   treat two leads as the same filing only when the party names in the two
+   URLs/captions are also recognizably the same case (allowing for slug
+   differences like "and" vs "&", truncation, or added/dropped parties) --
+   if the docket ID matches but the names don't, log both as distinct leads
+   and note the ID collision in the skip/queue text so a later run isn't
+   confused by it either.
+
+No code touched (scripts/pull_leads.py, scripts/ingest_court_filings.py
+unaffected) -- this is a correction and tightening of the 2026-12-03/-13
+guidance text only. No goals.json metric moves directly from a dedup-text
+fix this narrow (same "none directly"-adjacent shape as the 2026-12-13
+entry it extends); watching whether (1) a same-prefix, same-format docket-ID
+duplicate shows up again despite this reminder, and (2) whether any future
+docket-ID "match" is ever on two genuinely different cases again.
+
 ## Related-entity bankruptcy clusters: research once, remember the case (added 2026-10-29)
 
 ops/leads-handled.json shows the "5 Star Tech I/II PropCo/HoldCo/L5" debtors
