@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:18:48+00:00",
+ "updatedAt": "2026-12-17T22:47:07+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
   {
@@ -11,6 +11,30 @@
    "company": "ARBOR REALTY TRUST INC",
    "cik": 1253986,
    "firm": "Robbins LLP",
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/12/17/3424014/0/en/lead-plaintiff-deadlines-in-shareholder-class-action-lawsuits-against-up-fintech-holding-limited-tigr-kinross-gold-corporation-kgc-and-arbor-realty-trust-inc-abr-announced-by-holze.html",
+   "title": "Lead Plaintiff Deadlines in Shareholder Class Action Lawsuits Against UP Fintech Holding Limited (TIGR), Kinross Gold Corporation (KGC), and Arbor Realty Trust, Inc. (ABR) Announced by Holzer & Holzer, LLC",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424014/0/en/lead-plaintiff-deadlines-in-shareholder-class-action-lawsuits-against-up-fintech-holding-limited-tigr-kinross-gold-corporation-kgc-and-arbor-realty-trust-inc-abr-announced-by-holze.html",
+   "published": "Thu, 17 Dec 2026 19:53 GMT",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": "Announced by Holzer & Holzer, LLC",
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/12/17/3423941/0/en/deadline-alert-for-arbor-realty-trust-inc-abr-nvidia-corporation-nvda-and-cvrx-inc-cvrx-the-law-offices-of-frank-r-cruz-reminds-investors-of-lead-plaintiff-deadlines-in-securities-.html",
+   "title": "DEADLINE ALERT for Arbor Realty Trust, Inc. (ABR), NVIDIA Corporation (NVDA), and CVRx, Inc. (CVRX): The Law Offices of Frank R. Cruz Reminds Investors of Lead Plaintiff Deadlines in Securities Fraud Class Actions",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423941/0/en/deadline-alert-for-arbor-realty-trust-inc-abr-nvidia-corporation-nvda-and-cvrx-inc-cvrx-the-law-offices-of-frank-r-cruz-reminds-investors-of-lead-plaintiff-deadlines-in-securities-.html",
+   "published": "Thu, 17 Dec 2026 17:08 GMT",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": null,
    "source": "www.globenewswire.com",
    "firstSeen": "2026-12-17"
   },
