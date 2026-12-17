@@ -2679,7 +2679,12 @@
       "window": "14 days",
       "baseline": "leadsToMattersTotal 70 / leadsReviewedTotal 938 (2026-12-03)",
       "checkAfter": "2026-12-17",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-17",
+        "value": "leadsToMattersTotal 79 / leadsReviewedTotal 1190 (2026-12-17) vs baseline 70/938",
+        "note": "Re-ran the entry's own real test (docket-ID match across all federal-suit:/petition: keys in ops/leads-handled.json, not the weak ratio proxy): duplicate-keyed dockets fell from 94 of 269 distinct (35%) at baseline to 8 of 195 distinct (4%) today. All 8 remaining duplicate pairs pre-date the 2026-12-03 fix (dated 2026-10-24 through 2026-11-27, including the Fisherville example cited in the original report). The one new duplicate created since the fix (docket 75392777, Central Mall Realty Holding(s) LLC v. Dunham's Athleisure, second key added 2026-12-10) was correctly caught: logged as \"skipped: duplicate docketId (75392777)... same filing, same disposition\" instead of a fresh full re-research. Zero wasted re-research instances post-fix vs. 100 at baseline."
+      }
     },
     {
       "id": "imp-111",
@@ -3002,7 +3007,12 @@
         "date": "2026-12-10"
       },
       "checkAfter": "2026-12-17",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-17",
+        "value": "calculatorViews7 = 10 (2026-12-17) vs baseline 0 (2026-12-10)",
+        "note": "Mechanically clears the 25% threshold, but day-by-day history (ops/metrics/history/) shows the entire 7-day total is driven by a single anomalous day, 2026-12-11: visits spiked to 332 (vs a 30-165 normal range) while multiPageRate crashed to 0.012 (vs a typical 0.05-0.27), the opposite signature of a CTA-driven funnel (which requires a visitor to view the tracker/bank-cre page, then click through to case-valuation.html -- i.e. a multi-page session). Every other day in the window is back to 0-2 views/day, matching the pre-change baseline. imp-123's 2026-12-16 judgment already flagged this same 2026-12-11 spike as the likely cause of its own metric movement, not attributable to either entry's own CTA work. Not reverted -- the CTA additions are legitimate, low-risk, reuse an already-proven pattern (cta-photo-card), and do not need to be undone absent evidence of harm; calculatorViews7 remains a live open question once this anomalous day rolls out of the 7-day window."
+      }
     },
     {
       "id": "imp-127",
@@ -3262,6 +3272,22 @@
         "value": "N/A",
         "note": "Logged as a draft deliverable, not a tracked experiment -- status recorded as no-op since nothing on the live site changed; ops/social-drafts/2026-12-16.md exists and is Jeff's to post, edit or skip."
       }
+    },
+    {
+      "id": "imp-140",
+      "date": "2026-12-17",
+      "track": "news",
+      "title": "ops/digest-playbook.md: tighten the docket-ID dedup check -- still misses same-format duplicates, and can false-match two different cases on a shared docket ID",
+      "why": "Step 2: judged imp-110 (helped) and imp-126 (no clear effect), see their own verdicts. Step 3: goal_scoreboard.py mostBehind calculator (gap 0.546)/conversion (gap 0.182, follows7/multiPageRate7), traffic/news on track. Calculator is first in mostBehind order and not touched in the last 2 runs (imp-138 conversion, imp-139 traffic), but both its real levers were blocked: finalRangeHitRate only moves through a Jeff-approved valuation change (ops/calculator-proposals.md's decision summary has sat unreviewed since 2026-11-19 apart from two narrow 2026-12-02 approvals already deployed), and G2's own backlog note explicitly says not to add a further calculatorViews7 experiment (content, linking, or otherwise) until more than one of its three open watchers closes -- only imp-126 closed this run, two (imp-129 until 2026-12-19, imp-115 until 2026-12-20) remain open, so piling on a 4th/5th concurrent experiment on the same metric would repeat the exact attribution gridlock flagged on 2026-12-10/13/14/16. Tried a free-replay angle on G3/decision D (counting issues with a probabilityRange but no figures across all saved v4.3/v4.5/v6.1 result files) but it proved unreliable: 96-100% of all scored cases trigger that pattern, since many figure-less issues are legitimately non-damages (liability-only defenses), so a mechanical count can't discriminate the real bug from normal cases without the same case-by-case reading the original 5-example analysis already did -- abandoned rather than publish an overstated finding. Conversion and traffic excluded by the last-2-runs rule. Worked news instead (next eligible, on track but with a genuinely open, previously-uninvestigated angle): re-ran the 2026-12-03 docket-ID dedup check (imp-110) against ALL key formats in ops/leads-handled.json, not just the petition:/federal-suit:-prefixed ones the original check scanned (242 entries are bare https:// keys with no prefix at all). Found 97 docket IDs with 2+ keys total (mostly pre-dating the fix or at its 2026-12-01/03 rollover), but two clean, entirely-post-fix cases: (1) docket 75292586 (Equity & Trust Realty, Inc.) independently researched and skipped twice, 2026-12-03 and 2026-12-04, under the identical petition: prefix convention the fix already standardized on -- the check exists but simply wasn't applied that day; (2) docket 75495163 is shared by two completely unrelated lawsuits (Madison Square Garden Entertainment Corp. v. PETA, and Creative Realty Partners, Inc. v. Michaelson Real Estate Group, LLC) -- confirming a docket-ID match alone is not always a safe signal, with a real risk that a future run could silently skip a genuinely new, newsworthy, unrelated case as an already-handled duplicate. Added a new dated section to ops/digest-playbook.md tightening the rule (require the party names to also recognizably match before treating a docket-ID hit as the same filing) and flagging that the check needs to be re-applied every lead, not treated as a one-time 2026-12-03 cleanup. Doc-only change -- HTML tag-balance/deno checks don't apply; check_case_fields.py (420 matters, OK) and site_audit.py --print (1111 pages, missingDescription 3 already-explained, staleFeeds 1 pre-existing) both re-run clean, no count regressed; confirmed nothing under case_valuation_project/data/ touched; reverted one incidental ops/metrics/goals.json regeneration from running the scripts locally before staging.",
+      "files": [
+        "ops/digest-playbook.md"
+      ],
+      "commit": "b08341e72458287de4b1b6e2fe23f839edc956f3",
+      "metric": "none directly (same narrow dedup-text shape as imp-110/119/131's own verdicts); the real test is ops/leads-handled.json itself",
+      "window": "14 days, matching imp-110/131's own window for this shape",
+      "baseline": "97 docket IDs with 2+ keys (2 confirmed clean post-fix cases: 75292586 missed-duplicate, 75495163 same-ID different-case) on 2026-12-17",
+      "checkAfter": "2026-12-31",
+      "status": "watching"
     }
   ]
 }
