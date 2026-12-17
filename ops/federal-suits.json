@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T02:46:17+00:00",
+ "updatedAt": "2026-12-17T17:22:45+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -35,6 +35,19 @@
    "docketNumber": "2:26-cv-15993",
    "dateFiled": "2026-12-16",
    "docketUrl": "https://www.courtlistener.com/docket/75521352/mission-properties-development-llc-series-22-v-old-republic-national-title/",
+   "docketId": 75521352,
+   "suitNature": "",
+   "cause": "",
+   "slug": "mission-properties-development-llc-series-22-v-old-republic-national-t-njd-2-26-cv-15993",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "MISSION PROPERTIES DEVELOPMENT LLC - SERIES 22 v. OLD REPUBLIC NATIONAL TITLE INSURANCE COMPANY",
+   "court": "District Court, D. New Jersey",
+   "courtId": "njd",
+   "docketNumber": "2:26-cv-15993",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75521352/mission-properties-development-llc-series-22-v-old-republic-national/",
    "docketId": 75521352,
    "suitNature": "",
    "cause": "",
