@@ -53,7 +53,8 @@ def excerpt(r: dict) -> str:
 def main() -> None:
     cmd, root, src, sub = sys.argv[1:5]
     O = pathlib.Path(root)
-    rows = [r for r in load(O / src) if len(r["text"]) <= MAX_CHARS]
+    # Thin case types (route from mine_opinions.py) are screened at any length.
+    rows = [r for r in load(O / src) if len(r["text"]) <= MAX_CHARS or r.get("route", "cre") != "cre"]
     ledger = O / "screen-local.jsonl"
     done = {json.loads(x)["id"] for x in open(ledger)} if ledger.exists() else set()
     d = O / "subagent" / sub

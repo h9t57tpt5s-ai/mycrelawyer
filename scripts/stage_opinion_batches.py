@@ -37,7 +37,7 @@ for p in [O/'prepared.jsonl.gz',*sorted(O.glob('prepared-new*.jsonl.gz'))]:
             r=json.loads(l)
             if picked is not None:
                 if r['id'] in picked and r['id'] not in done: texts[r['id']]=r
-            elif (r['id'] in cre or r['id'] in new) and len(r['text'])<=40000: texts[r['id']]=r
+            elif (r['id'] in cre or r['id'] in new) and (len(r['text'])<=40000 or r.get('route','cre')!='cre'): texts[r['id']]=r
 if picked is not None:
     ids=[i for i in dict.fromkeys(picked) if i in texts]
 else:
