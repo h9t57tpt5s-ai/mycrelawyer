@@ -1690,6 +1690,47 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07420.shtml"
     ]
    }
+  },
+  "live-511": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
+   "urls": [
+    "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
+    "https://finance.yahoo.com/real-estate/articles/torchlight-investors-acquires-note-secured-234357310.html",
+    "https://www.smdp.com/apartment-complex-with-its-own-trader-joes-goes-up-for-auction/",
+    "https://www.smobserved.com/story/2026/12/14/news/torchlight-purchases-park-apartments-at-500-broadway-at-50-percent-discount-to-the-loan/10267.html"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
+     "https://finance.yahoo.com/real-estate/articles/torchlight-investors-acquires-note-secured-234357310.html",
+     "https://www.smdp.com/apartment-complex-with-its-own-trader-joes-goes-up-for-auction/",
+     "https://www.smobserved.com/story/2026/12/14/news/torchlight-purchases-park-apartments-at-500-broadway-at-50-percent-discount-to-the-loan/10267.html",
+     "https://therealdeal.com/la/2026/12/16/torchlight-buys-santa-monica-apartments-after-debt-takeover/"
+    ]
+   }
+  },
+  "live-512": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/developer-loses-lawsuit-against-lebanon-045900798.html",
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/USCOURTS-insd-1_24-cv-00989/pdf/USCOURTS-insd-1_24-cv-00989-0.pdf",
+    "https://www.yahoo.com/news/us/articles/developer-loses-lawsuit-against-lebanon-045900798.html"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 7,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/developer-loses-lawsuit-against-lebanon-045900798.html",
+     "https://www.govinfo.gov/content/pkg/USCOURTS-insd-1_24-cv-00989/pdf/USCOURTS-insd-1_24-cv-00989-0.pdf"
+    ]
+   }
   }
  }
 }

@@ -17198,6 +17198,88 @@ const RELAW_DATA = {
         { when: "February 10, 2025", label: "Supreme Court, Suffolk County, dismisses the first two claims after reargument" },
         { when: "December 16, 2026", label: "Second Department rules for the defendants and sends the case back for a declaratory judgment", current: true }
       ]
+    },
+    {
+      id: "live-511",
+      seoTitle: "The Park Santa Monica: Torchlight Takes Over 500 Broadway",
+      seoDescription: "Torchlight Investors bought the nonperforming senior loan on The Park Santa Monica for $245M and now owns the 249-unit property Pimco and Witkoff held.",
+      property: {"name": "The Park Santa Monica", "address": "500 Broadway", "city": "Santa Monica", "state": "CA"},
+      addedDate: "2026-12-17",
+      title: "Torchlight Takes Ownership of The Park Santa Monica After Buying Nonperforming Senior Loan for $245M",
+      brief: "Torchlight Investors said on December 15 that it bought the nonperforming senior loan on The Park Santa Monica for $245M. It now owns the 249-unit property, previously owned by Pimco and Witkoff Group.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-15",
+      jurisdiction: "Nonjudicial foreclosure (trustee's sale), Los Angeles County, California",
+      state: "CA",
+      amount: "$405 million principal secured by the property",
+      source: "live",
+      sourceUrl: "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/",
+      propertyType: "Multifamily",
+      summary: "Torchlight Investors announced on December 15, 2026, that it had acquired the nonperforming senior mortgage on The Park Santa Monica, a 249-unit apartment property at 500 Broadway. Bisnow reported the price as $245M, and Commercial Observer reported that Torchlight now owns the property, previously owned by Pimco and the Witkoff Group. A notice of trustee's sale had scheduled a December 3 foreclosure auction and put the unpaid balance at an estimated $513,689,824.77 as of October 30.",
+      significance: "The reported price is less than half of the unpaid balance stated in the foreclosure notice. The outlets describe the transfer differently: the Santa Monica Observer says it followed a trustee's sale under California's nonjudicial foreclosure process, while Commercial Observer refers to a note sale that reached auction in early December.",
+      body: [
+        "Commercial Observer reported that Torchlight Investors announced on Tuesday, December 15, 2026, that it had acquired the nonperforming senior mortgage secured by The Park Santa Monica and that it now owns the property. Bisnow, in a story republished by Yahoo Finance, reported the price as $245M and quoted a Torchlight release calling it \"a significant discount to the developer's cost basis and sponsor's unpaid loan balance.\" The reports do not give the date ownership changed hands.",
+        "The 249-unit building opened in 2022 and has ground-floor retail that includes a Trader Joe's. According to Commercial Observer, Pimco had owned 98.5 percent of the equity and Witkoff's firm the remaining 1.5 percent. The outlet said Pimco and the Witkoff Group did not respond to requests for comment. The Santa Monica Daily Press reported in November that the initial loan of $324 million was made in 2021 and came due in 2025 without repayment, and that an amended deed of trust recorded in November 2024 raised the principal secured by the property to $405 million.",
+        "The Daily Press, citing the notice of trustee's sale, reported that a foreclosure auction was set for December 3 in Pomona. The notice named DK Broadway LLC as the borrower and CMTG California 1 LLC as the beneficiary of the loan, and said the sale could be postponed. The Santa Monica Observer later reported that Torchlight's deal followed a trustee's sale and that Torchlight stated it owns both the loan and the property."
+      ],
+      tags: ["foreclosure", "nonperforming loan", "multifamily", "loan sale", "trustee's sale"],
+      parties: [
+        { name: "Torchlight Investors", role: "Loan buyer/New owner" },
+        { name: "DK Broadway LLC", role: "Borrower" },
+        { name: "CMTG California 1 LLC", role: "Beneficiary of the loan in the sale notice" },
+        { name: "PIMCO", role: "Prior owner" },
+        { name: "Witkoff Group", role: "Prior owner" }
+      ],
+      judge: null,
+      amountUsd: 405000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "2021", label: "Initial $324 million loan is made" },
+        { when: "November 2024", label: "Amended deed of trust raises the secured principal to $405 million" },
+        { when: "November 2, 2026", label: "Notice of trustee's sale is dated, setting a December 3 auction" },
+        { when: "December 15, 2026", label: "Torchlight announces it acquired the loan; Commercial Observer reports it now owns the property", current: true }
+      ]
+    },
+    {
+      id: "live-512",
+      seoTitle: "Cedars of Lebanon Business Park: RealtyLink's $25M Suit Dismissed",
+      seoDescription: "A federal judge closed RealtyLink's $25 million suit over incentives Lebanon, Indiana repealed for the 119-acre Cedars of Lebanon business park.",
+      property: {"name": "Cedars of Lebanon", "address": null, "city": "Lebanon", "state": "IN"},
+      addedDate: "2026-12-17",
+      title: "RealtyLink LLC v. City of Lebanon: Federal Judge Closes $25 Million Suit Over Scrapped Cedars of Lebanon Business Park",
+      brief: "A federal judge on November 10 dismissed RealtyLink's $25 million suit over Lebanon, Indiana's repeal of incentives for a planned 119-acre business park, the Lebanon Reporter reported in December.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-11-10",
+      jurisdiction: "U.S. District Court, Southern District of Indiana",
+      state: "IN",
+      amount: "$25 million in damages sought",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/developer-loses-lawsuit-against-lebanon-045900798.html",
+      propertyType: "Industrial",
+      summary: "On November 10, 2026, a federal judge in Indiana dismissed RealtyLink LLC's suit against the City of Lebanon over the Cedars of Lebanon, a planned 119-acre business park, according to a December report by the Lebanon Reporter. The court had granted the defendants' motion to dismiss on June 10, 2026, without prejudice and with 40 days to file a new complaint. The newspaper reported that RealtyLink did not respond.",
+      significance: "In the June order, the court held that the developer had not plausibly alleged a constitutionally protected property interest in the city's incentives, noting that the ordinance let the city council repeal its authorization until the bonds were issued. The court did not decide the state-law claims, which it dismissed without prejudice, and said state law may provide a more promising path to recovery.",
+      body: [
+        "The Lebanon Reporter, in a story republished by Yahoo News in December 2026, reported that Judge James Patrick Hanlon dismissed the case on November 10 after RealtyLink did not file a response to an earlier ruling. RealtyLink sued on June 10, 2024, seeking $25 million in damages. The defendants included the city, its council and Lebanon utilities.",
+        "According to the court's June 10, 2026 order, RealtyLink and its affiliate In Lebanon John Shaw, LLC planned industrial and manufacturing buildings on the 119-acre site. They alleged that the city promised tax and bond incentives and later withdrew them. The city council approved an ordinance authorizing the incentives in 2023 and repealed it in March 2024. The newspaper reported that the mayor told the council the city no longer wanted to provide incentives for the project, and that the city said the project was roughly 1% the size of the LEAP district, to which RealtyLink alleged water had been diverted.",
+        "Judge Sarah Evans Barker dismissed the due process and equal protection claims in the June order. She found that the complaint did not plausibly allege a protected property interest in the incentives and that it revealed conceivable rational reasons for the repeal, including a known water shortage. She declined to take up the claims under Indiana law for promissory estoppel, defamation and constructive fraud, and dismissed them without prejudice."
+      ],
+      tags: ["development incentives", "business park", "due process", "municipal liability"],
+      parties: [
+        { name: "RealtyLink LLC", role: "Plaintiff/Developer" },
+        { name: "In Lebanon John Shaw, LLC", role: "Plaintiff" },
+        { name: "City of Lebanon", role: "Defendant" }
+      ],
+      judge: "James Patrick Hanlon",
+      amountUsd: 25000000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "March 25, 2024", label: "Lebanon City Council repeals the ordinance authorizing the incentives" },
+        { when: "June 10, 2024", label: "RealtyLink sues in federal court" },
+        { when: "June 10, 2026", label: "Court grants the motion to dismiss without prejudice and allows 40 days to amend" },
+        { when: "November 10, 2026", label: "Court dismisses the case, as reported by the Lebanon Reporter in December", current: true }
+      ]
     }
   ],
 
