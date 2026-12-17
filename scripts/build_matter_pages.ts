@@ -274,6 +274,7 @@ function mainFor(c: Case): string {
     <div class="matter-badges">
       <span class="badge" style="background:color-mix(in srgb, ${k.color} 16%, transparent); color:${k.color}; border:1px solid color-mix(in srgb, ${k.color} 35%, transparent);"><span class="badge-dot" style="background:${k.color}"></span>${esc(k.label)}</span>
       <span class="status-pill" style="color:${s.color}"><span class="dot" style="background:${s.color}"></span>${esc(s.label)}</span>
+      ${follow ? `<a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>` : ""}
     </div>
   </div>
 </header>
@@ -331,7 +332,7 @@ function mainFor(c: Case): string {
     </div>` : ""}
 
     <div class="card matter-cta matter-one-cta">
-      ${follow ? `<div data-follow-box data-follow="${esc(JSON.stringify(follow))}">
+      ${follow ? `<div id="follow-case" data-follow-box data-follow="${esc(JSON.stringify(follow))}">
         <div class="eyebrow">Follow this case</div>
         <h2 class="matter-h2">Email me when the court rules</h2>
         <p class="text-secondary">We check this federal docket every day and send one email when an order, judgment, dismissal or closing appears. Free account; stop any time.</p>

@@ -1785,6 +1785,7 @@ h3, .h3 {
 .matter-top-cta { margin: 24px 0 28px; max-width: 480px; }
 .matter-cta { padding: 22px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .matter-cta .matter-h2 { margin: 0; }
+#follow-case { scroll-margin-top: 100px; }
 .matter-cta p { font-size: 13.5px; line-height: 1.6; margin: 0 0 6px; }
 .matter-share { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 24px; }
 .matter-share .label { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-right: 4px; }
