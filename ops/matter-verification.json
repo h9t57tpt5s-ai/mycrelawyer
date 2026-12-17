@@ -1731,6 +1731,22 @@
      "https://www.govinfo.gov/content/pkg/USCOURTS-insd-1_24-cv-00989/pdf/USCOURTS-insd-1_24-cv-00989-0.pdf"
     ]
    }
+  },
+  "live-513": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/talbot-county-sued-again-over-193050899.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/talbot-county-sued-again-over-193050899.html"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/talbot-county-sued-again-over-193050899.html"
+    ]
+   }
   }
  }
 }

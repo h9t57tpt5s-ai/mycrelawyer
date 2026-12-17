@@ -17280,6 +17280,43 @@ const RELAW_DATA = {
         { when: "June 10, 2026", label: "Court grants the motion to dismiss without prejudice and allows 40 days to amend" },
         { when: "November 10, 2026", label: "Court dismisses the case, as reported by the Lebanon Reporter in December", current: true }
       ]
+    },
+    {
+      id: "live-513",
+      seoTitle: "Talbot County, Georgia Data Center Zoning Amendment Sued Again",
+      seoDescription: "WCR LLC and three individuals sued the Talbot County, Ga. Board of Commissioners over its Dec. 7 adoption of a data center zoning text amendment.",
+      addedDate: "2026-12-17",
+      title: "Talbot County, Ga. Commissioners Sued Again Over Re-Adopted Data Center Zoning Text Amendment",
+      brief: "WCR LLC, a Georgia company with land in Talbot County, and three individuals sued the county's Board of Commissioners on Dec. 11 over its Dec. 7 adoption of a zoning text amendment for data centers, the Columbus Ledger-Enquirer reported.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-11",
+      jurisdiction: "Superior Court of Talbot County, Georgia",
+      state: "GA",
+      amount: "Challenge to zoning text amendment",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/talbot-county-sued-again-over-193050899.html",
+      propertyType: "Data Center",
+      summary: "The Talbot County Board of Commissioners has been sued over the validity of its Dec. 7 adoption of a zoning text amendment for data centers, the Columbus Ledger-Enquirer reported in a story republished by Yahoo News on Dec. 14, 2026. The complaint was filed Dec. 11 in the Superior Court of Talbot County. The plaintiffs are WCR LLC, a Georgia company with land in the county, and three individuals.",
+      significance: "The suit challenges the county's second adoption of data center zoning text after a judge found its July ordinance void in October. According to the report, the plaintiffs argue the second version uses the same text word for word.",
+      body: [
+        "The Columbus Ledger-Enquirer, in a story republished by Yahoo News on Dec. 14, 2026, reported that the Talbot County Board of Commissioners has been sued over the validity of the Dec. 7 passing of a zoning text amendment for data centers. The story says the lawsuit was filed Friday in the Superior Court of Talbot County and refers to it as the Dec. 11 complaint. The plaintiffs are WCR LLC, which the paper describes as a Georgia company with land in Talbot County, and three individuals. The paper reports that WCR and two of the individuals were part of the first lawsuit, filed in August, over the same subject. The commissioners are being sued collectively as a board and individually in their official capacity.",
+        "According to the report, a Superior Court judge found in October that the July ordinance Talbot County adopted was not in compliance with the law and therefore void. The county's second attempt began with a Planning and Zoning Board meeting in November and was followed by the Dec. 7 adoption. The paper reports that procedures for public meetings were posted this time, and that the plaintiffs argue the second attempt used the same text word for word. The complaint argues the planning board reenacted the identical text it had conceded was void.",
+        "The plaintiffs call the Dec. 7 text amendment arbitrary and spot zoning, and say it violates the terms of the judge's final order, the paper reported. The complaint also claims that groundwater recharge areas the plaintiffs and county residents depend on are now subject to industrial contamination pathways from backup generation systems, cooling systems and stormwater infrastructure. The story does not report a response from the county or the commissioners."
+      ],
+      tags: ["data center", "zoning", "talbot county", "georgia", "text amendment"],
+      parties: [
+        { name: "WCR LLC", role: "Plaintiff" },
+        { name: "Talbot County Board of Commissioners", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "August 2026", label: "First lawsuit over the county's data center text amendments filed, with WCR LLC among the plaintiffs" },
+        { when: "October 2026", label: "Superior Court judge finds the county's July ordinance not in compliance with the law and void" },
+        { when: "December 7, 2026", label: "Board of Commissioners passes the zoning text amendment for data centers" },
+        { when: "December 11, 2026", label: "Complaint challenging the Dec. 7 amendment filed in the Superior Court of Talbot County", current: true }
+      ]
     }
   ],
 
