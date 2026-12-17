@@ -1,4 +1,19 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": true,
+      "title": "Juliette Estelle Neal Benge v. Fontenot Investments, L.L.C.",
+      "urls": ["https://www.courtlistener.com/opinion/11438035/juliette-estelle-neal-benge-v-fontenot-investments-llc/"],
+      "why": "Louisiana First Circuit Court of Appeal (opinion dated 2026-12-16) reversed a trial court ruling that had denied Fontenot Investments, L.L.C.'s rule for eviction against its commercial tenant Juliette Benge. The lease, for commercial property in East Baton Rouge Parish (10-year term from 2006, rent raised from $500 to $1,000/month by a 2006 addendum, with a $35/day late-payment penalty clause), is the primary source -- the opinion itself lays out the facts and the appellate holding in the lessor's favor. Category fit: landlord-tenant (commercial lease/eviction). Primary source is the opinion text; no secondary coverage sought (this environment cannot open web pages beyond WebSearch).",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "found": true,
+      "title": "Khan v. Khan (1036 Coney Island Avenue, LLC)",
+      "urls": ["https://www.courtlistener.com/opinion/11437466/khan-v-khan/"],
+      "why": "NY Appellate Division, Second Department (decided 2026-12-16) affirmed summary judgment for 1036 Coney Island Avenue, LLC and its principals in a premises-liability suit brought by a restaurant employee who slipped on a staircase at the Brooklyn building the LLC owned/operated, while carrying hot oil between the kitchen and basement. Category fit: premises-liability (commercial building owner/operator liability). Primary source is the opinion text; no secondary coverage sought.",
+      "eventDate": "2026-12-16"
+    }
+  ]
 }
