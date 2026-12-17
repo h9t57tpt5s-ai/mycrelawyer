@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-16T21:41:24+00:00",
+ "updatedAt": "2026-12-17T07:13:30+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/12/16/3423184/32719/en/abr-stock-drop-robbins-llp-reminds-investors-they-may-be-eligible-to-lead-the-class-action-lawsuit-against-arbor-realty-trust-inc.html",
+   "title": "ABR Stock Drop \u2013 Robbins LLP Reminds Investors They May Be Eligible to Lead the Class Action Lawsuit Against Arbor Realty Trust, Inc.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3423184/32719/en/abr-stock-drop-robbins-llp-reminds-investors-they-may-be-eligible-to-lead-the-class-action-lawsuit-against-arbor-realty-trust-inc.html",
+   "published": "Wed, 16 Dec 2026 22:20 GMT",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": "Robbins LLP",
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-12-17"
+  },
   {
    "key": "https://www.globenewswire.com/news-release/2026/11/27/3411513/673/en/mrp-deadline-notice-rosen-top-ranked-global-counsel-encourages-millrose-properties-inc-investors-to-secure-counsel-before-important-december-8-deadline-in-securities-class-action-m.html",
    "title": "MRP DEADLINE NOTICE: ROSEN, TOP RANKED GLOBAL COUNSEL, Encourages Millrose Properties, Inc. Investors to Secure Counsel Before Important December 8 Deadline in Securities Class Action - MRP",
