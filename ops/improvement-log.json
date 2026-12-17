@@ -3288,6 +3288,23 @@
       "baseline": "97 docket IDs with 2+ keys (2 confirmed clean post-fix cases: 75292586 missed-duplicate, 75495163 same-ID different-case) on 2026-12-17",
       "checkAfter": "2026-12-31",
       "status": "watching"
+    },
+    {
+      "id": "imp-141",
+      "date": "2026-12-17",
+      "track": "conversion",
+      "title": "scripts/build_matter_pages.ts: add a top-of-page \"Follow this case\" link next to the matter-badges row, anchoring to the existing follow form, on the 71 docket-eligible matter pages",
+      "why": "Step 2: nothing due to judge this run (earliest open checkAfter is imp-127 on 2026-12-18; confirmed against ops/improvement-log.json). Step 3: goal_scoreboard.py mostBehind calculator (gap 0.546)/conversion (gap 0.182, follows7/multiPageRate7); traffic/news on track. Last 2 runs touched traffic (imp-139) and news (imp-140), so calculator and conversion were both eligible. Calculator was blocked exactly as imp-140 already explained this morning: calculatorViews7 experiments are frozen by G2's own backlog note until more than one of its 3 open watchers closes (only imp-126 has, 2 remain), and finalRangeHitRate only moves through a Jeff-approved valuation change or a free backtest-replay finding -- imp-140 already tried one this morning and abandoned it as unreliable, and no new angle presented itself on a second look. Worked conversion instead. Read js/matter-page.js and scripts/build_matter_pages.ts: the follow box (data-follow-box) only renders for the ~71 of 420 matters with a confirmed CourtListener docket (docketId parsed from c.docketUrl), and sits inside the matter-cta card near the bottom of the page -- below the full write-up, timeline and read-next list (matters/live-003.html: follow box at line 250 of 464). None of the three currently open conversion watchers (imp-127: bank-cre-stress.html newsletter wiring; imp-134: footer newsletter band; imp-137: returning-visitor banner) touch the follow box at all -- this is a genuinely new, previously-uninvestigated angle on follows7 specifically, not a repeat. Could not expand which matters are follow-eligible (CLAUDE.md: never fabricate or backfill a docketUrl, and this cloud environment cannot verify a new one) or touch the follow backend (js/auth.js is off-limits), so the safe, available lever is visibility: a link next to the badges, right after the h1, jumping to the existing form. deno is not installed in this environment, so only the builder (scripts/build_matter_pages.ts) and css/styles.css (added #follow-case { scroll-margin-top: 100px; } so the fixed nav does not cover the form on jump) were changed; matters/*.html will regenerate from the prerender workflow after this push.",
+      "files": [
+        "scripts/build_matter_pages.ts",
+        "css/styles.css"
+      ],
+      "commit": "166c57669bbb69a4ad8d832fb49df55a2428c821",
+      "metric": "ops/metrics/goals.json goals.conversion.metrics.follows7",
+      "window": "7 days",
+      "baseline": "follows7=1, multiPageRate7=0.0751 on 2026-12-17 (target follows7=3)",
+      "checkAfter": "2026-12-24",
+      "status": "watching"
     }
   ]
 }
