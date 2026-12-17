@@ -17753,6 +17753,19 @@ const RELAW_DATA = {
       summary: "CRE Daily reported on Dec. 10, 2026 that Trepp's CMBS special servicing rate eased 9 basis points to 11.65% in November, from October's 11.74%, the highest since December 2012. It remains 79 basis points above November 2025's 10.86%. New transfers fell to $1.5 billion across 35 loans, about half of October's $3.01 billion, and office made up 60% of that balance. The largest was the $250 million loan on 101 Hudson Street in Jersey City, which hit a balloon default at its October maturity. Bridgewater Commons ($235.4 million), 191 Peachtree in Atlanta ($175.5 million) and 123 William Street in Manhattan ($140 million) also transferred. Retail rose 33 basis points to 14.04% and multifamily reached 9.31%, while office eased to 16.47%. Of the 31 loans ($1.1 billion) that exited, 1384 Broadway paid off at $67.6 million on an $88 million loan, a $21.57 million loss to the trust.",
       significance: "The lower headline rate reflects fewer new transfers. Retail and multifamily borrowers are under more pressure than before, which spreads special-servicer disputes beyond office. These include cash-trap and lockbox fights like the one at Bridgewater Commons, maturity-default enforcement, receiverships and guarantor carve-out claims. Discounted payoffs and liquidations also set loss-severity benchmarks that bondholders may use to challenge servicer decisions. Mall owners, apartment sponsors with 2027 maturities and their lenders should review covenant triggers and extension tests now.",
       tags: ["cmbs", "special servicing", "trepp", "retail", "multifamily"]
+    },
+    {
+      id: "trend-046",
+      title: "More Than $640 Billion of Commercial Real Estate Debt Matures in 2027, With Apartments the Largest Share",
+      category: "lending-foreclosure",
+      date: "2026-12-16",
+      scope: "U.S. commercial real estate debt maturing in 2027 (GlobeSt, as reported by CRE Daily)",
+      metric: "More than $640B maturing in 2027; apartments about $224B, or 35%; nearly 12% of office CMBS loans delinquent",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/cre-loan-maturities-of-640b-may-open-doors-for-2027-buyers/",
+      summary: "CRE Daily, citing GlobeSt, reported on December 16, 2026, that more than $640B of commercial real estate debt matures in 2027 and that many owners will have to add equity, sell or restructure. Apartments carry the largest share, at about $224B, or 35%. Nearly 12% of office CMBS loans are delinquent.",
+      significance: "The total counts all debt coming due in 2027, not debt that cannot be refinanced. Owners, lenders and guarantors with 2027 maturities should review extension conditions, default provisions and guaranty triggers before the maturity date.",
+      tags: ["2027 maturities", "multifamily", "office", "cmbs", "refinancing"]
     }
   ],
 
