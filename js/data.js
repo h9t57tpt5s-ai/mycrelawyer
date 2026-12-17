@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-16",
+  lastUpdatedDate: "2026-12-17",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17082,6 +17082,121 @@ const RELAW_DATA = {
         { when: "March 13, 2024", label: "PITB withdraws its deposit" },
         { when: "May 30, 2025", label: "DelDOT objects to confirmation of the award" },
         { when: "December 15, 2026", label: "Delaware Supreme Court affirms", current: true }
+      ]
+    },
+    {
+      id: "live-508",
+      seoTitle: "Clevelander South Beach Hotel Wins Appeal on Ocean Drive Closures",
+      seoDescription: "A Florida appeals court upheld an injunction barring Miami Beach from closing Ocean Drive near the Clevelander hotel without a county-approved permit.",
+      property: {"name": "Clevelander South Beach Hotel", "address": "10th Street and Ocean Drive", "city": "Miami Beach", "state": "FL"},
+      addedDate: "2026-12-17",
+      title: "City of Miami Beach v. Clevelander Ocean, LP: Florida Appeals Court Upholds Injunction Against Ocean Drive Closures",
+      brief: "Florida's Third District affirmed a permanent injunction for the Clevelander's owners that stops Miami Beach from closing Ocean Drive between 5th and 15th Streets without a permit approved by the county.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-16",
+      jurisdiction: "Florida Third District Court of Appeal",
+      state: "FL",
+      amount: "Permanent injunction",
+      source: "live",
+      sourceUrl: "https://flcourts-media.flcourts.gov/content/download/2499492/opinion/Opinion_2025-0154.pdf",
+      propertyType: "Hospitality",
+      summary: "On December 16, 2026, Florida's Third District Court of Appeal affirmed a partial summary judgment and permanent injunction for the owners of the Clevelander South Beach Hotel against the City of Miami Beach. The court held that the owners had standing to challenge the Ocean Drive closures and that sovereign immunity did not protect the city, because Miami-Dade County, not the city, has authority over traffic on the road.",
+      significance: "The court treated the hotel's allegations of harm to its business from lost vehicle access as a special injury, different in kind from that of the public, which gave the owners standing to sue. It also held that the city could not claim immunity for road closures it had no authority to make. The opinion states that it is not final until any timely motion for rehearing is decided.",
+      body: [
+        "The Third District Court of Appeal affirmed on all issues on December 16, 2026, in an opinion by Judge Bokor. Clevelander Ocean, LP and Clevelander Holdings, LP own and operate the Clevelander, a hotel, dining and entertainment venue at 10th Street and Ocean Drive in South Beach. Essex House Collins, LP is also listed as an appellee.",
+        "According to the opinion, the city closed portions of Ocean Drive between 5th and 15th Street to vehicles in 2021, after issuing resolutions during the COVID-19 pandemic to limit in-person dining and restaurant capacity. Temporary permits from Miami-Dade County later extended the closures, and those permits have expired. The owners sued the city and the county, arguing that the closures were not authorized by the county and impeded parts of the business that depend on vehicle access from Ocean Drive. The trial court granted partial summary judgment on one count and barred further closures between 5th and 15th Streets without a permit approved by the county.",
+        "The city argued that the owners lacked standing because its duty to maintain roads is owed to the public, and that sovereign immunity and separation of powers barred the suit. The appeals court rejected those arguments. It said the owners had pleaded specific facts showing an injury to their business different in kind from that of the public and of other businesses on Ocean Drive, and that sovereign immunity does not cover acts outside a government's legal authority. The court wrote that, once the county permits expired, the city provided no other legal basis to continue the closures and conceded that none existed."
+      ],
+      tags: ["road closure", "hotel access", "sovereign immunity", "injunction"],
+      parties: [
+        { name: "City of Miami Beach", role: "Appellant/Defendant" },
+        { name: "Clevelander Ocean, LP", role: "Appellee/Plaintiff" },
+        { name: "Clevelander Holdings, LP", role: "Appellee/Plaintiff" },
+        { name: "Essex House Collins, LP", role: "Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "2021", label: "City closes portions of Ocean Drive between 5th and 15th Street to vehicles" },
+        { when: "December 16, 2026", label: "Third District Court of Appeal affirms the partial summary judgment and permanent injunction", current: true }
+      ]
+    },
+    {
+      id: "live-509",
+      seoTitle: "Southland Mall Miami-Dade: Buyer Can Collect Prior Owner's Rent",
+      seoDescription: "A Florida appeals court affirmed a $126,900 judgment for the buyer of Southland Mall against a kiosk tenant over rent that accrued under a prior owner.",
+      property: {"name": "Southland Mall", "address": null, "city": null, "state": "FL"},
+      addedDate: "2026-12-17",
+      title: "Cellular Plus & Accessories v. BH South Dixie SL Mall, LLC: Florida Court Lets Mall Buyer Collect Rent Owed to Prior Owner",
+      brief: "Florida's Third District held that the buyer of Southland Mall could sue a kiosk tenant for past-due rent that accrued under an earlier owner, and affirmed a $126,900 judgment.",
+      category: "landlord-tenant",
+      status: "ruling",
+      date: "2026-12-16",
+      jurisdiction: "Florida Third District Court of Appeal",
+      state: "FL",
+      amount: "$126,900 judgment, including attorney's fees and costs",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/16/cellular_plus__accessories_inc._v._bh_south_dixie_sl_mall_llc.pdf",
+      propertyType: "Retail",
+      summary: "On December 16, 2026, Florida's Third District Court of Appeal affirmed a final judgment for BH South Dixie SL Mall, LLC against Cellular Plus & Accessories, Inc., which leased a kiosk and storage unit at Southland Mall. The court held that the deed and other transfer documents gave the mall's buyer the right to sue for unpaid rent that accrued under the lease with the previous owner.",
+      significance: "The opinion says that in general the seller of a property keeps the right to sue for rent that came due before the transfer, but that the right can be transferred. Here the court relied on an assignment of leases and rents in the prior owner's mortgage, passed along through the foreclosure and later transfers, together with the wording of the buyer's deed. It said the specific language of the leases, contracts and deeds is of paramount significance. The opinion states that it is not final until any timely motion for rehearing is decided.",
+      body: [
+        "Florida's Third District Court of Appeal affirmed on December 16, 2026, in an opinion by Judge Rebull. Cellular Plus & Accessories, Inc. leased a kiosk and storage unit in Southland Mall from 2009 to February 28, 2021. According to the opinion, it stopped paying rent in April 2020 and stayed in the space until January 2022.",
+        "The mall was owned during the lease by Southland Mall Properties, LLC. Wells Fargo Bank filed a foreclosure lawsuit, and the mall was sold at a foreclosure sale on February 16, 2021. Wells Fargo was the winning bidder and assigned its bid to 20505 S. Dixie Highway, LLC, which transferred the mall to BH South Dixie SL Mall, LLC on April 29, 2022. The new owner then sued for the unpaid rent. After a bench trial, the trial court found Cellular Plus in breach of contract and awarded BH South $126,900, including attorney's fees and costs.",
+        "Cellular Plus argued that BH South had no standing to seek the unpaid rent because its lease was with Southland. The appeals court disagreed. It pointed to the prior owner's 2014 mortgage, which assigned all of its interest in current and future leases and rents, and held that this interest was eventually transferred in its entirety to BH South."
+      ],
+      tags: ["past-due rent", "successor landlord", "shopping mall", "assignment of rents"],
+      parties: [
+        { name: "Cellular Plus & Accessories, Inc.", role: "Appellant/Tenant" },
+        { name: "BH South Dixie SL Mall, LLC", role: "Appellee/Landlord" },
+        { name: "Southland Mall Properties, LLC", role: "Prior owner" }
+      ],
+      judge: null,
+      amountUsd: 126900,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "February 16, 2021", label: "Southland Mall is sold at a foreclosure sale" },
+        { when: "April 29, 2022", label: "BH South Dixie SL Mall, LLC acquires the mall by special warranty deed" },
+        { when: "November 19, 2024", label: "Trial court holds a bench trial on the unpaid-rent claim" },
+        { when: "December 16, 2026", label: "Third District Court of Appeal affirms the final judgment for BH South", current: true }
+      ]
+    },
+    {
+      id: "live-510",
+      seoTitle: "40 Daniel Street, LLC Wins Lease Renewal Ruling After Building Sale",
+      seoDescription: "A New York appeals court ruled that a building's buyer could terminate Long Island Raceway's two five-year renewal options under a lease with the prior owner.",
+      addedDate: "2026-12-17",
+      title: "Long Island Raceway, LLC v. 40 Daniel Street, LLC: Court Says Building's Buyer Could Cancel Tenant's Renewal Options",
+      brief: "A New York appeals court held that the company that bought a building in 2021 had the right to terminate Long Island Raceway's two five-year renewal options, because the lease allowed termination after a sale.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-16",
+      jurisdiction: "New York Appellate Division, Second Department",
+      state: "NY",
+      amount: "Two five-year lease renewal options",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07420.shtml",
+      summary: "On December 16, 2026, the Appellate Division, Second Department, ruled against Long Island Raceway, LLC in its lease suit against 40 Daniel Street, LLC. The court held that the lease let the building's buyer terminate the tenant's two five-year renewal options after a sale, upheld dismissal of the breach of lease claim, and sent the case back for a judgment declaring that the tenant did not validly exercise the options.",
+      significance: "The lease gave the landlord the right to terminate the renewal options if the building was sold. The court held that the buyer inherited that right from the seller, and that the lease set no time limit on using it after a sale. In this case the buyer purchased in February 2021 and sent its termination letter in March 2023.",
+      body: [
+        "The Second Department's December 16, 2026 decision concerns a 15-year lease of part of a building that Long Island Raceway, LLC signed with a predecessor of 40 Daniel Street, LLC. The lease gave the tenant two five-year renewal options, but let the landlord terminate them in the event of a sale. 40 Daniel bought the property in February 2021. In 2022 another defendant, Fusion Auto Finance, LLC, petitioned unsuccessfully to evict the tenant.",
+        "In March 2023, 40 Daniel sent a letter terminating the renewal options. The tenant rejected the notice, said it was exercising both options, and then sued. The Supreme Court in Suffolk County first refused to dismiss the tenant's claims for breach of the lease and for a declaration that it had validly exercised the options. After reargument, in an order dated February 10, 2025, it dismissed both.",
+        "The appeals court agreed that the breach of lease claim should be dismissed. It held that a separate clause passing the lease's benefits and obligations to each side's assigns gave 40 Daniel the earlier landlord's termination right, and that the lease refuted the tenant's claim that the parties intended a time limit on using that right after a sale. On the second claim, it said the lower court should have issued a declaration in the defendants' favor instead of dismissing, and returned the case for entry of a judgment that the tenant did not validly exercise the options."
+      ],
+      tags: ["renewal option", "building sale", "lease termination", "declaratory judgment"],
+      parties: [
+        { name: "Long Island Raceway, LLC", role: "Plaintiff/Appellant/Tenant" },
+        { name: "40 Daniel Street, LLC", role: "Defendant/Respondent/Landlord" },
+        { name: "Fusion Auto Finance, LLC", role: "Defendant/Respondent" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "February 2021", label: "40 Daniel Street, LLC buys the property" },
+        { when: "March 2023", label: "40 Daniel sends a letter terminating the renewal options" },
+        { when: "February 10, 2025", label: "Supreme Court, Suffolk County, dismisses the first two claims after reargument" },
+        { when: "December 16, 2026", label: "Second Department rules for the defendants and sends the case back for a declaratory judgment", current: true }
       ]
     }
   ],

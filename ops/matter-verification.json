@@ -1642,6 +1642,54 @@
      "https://storage.courtlistener.com/pdf/2026/12/15/the_state_of_delaware_upon_the_relation_of_the_secretary_of_transportation.pdf"
     ]
    }
+  },
+  "live-508": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://flcourts-media.flcourts.gov/content/download/2499492/opinion/Opinion_2025-0154.pdf",
+   "urls": [
+    "https://flcourts-media.flcourts.gov/content/download/2499492/opinion/Opinion_2025-0154.pdf"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 9,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://flcourts-media.flcourts.gov/content/download/2499492/opinion/Opinion_2025-0154.pdf"
+    ]
+   }
+  },
+  "live-509": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/16/cellular_plus__accessories_inc._v._bh_south_dixie_sl_mall_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/16/cellular_plus__accessories_inc._v._bh_south_dixie_sl_mall_llc.pdf"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 10,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/16/cellular_plus__accessories_inc._v._bh_south_dixie_sl_mall_llc.pdf"
+    ]
+   }
+  },
+  "live-510": {
+   "verifiedOn": "2026-12-17",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07420.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07420.shtml"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 10,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07420.shtml"
+    ]
+   }
   }
  }
 }

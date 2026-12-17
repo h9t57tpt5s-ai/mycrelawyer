@@ -1,34 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-16",
-      "title": "Cellular Plus & Accessories, Inc. v. BH South Dixie SL Mall, LLC",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11436353/cellular-plus-accessories-inc-v-bh-south-dixie-sl-mall-llc/"
-      ],
-      "why": "Florida's Third District Court of Appeal (Miami-Dade), opinion filed Dec. 16, 2026, affirms a final judgment for BH South Dixie SL Mall, LLC against former tenant Cellular Plus & Accessories, Inc. for rent that accrued on a kiosk/storage-unit lease at Southland Mall before the mall was sold at a foreclosure sale. The court holds the successor mall buyer (via special warranty deed after the Feb. 16, 2021 foreclosure sale of predecessor owner Southland Mall Properties, LLC) acquired the right to sue for the predecessor's past-due accrued rent. Clean landlord-tenant/lease-assignment holding relevant to any CRE buyer taking title via foreclosure or deed who wants to collect a predecessor's unpaid rent -- category landlord-tenant, status ruling, jurisdiction Fla. 3d DCA (case No. 3D25-0689), docketUrl/opinion above as a CourtListener primary source.",
-      "eventDate": "2026-12-16"
-    },
-    {
-      "found": "2026-12-16",
-      "title": "City of Miami Beach, etc. v. Clevelander Ocean, LP, etc.",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11436352/city-of-miami-beach-etc-v-clevelander-ocean-llp-etc/",
-        "https://flcourts-media.flcourts.gov/content/download/2499492/opinion/Opinion_2025-0154.pdf"
-      ],
-      "why": "Florida's Third District Court of Appeal (Miami-Dade), opinion filed Dec. 16, 2026 (No. 3D25-0154), affirms a permanent injunction won by Clevelander Ocean, LP and Clevelander Holdings, LP -- owners/operators of the Clevelander hotel, dining and entertainment venue at 10th St. and Ocean Drive in South Beach -- barring the City of Miami Beach from closing or modifying the Ocean Drive block outside the hotel without a county-approved permit. The court holds the trial court correctly found a clear legal right to the injunction, that the hotel owners pled a basis for 'special injury' distinct from the general public, and that the City could not claim sovereign immunity. Background: the City closed that stretch of Ocean Drive to vehicular traffic in 2021 under pandemic-era resolutions/permits that have since expired; the hotel sued to force restoration of vehicular access, calling it essential to its business. Good candidate for zoning-land-use or lease-disputes-adjacent coverage -- a commercial property owner using an injunction (not condemnation) to stop a municipality's street-closure policy; no dollar figure stated in the opinion text pulled so far. Primary source only (opinion text); no secondary press coverage searched yet.",
-      "eventDate": "2026-12-16"
-    },
-    {
-      "found": "2026-12-16",
-      "title": "Cherry, Inc. v. Town of Nags Head",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11436258/cherry-inc-v-town-of-nags-head/",
-        "https://appellate.nccourts.org/opinions/?c=2&pdf=46089"
-      ],
-      "why": "North Carolina Court of Appeals, opinion filed Dec. 16, 2026 (No. COA26-2, Dare County), affirms summary judgment for the Town of Nags Head against Cherry, Inc. (owned by brothers Lance and Mark Goldner), which owns oceanfront commercial property at 10211 East Seagull Drive. Cherry brought an inverse-condemnation claim after the Town closed a washed-out portion of Seagull Drive and later demolished Cherry's storm-damaged structure under an unsafe-building order; Cherry argued the road closure cut off the vehicular access it needed to get repair permits. The court holds the superior court had subject-matter jurisdiction (this is a takings claim, not a collateral attack on the Town's orders) but affirms for the Town on the merits: Cherry didn't forecast evidence that the Town eliminated/substantially interfered with any protected access right, or that the closure (rather than storm erosion) caused its inability to repair and keep the structure. Category eminent-domain/inverse condemnation; no dollar figure in the excerpt read so far. Primary source only (opinion text); no secondary press coverage searched yet.",
-      "eventDate": "2026-12-16"
-    }
-  ]
+  "leads": []
 }
