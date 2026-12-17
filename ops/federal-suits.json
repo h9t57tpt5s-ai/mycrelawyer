@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:28:08+00:00",
+ "updatedAt": "2026-12-17T02:46:17+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -23,8 +23,8 @@
    "dateFiled": "2026-12-16",
    "docketUrl": "https://www.courtlistener.com/docket/75523370/stabile-brothers-llc-nka-jerome-g-stabile-iii-realty-llc-v/",
    "docketId": 75523370,
-   "suitNature": "",
-   "cause": "",
+   "suitNature": "190 Contract: Other",
+   "cause": "28:1332 Diversity Action",
    "slug": "stabile-brothers-l-l-c-n-k-a-jerome-g-stabile-iii-realty-l-l-c-v-kings-nysd-1-26-cv-11089",
    "type": "Federal civil case"
   },

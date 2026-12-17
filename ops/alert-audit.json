@@ -1,21 +1,21 @@
 {
  "ok": true,
- "generatedAt": "2026-12-16T20:28:09.962Z",
+ "generatedAt": "2026-12-17T02:46:17.976Z",
  "days": 30,
  "portfolios": 1,
  "entitiesWatched": 1,
  "sources": {
   "courtlistener": {
-   "stored": 728,
+   "stored": 743,
    "liveSince": "2026-09-19",
-   "lagSample": 728,
+   "lagSample": 743,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
   "sec_edgar": {
-   "stored": 195,
+   "stored": 198,
    "liveSince": "2026-09-19",
-   "lagSample": 195,
+   "lagSample": 198,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -27,19 +27,14 @@
    "p90LagDays": 2
   },
   "harris_jp_tx": {
-   "stored": 26,
+   "stored": 27,
    "liveSince": "2026-09-20",
-   "lagSample": 26,
-   "medianLagDays": 1.5,
+   "lagSample": 27,
+   "medianLagDays": 2,
    "p90LagDays": 3
   }
  },
  "byDay": {
-  "2026-11-16": {
-   "stored": 15,
-   "alerts": 0,
-   "emailed": 0
-  },
   "2026-11-17": {
    "stored": 38,
    "alerts": 0,
@@ -187,6 +182,11 @@
   },
   "2026-12-16": {
    "stored": 47,
+   "alerts": 0,
+   "emailed": 0
+  },
+  "2026-12-17": {
+   "stored": 34,
    "alerts": 0,
    "emailed": 0
   }
