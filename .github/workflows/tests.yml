@@ -34,3 +34,4 @@ jobs:
       # amount; the research routine runs this before it pushes.
       - run: python3 scripts/check_case_fields.py
       - run: python3 scripts/tests/test_mine_opinions.py
+      - run: python3 scripts/tests/test_courtlistener_courts.py

@@ -187,7 +187,7 @@ def track_records(cl, today, followed, dry_run, data_path, out_path, label, sour
         for k in chunk:
             dockets.setdefault(k, {"entries": []})["checkedAt"] = today.isoformat()
         for h in heads:
-            k = str(h["docket_id"])
+            k = str(h.get("docket_id"))
             if k not in by_id:
                 continue
             d = dockets.setdefault(k, {"entries": []})
@@ -272,7 +272,9 @@ def main():
             errors.append(f"dockets {chunk[0]}..{chunk[-1]}: {err}")
             continue
         for h in heads:
-            k = str(h["docket_id"])
+            k = str(h.get("docket_id"))
+            if k not in chunk:
+                continue
             d = dockets.setdefault(k, {"entries": []})
             d.update({
                 "caseIds": [m["id"] for m in tracked.get(k, [])],

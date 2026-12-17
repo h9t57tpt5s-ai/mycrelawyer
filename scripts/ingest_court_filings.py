@@ -185,6 +185,18 @@ class CourtListener:
         return self.get(f"{CL_SEARCH}?{params}")
 
 
+# CourtListener adds Supreme Court dockets to these search results on
+# 2026-12-23, and state courts (Texas first) later. Everything taken from them
+# is labeled a federal trial, bankruptcy or appeals court case, so courts are
+# allowlisted: a new source is dropped until it is handled on purpose. The
+# state high courts "md", "nd" and "ind" also end in "d".
+FEDERAL_COURT = re.compile(r"(?!ind$)[a-z]{2,12}[db]|ca\d{1,2}|cadc|cafc|uscfc|cit|jpml|bap\d{1,2}")
+
+
+def is_federal_court(court_id):
+    return bool(FEDERAL_COURT.fullmatch(court_id or ""))
+
+
 def to_filing(result, filing_type, date_from, date_to):
     date_filed = result.get("dateFiled") or ""
     docket_id = result.get("docket_id")
@@ -193,6 +205,8 @@ def to_filing(result, filing_type, date_from, date_to):
     # The archive contains records with impossible dates (e.g. 2079); never
     # trust a row outside the window we asked for.
     if not (date_from <= date_filed <= date_to) or not isinstance(docket_id, int) or not path.startswith("/docket/") or not case_name:
+        return None
+    if not is_federal_court(result.get("court_id")):
         return None
     return {
         "source_docket_id": docket_id,
@@ -439,7 +453,7 @@ def is_cre_side(side):
 def is_cre_suit(case_name, suit_nature="", court_id=""):
     """Federal civil case shown on Federal Lawsuit Watch: district courts and
     the Court of Federal Claims only (no bankruptcy adversary cases)."""
-    if not (court_id.endswith("d") or court_id == "uscfc") or court_id.endswith("bd"):
+    if not is_federal_court(court_id) or not (court_id.endswith("d") or court_id == "uscfc") or court_id.endswith("bd"):
         return False
     if NOT_CRE_NOS.search(suit_nature or "") or re.match(r"\s*in (re|the matter)\b", case_name, re.I):
         return False
