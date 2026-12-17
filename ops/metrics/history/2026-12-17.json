@@ -1,0 +1,531 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T19:16:45+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 104,
+  "pageViews": 148,
+  "multiPageVisits": 20,
+  "multiPageRate": 0.1923,
+  "funnel": {
+   "viewedAMatter": 42,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 3,
+   "signedUpOrIn": 3,
+   "readFullWriteUp": 42,
+   "clickedWatchlist": 3,
+   "shared": 0
+  },
+  "signUps": 3,
+  "follows": 0,
+  "newsletterSignups": 1,
+  "contactSends": 0,
+  "sourceClicks": 6,
+  "searches": 14,
+  "byEvent": {
+   "page_view": 109,
+   "full_read": 47,
+   "matter_page_view": 39,
+   "search": 14,
+   "panel_open": 8,
+   "source_click": 6,
+   "signin_open": 4,
+   "watchlist_cta": 4,
+   "signup": 3
+  },
+  "topPages": [
+   [
+    "/distress-radar.html",
+    12
+   ],
+   [
+    "/litigation.html",
+    11
+   ],
+   [
+    "/texas-foreclosures.html",
+    10
+   ],
+   [
+    "/matters/live-502.html",
+    10
+   ],
+   [
+    "/matters/live-489.html",
+    8
+   ],
+   [
+    "/",
+    7
+   ],
+   [
+    "/updates.html",
+    7
+   ],
+   [
+    "/cmbs/summit-place-west-allis-wi-foreclosure-2026-10.html",
+    4
+   ],
+   [
+    "/bank-cre-stress.html",
+    4
+   ],
+   [
+    "/matters/live-424.html",
+    3
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 2,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 0,
+   "-tracker": 2
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    43
+   ],
+   [
+    "google.com",
+    39
+   ],
+   [
+    "utm:chatgpt.com",
+    19
+   ],
+   [
+    "search.yahoo.com",
+    1
+   ],
+   [
+    "kagi.com",
+    1
+   ],
+   [
+    "bing.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-502",
+    10
+   ],
+   [
+    "live-489",
+    8
+   ],
+   [
+    "live-024",
+    7
+   ],
+   [
+    "live-424",
+    3
+   ],
+   [
+    "live-365",
+    3
+   ],
+   [
+    "live-372",
+    3
+   ],
+   [
+    "live-369",
+    2
+   ],
+   [
+    "live-497",
+    1
+   ],
+   [
+    "live-356",
+    1
+   ],
+   [
+    "live-342",
+    1
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 957,
+  "pageViews": 1177,
+  "multiPageVisits": 90,
+  "multiPageRate": 0.094,
+  "funnel": {
+   "viewedAMatter": 346,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 9,
+   "signedUpOrIn": 11,
+   "readFullWriteUp": 346,
+   "clickedWatchlist": 6,
+   "shared": 0
+  },
+  "signUps": 9,
+  "follows": 0,
+  "newsletterSignups": 5,
+  "contactSends": 0,
+  "sourceClicks": 51,
+  "searches": 17,
+  "byEvent": {
+   "page_view": 832,
+   "full_read": 360,
+   "matter_page_view": 345,
+   "source_click": 51,
+   "search": 17,
+   "panel_open": 16,
+   "signin_open": 11,
+   "watchlist_cta": 11,
+   "signup": 9,
+   "magic_link_sent": 2,
+   "signin": 1
+  },
+  "topPages": [
+   [
+    "/matters/live-489.html",
+    129
+   ],
+   [
+    "/litigation.html",
+    88
+   ],
+   [
+    "/distress-radar.html",
+    43
+   ],
+   [
+    "/",
+    32
+   ],
+   [
+    "/texas-foreclosures.html",
+    28
+   ],
+   [
+    "/contact.html",
+    21
+   ],
+   [
+    "/cmbs/650-madison-avenue-new-york-ny-foreclosure-2026-11.html",
+    14
+   ],
+   [
+    "/matters/live-424.html",
+    12
+   ],
+   [
+    "/chapter-11/birmingham-real-property-development-inc-alnb-26-04067.html",
+    11
+   ],
+   [
+    "/updates.html",
+    11
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 8,
+   "lease-clause-redline": 4,
+   "settlement-benchmarks": 0,
+   "litigation-index": 9,
+   "-tracker": 17
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    578
+   ],
+   [
+    "google.com",
+    268
+   ],
+   [
+    "utm:chatgpt.com",
+    73
+   ],
+   [
+    "bing.com",
+    12
+   ],
+   [
+    "duckduckgo.com",
+    6
+   ],
+   [
+    "search.yahoo.com",
+    5
+   ],
+   [
+    "utm:credocket",
+    5
+   ],
+   [
+    "noai.duckduckgo.com",
+    2
+   ],
+   [
+    "data.niceactimize.com",
+    1
+   ],
+   [
+    "ai.bateswhite.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-489",
+    129
+   ],
+   [
+    "live-424",
+    12
+   ],
+   [
+    "live-502",
+    11
+   ],
+   [
+    "live-024",
+    9
+   ],
+   [
+    "live-026",
+    7
+   ],
+   [
+    "live-487",
+    6
+   ],
+   [
+    "live-492",
+    5
+   ],
+   [
+    "live-432",
+    5
+   ],
+   [
+    "live-287",
+    5
+   ],
+   [
+    "live-365",
+    5
+   ]
+  ]
+ },
+ "last28Days": {
+  "visits": 2441,
+  "pageViews": 3117,
+  "multiPageVisits": 267,
+  "multiPageRate": 0.1094,
+  "funnel": {
+   "viewedAMatter": 898,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 32,
+   "signedUpOrIn": 29,
+   "readFullWriteUp": 898,
+   "clickedWatchlist": 8,
+   "shared": 2
+  },
+  "signUps": 25,
+  "follows": 1,
+  "newsletterSignups": 11,
+  "contactSends": 2,
+  "sourceClicks": 140,
+  "searches": 51,
+  "byEvent": {
+   "page_view": 2204,
+   "full_read": 989,
+   "matter_page_view": 913,
+   "source_click": 140,
+   "panel_open": 78,
+   "search": 51,
+   "signin_open": 38,
+   "signup": 25,
+   "watchlist_cta": 17,
+   "magic_link_sent": 10,
+   "contact_submit": 2,
+   "share": 2,
+   "signin": 2,
+   "permalink": 2,
+   "docket_follow": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    290
+   ],
+   [
+    "/matters/live-489.html",
+    139
+   ],
+   [
+    "/",
+    124
+   ],
+   [
+    "/distress-radar.html",
+    108
+   ],
+   [
+    "/texas-foreclosures.html",
+    57
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    44
+   ],
+   [
+    "/contact.html",
+    36
+   ],
+   [
+    "/chapter-11/colangelo-massachusetts-real-estate-llc-mab-26-41431.html",
+    35
+   ],
+   [
+    "/matters/live-265.html",
+    33
+   ],
+   [
+    "/bank-cre-stress.html",
+    32
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 18,
+   "lease-clause-redline": 6,
+   "settlement-benchmarks": 2,
+   "litigation-index": 22,
+   "-tracker": 58
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    1205
+   ],
+   [
+    "google.com",
+    855
+   ],
+   [
+    "utm:chatgpt.com",
+    243
+   ],
+   [
+    "bing.com",
+    64
+   ],
+   [
+    "duckduckgo.com",
+    19
+   ],
+   [
+    "search.yahoo.com",
+    17
+   ],
+   [
+    "utm:credocket",
+    9
+   ],
+   [
+    "noai.duckduckgo.com",
+    4
+   ],
+   [
+    "ecosia.org",
+    3
+   ],
+   [
+    "perplexity.ai",
+    2
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-489",
+    139
+   ],
+   [
+    "live-265",
+    33
+   ],
+   [
+    "live-376",
+    29
+   ],
+   [
+    "live-266",
+    28
+   ],
+   [
+    "live-208",
+    21
+   ],
+   [
+    "live-272",
+    19
+   ],
+   [
+    "live-221",
+    18
+   ],
+   [
+    "live-379",
+    16
+   ],
+   [
+    "live-173",
+    15
+   ],
+   [
+    "live-264",
+    15
+   ]
+  ]
+ },
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 0,
+   "staleFeeds": 1
+  },
+  "freshness": {
+   "matters": 422,
+   "newestMatterAdded": "2026-12-17",
+   "daysSinceNewestMatter": 0,
+   "ch11Petitions": 261,
+   "newestCh11Petition": "2026-12-16",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 191,
+   "newestFederalSuit": "2026-12-16",
+   "daysSinceNewestSuit": 1
+  },
+  "pagesChecked": 1113
+ },
+ "pipelines": {
+  "chapter11Petitions": 261,
+  "federalSuits": 191,
+  "secLeads": 75,
+  "wireLeads": 7,
+  "leadsHandled": 1208
+ }
+}
