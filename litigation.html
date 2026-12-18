@@ -170,8 +170,8 @@
   <div class="container">
     <div class="eyebrow reveal in-view">Litigation Tracker</div>
     <h1 class="reveal in-view" style="font-size:clamp(2.2rem,4vw,3.4rem);">Every matter, mapped and searchable.</h1>
-    <p class="lede mt-16 reveal in-view">Filter by practice area, status, and jurisdiction, or explore the jurisdiction map below to see where matters are concentrated.</p>
-    <div class="hero-stats reveal in-view" style="justify-content:flex-start; gap:56px; flex-wrap:wrap; margin-top:32px;">
+    <p class="lede mt-16 reveal in-view">The newest commercial real estate lawsuits and rulings come first. Search a company or property, or filter by practice area, status and state.</p>
+    <div class="hero-stats tracker-hero-stats reveal in-view" style="justify-content:flex-start; gap:56px; flex-wrap:wrap; margin-top:32px;">
       <div class="hero-stat">
         <div class="num"><span id="stat-tracker-matters">423</span></div>
         <div class="label">Tracked Matters</div>
@@ -204,100 +204,6 @@
           <p class="gate-form-status" data-newsletter-status role="status"></p>
         </form>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section-tight timeline-section" style="padding-bottom:80px;">
-  <div class="container">
-    <div class="tracker-overview-col reveal" style="max-width:760px; margin:0 auto;">
-      <div class="tracker-overview-head">
-        <div>
-          <div class="eyebrow">By Jurisdiction</div>
-          <h2>Explore matters by state</h2>
-        </div>
-        <p class="text-muted">Click a state to jump to matters there. See also: <a href="judges.html" class="text-accent" style="display:inline;">judges &amp; courts ↗</a></p>
-      </div>
-      <div class="card" style="padding:24px;">
-        <div class="usmap-wrap" id="usmap-host"></div>
-        <div class="state-pill-list" id="state-pills"></div>
-        <div class="city-spotlight" id="city-spotlight">
-          <div class="city-spotlight-inner">
-            <div class="city-spotlight-svg" id="city-spotlight-svg"></div>
-            <div class="city-spotlight-info">
-              <div class="eyebrow" style="margin-bottom:8px;">Now viewing</div>
-              <div class="cityscape-caption"></div>
-              <div class="city-spotlight-count" id="city-spotlight-count"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= COURT RECORD TODAY ================= -->
-<section class="section-tight">
-  <div class="container">
-    <div class="section-head reveal">
-      <div>
-        <div class="eyebrow">From the Court Record</div>
-        <h2>New federal filings, as they're docketed</h2>
-      </div>
-      <p class="text-muted" style="max-width:380px;">Chapter 11 petitions and federal civil suits naming commercial real estate businesses, read straight from the docket. <a href="litigation-index.html">See this month's numbers by state and court &rarr;</a></p>
-    </div>
-    <div class="grid-2" id="court-record-today"><!--prerender:court-record-today-->
-    <div class="card reveal in-view" style="padding:24px;">
-      <div class="text-muted" style="font-size:12px; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px;">Chapter 11 Watch</div>
-      <ul style="list-style:none; margin:0 0 14px; padding:0;">
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="chapter-11/ceravolo-cp-property-llc-flmb-2-26-bk-03245.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Ceravolo CP Property, LLC</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, M.D. Florida &middot; filed Dec 17, 2026</div>
-      </li>
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="chapter-11/2144-atlantic-llc-nyeb-1-26-45792.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">2144 Atlantic LLC</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, E.D. New York &middot; filed Dec 17, 2026</div>
-      </li>
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="chapter-11/rp-real-estate-investment-llc-njb-26-24013.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">RP Real Estate Investment, LLC</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, D. New Jersey &middot; filed Dec 16, 2026</div>
-      </li></ul>
-      <a href="bankruptcy-watch.html" class="text-accent" style="display:inline; font-size:13.5px;">See all 263 Chapter 11 petitions &rarr;</a>
-    </div>
-    <div class="card reveal in-view" style="padding:24px;">
-      <div class="text-muted" style="font-size:12px; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px;">Federal Lawsuit Watch</div>
-      <ul style="list-style:none; margin:0 0 14px; padding:0;">
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="federal-cases/stessa-business-park-llc-v-united-states-uscfc-1-26-cv-01958.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">STESSA BUSINESS PARK, LLC v. United States</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Court of Federal Claims &middot; filed Dec 17, 2026</div>
-      </li>
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="federal-cases/dp-legacy-central-llc-v-scptx-investments-llc-okwd-5-26-cv-03677.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">DP Legacy Central LLC v. SCPTX Investments LLC</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">District Court, W.D. Oklahoma &middot; filed Dec 17, 2026</div>
-      </li>
-      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
-        <a href="federal-cases/terrace-ridge-medical-plaza-llc-v-west-bend-mutual-insurance-company-iasd-3-26-cv-00125.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Terrace Ridge Medical Plaza, LLC v. West Bend Mutual Insurance Company</a>
-        <div class="text-muted" style="font-size:12px; margin-top:2px;">District Court, S.D. Iowa &middot; filed Dec 16, 2026</div>
-      </li></ul>
-      <a href="lawsuit-watch.html" class="text-accent" style="display:inline; font-size:13.5px;">See all 194 federal lawsuits &rarr;</a>
-    </div><!--/prerender:court-record-today--></div>
-  </div>
-</section>
-
-<!-- ================= CALCULATOR PROMO ================= -->
-<section class="section-tight">
-  <div class="container">
-    <div class="card cta-photo-card reveal" style="padding:48px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;">
-      <div class="cta-photo-bg"><img src="img/photos/office-building.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
-      <div>
-        <div class="eyebrow">Case Value Calculator &middot; Beta</div>
-        <h2 style="font-size:clamp(1.5rem,2.4vw,2rem);">What might your case be worth?</h2>
-        <p class="text-secondary mt-16" style="max-width:480px;">Describe your own lease, lending, construction, REIT, eminent domain, environmental, zoning, or premises liability dispute and get a probability-informed damages range, grounded in real cited settlements and judgments.</p>
-      </div>
-      <a href="case-valuation.html" class="btn btn-primary">
-        Try the Case Value Calculator
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
     </div>
   </div>
 </section>
@@ -800,6 +706,101 @@
           <span>U.S. federal court in Illinois (district not reported)</span>
         </div>
       </article><p class="text-muted" style="grid-column:1 / -1; font-size:12.5px;">Showing the 24 most recent of 423 matters. Filters and the full list load with JavaScript.</p><!--/prerender:case-grid--></div>
+  </div>
+</section>
+
+
+<!-- ================= COURT RECORD TODAY ================= -->
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">From the Court Record</div>
+        <h2>New federal filings, as they're docketed</h2>
+      </div>
+      <p class="text-muted" style="max-width:380px;">Chapter 11 petitions and federal civil suits naming commercial real estate businesses, read straight from the docket. <a href="litigation-index.html">See this month's numbers by state and court &rarr;</a></p>
+    </div>
+    <div class="grid-2" id="court-record-today"><!--prerender:court-record-today-->
+    <div class="card reveal in-view" style="padding:24px;">
+      <div class="text-muted" style="font-size:12px; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px;">Chapter 11 Watch</div>
+      <ul style="list-style:none; margin:0 0 14px; padding:0;">
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="chapter-11/ceravolo-cp-property-llc-flmb-2-26-bk-03245.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Ceravolo CP Property, LLC</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, M.D. Florida &middot; filed Dec 17, 2026</div>
+      </li>
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="chapter-11/2144-atlantic-llc-nyeb-1-26-45792.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">2144 Atlantic LLC</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, E.D. New York &middot; filed Dec 17, 2026</div>
+      </li>
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="chapter-11/rp-real-estate-investment-llc-njb-26-24013.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">RP Real Estate Investment, LLC</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Bankruptcy Court, D. New Jersey &middot; filed Dec 16, 2026</div>
+      </li></ul>
+      <a href="bankruptcy-watch.html" class="text-accent" style="display:inline; font-size:13.5px;">See all 263 Chapter 11 petitions &rarr;</a>
+    </div>
+    <div class="card reveal in-view" style="padding:24px;">
+      <div class="text-muted" style="font-size:12px; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:10px;">Federal Lawsuit Watch</div>
+      <ul style="list-style:none; margin:0 0 14px; padding:0;">
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="federal-cases/stessa-business-park-llc-v-united-states-uscfc-1-26-cv-01958.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">STESSA BUSINESS PARK, LLC v. United States</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">United States Court of Federal Claims &middot; filed Dec 17, 2026</div>
+      </li>
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="federal-cases/dp-legacy-central-llc-v-scptx-investments-llc-okwd-5-26-cv-03677.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">DP Legacy Central LLC v. SCPTX Investments LLC</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">District Court, W.D. Oklahoma &middot; filed Dec 17, 2026</div>
+      </li>
+      <li style="padding:9px 0; border-bottom:1px solid var(--border-soft);">
+        <a href="federal-cases/terrace-ridge-medical-plaza-llc-v-west-bend-mutual-insurance-company-iasd-3-26-cv-00125.html" style="font-size:13.5px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Terrace Ridge Medical Plaza, LLC v. West Bend Mutual Insurance Company</a>
+        <div class="text-muted" style="font-size:12px; margin-top:2px;">District Court, S.D. Iowa &middot; filed Dec 16, 2026</div>
+      </li></ul>
+      <a href="lawsuit-watch.html" class="text-accent" style="display:inline; font-size:13.5px;">See all 194 federal lawsuits &rarr;</a>
+    </div><!--/prerender:court-record-today--></div>
+  </div>
+</section>
+
+<!-- ================= CALCULATOR PROMO ================= -->
+<section class="section-tight">
+  <div class="container">
+    <div class="card cta-photo-card reveal" style="padding:48px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;">
+      <div class="cta-photo-bg"><img src="img/photos/office-building.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+      <div>
+        <div class="eyebrow">Case Value Calculator &middot; Beta</div>
+        <h2 style="font-size:clamp(1.5rem,2.4vw,2rem);">What might your case be worth?</h2>
+        <p class="text-secondary mt-16" style="max-width:480px;">Describe your own lease, lending, construction, REIT, eminent domain, environmental, zoning, or premises liability dispute and get a probability-informed damages range, grounded in real cited settlements and judgments.</p>
+      </div>
+      <a href="case-valuation.html" class="btn btn-primary">
+        Try the Case Value Calculator
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight timeline-section" style="padding-bottom:80px;">
+  <div class="container">
+    <div class="tracker-overview-col reveal" style="max-width:760px; margin:0 auto;">
+      <div class="tracker-overview-head">
+        <div>
+          <div class="eyebrow">By Jurisdiction</div>
+          <h2>Explore matters by state</h2>
+        </div>
+        <p class="text-muted">Click a state to jump to matters there. See also: <a href="judges.html" class="text-accent" style="display:inline;">judges &amp; courts ↗</a></p>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div class="usmap-wrap" id="usmap-host"></div>
+        <div class="state-pill-list" id="state-pills"></div>
+        <div class="city-spotlight" id="city-spotlight">
+          <div class="city-spotlight-inner">
+            <div class="city-spotlight-svg" id="city-spotlight-svg"></div>
+            <div class="city-spotlight-info">
+              <div class="eyebrow" style="margin-bottom:8px;">Now viewing</div>
+              <div class="cityscape-caption"></div>
+              <div class="city-spotlight-count" id="city-spotlight-count"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

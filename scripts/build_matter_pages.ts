@@ -363,6 +363,21 @@ function mainFor(c: Case): string {
       <p class="matter-cta-foot">Facing a dispute like this one? <a href="/case-valuation.html?category=${esc(c.category === "landlord-tenant" ? "lease-disputes" : c.category)}#cv-form">Estimate its value with the free Case Value Calculator</a>${VALUE_PAGE[c.category] ? ` or read <a href="/${VALUE_PAGE[c.category][0]}.html">what a ${esc(VALUE_PAGE[c.category][1])} is worth</a>` : ""}.</p>
     </div>
 
+    <!-- Related matters follow the sign-up box (2026-12-17): 96 in 100 visitors who landed on a matter page left without a second page, and these lists sat below the share row and a search form. Jeff: the sign-up box stays first, never under related cases. -->
+    ${shared.map((p) => {
+      const page = entityIndex.parties[partyKey(p.name)];
+      return `<h2 class="matter-h2" style="margin-top:40px;">Other matters involving ${esc(p.name)}</h2>
+    <ul class="matter-related">${relatedList(p.others)}
+    </ul>${page ? `\n    <p class="matter-entity-link"><a href="${esc(page)}">All matters involving ${esc(p.name)} →</a></p>` : ""}`;
+    }).join("\n    ")}
+    ${sameCat.length ? `<h2 class="matter-h2" style="margin-top:40px;">More ${esc(k.label.toLowerCase())} matters</h2>
+    <ul class="matter-related">${relatedList(sameCat)}
+    </ul>` : ""}
+    ${sameState.length ? `<h2 class="matter-h2" style="margin-top:32px;">Other matters in ${esc(stateName)}</h2>
+    <ul class="matter-related">${relatedList(sameState)}
+    </ul>` : ""}
+
+
     <div class="matter-share">
       <span class="label">Share</span>
       <button type="button" class="btn btn-ghost btn-sm" id="matter-copy" data-url="${esc(url(c))}">Copy link</button>
@@ -380,18 +395,6 @@ function mainFor(c: Case): string {
       <button type="submit" class="btn btn-primary btn-sm">Search</button>
     </form>
 
-    ${shared.map((p) => {
-      const page = entityIndex.parties[partyKey(p.name)];
-      return `<h2 class="matter-h2" style="margin-top:40px;">Other matters involving ${esc(p.name)}</h2>
-    <ul class="matter-related">${relatedList(p.others)}
-    </ul>${page ? `\n    <p class="matter-entity-link"><a href="${esc(page)}">All matters involving ${esc(p.name)} →</a></p>` : ""}`;
-    }).join("\n    ")}
-    ${sameCat.length ? `<h2 class="matter-h2" style="margin-top:40px;">More ${esc(k.label.toLowerCase())} matters</h2>
-    <ul class="matter-related">${relatedList(sameCat)}
-    </ul>` : ""}
-    ${sameState.length ? `<h2 class="matter-h2" style="margin-top:32px;">Other matters in ${esc(stateName)}</h2>
-    <ul class="matter-related">${relatedList(sameState)}
-    </ul>` : ""}
     <h2 class="matter-h2" style="margin-top:32px;">Recently added</h2>
     <ul class="matter-related">${relatedList(recent)}
     </ul>

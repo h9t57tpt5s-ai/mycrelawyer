@@ -24,7 +24,7 @@ type Rec = {
 type Entry = { date: string | null; number: number | string | null; text: string; url?: string | null; ruling?: boolean };
 type Docket = { entries?: Entry[]; dateTerminated?: string | null; lastEntryDate?: string | null; checkedAt?: string };
 type Activity = { updatedAt?: string; dockets?: Record<string, Docket> };
-type Case = { id: string; title: string; date: string; docketUrl?: string; parties?: { name: string }[] };
+type Case = { id: string; title: string; date: string; addedDate?: string; state?: string; brief?: string; docketUrl?: string; parties?: { name: string }[] };
 
 const SITE = "https://credocket.com";
 const readJson = async <T>(p: string, fallback: T): Promise<T> => {
@@ -33,7 +33,9 @@ const readJson = async <T>(p: string, fallback: T): Promise<T> => {
 const recs = async (p: string) => (await readJson<{ filings: Rec[] }>(p, { filings: [] })).filings
   .filter((r) => r.slug && /^[a-z0-9-]+$/.test(r.slug));
 const src = await Deno.readTextFile("js/data.js");
-const cases: Case[] = new Function(src + "; return RELAW_DATA;")().cases;
+const relaw = new Function(src + "; return RELAW_DATA;")();
+const cases: Case[] = relaw.cases;
+const stateCode = new Map<string, string>(Object.entries(relaw.states as Record<string, string>).map(([code, name]) => [name.toLowerCase(), code]));
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 const fmtDate = (iso?: string | null) => iso ? new Date(iso.slice(0, 10) + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
@@ -227,6 +229,15 @@ function mainFor(k: Kind, r: Rec): string {
   sameCourt.forEach((x) => seen.add(x.r));
   const recent = mine.filter((x) => !seen.has(x.r)).sort((a, b) => byDate(a.r, b.r)).slice(0, 6);
   const cov = coverage(k, r);
+  // Write-ups from the same state (2026-12-17): 94 in 100 visitors who
+  // landed on a record page left without a second page; the page offered
+  // only other bare filings. "N.D. Alabama" -> AL; none for the Court of
+  // Federal Claims.
+  const code = r.courtId === "uscfc" ? undefined : stateCode.get(district(r.court).replace(/^([NSEWMC]\.\s*)?D\.\s*/, "").trim().toLowerCase());
+  const covered = new Set([cov.sameCase, ...cov.involving].filter(Boolean));
+  const stateWriteups = code ? cases.filter((c) => c.state === code && !covered.has(c))
+    .sort((a, b) => ((b.addedDate || b.date) > (a.addedDate || a.date) ? 1 : -1)).slice(0, 4) : [];
+  const stateLabel = code ? (relaw.states as Record<string, string>)[code] : "";
   const follow = r.docketId ? { docketId: r.docketId, label: w.followLabel.slice(0, 200), path: pagePath(k, r) } : null;
   const share = encodeURIComponent(pageUrl(k, r));
   const meta = [...w.meta, ["Docket status", closed ? `Closed ${esc(fmtDate(closed))}` : tracked ? "Open" : ""] as [string, string]];
@@ -282,6 +293,12 @@ function mainFor(k: Kind, r: Rec): string {
         <a class="btn btn-ghost btn-sm" href="/case-valuation.html">Estimate your case</a>
       </div>
     </div>
+
+    ${stateWriteups.length ? `<h2 class="matter-h2" style="margin-top:32px;">CREdocket write-ups on ${esc(stateLabel)} commercial real estate cases</h2>
+    <ul class="matter-related">${stateWriteups.map((c) => `
+      <li><a href="/matters/${esc(c.id)}.html">${esc(plainTitle(c.title))}</a><span>${esc(shortDate(c.date))}${c.brief ? ` · ${esc(clipText(plainTitle(c.brief), 110))}` : ""}</span></li>`).join("")}
+    </ul>
+    <p class="matter-entity-link"><a href="/litigation.html?state=${esc(code)}">Every ${esc(stateLabel)} matter on the Litigation Tracker →</a></p>` : ""}
 
     <div class="matter-share">
       <span class="label">Share</span>
