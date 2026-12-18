@@ -133,4 +133,12 @@
     if (!a || /credocket\.com/.test(a.hostname)) return;
     if (a.closest(".matter-sources, .primary-source-link")) track("source_click", { detail: a.hostname.replace(/^www\./, "").slice(0, 60) });
   });
+  // Clicks on in-site links marked data-track-click="<event>:<detail>",
+  // e.g. the calculator cue on write-ups (calc_cue).
+  document.addEventListener("click", function (e) {
+    const el = e.target.closest && e.target.closest("[data-track-click]");
+    if (!el) return;
+    const [ev, detail] = el.getAttribute("data-track-click").split(":");
+    track(ev, { detail: (detail || "").slice(0, 60) });
+  });
 })();

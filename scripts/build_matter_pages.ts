@@ -115,6 +115,22 @@ const ogImage = (c: Case) => {
   try { Deno.statSync(`img/og/${c.id}.png`); return `${SITE}/img/og/${c.id}.png`; } catch { return `${SITE}/img/og-image.png`; }
 };
 
+// Calculator cue near the top of every write-up (2026-12-18): the free Case
+// Value Calculator had 14 page visits in 30 days because its only link sat at
+// the bottom. This never values the matter itself (CLAUDE.md: no valuation
+// from one side's filing); it opens the calculator for the reader's OWN facts.
+const CALC_LABEL: Record<string, string> = {
+  "lease-disputes": "lease dispute", "landlord-tenant": "lease dispute", "lending-foreclosure": "loan or guaranty dispute",
+  "construction-defect": "construction dispute", "eminent-domain": "condemnation claim", "zoning-land-use": "land-use dispute",
+  "premises-liability": "premises claim", "reit-securities": "REIT or investor claim", "environmental": "contamination claim",
+};
+function calcCue(category: string): string {
+  const label = CALC_LABEL[category];
+  if (!label) return "";
+  const cat = category === "landlord-tenant" ? "lease-disputes" : category;
+  return `<p class="matter-calc-cue"><strong>Have a ${label} of your own?</strong> <a href="/case-valuation.html?category=${esc(cat)}#cv-form" data-track-click="calc_cue:${esc(cat)}">Get a free value range from both sides' facts &rarr;</a></p>`;
+}
+
 // Search at the top of every write-up (2026-12-17): readers who search
 // usually stay, and the only search box sat at the very bottom. js/top-search.js
 // loads the site search on first use; without JavaScript it goes to the tracker.
@@ -314,6 +330,7 @@ function mainFor(c: Case): string {
       ${parties ? `<div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties">${parties}</div></div>` : ""}
     </div>
     ${followChips((c.parties || []).map((p) => p.name))}
+    ${calcCue(c.category)}
 
     ${c.brief ? `<p class="case-brief case-brief-lg">${c.brief}</p>` : ""}
     <p class="body-text">${c.summary}</p>

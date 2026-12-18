@@ -65,6 +65,8 @@ function summarize(evs: Ev[]) {
     sessionsWithMoreThanOnePage: multi,
     engagedVisits: engagedSet.size,
     reachedPageEnd: by(["read_end"]).size,
+    calculatorCueClicks: evs.filter((e) => e.event === "calc_cue").length,
+    calculatorRuns: evs.filter((e) => e.event === "calc_run" && e.detail === "analyze").length,
     newTabContinuations: landings.filter((e) => e.referrer === "internal").length,
     returningVisits: landings.filter((e) => (e.detail || "").startsWith("return")).length,
     newVisitors: landings.filter((e) => e.detail === "new").length,

@@ -1910,3 +1910,7 @@ h3, .h3 {
 .matter-top-search input { width: 100%; padding: 10px 14px 10px 38px; border-radius: var(--radius-full); border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); font: inherit; font-size: 14px; }
 .matter-top-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 
+
+/* Calculator cue on write-ups (2026-12-18) */
+.matter-calc-cue { margin: 10px 0 4px; font-size: 13.5px; color: var(--text-secondary); }
+.matter-calc-cue a { color: var(--accent-deep); font-weight: 600; }

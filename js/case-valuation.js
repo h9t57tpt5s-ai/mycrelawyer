@@ -1042,6 +1042,7 @@
         }, 25000);
         let resp;
         try {
+          if (window.RELAW_TRACK) window.RELAW_TRACK("calc_run", { detail: "followup" });
           resp = await fetch(ANALYZE_FN_URL, {
             method: "POST",
             headers: {
@@ -1269,6 +1270,7 @@
         }, 25000);
         let resp;
         try {
+          if (window.RELAW_TRACK) window.RELAW_TRACK("calc_run", { detail: "analyze" });
           resp = await fetch(ANALYZE_FN_URL, {
             method: "POST",
             headers: {
