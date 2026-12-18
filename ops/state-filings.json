@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-17T17:23:32+00:00",
+ "updatedAt": "2026-12-18T01:44:23+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "265100554046",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-16",
+   "caseName": "WESTDALE DOMINION POST OAK, LP v. TANO GROUP INC",
+   "plaintiffs": [
+    "WESTDALE DOMINION POST OAK, LP"
+   ],
+   "defendants": [
+    "TANO GROUP INC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "westdale-dominion-post-oak-lp-v-tano-group-inc-tx-harris-265100554046"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",

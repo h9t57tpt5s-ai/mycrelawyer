@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-17T17:22:45+00:00",
+ "updatedAt": "2026-12-18T01:43:32+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "STESSA BUSINESS PARK, LLC v. United States",
+   "court": "United States Court of Federal Claims",
+   "courtId": "uscfc",
+   "docketNumber": "1:26-cv-01958",
+   "dateFiled": "2026-12-17",
+   "docketUrl": "https://www.courtlistener.com/docket/75536133/stessa-business-park-llc-v-united-states/",
+   "docketId": 75536133,
+   "suitNature": "",
+   "cause": "",
+   "slug": "stessa-business-park-llc-v-united-states-uscfc-1-26-cv-01958",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "DP Legacy Central LLC v. SCPTX Investments LLC",
+   "court": "District Court, W.D. Oklahoma",
+   "courtId": "okwd",
+   "docketNumber": "5:26-cv-03677",
+   "dateFiled": "2026-12-17",
+   "docketUrl": "https://www.courtlistener.com/docket/75535630/dp-legacy-central-llc-v-scptx-investments-llc/",
+   "docketId": 75535630,
+   "suitNature": "290 Real Property: Other",
+   "cause": "28:2201 Declaratory Judgement",
+   "slug": "dp-legacy-central-llc-v-scptx-investments-llc-okwd-5-26-cv-03677",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Terrace Ridge Medical Plaza, LLC v. West Bend Mutual Insurance Company",
    "court": "District Court, S.D. Iowa",
@@ -13,6 +39,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "terrace-ridge-medical-plaza-llc-v-west-bend-mutual-insurance-company-iasd-3-26-cv-00125",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Stabile Brothers, L.L.C. v. Kings Capital Real Estate LLC",
+   "court": "District Court, S.D. New York",
+   "courtId": "nysd",
+   "docketNumber": "1:26-cv-11089",
+   "dateFiled": "2026-12-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75523370/stabile-brothers-llc-v-kings-capital-real-estate-llc/",
+   "docketId": 75523370,
+   "suitNature": "190 Contract: Other",
+   "cause": "28:1332 Diversity Action",
+   "slug": "stabile-brothers-l-l-c-v-kings-capital-real-estate-llc-nysd-1-26-cv-11089",
    "type": "Federal civil case"
   },
   {
