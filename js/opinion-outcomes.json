@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "note": "Totals only. Built by scripts/aggregate_opinion_outcomes.py from court opinions in CourtListener's public bulk data (2000 to 2026), with every dollar figure checked against the opinion's own words. Case-level data is not published.",
  "minN": 20,
- "opinions": 10420,
+ "opinions": 10492,
  "categories": {
   "lease-disputes": {
-   "cases": 3686,
+   "cases": 3690,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
-    "intermediate-appellate": 2290,
-    "federal-district": 485,
+    "intermediate-appellate": 2292,
+    "federal-district": 486,
     "supreme": 283,
-    "trial": 241,
+    "trial": 242,
     "bankruptcy": 200,
     "federal-appeals": 183,
     "other": 4
    },
    "propertyTypes": {
-    "Retail": 1536,
+    "Retail": 1539,
     "Office": 437,
     "Industrial": 394,
     "Medical Office": 118,
@@ -29,7 +29,7 @@
    },
    "sides": {
     "landlord": {
-     "claims": 3357,
+     "claims": 3359,
      "awardToClaim": {
       "p25": 0.417,
       "median": 0.966,
@@ -38,7 +38,7 @@
      },
      "fullRecoveryPct": 51,
      "underHalfPct": 27,
-     "appealed": 2142,
+     "appealed": 2143,
      "affirmedPct": 60,
      "finalToClaim": {
       "p25": 0.168,
@@ -50,7 +50,7 @@
      "awardsN": 1420
     },
     "tenant": {
-     "claims": 1936,
+     "claims": 1942,
      "awardToClaim": {
       "p25": 0.523,
       "median": 1.0,
@@ -59,7 +59,7 @@
      },
      "fullRecoveryPct": 60,
      "underHalfPct": 23,
-     "appealed": 1290,
+     "appealed": 1295,
      "affirmedPct": 61,
      "finalToClaim": {
       "p25": 0.003,
@@ -67,8 +67,8 @@
       "p75": 1.0,
       "n": 141
      },
-     "medianAward": 62382,
-     "awardsN": 688
+     "medianAward": 64794,
+     "awardsN": 693
     }
    },
    "states": {
@@ -158,18 +158,18 @@
      }
     },
     "AZ": {
-     "cases": 29,
+     "cases": 30,
      "years": [
       2000,
       2025
      ],
      "courtLevels": {
-      "intermediate-appellate": 21,
+      "intermediate-appellate": 22,
       "federal-district": 7,
       "supreme": 1
      },
      "propertyTypes": {
-      "Retail": 9,
+      "Retail": 10,
       "Industrial": 5,
       "Office": 3,
       "Medical Office": 2,
@@ -178,10 +178,10 @@
      },
      "sides": {
       "tenant": {
-       "claims": 13
+       "claims": 17
       },
       "landlord": {
-       "claims": 27
+       "claims": 28
       }
      }
     },
@@ -270,20 +270,20 @@
      }
     },
     "CT": {
-     "cases": 94,
+     "cases": 96,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 44,
-      "trial": 30,
+      "intermediate-appellate": 45,
+      "trial": 31,
       "federal-district": 10,
       "supreme": 9,
       "federal-appeals": 1
      },
      "propertyTypes": {
-      "Retail": 41,
+      "Retail": 43,
       "Office": 13,
       "Industrial": 7,
       "Medical Office": 4,
@@ -292,7 +292,7 @@
      },
      "sides": {
       "tenant": {
-       "claims": 35
+       "claims": 36
       },
       "landlord": {
        "claims": 96,
@@ -310,14 +310,14 @@
      }
     },
     "DC": {
-     "cases": 35,
+     "cases": 36,
      "years": [
       2000,
       2025
      ],
      "courtLevels": {
+      "federal-district": 14,
       "supreme": 13,
-      "federal-district": 13,
       "intermediate-appellate": 4,
       "bankruptcy": 2,
       "federal-appeals": 2,
@@ -326,17 +326,17 @@
      "propertyTypes": {
       "Retail": 14,
       "Office": 5,
+      "Mixed-Use": 4,
       "Hospitality": 3,
-      "Mixed-Use": 3,
       "Land/Development": 2,
       "Industrial": 1
      },
      "sides": {
       "landlord": {
-       "claims": 31
+       "claims": 32
       },
       "tenant": {
-       "claims": 24
+       "claims": 25
       }
      }
     },
@@ -1437,21 +1437,21 @@
    }
   },
   "lending-foreclosure": {
-   "cases": 1214,
+   "cases": 1215,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
     "intermediate-appellate": 489,
-    "federal-district": 283,
+    "federal-district": 284,
     "bankruptcy": 229,
     "federal-appeals": 91,
     "supreme": 83,
     "trial": 39
    },
    "propertyTypes": {
-    "Multifamily": 186,
+    "Multifamily": 187,
     "Hospitality": 169,
     "Land/Development": 163,
     "Retail": 143,
@@ -1460,25 +1460,25 @@
    },
    "sides": {
     "lender": {
-     "claims": 781,
+     "claims": 782,
      "awardToClaim": {
-      "p25": 0.919,
+      "p25": 0.92,
       "median": 1.0,
       "p75": 1.0,
-      "n": 139
+      "n": 140
      },
      "fullRecoveryPct": 73,
      "underHalfPct": 16,
-     "appealed": 330,
+     "appealed": 331,
      "affirmedPct": 64,
      "finalToClaim": {
-      "p25": 0.742,
+      "p25": 0.764,
       "median": 1.0,
       "p75": 1.0,
-      "n": 127
+      "n": 128
      },
-     "medianAward": 1387347,
-     "awardsN": 291
+     "medianAward": 1384892,
+     "awardsN": 292
     },
     "borrower": {
      "claims": 472,
@@ -1822,14 +1822,14 @@
      }
     },
     "NJ": {
-     "cases": 32,
+     "cases": 33,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
       "intermediate-appellate": 14,
-      "federal-district": 10,
+      "federal-district": 11,
       "bankruptcy": 4,
       "federal-appeals": 3,
       "trial": 1
@@ -1839,12 +1839,12 @@
       "Retail": 4,
       "Industrial": 4,
       "Hospitality": 3,
-      "Mixed-Use": 2,
-      "Land/Development": 2
+      "Multifamily": 3,
+      "Mixed-Use": 2
      },
      "sides": {
       "lender": {
-       "claims": 15
+       "claims": 16
       },
       "borrower": {
        "claims": 6
@@ -2091,7 +2091,7 @@
    }
   },
   "eminent-domain": {
-   "cases": 2667,
+   "cases": 2669,
    "years": [
     2000,
     2026
@@ -2101,7 +2101,7 @@
     "supreme": 539,
     "federal-district": 321,
     "trial": 142,
-    "federal-appeals": 136,
+    "federal-appeals": 138,
     "bankruptcy": 7
    },
    "propertyTypes": {
@@ -2114,7 +2114,7 @@
    },
    "sides": {
     "owner": {
-     "claims": 2931,
+     "claims": 2933,
      "awardToClaim": {
       "p25": 0.24,
       "median": 0.51,
@@ -2123,7 +2123,7 @@
      },
      "fullRecoveryPct": 20,
      "underHalfPct": 49,
-     "appealed": 2071,
+     "appealed": 2073,
      "affirmedPct": 60,
      "finalToClaim": {
       "p25": 0.102,
@@ -2132,7 +2132,7 @@
       "n": 277
      },
      "medianAward": 225000,
-     "awardsN": 1806
+     "awardsN": 1807
     }
    },
    "states": {
@@ -2214,14 +2214,14 @@
      }
     },
     "CA": {
-     "cases": 129,
+     "cases": 130,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
       "intermediate-appellate": 93,
-      "federal-appeals": 18,
+      "federal-appeals": 19,
       "federal-district": 12,
       "supreme": 6
      },
@@ -2235,7 +2235,7 @@
      },
      "sides": {
       "owner": {
-       "claims": 144,
+       "claims": 146,
        "awardToClaim": {
         "p25": 0.047,
         "median": 0.35,
@@ -2244,16 +2244,16 @@
        },
        "fullRecoveryPct": 7,
        "underHalfPct": 67,
-       "appealed": 118,
-       "affirmedPct": 66,
+       "appealed": 120,
+       "affirmedPct": 65,
        "finalToClaim": {
         "p25": 0.049,
         "median": 0.387,
         "p75": 0.634,
         "n": 20
        },
-       "medianAward": 527273,
-       "awardsN": 84
+       "medianAward": 576267,
+       "awardsN": 85
       }
      }
     },
@@ -3070,7 +3070,7 @@
      }
     },
     "TX": {
-     "cases": 397,
+     "cases": 398,
      "years": [
       2000,
       2026
@@ -3079,7 +3079,7 @@
       "intermediate-appellate": 320,
       "supreme": 46,
       "federal-district": 27,
-      "federal-appeals": 3,
+      "federal-appeals": 4,
       "trial": 1
      },
      "propertyTypes": {
@@ -3227,50 +3227,50 @@
    }
   },
   "zoning-land-use": {
-   "cases": 1194,
+   "cases": 1203,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
-    "intermediate-appellate": 633,
-    "federal-district": 232,
+    "intermediate-appellate": 640,
+    "federal-district": 233,
     "supreme": 169,
-    "federal-appeals": 99,
+    "federal-appeals": 100,
     "trial": 57,
     "other": 2,
     "bankruptcy": 2
    },
    "propertyTypes": {
-    "Land/Development": 453,
-    "Retail": 180,
-    "Industrial": 147,
+    "Land/Development": 456,
+    "Retail": 181,
+    "Industrial": 149,
     "Mixed-Use": 96,
-    "Hospitality": 50,
-    "Multifamily": 49
+    "Multifamily": 50,
+    "Hospitality": 50
    },
    "sides": {
     "owner": {
-     "claims": 647,
-     "appealed": 393,
+     "claims": 654,
+     "appealed": 399,
      "affirmedPct": 59
     }
    },
    "states": {
     "CA": {
-     "cases": 119,
+     "cases": 122,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 100,
+      "intermediate-appellate": 103,
       "federal-district": 14,
       "federal-appeals": 5
      },
      "propertyTypes": {
-      "Retail": 33,
-      "Land/Development": 30,
+      "Retail": 34,
+      "Land/Development": 31,
       "Mixed-Use": 17,
       "Hospitality": 13,
       "Industrial": 10,
@@ -3278,9 +3278,9 @@
      },
      "sides": {
       "owner": {
-       "claims": 63,
-       "appealed": 45,
-       "affirmedPct": 58
+       "claims": 64,
+       "appealed": 46,
+       "affirmedPct": 59
       }
      }
     },
@@ -3469,19 +3469,19 @@
      }
     },
     "MD": {
-     "cases": 32,
+     "cases": 33,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 12,
+      "intermediate-appellate": 13,
       "federal-district": 11,
       "supreme": 8,
       "federal-appeals": 1
      },
      "propertyTypes": {
-      "Land/Development": 11,
+      "Land/Development": 12,
       "Retail": 7,
       "Mixed-Use": 3,
       "Industrial": 2,
@@ -3490,7 +3490,7 @@
      },
      "sides": {
       "owner": {
-       "claims": 12
+       "claims": 13
       }
      }
     },
@@ -3600,13 +3600,13 @@
      }
     },
     "OH": {
-     "cases": 61,
+     "cases": 62,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 44,
+      "intermediate-appellate": 45,
       "federal-appeals": 8,
       "federal-district": 6,
       "supreme": 3
@@ -3614,7 +3614,7 @@
      "propertyTypes": {
       "Land/Development": 22,
       "Retail": 9,
-      "Industrial": 7,
+      "Industrial": 8,
       "Mixed-Use": 3,
       "Office": 2,
       "Hospitality": 1
@@ -3628,13 +3628,13 @@
      }
     },
     "PA": {
-     "cases": 74,
+     "cases": 75,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 48,
+      "intermediate-appellate": 49,
       "federal-district": 10,
       "federal-appeals": 10,
       "trial": 3,
@@ -3643,7 +3643,7 @@
      "propertyTypes": {
       "Land/Development": 27,
       "Retail": 11,
-      "Industrial": 9,
+      "Industrial": 10,
       "Mixed-Use": 6,
       "Office": 5,
       "Hospitality": 2
@@ -3655,14 +3655,14 @@
      }
     },
     "TN": {
-     "cases": 31,
+     "cases": 32,
      "years": [
       2001,
       2025
      ],
      "courtLevels": {
       "intermediate-appellate": 24,
-      "federal-district": 6,
+      "federal-district": 7,
       "supreme": 1
      },
      "propertyTypes": {
@@ -3674,7 +3674,7 @@
      },
      "sides": {
       "owner": {
-       "claims": 29
+       "claims": 30
       }
      }
     },
@@ -3734,13 +3734,13 @@
      }
     },
     "WA": {
-     "cases": 33,
+     "cases": 34,
      "years": [
       2002,
       2023
      ],
      "courtLevels": {
-      "intermediate-appellate": 23,
+      "intermediate-appellate": 24,
       "supreme": 5,
       "federal-appeals": 3,
       "federal-district": 2
@@ -3750,52 +3750,52 @@
       "Office": 6,
       "Retail": 6,
       "Industrial": 4,
-      "Hospitality": 2,
-      "Multifamily": 2
+      "Multifamily": 3,
+      "Hospitality": 2
      },
      "sides": {
       "owner": {
-       "claims": 28,
-       "appealed": 22,
-       "affirmedPct": 77
+       "claims": 29,
+       "appealed": 23,
+       "affirmedPct": 78
       }
      }
     },
     "WI": {
-     "cases": 23,
+     "cases": 24,
      "years": [
       2000,
       2025
      ],
      "courtLevels": {
       "intermediate-appellate": 8,
+      "federal-appeals": 6,
       "supreme": 6,
-      "federal-appeals": 5,
       "federal-district": 4
      },
      "propertyTypes": {
-      "Land/Development": 11,
+      "Land/Development": 12,
       "Industrial": 3,
       "Retail": 2,
       "Mixed-Use": 1
      },
      "sides": {
       "owner": {
-       "claims": 14
+       "claims": 17
       }
      }
     }
    }
   },
   "construction-defect": {
-   "cases": 492,
+   "cases": 493,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
     "intermediate-appellate": 297,
-    "federal-district": 88,
+    "federal-district": 89,
     "supreme": 46,
     "trial": 27,
     "federal-appeals": 22,
@@ -3805,7 +3805,7 @@
     "Retail": 89,
     "Hospitality": 85,
     "Industrial": 55,
-    "Multifamily": 54,
+    "Multifamily": 55,
     "Office": 39,
     "Mixed-Use": 30
    },
@@ -3832,25 +3832,25 @@
      "awardsN": 105
     },
     "contractor": {
-     "claims": 502,
+     "claims": 509,
      "awardToClaim": {
       "p25": 0.712,
-      "median": 0.986,
+      "median": 0.981,
       "p75": 1.0,
-      "n": 95
+      "n": 96
      },
-     "fullRecoveryPct": 55,
+     "fullRecoveryPct": 54,
      "underHalfPct": 18,
-     "appealed": 321,
-     "affirmedPct": 65,
+     "appealed": 324,
+     "affirmedPct": 64,
      "finalToClaim": {
       "p25": 0.063,
       "median": 0.873,
       "p75": 1.0,
       "n": 96
      },
-     "medianAward": 206342,
-     "awardsN": 210
+     "medianAward": 200984,
+     "awardsN": 215
     }
    },
    "states": {
@@ -3943,14 +3943,14 @@
      }
     },
     "NY": {
-     "cases": 35,
+     "cases": 36,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
       "intermediate-appellate": 13,
-      "federal-district": 12,
+      "federal-district": 13,
       "trial": 8,
       "bankruptcy": 1,
       "federal-appeals": 1
@@ -3960,7 +3960,7 @@
       "Office": 4,
       "Hospitality": 4,
       "Senior Living": 4,
-      "Multifamily": 3,
+      "Multifamily": 4,
       "Self-Storage": 2
      },
      "sides": {
@@ -3968,7 +3968,7 @@
        "claims": 20
       },
       "contractor": {
-       "claims": 30
+       "claims": 37
       }
      }
     },
@@ -4039,48 +4039,48 @@
    }
   },
   "premises-liability": {
-   "cases": 831,
+   "cases": 858,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
-    "intermediate-appellate": 425,
-    "federal-district": 252,
-    "supreme": 96,
-    "federal-appeals": 36,
-    "trial": 22
+    "intermediate-appellate": 444,
+    "federal-district": 254,
+    "supreme": 99,
+    "federal-appeals": 38,
+    "trial": 23
    },
    "propertyTypes": {
-    "Retail": 446,
-    "Hospitality": 119,
-    "Industrial": 81,
-    "Office": 41,
+    "Retail": 456,
+    "Hospitality": 124,
+    "Industrial": 86,
+    "Office": 42,
     "Medical Office": 33,
     "Mixed-Use": 8
    },
    "sides": {
     "injured": {
-     "claims": 1054,
-     "appealed": 680,
-     "affirmedPct": 58
+     "claims": 1123,
+     "appealed": 741,
+     "affirmedPct": 60
     }
    },
    "states": {
     "CA": {
-     "cases": 82,
+     "cases": 84,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
       "federal-district": 42,
-      "intermediate-appellate": 35,
+      "intermediate-appellate": 37,
       "federal-appeals": 3,
       "supreme": 2
      },
      "propertyTypes": {
-      "Retail": 53,
+      "Retail": 55,
       "Hospitality": 11,
       "Industrial": 5,
       "Office": 5,
@@ -4089,9 +4089,9 @@
      },
      "sides": {
       "injured": {
-       "claims": 86,
-       "appealed": 43,
-       "affirmedPct": 47
+       "claims": 89,
+       "appealed": 46,
+       "affirmedPct": 50
       }
      }
     },
@@ -4143,13 +4143,13 @@
      }
     },
     "IL": {
-     "cases": 44,
+     "cases": 45,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 33,
+      "intermediate-appellate": 34,
       "federal-district": 10,
       "federal-appeals": 1
      },
@@ -4158,24 +4158,24 @@
       "Office": 5,
       "Industrial": 4,
       "Medical Office": 3,
-      "Hospitality": 1
+      "Hospitality": 2
      },
      "sides": {
       "injured": {
-       "claims": 46,
-       "appealed": 32,
-       "affirmedPct": 59
+       "claims": 47,
+       "appealed": 33,
+       "affirmedPct": 61
       }
      }
     },
     "LA": {
-     "cases": 64,
+     "cases": 66,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 48,
+      "intermediate-appellate": 50,
       "federal-district": 12,
       "federal-appeals": 3,
       "supreme": 1
@@ -4184,15 +4184,15 @@
       "Retail": 38,
       "Hospitality": 9,
       "Medical Office": 6,
-      "Industrial": 4,
+      "Industrial": 5,
       "Office": 3,
       "Senior Living": 2
      },
      "sides": {
       "injured": {
-       "claims": 108,
-       "appealed": 96,
-       "affirmedPct": 66
+       "claims": 110,
+       "appealed": 98,
+       "affirmedPct": 64
       }
      }
     },
@@ -4221,32 +4221,33 @@
      }
     },
     "MI": {
-     "cases": 21,
+     "cases": 23,
      "years": [
       2001,
       2025
      ],
      "courtLevels": {
-      "intermediate-appellate": 10,
-      "federal-appeals": 6,
+      "intermediate-appellate": 11,
+      "federal-appeals": 7,
       "federal-district": 5
      },
      "propertyTypes": {
       "Retail": 12,
       "Industrial": 4,
       "Hospitality": 2,
-      "Office": 1
+      "Office": 1,
+      "Senior Living": 1
      },
      "sides": {
       "injured": {
-       "claims": 34,
-       "appealed": 23,
-       "affirmedPct": 65
+       "claims": 38,
+       "appealed": 27,
+       "affirmedPct": 70
       }
      }
     },
     "MS": {
-     "cases": 30,
+     "cases": 31,
      "years": [
       2000,
       2026
@@ -4254,19 +4255,19 @@
      "courtLevels": {
       "intermediate-appellate": 13,
       "federal-district": 10,
-      "supreme": 6,
+      "supreme": 7,
       "federal-appeals": 1
      },
      "propertyTypes": {
       "Retail": 22,
-      "Hospitality": 6,
+      "Hospitality": 7,
       "Industrial": 1
      },
      "sides": {
       "injured": {
-       "claims": 37,
-       "appealed": 23,
-       "affirmedPct": 65
+       "claims": 39,
+       "appealed": 25,
+       "affirmedPct": 68
       }
      }
     },
@@ -4298,14 +4299,14 @@
      }
     },
     "NY": {
-     "cases": 24,
+     "cases": 25,
      "years": [
       2000,
       2025
      ],
      "courtLevels": {
       "intermediate-appellate": 9,
-      "federal-district": 8,
+      "federal-district": 9,
       "trial": 5,
       "supreme": 1,
       "federal-appeals": 1
@@ -4320,7 +4321,7 @@
      },
      "sides": {
       "injured": {
-       "claims": 33
+       "claims": 36
       }
      }
     },
@@ -4353,47 +4354,47 @@
      }
     },
     "PA": {
-     "cases": 40,
+     "cases": 45,
      "years": [
       2001,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 16,
+      "intermediate-appellate": 20,
       "federal-district": 16,
-      "trial": 6,
+      "trial": 7,
       "federal-appeals": 1,
       "supreme": 1
      },
      "propertyTypes": {
       "Retail": 18,
-      "Hospitality": 7,
-      "Office": 4,
-      "Medical Office": 3,
-      "Industrial": 3
+      "Hospitality": 8,
+      "Office": 5,
+      "Industrial": 4,
+      "Medical Office": 3
      },
      "sides": {
       "injured": {
-       "claims": 48,
-       "appealed": 20,
-       "affirmedPct": 60
+       "claims": 74,
+       "appealed": 44,
+       "affirmedPct": 73
       }
      }
     },
     "TN": {
-     "cases": 21,
+     "cases": 23,
      "years": [
       2001,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 14,
-      "federal-district": 6,
+      "intermediate-appellate": 15,
+      "federal-district": 7,
       "federal-appeals": 1
      },
      "propertyTypes": {
-      "Retail": 9,
-      "Hospitality": 3,
+      "Retail": 10,
+      "Hospitality": 4,
       "Medical Office": 2,
       "Senior Living": 2,
       "Industrial": 1,
@@ -4401,24 +4402,24 @@
      },
      "sides": {
       "injured": {
-       "claims": 23
+       "claims": 25
       }
      }
     },
     "TX": {
-     "cases": 118,
+     "cases": 121,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 84,
+      "intermediate-appellate": 87,
       "federal-district": 19,
       "supreme": 12,
       "federal-appeals": 3
      },
      "propertyTypes": {
-      "Retail": 62,
+      "Retail": 65,
       "Industrial": 17,
       "Hospitality": 15,
       "Multifamily": 6,
@@ -4427,8 +4428,8 @@
      },
      "sides": {
       "injured": {
-       "claims": 158,
-       "appealed": 119,
+       "claims": 166,
+       "appealed": 127,
        "affirmedPct": 64
       }
      }
@@ -4436,67 +4437,69 @@
    }
   },
   "environmental": {
-   "cases": 267,
+   "cases": 295,
    "years": [
     2000,
     2026
    ],
    "courtLevels": {
-    "intermediate-appellate": 91,
-    "federal-district": 79,
-    "federal-appeals": 43,
-    "supreme": 29,
-    "trial": 17,
+    "intermediate-appellate": 99,
+    "federal-district": 89,
+    "federal-appeals": 51,
+    "supreme": 30,
+    "trial": 18,
     "bankruptcy": 5,
     "other": 3
    },
    "propertyTypes": {
-    "Industrial": 122,
-    "Land/Development": 53,
-    "Retail": 32,
+    "Industrial": 135,
+    "Land/Development": 55,
+    "Retail": 37,
     "Mixed-Use": 5,
     "Office": 3,
     "Hospitality": 2
    },
    "sides": {
     "owner": {
-     "claims": 229,
-     "appealed": 137,
-     "affirmedPct": 54
+     "claims": 260,
+     "appealed": 159,
+     "affirmedPct": 52
     }
    },
    "states": {
     "CA": {
-     "cases": 32,
+     "cases": 39,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 20,
-      "federal-district": 9,
-      "federal-appeals": 3
+      "intermediate-appellate": 22,
+      "federal-district": 11,
+      "federal-appeals": 6
      },
      "propertyTypes": {
-      "Industrial": 12,
+      "Industrial": 17,
       "Land/Development": 8,
       "Retail": 3,
       "Mixed-Use": 1
      },
      "sides": {
       "owner": {
-       "claims": 28
+       "claims": 33,
+       "appealed": 23,
+       "affirmedPct": 39
       }
      }
     },
     "NJ": {
-     "cases": 24,
+     "cases": 25,
      "years": [
       2000,
       2026
      ],
      "courtLevels": {
-      "intermediate-appellate": 9,
+      "intermediate-appellate": 10,
       "federal-district": 5,
       "federal-appeals": 5,
       "trial": 3,
@@ -4504,7 +4507,7 @@
       "bankruptcy": 1
      },
      "propertyTypes": {
-      "Industrial": 13,
+      "Industrial": 14,
       "Land/Development": 4,
       "Retail": 4
      },
@@ -4515,19 +4518,19 @@
      }
     },
     "NY": {
-     "cases": 22,
+     "cases": 23,
      "years": [
       2000,
       2023
      ],
      "courtLevels": {
-      "federal-district": 15,
+      "federal-district": 16,
       "federal-appeals": 6,
       "trial": 1
      },
      "propertyTypes": {
       "Industrial": 12,
-      "Retail": 3,
+      "Retail": 4,
       "Land/Development": 2,
       "Hospitality": 1,
       "Mixed-Use": 1
@@ -4539,21 +4542,21 @@
      }
     },
     "OH": {
-     "cases": 23,
+     "cases": 25,
      "years": [
       2000,
       2025
      ],
      "courtLevels": {
-      "intermediate-appellate": 9,
-      "federal-district": 6,
+      "intermediate-appellate": 10,
+      "federal-district": 7,
       "federal-appeals": 5,
       "other": 2,
       "supreme": 1
      },
      "propertyTypes": {
-      "Industrial": 12,
-      "Land/Development": 4,
+      "Industrial": 13,
+      "Land/Development": 5,
       "Retail": 1
      },
      "sides": {
