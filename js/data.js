@@ -17393,6 +17393,84 @@ const RELAW_DATA = {
         { when: "December 15, 2026", label: "County receives a copy of the complaint, per the News & Observer", current: true },
         { when: "December 17, 2026", label: "News & Observer reports the suit" }
       ]
+    },
+    {
+      id: "live-516",
+      seoTitle: "Meidinger Tower Louisville: Nearly $40M Foreclosure Complaint",
+      seoDescription: "Meidinger Tower, 462 S. Fourth St., Louisville: a Dec. 10 foreclosure complaint in Jefferson Circuit Court says owners owe nearly $40 million; Wilmington Trust is plaintiff.",
+      property: {"name": "Meidinger Tower", "address": "462 S. Fourth St.", "city": "Louisville", "state": "KY"},
+      addedDate: "2026-12-18",
+      title: "Meidinger Tower, Louisville: Foreclosure Complaint Seeks Court-Ordered Sale of 26-Story Office Building Over Nearly $40 Million Owed",
+      brief: "A foreclosure complaint filed Dec. 10 in Jefferson Circuit Court says the owners of Louisville's Meidinger Tower owe nearly $40 million and asks for a foreclosure sale at auction, after a court-approved $4.5 million sale fell through.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-10",
+      jurisdiction: "Jefferson Circuit Court, Kentucky",
+      state: "KY",
+      amount: "Nearly $40 million in unpaid loans, interest and fees",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/major-downtown-louisville-office-tower-173732263.html",
+      propertyType: "Office",
+      summary: "The Louisville Courier Journal reported that a foreclosure complaint was filed Dec. 10 in Jefferson Circuit Court over Meidinger Tower, at 462 S. Fourth St., saying the owners owe nearly $40 million in unpaid loans, interest and other fees. Loan holders are asking Circuit Judge Annie O'Connell to order a foreclosure sale at auction. The loans are held by Wilmington Trust National Association, as trustee of a BBCMS mortgage trust, which first sued in June 2024; the court then appointed a receiver, and a $4.5 million sale it approved in March fell through over the summer, the paper reported.",
+      significance: "The filing asks a court to order the sale of the downtown Louisville office building. The Focal said no attorney for the tower's ownership had filed a response as of its report.",
+      body: [
+        "The Louisville Courier Journal reported that a foreclosure complaint was filed Dec. 10 in Jefferson Circuit Court over Meidinger Tower. The paper says the complaint puts the amount owed at nearly $40 million in unpaid loans, interest and other fees, and that loan holders are asking Circuit Judge Annie O'Connell to order a foreclosure sale of the building at auction.",
+        "According to the Courier Journal, the loans are held by Wilmington Trust National Association, as trustee of a BBCMS mortgage trust, which originally filed suit in June 2024. That suit alleged that the owner, Florida-based In-Rel Properties, defaulted on its loan in November 2023 and owed about $30.3 million on a $28 million loan. The court soon appointed a receiver. In March the court approved a sale of the building to KennMar for $4.5 million, but the deal fell through over the summer when the buyer defaulted on its contract and forfeited its deposit, the paper reported, citing the loan holder's federal financial filings.",
+        "The Louisville Focal, which credited the Courier Journal with first reporting the complaint, said the filing does not specify a sale date or timeline and that no attorney for the tower's ownership had filed a response as of its report. The Courier Journal said an attorney for the receiver did not immediately respond to a request for comment on the Dec. 10 filing."
+      ],
+      tags: ["foreclosure", "cmbs", "office", "louisville", "kentucky"],
+      parties: [
+        { name: "Wilmington Trust National Association", role: "Loan holder (trustee of a BBCMS mortgage trust)" },
+        { name: "In-Rel Properties", role: "Owner / Defendant" }
+      ],
+      judge: "Annie O'Connell",
+      amountUsd: null,
+      timeline: [
+        { when: "November 2023", label: "Owner defaulted on its loan, as alleged in Wilmington Trust's June 2024 suit" },
+        { when: "June 2024", label: "Wilmington Trust, as trustee of a BBCMS mortgage trust, sues in Jefferson Circuit Court" },
+        { when: "After the June 2024 suit (date not reported)", label: "The court soon appoints a receiver, per the Courier Journal" },
+        { when: "March 2026", label: "Court approves a $4.5 million sale to KennMar; the deal falls through over the summer" },
+        { when: "December 10, 2026", label: "Foreclosure complaint filed seeking a foreclosure sale at auction", current: true }
+      ]
+    },
+    {
+      id: "live-517",
+      seoTitle: "Perla Tallahassee Student Housing: Owner Sues Hedrick Brothers",
+      seoDescription: "ZP 359 Perla LLC sued Hedrick Brothers Construction in Leon County over the Perla student housing project; the contractor disputes the allegations.",
+      property: {"name": "Perla", "address": "1111 West Gaines Street", "city": "Tallahassee", "state": "FL"},
+      addedDate: "2026-12-18",
+      title: "ZP 359 Perla LLC v. Hedrick Brothers Construction: Owner Files 28-Count Suit Over Tallahassee Student Housing Project, Liens Cited",
+      brief: "ZP 359 Perla LLC, owner of the Perla student housing project in Tallahassee, filed a 28-count suit against Hedrick Brothers Construction, its surety and subcontractors; Hedrick calls the complaint one-sided and incomplete.",
+      category: "construction-defect",
+      status: "filed",
+      date: "2026-12-14",
+      jurisdiction: "Leon County Circuit Court, Florida",
+      state: "FL",
+      amount: "$79,570,472 guaranteed maximum price contract; liquidated damages sought equal to a construction fee of nearly $4 million",
+      source: "live",
+      sourceUrl: "https://fox49.tv/news/local/failed-spectacularly-perla-owners-sue-construction-company-over-795-million-project",
+      propertyType: "Multifamily",
+      summary: "Fox 49 reported that ZP 359 Perla LLC filed a 28-count lawsuit on Monday, Dec. 14, 2026 in Leon County Circuit Court against Hedrick Brothers Construction, Travelers Casualty and Surety Company of America and 12 subcontractors. The article puts the contract's guaranteed maximum price at $79,570,472. Hedrick says it strongly disputes the allegations.",
+      significance: "The complaint, as the outlets describe it, puts contractor delay and subcontractor lien claims on a student housing project in one suit that names the general contractor, its surety and subcontractors. Owners and lenders on guaranteed-maximum-price projects can see how liens and a contractor's payment dispute are raised together.",
+      body: [
+        "Fox 49 reported that ZP 359 Perla LLC, owner of Perla at the Enclave, filed a 28-count lawsuit on Monday, Dec. 14, 2026 in Leon County Circuit Court. The defendants are Hedrick Brothers Construction, Travelers Casualty and Surety Company of America and 12 subcontractors, according to the station. It gave the guaranteed maximum price as $79,570,472.",
+        "Per Fox 49, electrical subcontractor Weston Trawick Inc. recorded a lien that grew to more than $1.9 million, and nine additional lien claims are identified in the complaint. WCTV reported that, according to the lawsuit, Perla is seeking liquidated damages equal to Hedrick's construction fee, which the contract lists as nearly $4 million.",
+        "In a Dec. 15 statement to WCTV, Hedrick said it looked forward to responding to the allegations. On Dec. 16 it said it strongly disputes the allegations and called the complaint one-sided and incomplete. WCTV reported Hedrick as saying it believes the owner is withholding substantial contract payments."
+      ],
+      tags: ["construction", "student housing", "mechanics lien", "tallahassee", "contractor dispute"],
+      parties: [
+        { name: "ZP 359 Perla LLC", role: "Plaintiff" },
+        { name: "Hedrick Brothers Construction", role: "Defendant" },
+        { name: "Travelers Casualty and Surety Company of America", role: "Defendant" },
+        { name: "Weston Trawick Inc.", role: "Subcontractor (lien claimant)" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 14, 2026", label: "ZP 359 Perla LLC files a 28-count suit in Leon County Circuit Court, per Fox 49", current: true },
+        { when: "December 15, 2026", label: "Fox 49 and WCTV report the suit; Hedrick tells WCTV it looks forward to responding" },
+        { when: "December 16, 2026", label: "Hedrick issues a statement disputing the allegations, per WCTV" }
+      ]
     }
   ],
 

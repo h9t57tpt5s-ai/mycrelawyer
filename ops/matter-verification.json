@@ -1779,6 +1779,44 @@
      "https://www.yahoo.com/news/us/articles/2nd-developer-sues-triangle-county-145440491.html"
     ]
    }
+  },
+  "live-516": {
+   "verifiedOn": "2026-12-18",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/major-downtown-louisville-office-tower-173732263.html",
+   "urls": [
+    "https://focalnews.org/louisville-ky/local/meidinger-tower-owners-face-foreclosure-over-40-million-in-unpaid-loans",
+    "https://www.yahoo.com/news/us/articles/major-downtown-louisville-office-tower-173732263.html"
+   ],
+   "quotes": 16,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/major-downtown-louisville-office-tower-173732263.html",
+     "https://focalnews.org/louisville-ky/local/meidinger-tower-owners-face-foreclosure-over-40-million-in-unpaid-loans",
+     "https://finance.yahoo.com/news/meidinger-tower-could-sell-4-170113766.html"
+    ]
+   }
+  },
+  "live-517": {
+   "verifiedOn": "2026-12-18",
+   "sourceUrl": "https://fox49.tv/news/local/failed-spectacularly-perla-owners-sue-construction-company-over-795-million-project",
+   "urls": [
+    "https://fox49.tv/news/local/failed-spectacularly-perla-owners-sue-construction-company-over-795-million-project",
+    "https://www.wctv.tv/2026/12/15/lawsuit-builder-tallahassee-student-apartment-failed-spectacularly-project-saw-significant-delays/"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://fox49.tv/news/local/failed-spectacularly-perla-owners-sue-construction-company-over-795-million-project",
+     "https://www.wctv.tv/2026/12/15/lawsuit-builder-tallahassee-student-apartment-failed-spectacularly-project-saw-significant-delays/",
+     "https://bytewire.news/tallahassee-student-housing-developer-sues-contractor-over-missed-deadlines-safety-defects/"
+    ]
+   }
   }
  }
 }
