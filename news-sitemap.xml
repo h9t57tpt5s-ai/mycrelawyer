@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-515.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Terra Equity I LLC v. Orange County, N.C.: Developer Asks Superior Court to Void County's 12-Month Data Center Moratorium Over Its Hillsborough-Area Project</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-514.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
