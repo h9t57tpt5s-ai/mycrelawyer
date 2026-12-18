@@ -128,6 +128,21 @@ function page(i: Issue, prev: { file: string; label: string } | null, next: { fi
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(title)}$2`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(desc)}$2`)
     .replaceAll("https://credocket.com/brief-2026-09-21.html", url);
+  // Article+BreadcrumbList structured data (2026-12-18): every other issue-like
+  // page family on the site carries this (case-valuation explainer pages, the
+  // 19 state/category guide pages added 2026-12-05); these 11 generated issues
+  // never got it because Issue 1's hand-written shell, which this template
+  // copies, doesn't have it either (fixed separately on that one file).
+  const headline = title.replace(/ — CREdocket$/, "");
+  const ld = { "@context": "https://schema.org", "@graph": [
+    { "@type": "Article", headline, description: desc, url,
+      author: { "@type": "Organization", name: "CREdocket", url: "https://credocket.com" },
+      publisher: { "@type": "Organization", name: "CREdocket", url: "https://credocket.com" } },
+    { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "CREdocket Briefs", item: "https://credocket.com/briefs.html" },
+      { "@type": "ListItem", position: 2, name: headline, item: url }] },
+  ] };
+  html = html.replace("</head>", `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n  </head>`);
   return html;
 }
 
