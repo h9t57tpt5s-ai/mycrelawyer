@@ -1890,3 +1890,7 @@ h3, .h3 {
 .since-bar-link { font-weight: 600; color: var(--accent-deep); white-space: nowrap; }
 .since-bar-close { border: 0; background: none; font-size: 20px; line-height: 1; color: var(--text-muted); cursor: pointer; padding: 0 4px; }
 .since-new { display: inline-block; margin-left: 8px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--radius-full); background: var(--accent); color: #fff; vertical-align: middle; }
+/* Daily-email option under every newsletter box (2026-12-17) */
+.nl-daily-option { display: flex; gap: 8px; align-items: flex-start; flex-basis: 100%; margin-top: 10px; font-size: 12.5px; line-height: 1.45; color: var(--text-secondary); cursor: pointer; text-align: left; }
+.nl-daily-option input { margin-top: 2px; flex: none; }
+

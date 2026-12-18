@@ -13,6 +13,17 @@
       form.dataset.wired = "1";
       const input = form.querySelector("input[type=email]");
       const status = form.querySelector("[data-newsletter-status]") || form.parentElement.querySelector("[data-newsletter-status]");
+      // Daily option (2026-12-17): every box can add the morning Distress
+      // Radar email (new bankruptcies, foreclosure postings, CMBS defaults
+      // and lawsuits), sent by the newsletter function's send-radar action.
+      let daily = form.querySelector("[data-newsletter-daily]");
+      if (!daily && !form.hasAttribute("data-no-daily")) {
+        const wrap = document.createElement("label");
+        wrap.className = "nl-daily-option";
+        wrap.innerHTML = '<input type="checkbox" data-newsletter-daily /> <span>Also email me every morning with new bankruptcies, foreclosure postings, CMBS defaults and lawsuits</span>';
+        form.appendChild(wrap);
+        daily = wrap.querySelector("input");
+      }
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) {
@@ -29,12 +40,12 @@
           const r = await fetch(FN, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ action: "subscribe", email: input.value, source }),
+            body: JSON.stringify(daily && daily.checked ? { action: "subscribe", email: input.value, source, radar: { states: [], kinds: [], types: [] } } : { action: "subscribe", email: input.value, source }),
           });
           const d = await r.json();
           status.textContent = d.ok ? (d.already ? "You're already subscribed." : "Check your inbox and click the link to confirm.") : (d.error || "Something went wrong. Try again.");
           status.className = "gate-form-status " + (d.ok ? "is-success" : "is-error");
-          if (d.ok && window.RELAW_TRACK) window.RELAW_TRACK("signup", { detail: "newsletter", caseId: form.dataset.caseId || undefined });
+          if (d.ok && window.RELAW_TRACK) window.RELAW_TRACK("signup", { detail: daily && daily.checked ? "newsletter-daily" : "newsletter", caseId: form.dataset.caseId || undefined });
         } catch (err) {
           status.textContent = "Couldn't reach the server. Try again.";
           status.className = "gate-form-status is-error";
