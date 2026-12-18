@@ -3347,6 +3347,24 @@
       },
       "checkAfter": "2027-01-01",
       "status": "watching"
+    },
+    {
+      "id": "imp-143",
+      "date": "2026-12-18",
+      "track": "calculator",
+      "title": "case-valuation.html: add WebApplication + BreadcrumbList JSON-LD (the tool page itself had zero structured data)",
+      "why": "calculator is the goal furthest behind (gap 0.566, behind on finalRangeHitRate and calculatorViews7=8 vs target 50) and was eligible to pick (not touched in the last 2 log entries, imp-141 conversion/imp-142 traffic). finalRangeHitRate needs a paid backtest run and Jeff's review of the 2026-11-19 ops/calculator-proposals.md decision summary -- not something this routine can move. calculatorViews7 has had a CTA added to nearly every high-traffic page already (imp-008/014/044/059/073/089/126), each judged 'no clear effect,' so another CTA placement wasn't a fresh lever. Checked whether a fresh v4.4.2-specific backtest analysis was possible instead (the live ANALYSIS_VERSION, while every published stat and prior analysis in calculator-proposals.md is v4.3/v4.5/v6/v6.1) -- ruled out: case_valuation_project/backtest/results-v4.4.2/ has only 1 saved case, too small to analyze and no paid run is allowed. Found instead that case-valuation.html has no JSON-LD at all, unlike the 4 calculator explainer pages (imp-102 gave those Article+BreadcrumbList) and the 8 per-category value pages (build_value_pages.ts already adds Article+BreadcrumbList there). As a tool, not an article, the correct type is WebApplication, not Article. Reused the page's own already-published meta description text verbatim (no new claim, no price/offer field, nothing about FREE_MODE or billing).",
+      "files": ["case-valuation.html"],
+      "commit": "857b783",
+      "metric": "ops/metrics/goals.json goals.calculator.metrics.calculatorViews7 (weak proxy: a structured-data/rich-result change is a Google-indexing lever, not a visible on-page CTA, so the more direct check is whether case-valuation.html starts appearing in last7Days.topPages/landingReferrers or search-console-style rich-result eligibility, neither of which this routine can check directly -- same caveat imp-113/imp-142 recorded for their own structured-data changes)",
+      "window": "14 days (Google-dependent, per \"How to judge a change\")",
+      "baseline": {
+        "calculatorViews7": 8,
+        "finalRangeHitRate": 0.531,
+        "date": "2026-12-18"
+      },
+      "checkAfter": "2027-01-01",
+      "status": "watching"
     }
   ]
 }
