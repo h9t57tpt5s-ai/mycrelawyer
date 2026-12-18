@@ -1882,3 +1882,11 @@ h3, .h3 {
   .tracker-hero-stats .num { font-size: 1.6rem; }
   .tracker-hero-stats .label { font-size: 10.5px; }
 }
+
+/* "New since your last visit" (2026-12-17) */
+.since-bar { position: relative; z-index: 2; background: color-mix(in srgb, var(--accent) 10%, var(--bg)); border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 12px; font-size: 14px; margin-bottom: 20px; max-width: 760px; }
+.since-bar-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; }
+.since-bar-inner > span { flex: 1 1 260px; }
+.since-bar-link { font-weight: 600; color: var(--accent-deep); white-space: nowrap; }
+.since-bar-close { border: 0; background: none; font-size: 20px; line-height: 1; color: var(--text-muted); cursor: pointer; padding: 0 4px; }
+.since-new { display: inline-block; margin-left: 8px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--radius-full); background: var(--accent); color: #fff; vertical-align: middle; }

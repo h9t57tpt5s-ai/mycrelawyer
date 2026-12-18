@@ -79,12 +79,21 @@
     // points at just the latest handful of updates rather than the entire
     // tracker history. Absent (or invalid), the full feed renders as usual.
     const recentParam = parseInt(new URLSearchParams(window.location.search).get("recent"), 10);
-    const limited = Number.isInteger(recentParam) && recentParam > 0;
-    const list = limited ? sorted.slice(0, recentParam) : sorted;
+    // ?since=YYYY-MM-DD (2026-12-17): matters added after a returning
+    // reader's last visit, from js/since-last-visit.js.
+    const since = (new URLSearchParams(window.location.search).get("since") || "").match(/^\d{4}-\d{2}-\d{2}$/) ? new URLSearchParams(window.location.search).get("since") : null;
+    const limited = !since && Number.isInteger(recentParam) && recentParam > 0;
+    const list = since
+      ? [...RELAW_DATA.cases].filter((c) => (c.addedDate || c.date) > since).sort((a, b) => ((b.addedDate || b.date) > (a.addedDate || a.date) ? 1 : -1))
+      : limited ? sorted.slice(0, recentParam) : sorted;
 
     const note = document.getElementById("updates-recent-note");
     if (note) {
-      if (limited) {
+      if (since) {
+        note.style.display = "block";
+        const label = new Date(since + "T00:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+        note.innerHTML = `${list.length} matter${list.length === 1 ? "" : "s"} added since your last visit on ${label}, newest first. <a href="updates.html" class="text-accent" style="display:inline;">View the full history &rarr;</a>`;
+      } else if (limited) {
         note.style.display = "block";
         note.innerHTML = `Showing the ${list.length} most recent update${list.length === 1 ? "" : "s"}. <a href="updates.html" class="text-accent" style="display:inline;">View the full history &rarr;</a>`;
       } else {

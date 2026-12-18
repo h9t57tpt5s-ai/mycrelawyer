@@ -38,6 +38,9 @@
       const today = new Date().toISOString().slice(0, 10);
       const last = localStorage.getItem("credocket_last_visit");
       visitor = last ? (last === today ? "return-same-day" : "return") : "new";
+      // "New since your last visit" (js/since-last-visit.js) compares
+      // against the last day before today; it never leaves the browser.
+      if (last && last !== today) localStorage.setItem("credocket_prev_visit", last);
       localStorage.setItem("credocket_last_visit", today);
     } catch (e) { /* storage blocked */ }
   }
