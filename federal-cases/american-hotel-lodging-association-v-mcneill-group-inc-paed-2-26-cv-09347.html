@@ -154,6 +154,11 @@
       <span class="badge"><span class="badge-dot" style="background:var(--accent)"></span>Federal lawsuit</span>
       <span class="status-pill"><span class="dot" style="background:var(--accent)"></span>Filed Dec 10, 2026</span>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -166,6 +171,16 @@
       <div><div class="label">Nature of suit</div><div class="value">Other Statutes: Arbitration</div></div>
       <div><div class="label">Cause</div><div class="value">09:1 U.S. Arbitration Act</div></div>
       <div><div class="label">Docket status</div><div class="value">Open</div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="AMERICAN HOTEL &amp; LODGING ASSOCIATION">+ AMERICAN HOTEL &amp; LODGING ASSOCIATION</button><button type="button" class="follow-chip" data-flag-chip="MCNEILL GROUP, INC.">+ MCNEILL GROUP, INC.</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="body-text">AMERICAN HOTEL &amp; LODGING ASSOCIATION v. MCNEILL GROUP, INC. was filed in the U.S. District Court, E.D. Pennsylvania on December 10, 2026, case no. 2:26-cv-09347, as a "Other Statutes: Arbitration" case, according to the federal court record.</p>
@@ -295,6 +310,7 @@
 
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

@@ -154,6 +154,11 @@
       <span class="badge"><span class="badge-dot" style="background:var(--accent)"></span>Chapter 11 case</span>
       <span class="status-pill"><span class="dot" style="background:var(--accent)"></span>Filed Sep 10, 2026</span>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -166,6 +171,16 @@
       <div><div class="label">Case opened</div><div class="value">September 10, 2026</div></div>
       <div><div class="label">Chapter</div><div class="value">11</div></div>
       <div><div class="label">Docket status</div><div class="value">Open</div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="35A Property Inc.">+ 35A Property Inc.</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="body-text">A Chapter 11 bankruptcy case for 35A Property Inc. was opened in the U.S. Bankruptcy Court, E.D. New York on September 10, 2026, case no. 1-26-44264, according to the federal court record.</p>
@@ -291,6 +306,7 @@
 
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

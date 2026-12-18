@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-ruling)"><span class="dot" style="background:var(--status-ruling)"></span>Ruling Issued</span>
       <a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -168,6 +173,16 @@
       <div><div class="label">State</div><div class="value">Pennsylvania</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$24.2M judgment sought plus interest and fees; the $83.7M loan also financed 400 Market St., which is not part of the suit</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: KREF Capital LLC</span><span class="detail-tag">Defendant: LAK Bourse Owner, LLC</span><span class="detail-tag">Defendant: LAK Bourse Master HTC Landlord, LLC</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="KREF Capital LLC">+ KREF Capital LLC</button><button type="button" class="follow-chip" data-flag-chip="LAK Bourse Owner, LLC">+ LAK Bourse Owner, LLC</button><button type="button" class="follow-chip" data-flag-chip="LAK Bourse Master HTC Landlord, LLC">+ LAK Bourse Master HTC Landlord, LLC</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">KKR Real Estate Finance Trust sought a $24.2 million judgment and a public sale of Philadelphia's Bourse after hotel conversion work stopped amid the owners' partnership split; the case was dropped Oct. 12.</p>
@@ -377,6 +392,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

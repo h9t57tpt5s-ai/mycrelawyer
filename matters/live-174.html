@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-filed)"><span class="dot" style="background:var(--status-filed)"></span>Filed</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,16 @@
       <div><div class="label">Property type</div><div class="value">Hospitality</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$6,347,940.30 alleged owed as of July 7, 2026 on a $5 million SBA-guaranteed loan and an $850,000 conventional loan</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff/Lender: Cogent Bank</span><span class="detail-tag">Defendant/Borrower: Horizon Edge Hospitality LLC</span><span class="detail-tag">Defendant: Horizon Edge Capital LP</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Cogent Bank">+ Cogent Bank</button><button type="button" class="follow-chip" data-flag-chip="Horizon Edge Hospitality LLC">+ Horizon Edge Hospitality LLC</button><button type="button" class="follow-chip" data-flag-chip="Horizon Edge Capital LP">+ Horizon Edge Capital LP</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">Cogent Bank is seeking to foreclose on the shuttered Wyndham Rochester Downtown, alleging $6,347,940.30 was owed as of July 7 on an SBA loan and a conventional loan, 13WHAM reported.</p>
@@ -368,6 +383,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

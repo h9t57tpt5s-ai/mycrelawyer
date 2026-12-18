@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-filed)"><span class="dot" style="background:var(--status-filed)"></span>Filed</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,7 @@
       <div><div class="label">Amount / scale</div><div class="value">More than $1,000,000 sought</div></div>
       
     </div>
+    
 
     <p class="case-brief case-brief-lg">The family of a man killed in a Galleria parking garage in June 2025 sued the Houston mall, its parent company and its security companies, alleging they failed to enforce a ban on the suspects.</p>
     <p class="body-text">The family of a man who was shot and killed in a parking garage at Houston's Galleria mall on June 3, 2025, has sued the shopping center, its parent company and the security companies responsible for the property, ABC13 reported on September 3, 2026. The family alleges the two men accused of the shooting had been banned from the mall but were able to return, and that the mall and its security providers were negligent in failing to enforce their own policies. The suit seeks more than $1 million.</p>
@@ -353,6 +359,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

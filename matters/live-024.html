@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-filed)"><span class="dot" style="background:var(--status-filed)"></span>Filed</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -168,6 +173,16 @@
       <div><div class="label">State</div><div class="value">Florida</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$65M senior loan (part of a $128.5M 2022 loan)</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff (for two lender groups): <a href="/company-us-bank-national-association.html">U.S. Bank</a></span><span class="detail-tag">Senior lender: XYQ Cayman Ltd.</span><span class="detail-tag">Defendant/Borrower: <a href="/company-brightline.html">Brightline Investment Holdings</a></span><span class="detail-tag">Defendant (property manager): FECI Realty</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="U.S. Bank">+ U.S. Bank</button><button type="button" class="follow-chip" data-flag-chip="XYQ Cayman Ltd.">+ XYQ Cayman Ltd.</button><button type="button" class="follow-chip" data-flag-chip="Brightline Investment Holdings">+ Brightline Investment Holdings</button><button type="button" class="follow-chip" data-flag-chip="FECI Realty">+ FECI Realty</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">U.S. Bank, acting for its lenders, sued to foreclose on the 124,000 square feet of retail at Brightline's MiamiCentral station over a $65 million senior loan, alleging missed principal and interest payments.</p>
@@ -374,6 +389,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

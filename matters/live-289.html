@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-settled)"><span class="dot" style="background:var(--status-settled)"></span>Settled</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,16 @@
       <div><div class="label">Property type</div><div class="value">Hospitality</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$40 million settlement payment ($25M for claims plus $15M expense reimbursement); Braemar expects its net cost to be $4M-$6M after insurance and Ashford's share</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Settling Party (Company): Braemar Hotels &amp; Resorts Inc.</span><span class="detail-tag">Settling Party: Ashford Hospitality Trust, Inc.</span><span class="detail-tag">Settling Party: Ashford Inc.</span><span class="detail-tag">Settling Party (Stockholder/Claimant): Al Shams Investments Limited</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Braemar Hotels &amp; Resorts Inc.">+ Braemar Hotels &amp; Resorts Inc.</button><button type="button" class="follow-chip" data-flag-chip="Ashford Hospitality Trust, Inc.">+ Ashford Hospitality Trust, Inc.</button><button type="button" class="follow-chip" data-flag-chip="Ashford Inc.">+ Ashford Inc.</button><button type="button" class="follow-chip" data-flag-chip="Al Shams Investments Limited">+ Al Shams Investments Limited</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">Hotel REIT Braemar settled with its largest stockholder, Al Shams, agreeing to pay $25 million plus $15 million in expenses to end a proxy fight, threatened claims and a Texas pre-suit petition; Braemar expects a $4M-$6M net cost.</p>
@@ -370,6 +385,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

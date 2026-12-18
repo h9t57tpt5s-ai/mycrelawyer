@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-pending)"><span class="dot" style="background:var(--status-pending)"></span>Pending</span>
       <a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -168,6 +173,16 @@
       <div><div class="label">State</div><div class="value">New York</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$185.9 million pre-construction investment tied to the disputed option parcel (potential loss of zero to that amount, per Alexandria); agencies counterclaim for at least $3.8 million and a $5.0 million deposit</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: <a href="/company-alexandria-real-estate-equities.html">Alexandria Real Estate Equities, Inc.</a></span><span class="detail-tag">Plaintiff: ARE-East River Science Park, LLC</span><span class="detail-tag">Defendant: New York City Health + Hospitals Corporation</span><span class="detail-tag">Defendant: New York City Economic Development Corporation</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Alexandria Real Estate Equities, Inc.">+ Alexandria Real Estate Equities, Inc.</button><button type="button" class="follow-chip" data-flag-chip="ARE-East River Science Park, LLC">+ ARE-East River Science Park, LLC</button><button type="button" class="follow-chip" data-flag-chip="New York City Health + Hospitals Corporation">+ New York City Health + Hospitals Corporation</button><button type="button" class="follow-chip" data-flag-chip="New York City Economic Development Corporation">+ New York City Economic Development Corporation</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">Alexandria's subsidiary is suing NYC Health + Hospitals and the EDC over its option on a Manhattan campus parcel, with $185.9 million invested, and separately lost a bid for a Yellowstone injunction over a lease default notice.</p>
@@ -423,6 +438,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

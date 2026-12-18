@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-appeal)"><span class="dot" style="background:var(--status-appeal)"></span>On Appeal</span>
       <a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,16 @@
       <div><div class="label">Presiding judge</div><div class="value">Nitza I. Quiñones Alejandro</div></div>
       <div><div class="label">Amount / scale</div><div class="value">$70M court-approved sale (21% of the 2017 purchase price); $390M 2019 loan from JPMorgan Chase</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: <a href="/company-wells-fargo.html">Wells Fargo Bank, National Association, as Trustee for the benefit of registered holders of J.P. Morgan Chase Commercial Mortgage Securities Trust 2020-MKST</a></span><span class="detail-tag">Defendant: NG 1500 Market St. LLC</span><span class="detail-tag">Receiver: <a href="/company-cbre-group.html">CBRE, Inc.</a></span><span class="detail-tag">Proposed intervenor (rival bidder); appellant: Universal Group Company Inc.</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Wells Fargo Bank, National Association, as Trustee for the benefit of registered holders of J.P. Morgan Chase Commercial Mortgage Securities Trust 2020-MKST">+ Wells Fargo Bank, National Association, as Trustee for the benefit of registered holders of J.P. Morgan Chase Commercial Mortgage Securities Trust 2020-MKST</button><button type="button" class="follow-chip" data-flag-chip="NG 1500 Market St. LLC">+ NG 1500 Market St. LLC</button><button type="button" class="follow-chip" data-flag-chip="CBRE, Inc.">+ CBRE, Inc.</button><button type="button" class="follow-chip" data-flag-chip="Universal Group Company Inc.">+ Universal Group Company Inc.</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">A federal judge approved and directed the $70 million receivership sale of Centre Square, Philadelphia's largest office complex, to affiliates of Dean Adler and PMC Property Group, Bisnow reported.</p>
@@ -411,6 +426,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-pending)"><span class="dot" style="background:var(--status-pending)"></span>Pending</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -170,6 +175,16 @@
       <div><div class="label">Property type</div><div class="value">Land/Development</div></div>
       <div><div class="label">Amount / scale</div><div class="value">Injunctive relief</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: Shoreline Steel Supply</span><span class="detail-tag">Defendant: Lenox Township</span><span class="detail-tag">Defendant: Lenox Township Planning Commission</span><span class="detail-tag">Defendant: Lenox and Chesterfield Economic Development Alliance LLC</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Shoreline Steel Supply">+ Shoreline Steel Supply</button><button type="button" class="follow-chip" data-flag-chip="Lenox Township">+ Lenox Township</button><button type="button" class="follow-chip" data-flag-chip="Lenox Township Planning Commission">+ Lenox Township Planning Commission</button><button type="button" class="follow-chip" data-flag-chip="Lenox and Chesterfield Economic Development Alliance LLC">+ Lenox and Chesterfield Economic Development Alliance LLC</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">A Lenox Township planning meeting set for Nov. 16 on rezoning roughly 1,402 acres to light industrial use was canceled after a Macomb County judge issued a restraining order, The Detroit News reported. A hearing is set for Nov. 24.</p>
@@ -356,6 +371,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

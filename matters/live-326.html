@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-ruling)"><span class="dot" style="background:var(--status-ruling)"></span>Ruling Issued</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,16 @@
       <div><div class="label">Presiding judge</div><div class="value">Adam Gerol</div></div>
       <div><div class="label">Amount / scale</div><div class="value">Declaratory and injunctive relief; ordinance covers TIDs above $10 million</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: Metropolitan Milwaukee Association of Commerce</span><span class="detail-tag">Plaintiff: Associated General Contractors of Greater Milwaukee</span><span class="detail-tag">Plaintiff: Building Advantage</span><span class="detail-tag">Plaintiff: Commercial Association of REALTORS Wisconsin</span><span class="detail-tag">Plaintiff: Commercial Real Estate Development Association of Wisconsin (NAIOP Wisconsin)</span><span class="detail-tag">Plaintiff: Wisconsin REALTORS Association</span><span class="detail-tag">Plaintiff: Sid's Sealants LLC</span><span class="detail-tag">Defendant: City of Port Washington</span><span class="detail-tag">Intervenor: Great Lakes Neighbors United</span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Metropolitan Milwaukee Association of Commerce">+ Metropolitan Milwaukee Association of Commerce</button><button type="button" class="follow-chip" data-flag-chip="Associated General Contractors of Greater Milwaukee">+ Associated General Contractors of Greater Milwaukee</button><button type="button" class="follow-chip" data-flag-chip="Building Advantage">+ Building Advantage</button><button type="button" class="follow-chip" data-flag-chip="Commercial Association of REALTORS Wisconsin">+ Commercial Association of REALTORS Wisconsin</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">An Ozaukee County judge dismissed business and commercial real estate groups' challenge to Port Washington's voter-approved rule requiring a referendum for tax incremental districts over $10 million.</p>
@@ -376,6 +391,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

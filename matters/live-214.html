@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-pending)"><span class="dot" style="background:var(--status-pending)"></span>Pending</span>
       
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -170,6 +175,7 @@
       <div><div class="label">Amount / scale</div><div class="value">$7M+ in potential losses cited by developer</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Defendant: City of Fresno</span></div></div>
     </div>
+    
 
     <p class="case-brief case-brief-lg">The owner of Fresno's Grand 1401 building was set to go to a jury trial Oct. 12, 2026 on claims the city reneged on 100 promised free parking spaces; he says losses could top $7 million.</p>
     <p class="body-text">A commercial developer's lawsuit against the City of Fresno over 100 free parking spaces near his Grand 1401 building was set for a jury trial beginning October 12, 2026 before Fresno County Superior Court Judge D. Tyler Tharpe, GV Wire reported. He says the city, under then-Mayor Ashley Swearengin, promised the spaces to help bring anchor tenant Tutor Perini downtown; the city disputes that such an agreement existed. Construction of a new city parking garage has cut off access to the spaces, and he says losing Tutor Perini could cost him more than $7 million.</p>
@@ -361,6 +367,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>

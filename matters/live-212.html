@@ -156,6 +156,11 @@
       <span class="status-pill" style="color:var(--status-ruling)"><span class="dot" style="background:var(--status-ruling)"></span>Ruling Issued</span>
       <a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>
     </div>
+    <form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>
   </div>
 </header>
 
@@ -169,6 +174,16 @@
       <div><div class="label">Presiding judge</div><div class="value">Regina M. Rodriguez</div></div>
       <div><div class="label">Amount / scale</div><div class="value">No damages at issue; compliance-cost exposure for large buildings subject to Energize Denver and Regulation 28</div></div>
       <div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties"><span class="detail-tag">Plaintiff: Colorado Apartment Association</span><span class="detail-tag">Plaintiff: Apartment Association of Metro Denver</span><span class="detail-tag">Plaintiff: Colorado Hotel and Lodging Association</span><span class="detail-tag">Plaintiff: NAIOP Colorado Chapter</span><span class="detail-tag">Defendant: Colorado Department of Public Health and Environment (executive director, official capacity)</span><span class="detail-tag">Defendant: Colorado Air Pollution Control Division (director, official capacity)</span><span class="detail-tag">Defendant: Colorado Energy Office (executive director, official capacity)</span><span class="detail-tag">Defendant: City and County of Denver</span><span class="detail-tag">Defendant: Denver Office of Climate Action, Sustainability, and Resiliency</span><span class="detail-tag">Intervenor-Defendant: Coalition for Community Solar Access</span><span class="detail-tag">Intervenor-Defendant: Colorado Solar and Storage Association</span><span class="detail-tag">Intervenor-Defendant: Natural Resources Defense Council</span><span class="detail-tag">Intervenor-Defendant: <a href="/parties/sierra-club.html">Sierra Club</a></span></div></div>
+    </div>
+    <div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      <button type="button" class="follow-chip" data-flag-chip="Colorado Apartment Association">+ Colorado Apartment Association</button><button type="button" class="follow-chip" data-flag-chip="Apartment Association of Metro Denver">+ Apartment Association of Metro Denver</button><button type="button" class="follow-chip" data-flag-chip="Colorado Hotel and Lodging Association">+ Colorado Hotel and Lodging Association</button><button type="button" class="follow-chip" data-flag-chip="NAIOP Colorado Chapter">+ NAIOP Colorado Chapter</button>
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
     </div>
 
     <p class="case-brief case-brief-lg">A federal judge let four real estate trade groups pursue claims that federal appliance-efficiency law preempts Energize Denver and Colorado's Regulation 28, dismissing consumer-appliance claims as time-barred.</p>
@@ -404,6 +419,7 @@
 <script src="/js/main.js"></script>
 <script src="/js/matter-page.js"></script>
 <script src="/js/newsletter-form.js"></script>
+<script src="/js/top-search.js"></script>
 <script src="/js/track.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="/js/supabase-client.js"></script>
