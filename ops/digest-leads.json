@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-18",
+      "title": "Sylvan Hospitality Group, Inc. v. St. Giles Hotel, LLC (NY App. Div., 1st Dept., Dec. 17, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11449552/sylvan-hospitality-group-inc-v-st-giles-hotel-llc/",
+        "http://www.nycourts.gov/reporter/current/3dseries/2026/2026_07538.shtml"
+      ],
+      "why": "Primary source (full opinion text in ops/opinion-leads.json, key 11449552; a second scraped copy of the identical Dec. 17 ruling exists under key 11449127 with an OCR-garbled case name -- same opinion, same index no. 150582/22, same Appeal No. 7744, treat as one). The Appellate Division, First Department reversed denial of the landlord's (St. Giles Hotel, LLC) summary judgment and dismissed the hotel tenant's (Sylvan Hospitality Group, Inc.) breach-of-lease claim, remanding only for a determination of the landlord's attorneys' fees. Two independent grounds: (1) undisputed nonpayment of rent under 2019/2021 termination notices, and (2) the landlord's lease-section-22(a)(ii) right to terminate after a 2021 flood damaged the hotel and restaurant premises beyond 180-day repair, supported by an expert report the tenant did not rebut. Tenant's lost-profits damages claim also failed for lack of competent proof. Commercial hotel lease dispute between two business entities, fully explained by the opinion itself -- no further WebSearch needed to understand the case; the newsroom may still want to confirm the hotel's address/any secondary coverage.",
+      "eventDate": "2026-12-17"
+    }
+  ]
 }
