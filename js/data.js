@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-17",
+  lastUpdatedDate: "2026-12-18",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17316,6 +17316,44 @@ const RELAW_DATA = {
         { when: "October 2026", label: "Superior Court judge finds the county's July ordinance not in compliance with the law and void" },
         { when: "December 7, 2026", label: "Board of Commissioners passes the zoning text amendment for data centers" },
         { when: "December 11, 2026", label: "Complaint challenging the Dec. 7 amendment filed in the Superior Court of Talbot County", current: true }
+      ]
+    },
+    {
+      id: "live-514",
+      seoTitle: "St. Giles Hotel, LLC Wins Dismissal of Tenant's Lease Suit",
+      seoDescription: "New York's First Department dismissed Sylvan Hospitality Group's breach-of-lease claim against St. Giles Hotel, LLC and remanded for attorneys' fees.",
+      addedDate: "2026-12-18",
+      title: "Sylvan Hospitality Group, Inc. v. St. Giles Hotel, LLC: First Department Dismisses Tenant's Breach-of-Lease Claim After Nonpayment and 2021 Flood",
+      brief: "The First Department reversed a trial court and dismissed tenant Sylvan Hospitality Group's breach-of-lease claim against landlord St. Giles Hotel, LLC, citing undisputed nonpayment of rent and a lease termination after a 2021 flood.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-17",
+      jurisdiction: "New York Supreme Court, Appellate Division, First Department",
+      state: "NY",
+      amount: "Complaint dismissed; attorneys' fees to be determined",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/html/2026/12/17/sylvan_hosp.ity_group_inc._v._st._giles_hotel_llc.html",
+      propertyType: "Hospitality",
+      summary: "On December 17, 2026, the Appellate Division, First Department unanimously reversed a New York County Supreme Court order that had denied the landlord's motion for summary judgment, granted the motion and dismissed the complaint in Sylvan Hospitality Group, Inc. v. St. Giles Hotel, LLC. The only claim left in the case was the tenant's claim for breach of the lease. The court sent the case back for a determination of the reasonable attorneys' fees and costs payable to the landlord.",
+      significance: "The First Department resolved a lease dispute over hotel and restaurant premises on summary judgment. It relied on the tenant's undisputed failure to pay rent and on the landlord's expert report about repair time after the 2021 flood, and it found the tenant's lost-profits evidence insufficient. The court also held the landlord entitled to reasonable attorneys' fees and costs under the lease as the prevailing party.",
+      body: [
+        "The tenant, Sylvan Hospitality Group, Inc., originally sued its landlord, St. Giles Hotel, LLC, to quiet title and for unjust enrichment, breach of lease and constructive trust. A motion to dismiss was partially granted, leaving only the breach-of-lease claim. Supreme Court, New York County (Justice Verna L. Saunders), in an order entered July 14, 2025, denied the landlord's motion for summary judgment dismissing the complaint. The First Department unanimously reversed.",
+        "The appeals court said the landlord made its initial showing by submitting a termination notice it served on the tenant on September 11, 2019 upon the tenant's failure to pay rent, and a second termination notice served in 2021 under a lease section covering damage by fire or other insured casualty. As to the 2019 notice, the court wrote that the tenant did not dispute that it breached the lease by failing to pay any rent during the lease term, and that the tenant failed to raise a triable issue of fact on affirmative defenses or counterclaims that may have excused nonpayment.",
+        "On the second notice, the lease gave the landlord the option to give notice of termination if, in its reasonable business judgment, it determined that casualty damage could not be repaired within 180 days. The landlord submitted an expert's affirmation and report stating that the premises could not be repaired within 180 days of a flood that occurred in the hotel in 2021. The court said the affidavit of the tenant's contractor did not address the time necessary to restore the premises, which the lease defined as both the hotel and the restaurant, not the restaurant alone.",
+        "The court also held that the tenant failed to raise a triable issue of fact concerning its damages: it did not come forward with competent proof of lost profits, and its accountant did not state the assumptions made in compiling the projections. The court held the landlord entitled to reasonable attorneys' fees and costs as the prevailing party under the lease and remanded for a determination of the amount."
+      ],
+      tags: ["lease termination", "summary judgment", "casualty clause", "lost profits", "attorneys' fees"],
+      parties: [
+        { name: "Sylvan Hospitality Group, Inc.", role: "Plaintiff-Respondent (Tenant)" },
+        { name: "St. Giles Hotel, LLC", role: "Defendant-Appellant (Landlord)" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "September 11, 2019", label: "Landlord serves a termination notice on the tenant upon the tenant's failure to pay rent, per the opinion" },
+        { when: "2021", label: "A flood occurs in the hotel, and the landlord serves a second termination notice (the opinion gives only the year for each)" },
+        { when: "July 14, 2025", label: "Supreme Court, New York County order denying the landlord's summary judgment motion is entered" },
+        { when: "December 17, 2026", label: "First Department reverses, dismisses the complaint and remands for a determination of the landlord's attorneys' fees and costs", current: true }
       ]
     }
   ],

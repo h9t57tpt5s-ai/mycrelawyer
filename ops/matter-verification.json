@@ -1747,6 +1747,22 @@
      "https://www.yahoo.com/news/us/articles/talbot-county-sued-again-over-193050899.html"
     ]
    }
+  },
+  "live-514": {
+   "verifiedOn": "2026-12-18",
+   "sourceUrl": "https://storage.courtlistener.com/html/2026/12/17/sylvan_hosp.ity_group_inc._v._st._giles_hotel_llc.html",
+   "urls": [
+    "https://storage.courtlistener.com/html/2026/12/17/sylvan_hosp.ity_group_inc._v._st._giles_hotel_llc.html"
+   ],
+   "quotes": 16,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/html/2026/12/17/sylvan_hosp.ity_group_inc._v._st._giles_hotel_llc.html"
+    ]
+   }
   }
  }
 }
