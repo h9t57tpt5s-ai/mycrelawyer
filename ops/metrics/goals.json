@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generatedAt": "2026-12-17T19:16:45+00:00",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T19:14:14+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 957,
-    "googleLandings7": 268,
-    "visits28": 2441,
-    "visits7Adjusted": 1055
+    "visits7": 1164,
+    "googleLandings7": 234,
+    "visits28": 2864,
+    "visits7Adjusted": 1219
    },
    "targets": {
     "visits7": 350,
@@ -30,12 +30,12 @@
    ],
    "gap": 0.25,
    "metrics": {
-    "signUps7": 9,
+    "signUps7": 10,
     "follows7": 0,
     "newsletterSignups7": 5,
-    "multiPageRate7": 0.094,
+    "multiPageRate7": 0.0808,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0806,
+    "multiPageRate7Adjusted": 0.0771,
     "botFlaggedDays7": []
    },
    "targets": {
@@ -53,9 +53,9 @@
     "sourcedMatters7": 22,
     "freshSourcedMatters7": 19,
     "medianDaysEventToAdded": 2.0,
-    "leadsReviewedTotal": 1208,
+    "leadsReviewedTotal": 1236,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 155,
+    "leadsReviewedWindow7": 165,
     "leadsToMattersWindow7": 0,
     "leadsToMattersRatio7": 0.0
    },
@@ -71,14 +71,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.566,
+   "gap": 0.596,
    "metrics": {
     "version": "v4.3",
     "finalRangeHitRate": 0.531,
     "casesScored": 39,
     "medianBestGuessError": -0.008,
     "resultsGeneratedAt": "2026-09-26T05:11:43+00:00",
-    "calculatorViews7": 8
+    "calculatorViews7": 5
    },
    "targets": {
     "finalRangeHitRate": 0.75,
