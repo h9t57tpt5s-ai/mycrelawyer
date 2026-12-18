@@ -241,6 +241,9 @@
     }
 
     toggle.addEventListener("click", open);
+    // js/top-search.js (search box at the top of write-ups) opens it with
+    // what the reader typed.
+    window.RELAW_SEARCH = { open: (q) => { open(); if (q) { input.value = q; renderResults(q); } } };
     closeBtn.addEventListener("click", close);
     overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
     document.addEventListener("keydown", (e) => {

@@ -93,7 +93,7 @@ tail = tail.replace(/<script src="js\/data(?:-lite)?\.js"><\/script>\s*<script>[
   .replace(/<script src="js\/(glossary-tooltip|trending|search)\.js"><\/script>\s*/g, "")
   .replace(/\s*<a href="alert-log\.html" class="active">/, '\n        <a href="alert-log.html">');
 if (/js\/data(?:-lite)?\.js/.test(tail)) throw new Error("template tail still loads the dataset");
-tail = tail.replace("<script src=\"js/main.js\"></script>", '<script src="js/main.js"></script>\n<script src="js/matter-page.js"></script>\n<script src="js/newsletter-form.js"></script>');
+tail = tail.replace("<script src=\"js/main.js\"></script>", '<script src="js/main.js"></script>\n<script src="js/matter-page.js"></script>\n<script src="js/newsletter-form.js"></script>\n<script src="/js/top-search.js"></script>');
 head = absolutize(head);
 tail = absolutize(tail);
 
@@ -114,6 +114,33 @@ const VALUE_PAGE: Record<string, [string, string]> = {
 const ogImage = (c: Case) => {
   try { Deno.statSync(`img/og/${c.id}.png`); return `${SITE}/img/og/${c.id}.png`; } catch { return `${SITE}/img/og-image.png`; }
 };
+
+// Search at the top of every write-up (2026-12-17): readers who search
+// usually stay, and the only search box sat at the very bottom. js/top-search.js
+// loads the site search on first use; without JavaScript it goes to the tracker.
+const TOP_SEARCH = `<form class="matter-top-search" data-top-search action="/litigation.html" method="get" role="search">
+      <label class="sr-only" for="matter-top-q">Search CREdocket</label>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 19a8 8 0 100-16 8 8 0 000 16zM21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="matter-top-q" name="q" type="search" placeholder="Search companies, properties, courts…" autocomplete="off" />
+    </form>`;
+// "Follow" buttons for each business a page names (2026-12-17): signed-in
+// readers opened a second page in 70 in 100 visits against 8 signed out; one
+// click turns a name into a morning-email alert (js/auth.js wireFlagChips).
+const NOT_FOLLOWABLE = /^(city|county|town|village|state|commonwealth|people|united states|u\.s\.|department|board|borough|township|district)\b/i;
+function followChips(names: string[]): string {
+  const list = [...new Set(names.map((n) => String(n || "").trim()).filter((n) => n.length > 2 && !NOT_FOLLOWABLE.test(n)))].slice(0, 4);
+  if (!list.length) return "";
+  return `<div class="follow-chips" data-flag-chips>
+      <span class="follow-chips-label">Get an email when a new filing names</span>
+      ${list.map((n) => `<button type="button" class="follow-chip" data-flag-chip="${esc(n)}">+ ${esc(n)}</button>`).join("")}
+      <form class="gate-form follow-chips-form" data-flag-chip-form hidden novalidate>
+        <label class="sr-only" for="follow-chips-email">Email address</label>
+        <input type="email" id="follow-chips-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Email me a sign-in link</button>
+      </form>
+      <p class="gate-form-status" data-flag-chip-status role="status"></p>
+    </div>`;
+}
 
 function headFor(c: Case): string {
   // seoTitle / seoDescription (2026-10-14) lead with what people search for
@@ -276,6 +303,7 @@ function mainFor(c: Case): string {
       <span class="status-pill" style="color:${s.color}"><span class="dot" style="background:${s.color}"></span>${esc(s.label)}</span>
       ${follow ? `<a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>` : ""}
     </div>
+    ${TOP_SEARCH}
   </div>
 </header>
 
@@ -285,6 +313,7 @@ function mainFor(c: Case): string {
       ${meta.filter(([, v]) => v).map(([l, v]) => `<div><div class="label">${l}</div><div class="value">${v}</div></div>`).join("\n      ")}
       ${parties ? `<div style="grid-column:1 / -1;"><div class="label">Parties</div><div class="value matter-parties">${parties}</div></div>` : ""}
     </div>
+    ${followChips((c.parties || []).map((p) => p.name))}
 
     ${c.brief ? `<p class="case-brief case-brief-lg">${c.brief}</p>` : ""}
     <p class="body-text">${c.summary}</p>

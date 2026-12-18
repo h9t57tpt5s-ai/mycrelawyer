@@ -1894,3 +1894,19 @@ h3, .h3 {
 .nl-daily-option { display: flex; gap: 8px; align-items: flex-start; flex-basis: 100%; margin-top: 10px; font-size: 12.5px; line-height: 1.45; color: var(--text-secondary); cursor: pointer; text-align: left; }
 .nl-daily-option input { margin-top: 2px; flex: none; }
 
+/* "+ Name" follow buttons (2026-12-17) */
+.follow-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 6px; }
+.follow-chips-label { font-size: 12.5px; color: var(--text-secondary); margin-right: 2px; }
+.follow-chip { font: inherit; font-size: 12.5px; padding: 6px 12px; border-radius: var(--radius-full); border: 1px solid var(--accent); background: transparent; color: var(--accent-deep); cursor: pointer; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.follow-chip:hover, .follow-chip.is-chosen { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.follow-chip.is-following { background: var(--accent); color: #fff; }
+.follow-chips-form { flex-basis: 100%; margin-top: 4px; }
+.follow-chips .gate-form-status { flex-basis: 100%; margin: 0; }
+
+.follow-chips-form[hidden] { display: none; }
+/* Top-of-page search on write-ups and court record pages (2026-12-17) */
+.matter-top-search { position: relative; margin-top: 18px; max-width: 520px; }
+.matter-top-search svg { position: absolute; left: 14px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+.matter-top-search input { width: 100%; padding: 10px 14px 10px 38px; border-radius: var(--radius-full); border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); font: inherit; font-size: 14px; }
+.matter-top-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+

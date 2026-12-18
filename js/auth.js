@@ -33,6 +33,7 @@
     resumePendingFollowIfAny();
     resumePendingFlagIfAny();
     wireFlagForms();
+    wireFlagChips();
     offerAlertSetup(false);
   });
 
@@ -44,6 +45,7 @@
     resumePendingFollowIfAny();
     resumePendingFlagIfAny();
     wireFlagForms();
+    wireFlagChips();
     if (event === "SIGNED_IN") offerAlertSetup(true);
   });
 
@@ -155,6 +157,43 @@
         status.textContent = !res.ok ? res.error
           : currentSession ? (res.existed ? `You're already watching ${name}.` : `Done. New records naming ${name} will lead your morning email.`)
           : "Check your email for a sign-in link. Opening it turns this alert on.";
+      });
+    });
+  }
+
+  /* "+ Name" follow buttons on write-ups and court record pages
+     (2026-12-17): signed in, one click saves the name; signed out, the
+     click opens one email field and the sign-in link turns the alert on. */
+  function wireFlagChips() {
+    document.querySelectorAll("[data-flag-chips]").forEach((box) => {
+      if (box.dataset.wired) return;
+      box.dataset.wired = "1";
+      const form = box.querySelector("[data-flag-chip-form]");
+      const status = box.querySelector("[data-flag-chip-status]");
+      const input = form && form.querySelector('input[type="email"]');
+      let chosen = "";
+      box.querySelectorAll("[data-flag-chip]").forEach((chip) => {
+        chip.addEventListener("click", async () => {
+          chosen = chip.getAttribute("data-flag-chip");
+          box.querySelectorAll("[data-flag-chip]").forEach((c) => c.classList.toggle("is-chosen", c === chip));
+          if (currentSession) {
+            status.textContent = "Saving…";
+            const res = await flagName(chosen);
+            status.textContent = !res.ok ? res.error : res.existed ? `You're already watching ${chosen}.` : `Done. New filings naming ${chosen} will lead your morning email.`;
+            if (res.ok) chip.classList.add("is-following");
+          } else if (form) {
+            form.hidden = false;
+            status.textContent = `Enter your email to watch ${chosen}. Free; no password.`;
+            if (input) input.focus();
+          }
+        });
+      });
+      if (form) form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!chosen) return;
+        status.textContent = "Sending…";
+        const res = await sendMagicLink(input ? input.value : "", { flag: chosen });
+        status.textContent = res.ok ? `Check your email for a sign-in link. Opening it starts your alert for ${chosen}.` : res.error;
       });
     });
   }
