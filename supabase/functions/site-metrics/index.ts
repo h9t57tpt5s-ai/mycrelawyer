@@ -51,10 +51,24 @@ function summarize(evs: Ev[]) {
   }
   for (const e of landing.values()) bump(refs, e.referrer || "direct or unknown");
   const multi = [...sessions].filter((s) => evs.filter((e) => e.session === s && (e.event === "page_view" || e.event === "matter_page_view")).length > 1).length;
+  // 2026-12-17: an engaged visit saw a second page, opened a matter panel,
+  // searched or reached the end of the page; a returning visit's first page
+  // says "return" (the browser kept the date of its last visit).
+  const engagedSet = new Set([...by(["panel_open", "search", "read_end"])]);
+  for (const s of sessions) if (evs.filter((e) => e.session === s && (e.event === "page_view" || e.event === "matter_page_view")).length > 1) engagedSet.add(s);
+  const landings = [...landing.values()];
+  const returningDays = new Map<string, number>();
+  for (const e of landings) if ((e.detail || "").startsWith("return")) bump(returningDays, e.created_at.slice(0, 10));
   return {
     sessions: sessions.size,
     pageViews: evs.filter((e) => e.event === "page_view" || e.event === "matter_page_view").length,
     sessionsWithMoreThanOnePage: multi,
+    engagedVisits: engagedSet.size,
+    reachedPageEnd: by(["read_end"]).size,
+    newTabContinuations: landings.filter((e) => e.referrer === "internal").length,
+    returningVisits: landings.filter((e) => (e.detail || "").startsWith("return")).length,
+    newVisitors: landings.filter((e) => e.detail === "new").length,
+    returningByDay: [...returningDays.entries()].sort(),
     funnel: {
       viewedAMatter: by(["matter_page_view", "panel_open"]).size,
       sawSignInPrompt: by(["gate_shown"]).size,
@@ -110,6 +124,8 @@ async function emailReport(improvements: string[] = []) {
     `Visits (tab sessions): ${cur.sessions}${delta(cur.sessions, prev.sessions)}`,
     `Page views: ${cur.pageViews}${delta(cur.pageViews, prev.pageViews)}`,
     `Visits that viewed more than one page: ${cur.sessionsWithMoreThanOnePage}${pct(cur.sessionsWithMoreThanOnePage, cur.sessions)}`,
+    `Engaged visits (second page, matter opened, search, or read to the end): ${cur.engagedVisits}${pct(cur.engagedVisits, cur.sessions)}`,
+    `Returning visits: ${cur.returningVisits}${pct(cur.returningVisits, cur.sessions)} (new visitors ${cur.newVisitors}; counted from Dec. 18, 2026)`,
     "",
     "FUNNEL (visits reaching each step)",
     `- Viewed a matter: ${f.viewedAMatter}${pct(f.viewedAMatter, cur.sessions)}`,

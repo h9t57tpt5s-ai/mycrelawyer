@@ -23,11 +23,24 @@
   const off = navigator.webdriver || /bot|crawl|spider|slurp|headless|google-|googleother|inspectiontool|lighthouse|pagespeed|preview|facebookexternalhit|embedly|quora link|vercel|screenshot|prerender/i.test(navigator.userAgent) ||
     !/(^|\.)credocket\.com$/.test(location.hostname);
 
-  let session = "";
+  let session = "", freshTab = false;
   try {
     session = sessionStorage.getItem("credocket_session") || "";
-    if (!session) { session = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem("credocket_session", session); }
-  } catch (e) { session = Math.random().toString(36).slice(2, 12); }
+    if (!session) { freshTab = true; session = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); sessionStorage.setItem("credocket_session", session); }
+  } catch (e) { session = Math.random().toString(36).slice(2, 12); freshTab = true; }
+
+  // Returning readers (2026-12-17), for daily active users: the browser
+  // keeps only the date of its last visit, never an identifier. A tab's
+  // first page says "new" or "return"; nothing is sent from storage.
+  let visitor = null;
+  if (freshTab) {
+    try {
+      const today = new Date().toISOString().slice(0, 10);
+      const last = localStorage.getItem("credocket_last_visit");
+      visitor = last ? (last === today ? "return-same-day" : "return") : "new";
+      localStorage.setItem("credocket_last_visit", today);
+    } catch (e) { /* storage blocked */ }
+  }
 
   let referrer = null;
   try {
@@ -35,6 +48,9 @@
     const host = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "";
     if (utm) referrer = ("utm:" + utm).slice(0, 100);
     else if (host && !/(^|\.)credocket\.com$/.test(host)) referrer = host.slice(0, 100);
+    // A link opened in a new tab starts a new tab session; mark it so it
+    // counts as a continuation, not a one-page visit from nowhere.
+    else if (host && freshTab) referrer = "internal";
   } catch (e) { /* no referrer */ }
 
   function signedIn() {
@@ -91,7 +107,22 @@
 
   window.RELAW_TRACK = track;
   const m = /^\/matters\/(live-\d+)\.html$/.exec(location.pathname);
-  track(m ? "matter_page_view" : "page_view", m ? { caseId: m[1] } : {});
+  track(m ? "matter_page_view" : "page_view", m ? { caseId: m[1], detail: visitor } : { detail: visitor });
+
+  // Reached the end of the main content (2026-12-17): tells a reader who
+  // finished and left from one who left at once.
+  try {
+    const end = document.querySelector(".matter-full, .matter-one-cta, main .matter-cta-row, main");
+    if (end && "IntersectionObserver" in window) {
+      const sentinel = document.createElement("span");
+      sentinel.setAttribute("aria-hidden", "true");
+      end.appendChild(sentinel);
+      const io = new IntersectionObserver(function (es) {
+        if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); track("read_end", m ? { caseId: m[1] } : {}); }
+      });
+      io.observe(sentinel);
+    }
+  } catch (e) { /* never let tracking break the page */ }
 
   // Outbound clicks on sources and dockets, anywhere on the site.
   document.addEventListener("click", function (e) {

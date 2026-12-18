@@ -40,6 +40,13 @@ def window(report):
         "pageViews": report.get("pageViews"),
         "multiPageVisits": report.get("sessionsWithMoreThanOnePage"),
         "multiPageRate": round((report.get("sessionsWithMoreThanOnePage") or 0) / sessions, 4) if sessions else None,
+        # 2026-12-17: engaged = second page, matter panel, search or read to the end;
+        # returning visits counted from 2026-12-18 (js/track.js).
+        "engagedVisits": report.get("engagedVisits"),
+        "engagedRate": round((report.get("engagedVisits") or 0) / sessions, 4) if sessions and report.get("engagedVisits") is not None else None,
+        "returningVisits": report.get("returningVisits"),
+        "newTabContinuations": report.get("newTabContinuations"),
+        "reachedPageEnd": report.get("reachedPageEnd"),
         "funnel": report.get("funnel"),
         "signUps": report.get("signUps"),
         "follows": by_event.get("docket_follow", 0),
