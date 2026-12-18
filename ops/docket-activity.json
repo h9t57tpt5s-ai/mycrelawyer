@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T15:58:19+00:00",
+ "updatedAt": "2026-12-18T15:56:26+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 23,
  "errors": [],
@@ -48,6 +48,13 @@
   "63600354": {
    "entries": [
     {
+     "date": "2026-12-17",
+     "number": 147,
+     "text": "Transcript",
+     "url": "https://www.courtlistener.com/docket/63600354/147/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-10",
      "number": 145,
      "text": "Stipulation",
@@ -95,13 +102,6 @@
      "text": "Transcript Request",
      "url": "https://www.courtlistener.com/docket/63600354/140/industrial-park-center-llc-v-great-northern-insurance-company/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-18",
-     "number": 139,
-     "text": "Order AND ~Util - Set/Reset Deadlines/Hearings",
-     "url": "https://www.courtlistener.com/docket/63600354/139/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -111,10 +111,17 @@
    "docketNumber": "2:22-cv-01196",
    "dateTerminated": "2024-07-26",
    "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-   "lastEntryDate": "2026-12-10"
+   "lastEntryDate": "2026-12-17"
   },
   "66581116": {
    "entries": [
+    {
+     "date": "2026-12-17",
+     "number": 193,
+     "text": "Amend/Correct",
+     "url": "https://www.courtlistener.com/docket/66581116/193/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-16",
      "number": 192,
@@ -163,13 +170,6 @@
      "text": "Memorandum Opinion and Order",
      "url": "https://www.courtlistener.com/docket/66581116/186/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": true
-    },
-    {
-     "date": "2026-11-20",
-     "number": 185,
-     "text": "Response in Opposition to Motion",
-     "url": "https://www.courtlistener.com/docket/66581116/185/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -179,7 +179,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-17"
   },
   "66730007": {
    "entries": [
@@ -324,6 +324,13 @@
   "69018926": {
    "entries": [
     {
+     "date": "2026-12-17",
+     "number": 68,
+     "text": "Response in Opposition to Motion",
+     "url": "https://www.courtlistener.com/docket/69018926/68/are-east-river-science-park-llc-v-new-york-city-health-and-hospitals/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-14",
      "number": 67,
      "text": "Conference AND Leave to File Document",
@@ -338,7 +345,7 @@
    "docketNumber": "1:24-cv-05956",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69018926/are-east-river-science-park-llc-v-new-york-city-health-and-hospitals/",
-   "lastEntryDate": "2026-12-14"
+   "lastEntryDate": "2026-12-17"
   },
   "69074245": {
    "entries": [
@@ -1038,6 +1045,13 @@
   "72309125": {
    "entries": [
     {
+     "date": "2026-12-17",
+     "number": 20,
+     "text": "Transcript - Notice of Filing of Official Transcript",
+     "url": "https://www.courtlistener.com/docket/72309125/20/port-of-tacoma-v-pq-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-24",
      "number": 19,
      "text": "2 - Minute Order",
@@ -1080,7 +1094,7 @@
    "docketNumber": "3:26-cv-05162",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/72309125/port-of-tacoma-v-pq-llc/",
-   "lastEntryDate": "2026-11-24"
+   "lastEntryDate": "2026-12-17"
   },
   "72333596": {
    "entries": [],
@@ -1468,6 +1482,13 @@
   "73684397": {
    "entries": [
     {
+     "date": "2026-12-17",
+     "number": 27,
+     "text": "Memo Endorsement",
+     "url": "https://www.courtlistener.com/docket/73684397/27/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-16",
      "number": 26,
      "text": "Letter",
@@ -1515,13 +1536,6 @@
      "text": "Certificate of Service Complaints",
      "url": "https://www.courtlistener.com/docket/73684397/20/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-05",
-     "number": 19,
-     "text": "Rule 7.1 Corporate Disclosure Statement",
-     "url": "https://www.courtlistener.com/docket/73684397/19/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1531,7 +1545,7 @@
    "docketNumber": "1:26-cv-06435",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73684397/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-17"
   },
   "73687065": {
    "entries": [
