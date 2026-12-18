@@ -17355,6 +17355,44 @@ const RELAW_DATA = {
         { when: "July 14, 2025", label: "Supreme Court, New York County order denying the landlord's summary judgment motion is entered" },
         { when: "December 17, 2026", label: "First Department reverses, dismisses the complaint and remands for a determination of the landlord's attorneys' fees and costs", current: true }
       ]
+    },
+    {
+      id: "live-515",
+      seoTitle: "Orange County NC Data Center Moratorium: Terra Equity Sues",
+      seoDescription: "Terra Equity I LLC sued Orange County, N.C., in Superior Court to void the county's 12-month data center moratorium over its project near Hillsborough, citing over $12 million invested.",
+      property: {"name": null, "address": null, "city": "Hillsborough", "state": "NC"},
+      addedDate: "2026-12-18",
+      title: "Terra Equity I LLC v. Orange County, N.C.: Developer Asks Superior Court to Void County's 12-Month Data Center Moratorium Over Its Hillsborough-Area Project",
+      brief: "Terra Equity I LLC sued Orange County, N.C., in Superior Court to have the county's 12-month data center moratorium declared void, saying it has invested over $12 million in a project near Hillsborough. The county received the complaint Dec. 15.",
+      category: "zoning-land-use",
+      status: "pending",
+      date: "2026-12-15",
+      jurisdiction: "Orange County Superior Court, North Carolina",
+      state: "NC",
+      amount: "Declaratory relief, damages and attorney fees; over $12 million alleged invested",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/2nd-developer-sues-triangle-county-145440491.html",
+      propertyType: "Data Center",
+      summary: "The News & Observer, in a story published Dec. 17, 2026, reported that Terra Equity I LLC, a second Triangle-area developer, is challenging Orange County's data center moratorium in a lawsuit filed the week before in Orange County Superior Court. It asks a judge to declare the moratorium illegal and void. The paper gave no filing day; the entry is dated Dec. 15, when the county received the complaint.",
+      significance: "The suit is a developer's challenge to a county's 12-month moratorium on large-scale data centers, brought after the county enacted the moratorium in April. Owners and developers with data center plans in counties that have adopted pauses can see here how one developer is contesting a moratorium in court.",
+      body: [
+        "The News & Observer reported on Dec. 17, 2026 that Terra Equity I LLC has sued Orange County, North Carolina, in Orange County Superior Court over plans for data center buildings near Hillsborough. The paper said the lawsuit was filed the previous week and gave no filing day. The suit asks a Superior Court judge to declare the county's data center moratorium \"illegal and void.\" The county's commissioners enacted a 12-month moratorium on large-scale data centers in April, the paper reported. The suit also seeks damages and attorney fees, according to the paper.",
+        "According to the lawsuit as the paper described it, the company has invested over $12 million in the project.",
+        "The paper reported that the county received a copy of the complaint on Tuesday (Dec. 15, 2026) and had not finished reviewing it."
+      ],
+      tags: ["data center", "moratorium", "orange county", "north carolina", "zoning"],
+      parties: [
+        { name: "Terra Equity I LLC", role: "Plaintiff" },
+        { name: "Orange County", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "April 2026", label: "Orange County commissioners enact a 12-month moratorium on large-scale data centers, as reported by the News & Observer" },
+        { when: "Week of December 7, 2026 (filing day not reported)", label: "Terra Equity I LLC files suit in Orange County Superior Court, per the News & Observer's Dec. 17 story" },
+        { when: "December 15, 2026", label: "County receives a copy of the complaint, per the News & Observer", current: true },
+        { when: "December 17, 2026", label: "News & Observer reports the suit" }
+      ]
     }
   ],
 

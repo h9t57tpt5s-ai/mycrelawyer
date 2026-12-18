@@ -1763,6 +1763,22 @@
      "https://storage.courtlistener.com/html/2026/12/17/sylvan_hosp.ity_group_inc._v._st._giles_hotel_llc.html"
     ]
    }
+  },
+  "live-515": {
+   "verifiedOn": "2026-12-18",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/2nd-developer-sues-triangle-county-145440491.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/2nd-developer-sues-triangle-county-145440491.html"
+   ],
+   "quotes": 6,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/2nd-developer-sues-triangle-county-145440491.html"
+    ]
+   }
   }
  }
 }
