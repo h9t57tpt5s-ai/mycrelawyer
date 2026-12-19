@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:56:26+00:00",
+ "updatedAt": "2026-12-19T15:07:17+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 23,
  "errors": [],
@@ -48,6 +48,27 @@
   "63600354": {
    "entries": [
     {
+     "date": "2026-12-18",
+     "number": 150,
+     "text": "Transcript Request",
+     "url": "https://www.courtlistener.com/docket/63600354/150/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-18",
+     "number": 148,
+     "text": "Transcript Request",
+     "url": "https://www.courtlistener.com/docket/63600354/148/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-18",
+     "number": null,
+     "text": "Notice of Deficiency re Transcript Request",
+     "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-17",
      "number": 147,
      "text": "Transcript",
@@ -81,27 +102,6 @@
      "text": "Summary Judgment",
      "url": "https://www.courtlistener.com/docket/63600354/143/industrial-park-center-llc-v-great-northern-insurance-company/",
      "ruling": true
-    },
-    {
-     "date": "2026-12-08",
-     "number": 142,
-     "text": "Order on Motion for Leave to File Excess Pages",
-     "url": "https://www.courtlistener.com/docket/63600354/142/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-08",
-     "number": 141,
-     "text": "File Excess Pages",
-     "url": "https://www.courtlistener.com/docket/63600354/141/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-25",
-     "number": 140,
-     "text": "Transcript Request",
-     "url": "https://www.courtlistener.com/docket/63600354/140/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -111,7 +111,7 @@
    "docketNumber": "2:22-cv-01196",
    "dateTerminated": "2024-07-26",
    "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-   "lastEntryDate": "2026-12-17"
+   "lastEntryDate": "2026-12-18"
   },
   "66581116": {
    "entries": [
@@ -262,7 +262,15 @@
    "lastEntryDate": null
   },
   "68291241": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-18",
+     "number": 109,
+     "text": "Notice (Other)",
+     "url": "https://www.courtlistener.com/docket/68291241/109/sheetz-inc-v-city-of-centerville-oh/",
+     "ruling": false
+    }
+   ],
    "caseIds": [
     "live-171"
    ],
@@ -270,7 +278,7 @@
    "docketNumber": "3:24-cv-00059",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/68291241/sheetz-inc-v-city-of-centerville-oh/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-18"
   },
   "68292730": {
    "entries": [],
@@ -994,6 +1002,13 @@
   "72081019": {
    "entries": [
     {
+     "date": "2026-12-18",
+     "number": 57,
+     "text": "Status Report",
+     "url": "https://www.courtlistener.com/docket/72081019/57/solera-multifamily-llc-v-tegethoff/",
+     "ruling": false
+    },
+    {
      "date": "2026-09-22",
      "number": 56,
      "text": "Order on Motion to Dismiss Case AND Order on Motion to Stay AND Order on Motion to Stay",
@@ -1029,7 +1044,7 @@
    "docketNumber": "4:25-cv-01877",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/72081019/solera-multifamily-llc-v-tegethoff/",
-   "lastEntryDate": "2026-09-22"
+   "lastEntryDate": "2026-12-18"
   },
   "72225132": {
    "entries": [],
@@ -1550,6 +1565,13 @@
   "73687065": {
    "entries": [
     {
+     "date": "2026-12-18",
+     "number": 40,
+     "text": "Extension of Time to File",
+     "url": "https://www.courtlistener.com/docket/73687065/40/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-16",
      "number": null,
      "text": "Order on Motion for Extension of Time to File",
@@ -1597,13 +1619,6 @@
      "text": "Strike",
      "url": "https://www.courtlistener.com/docket/73687065/33/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-24",
-     "number": 32,
-     "text": "Notice of Lead Counsel Designation",
-     "url": "https://www.courtlistener.com/docket/73687065/32/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1613,10 +1628,17 @@
    "docketNumber": "8:26-cv-02186",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-18"
   },
   "73737749": {
    "entries": [
+    {
+     "date": "2026-12-18",
+     "number": 17,
+     "text": "Reply to Response to Motion",
+     "url": "https://www.courtlistener.com/docket/73737749/17/wixom-industrial-one-llc-v-wixom-city-of/",
+     "ruling": false
+    },
     {
      "date": "2026-12-10",
      "number": 15,
@@ -1639,7 +1661,7 @@
    "docketNumber": "2:26-cv-12754",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73737749/wixom-industrial-one-llc-v-wixom-city-of/",
-   "lastEntryDate": "2026-12-10"
+   "lastEntryDate": "2026-12-18"
   },
   "73738334": {
    "entries": [
@@ -2402,6 +2424,13 @@
   "75029856": {
    "entries": [
     {
+     "date": "2026-12-18",
+     "number": null,
+     "text": "Order on Motion for Admission Pro Hac Vice",
+     "url": "https://www.courtlistener.com/docket/75029856/pmc-property-group-inc-v-apogee-enterprises-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-16",
      "number": null,
      "text": "Order on Motion for Admission Pro Hac Vice",
@@ -2416,10 +2445,24 @@
    "docketNumber": "0:26-cv-04642",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75029856/pmc-property-group-inc-v-apogee-enterprises-inc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-18"
   },
   "75047315": {
    "entries": [
+    {
+     "date": "2026-12-18",
+     "number": 142,
+     "text": "Motion to Appear pro hac vice (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/142/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-18",
+     "number": 141,
+     "text": "Motion to Appear pro hac vice (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/141/zom-holding-inc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-16",
      "number": 140,
@@ -2461,20 +2504,6 @@
      "text": "BNC Certificate of Mailing - PDF Document",
      "url": "https://www.courtlistener.com/docket/75047315/135/zom-holding-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-09",
-     "number": 134,
-     "text": "Order on Application to Employ/Retain",
-     "url": "https://www.courtlistener.com/docket/75047315/134/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-09",
-     "number": 133,
-     "text": "Order on Application to Employ/Retain",
-     "url": "https://www.courtlistener.com/docket/75047315/133/zom-holding-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2484,7 +2513,7 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-18"
   },
   "75308949": {
    "entries": [
