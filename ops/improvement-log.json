@@ -2753,7 +2753,15 @@
         "date": "2026-12-05"
       },
       "checkAfter": "2026-12-19",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-19",
+        "value": {
+          "visits7": 1164,
+          "googleLandings7": 234
+        },
+        "note": "visits7 549->1164 (+112%) clears the mechanical threshold and visits28 also rose (1685->2864), but the move is not attributable to this change: the specific channels Article+BreadcrumbList schema should affect (google.com landings 229->234, utm:chatgpt.com 63->72) are both essentially flat over the same window, while direct-or-unknown landings alone explain almost the entire rise (222->813), starting around 2026-12-10/11 -- after several other concurrent traffic/conversion changes (imp-117, imp-134, imp-137, imp-141, imp-142) landed, not after imp-113 (2026-12-05). None of the 19 pages appear in last7Days/last28Days topPages."
+      }
     },
     {
       "id": "imp-114",
@@ -3070,7 +3078,12 @@
       "window": "7-day",
       "baseline": 7,
       "checkAfter": "2026-12-19",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-19",
+        "value": 5,
+        "note": "calculatorViews7 baseline 7 (2026-12-12) is 5 today, a -29% move that clears the mechanical 25% threshold in the hurt direction, but the 28-day trend does not confirm a decline: toolViews[case-valuation] over last28Days held flat-to-up the whole window (17 on 2026-12-12/13, 18 by 2026-12-17/18), and the daily 7-day series itself was 8/8/10/10/8/5 after this change shipped -- one low day, not a sustained drop. Several other calculator-track changes (imp-115, imp-143) are also open on this same metric."
+      }
     },
     {
       "id": "imp-130",
@@ -3354,7 +3367,9 @@
       "track": "calculator",
       "title": "case-valuation.html: add WebApplication + BreadcrumbList JSON-LD (the tool page itself had zero structured data)",
       "why": "calculator is the goal furthest behind (gap 0.566, behind on finalRangeHitRate and calculatorViews7=8 vs target 50) and was eligible to pick (not touched in the last 2 log entries, imp-141 conversion/imp-142 traffic). finalRangeHitRate needs a paid backtest run and Jeff's review of the 2026-11-19 ops/calculator-proposals.md decision summary -- not something this routine can move. calculatorViews7 has had a CTA added to nearly every high-traffic page already (imp-008/014/044/059/073/089/126), each judged 'no clear effect,' so another CTA placement wasn't a fresh lever. Checked whether a fresh v4.4.2-specific backtest analysis was possible instead (the live ANALYSIS_VERSION, while every published stat and prior analysis in calculator-proposals.md is v4.3/v4.5/v6/v6.1) -- ruled out: case_valuation_project/backtest/results-v4.4.2/ has only 1 saved case, too small to analyze and no paid run is allowed. Found instead that case-valuation.html has no JSON-LD at all, unlike the 4 calculator explainer pages (imp-102 gave those Article+BreadcrumbList) and the 8 per-category value pages (build_value_pages.ts already adds Article+BreadcrumbList there). As a tool, not an article, the correct type is WebApplication, not Article. Reused the page's own already-published meta description text verbatim (no new claim, no price/offer field, nothing about FREE_MODE or billing).",
-      "files": ["case-valuation.html"],
+      "files": [
+        "case-valuation.html"
+      ],
       "commit": "857b783",
       "metric": "ops/metrics/goals.json goals.calculator.metrics.calculatorViews7 (weak proxy: a structured-data/rich-result change is a Google-indexing lever, not a visible on-page CTA, so the more direct check is whether case-valuation.html starts appearing in last7Days.topPages/landingReferrers or search-console-style rich-result eligibility, neither of which this routine can check directly -- same caveat imp-113/imp-142 recorded for their own structured-data changes)",
       "window": "14 days (Google-dependent, per \"How to judge a change\")",
@@ -3364,6 +3379,27 @@
         "date": "2026-12-18"
       },
       "checkAfter": "2027-01-01",
+      "status": "watching"
+    },
+    {
+      "id": "imp-144",
+      "date": "2026-12-19",
+      "track": "conversion",
+      "title": "Move the newsletter form above the fold on bankruptcy-watch.html and lawsuit-watch.html (G48)",
+      "why": "Step 2: judged imp-113 (traffic) and imp-129 (calculator), both checkAfter today -- both no clear effect (see verdicts on those entries and today's playbook note). goal_scoreboard.py mostBehind [calculator, conversion, traffic, news]; calculator gap 0.596 (largest) but touched in the last 2 log entries (imp-142 traffic, imp-143 calculator), same for traffic -- per the last-2-runs tiebreak this left conversion, next in mostBehind order and not touched in the last 2 entries. Conversion's only behind metric is follows7, which G17 (reconfirmed twice) already found structurally blocked: js/auth.js (off-limits) requires a magic-link click to complete a follow, and only ~17% of matters have a confirmed docket to follow at all -- no safe new lever there. Checked every goal-relevant proven lever instead of a 4th overlapping newsletter/banner experiment: G13/G34/G36/G40/G42 already moved or added the newsletter-band/nl-inline form near the top of index.html, litigation.html, distress-radar.html, bank-cre-stress.html, alert-log.html, coverage.html, monitor.html, procurement.html and 51 builder-owned pages, after finding each one buried the form below content most visits never scroll to. bankruptcy-watch.html and lawsuit-watch.html (both load js/newsletter-form.js, both real-traffic pages -- bankruptcy-watch.html is in today's last7Days.topPages at 19 visits) were missed by every earlier sweep: their form sat after their entire filing list (2,145/2,299 and 1,629/1,783 lines down), the same buried shape already proven to matter elsewhere. Moved the identical, unmodified nl-inline form on both pages to right after the existing Case Value Calculator CTA card and before the filing-list section -- placement only, no copy/script/markup change, confirmed the list-regeneration markers (ch11:list:start/end, suit:list:start/end, owned by scripts/build_record_pages.ts) are untouched so a future prerender run cannot clobber this. Validated before committing: Python html.parser tag-balance check clean on both files; scripts/check_case_fields.py OK (430 matters); scripts/site_audit.py showed no regression (missingDescription 3 / staleFeeds 1 unchanged pre-existing gaps, everything else 0); git status --short showed only the two intended files, nothing under case_valuation_project/data/; reverted this run's own incidental goal_scoreboard.py regeneration of ops/metrics/goals.json before committing.",
+      "files": [
+        "bankruptcy-watch.html",
+        "lawsuit-watch.html"
+      ],
+      "commit": "7f9291f",
+      "metric": "ops/metrics/goals.json goals.conversion.metrics.newsletterSignups7 / signUps7 (weak proxy, flagged the same way as G36/G40: a joint effect with every other open newsletter-form watcher on the same sitewide metric, not separable to these two pages alone)",
+      "window": "7-day",
+      "baseline": {
+        "newsletterSignups7": 5,
+        "signUps7": 10,
+        "date": "2026-12-19"
+      },
+      "checkAfter": "2026-12-26",
       "status": "watching"
     }
   ]
