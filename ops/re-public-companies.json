@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T00:03:50+00:00",
+ "updatedAt": "2026-12-19T06:09:30+00:00",
  "about": "Listed companies filing under real estate SIC codes 6798, 6500, 6510, 6512, 6513, 6519, 6531, 6552, 7011 (EDGAR). Used to pick real estate companies out of press-release feeds.",
  "companies": [
   {
@@ -214,37 +214,31 @@
   },
   {
    "cik": 1232582,
-   "ticker": "AHT",
+   "ticker": "AHTDP",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
   {
    "cik": 1232582,
-   "ticker": "AHT-PD",
+   "ticker": "AHTFP",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
   {
    "cik": 1232582,
-   "ticker": "AHT-PF",
+   "ticker": "AHTGP",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
   {
    "cik": 1232582,
-   "ticker": "AHT-PG",
+   "ticker": "AHTHP",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
   {
    "cik": 1232582,
-   "ticker": "AHT-PH",
-   "name": "ASHFORD HOSPITALITY TRUST INC",
-   "sic": "6798"
-  },
-  {
-   "cik": 1232582,
-   "ticker": "AHT-PI",
+   "ticker": "AHTIP",
    "name": "ASHFORD HOSPITALITY TRUST INC",
    "sic": "6798"
   },
@@ -1367,12 +1361,6 @@
   {
    "cik": 1703644,
    "ticker": "GPMT",
-   "name": "Granite Point Mortgage Trust Inc.",
-   "sic": "6798"
-  },
-  {
-   "cik": 1703644,
-   "ticker": "GPMT-PA",
    "name": "Granite Point Mortgage Trust Inc.",
    "sic": "6798"
   },
@@ -2597,18 +2585,6 @@
   {
    "cik": 1951229,
    "ticker": "RITR",
-   "name": "Reitar Logtech Holdings Ltd",
-   "sic": "6510"
-  },
-  {
-   "cik": 1951229,
-   "ticker": "RITRD",
-   "name": "Reitar Logtech Holdings Ltd",
-   "sic": "6510"
-  },
-  {
-   "cik": 1951229,
-   "ticker": "RITRF",
    "name": "Reitar Logtech Holdings Ltd",
    "sic": "6510"
   },
