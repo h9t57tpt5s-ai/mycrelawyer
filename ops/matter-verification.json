@@ -1833,6 +1833,38 @@
      "https://storage.courtlistener.com/pdf/2026/12/18/bartella_food__beverage_inc._v._lofts_160_nashville_lp.pdf"
     ]
    }
+  },
+  "live-519": {
+   "verifiedOn": "2026-12-19",
+   "sourceUrl": "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/488d6879cffa9b28b3e7a9e7dad6328e86f9ddbff55aae48adc0e01a811842ac/download",
+   "urls": [
+    "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/488d6879cffa9b28b3e7a9e7dad6328e86f9ddbff55aae48adc0e01a811842ac/download"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/488d6879cffa9b28b3e7a9e7dad6328e86f9ddbff55aae48adc0e01a811842ac/download"
+    ]
+   }
+  },
+  "live-520": {
+   "verifiedOn": "2026-12-19",
+   "sourceUrl": "https://www.courts.ca.gov/opinions/documents/B351671.PDF",
+   "urls": [
+    "https://www.courts.ca.gov/opinions/documents/B351671.PDF"
+   ],
+   "quotes": 18,
+   "confirmedByChecker": 18,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courts.ca.gov/opinions/documents/B351671.PDF"
+    ]
+   }
   }
  }
 }

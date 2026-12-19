@@ -1,38 +1,4 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": [
-    {
-      "found": "2026-12-18",
-      "title": "Sylvan Hospitality Group, Inc. v. St. Giles Hotel, LLC (NY App. Div., 1st Dept., Dec. 17, 2026)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11449552/sylvan-hospitality-group-inc-v-st-giles-hotel-llc/",
-        "http://www.nycourts.gov/reporter/current/3dseries/2026/2026_07538.shtml"
-      ],
-      "why": "Primary source (full opinion text in ops/opinion-leads.json, key 11449552; a second scraped copy of the identical Dec. 17 ruling exists under key 11449127 with an OCR-garbled case name -- same opinion, same index no. 150582/22, same Appeal No. 7744, treat as one). The Appellate Division, First Department reversed denial of the landlord's (St. Giles Hotel, LLC) summary judgment and dismissed the hotel tenant's (Sylvan Hospitality Group, Inc.) breach-of-lease claim, remanding only for a determination of the landlord's attorneys' fees. Two independent grounds: (1) undisputed nonpayment of rent under 2019/2021 termination notices, and (2) the landlord's lease-section-22(a)(ii) right to terminate after a 2021 flood damaged the hotel and restaurant premises beyond 180-day repair, supported by an expert report the tenant did not rebut. Tenant's lost-profits damages claim also failed for lack of competent proof. Commercial hotel lease dispute between two business entities, fully explained by the opinion itself -- no further WebSearch needed to understand the case; the newsroom may still want to confirm the hotel's address/any secondary coverage.",
-      "eventDate": "2026-12-17"
-    },
-    {
-      "found": "2026-12-18",
-      "title": "Yellowstone County, Montana v. Kassi Solberg -- data-center ballot-initiative validity suit (summary judgment argued Dec. 4, 2026, ruling pending); related: FX Solutions/Rick Tabish v. Quantica Infrastructure (Broad Reach Power successor), Yellowstone County District Court, filed Jan. 9, 2026",
-      "urls": [
-        "https://montanafreepress.org/2026/12/04/data-center-ballot-initiative-gets-its-day-in-court/",
-        "https://montanafreepress.org/2026/10/07/yellowstone-county-sues-over-initiative-aimed-at-quantica-data-center/",
-        "https://dailymontanan.com/2026/08/15/yellowstone-county-data-center-ballot-initiative-stopped-by-courts/",
-        "https://www.kpax.com/news/montana-news/montana-businessman-sues-quantica-over-alleged-stolen-ai-data-center-deal",
-        "https://www.ktvh.com/news/montana-businessman-sues-quantica-over-alleged-stolen-ai-data-center-deal-in-broadview"
-      ],
-      "why": "Step 1B geographic-diversity pick -- Montana has only 1 tracked matter (an unrelated 2026 Superfund consent decree, live case re: Columbia Falls Aluminum). This is a genuinely active, multi-source-verified zoning/land-use fight over a major commercial data-center development near Broadview in Yellowstone County: Quantica Infrastructure (an AI data-center developer, alleged successor to Broad Reach Power/EnCap Investments) is defending its ~5,000-acre data-center project against a citizen ballot initiative requiring 2/3 voter approval for new data centers. Timeline: the county invalidated Kassi Solberg's first initiative version (Aug. 15, 2026 ruling); commissioners voted to sue over her revised version targeting the May 2027 ballot (filed/reported Oct. 7, 2026); Judge Ed Zink heard cross-motions for summary judgment Dec. 4, 2026 (14 days before this run) and said a written ruling was coming -- no ruling found yet as of this search. TWO CAVEATS FOR THE NEWSROOM: (1) the lead case in the active thread is captioned against an individual private citizen (Kassi Solberg) -- CLAUDE.md bars storing/alerting on individuals' names from court files, so if this is written up the matter/parties should likely be framed around the county and Quantica (the commercial party with the real property/zoning stake) rather than Solberg's name, or the piece should focus on the related Quantica/Tabish contract suit instead; (2) the separate, older FX Solutions/Rick Tabish v. Quantica contract dispute over the same Broadview land/power deal (filed Jan. 9, 2026, alleging Quantica reneged on a promised 300MW power allocation after Tabish sold it 430 acres for $5.5M) has NOT been confirmed as filed by the business entity FX Solutions, LLC vs. personally by Tabish -- verify the actual plaintiff of record before using it as the party name, and note it has had no reported court activity since the January filing (category would be zoning-land-use for the Solberg thread, lease-disputes/lending-foreclosure doesn't fit either Quantica thread well -- likely zoning-land-use for both).",
-      "eventDate": "2026-12-04"
-    },
-    {
-      "found": "2026-12-18",
-      "title": "Virgil Collins v. Carl R. Rice, Manchester Rentals, LLC, Manchester Shopping Center, LLC, and Hollin Construction, LLC (Ky. Ct. App., Dec. 18, 2026, to be published)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11450374/virgil-collins-v-carl-r-rice/",
-        "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/488d6879cffa9b28b3e7a9e7dad6328e86f9ddbff55aae48adc0e01a811842ac/download"
-      ],
-      "why": "Primary source (full opinion text in ops/opinion-leads.json, key 11450374; marked \"TO BE PUBLISHED\"). The Kentucky Court of Appeals affirmed summary judgment for a shopping center's owner/landlord (Manchester Shopping Center, LLC / Manchester Rentals, LLC), its hardware-store-and-car-wash tenant, and the landlord's snow-removal contractor (Hollin Construction, LLC) in a slip-and-fall suit by an individual plaintiff on black ice in the shopping center's parking lot, which occurred during a declared Kentucky winter-storm state of emergency on Christmas Eve 2022. Two independent grounds for affirmance stated in the opinion: (1) the plaintiff's presence at the closed car wash solely to use a coin-change machine during an extreme-cold state of emergency was not foreseeable; and (2) no breach was shown in any event -- the landlord supplied unlimited ice-melt salt to tenants, had hired Hollin Construction for parking-lot snow/ice remediation, Hollin had attempted treatment that proved ineffective only because of record extreme cold, and warning signage was posted at the icy area where the fall occurred. This is a genuine, citable commercial-real-estate premises-liability holding on how courts allocate snow/ice-removal liability among a shopping-center landlord, its tenant, and its snow-removal contractor during a declared weather emergency -- directly useful to CRE owners and property managers assessing their winter-storm liability exposure and contractor arrangements. Likely category: premises-liability; no dollar figure stated in the excerpt reviewed. IMPORTANT FOR THE NEWSROOM: do not name the injured plaintiff (Virgil Collins) or the individual tenant/car-wash operator (Carl R. Rice) per CLAUDE.md's bar on storing/alerting on individuals' names from court files -- follow the site's existing convention on premises-liability matters (e.g. live-115, live-116) of describing them generically (\"a customer,\" \"the car-wash tenant\") in both the narrative and the parties field, naming only the LLC defendants.",
-      "eventDate": "2026-12-18"
-    }
-  ]
+  "leads": []
 }

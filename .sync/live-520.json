@@ -1,0 +1,22 @@
+{
+ "id": "live-520",
+ "title": "SBH Real Estate Group v. 7th Avenue Village LP: Court of Appeal Revives Buyer's Claims Over Utility Work on Parcel in Escrow",
+ "category": "construction-defect",
+ "status": "ruling",
+ "date": "2026-12-18",
+ "jurisdiction": "California Court of Appeal, Second Appellate District",
+ "state": "CA",
+ "amount": "Unspecified damages",
+ "source": "live",
+ "source_url": "https://www.courts.ca.gov/opinions/documents/B351671.PDF",
+ "summary": "SBH Real Estate Group alleges that while it had a commercial parcel in escrow, the owners of the neighboring apartment project entered the parcel without permission or permits and installed electrical infrastructure, leading SBH to cancel escrow. The Los Angeles County Superior Court sustained 7th Avenue's demurrer without leave to amend. On December 18, 2026, the California Court of Appeal reversed and directed the trial court to enter a new order overruling the demurrer.",
+ "significance": "The Court of Appeal held that a defendant can interfere with a contractual relationship even where its conduct causes the plaintiff to exercise a right to terminate the contract. It also held that the economic loss rule does not apply to negligence claims where the defendant damages property the plaintiff has contracted to purchase and has an equitable interest in.",
+ "judge": null,
+ "tags": [
+  "tortious interference",
+  "economic loss rule",
+  "escrow",
+  "utility easement",
+  "demurrer"
+ ]
+}

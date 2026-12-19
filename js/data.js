@@ -17517,6 +17517,83 @@ const RELAW_DATA = {
         { when: "October 9, 2025", label: "Trial court denies motion to compel and declines to amend fee order" },
         { when: "December 18, 2026", label: "Tennessee Court of Appeals affirms", current: true }
       ]
+    },
+    {
+      id: "live-519",
+      seoTitle: "Manchester Shopping Center Ice Fall: Summary Judgment Affirmed",
+      seoDescription: "Kentucky Court of Appeals affirms summary judgment for Manchester Shopping Center, LLC, Hollin Construction, LLC and others in a black-ice car wash fall.",
+      addedDate: "2026-12-19",
+      title: "Manchester Shopping Center, LLC: Kentucky Court of Appeals Affirms Summary Judgment for Shopping Center Owners, Car Wash Operator and Snow Contractor in Black-Ice Fall",
+      brief: "The Kentucky Court of Appeals affirmed summary judgment for a shopping center's owners, the car wash operator and the shopping center's snow-removal contractor in a suit by a man who slipped on black ice at a closed car wash.",
+      category: "premises-liability",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "Kentucky Court of Appeals",
+      state: "KY",
+      amount: "Personal injury damages (amount not stated)",
+      source: "live",
+      sourceUrl: "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/488d6879cffa9b28b3e7a9e7dad6328e86f9ddbff55aae48adc0e01a811842ac/download",
+      propertyType: "Retail",
+      summary: "A man who slipped on black ice at a closed car wash at a shopping center on Christmas Eve 2022 sued the shopping center's owners, Manchester Shopping Center, LLC and Manchester Rentals, LLC, the car wash operator, and snow-removal contractor Hollin Construction, LLC. He claimed they negligently maintained the area where he fell. The Clay Circuit Court granted summary judgment to each defendant. In an opinion rendered December 18, 2026 and designated for publication, the Kentucky Court of Appeals affirmed.",
+      significance: "The Court of Appeals held that the shopping center's owners and the car wash operator did all that was reasonable, because the car wash was closed for the weather, warning signs were posted and attempts to melt the ice were futile in the extreme cold. It held that Hollin Construction, LLC owed the plaintiff no direct duty, because it did not own the lot, did not cause the black ice and had no duty to clear the concrete area where he fell.",
+      body: [
+        "The Kentucky Court of Appeals on December 18, 2026 affirmed the Clay Circuit Court's summary judgment in a suit by a man who slipped and fell on black ice at a closed car wash at a shopping center on Christmas Eve 2022. The original complaint was filed in August 2023. An amended complaint filed September 19, 2023 added the shopping center's owners, Manchester Shopping Center, LLC and Manchester Rentals, LLC, and a second amended complaint filed November 22, 2023 added the shopping center's snow-removal contractor, Hollin Construction, LLC. The plaintiff claimed the defendants negligently maintained the area where he fell. After a summary-judgment hearing in April 2025, the circuit court granted each defendant's motion. It found that salt was not melting the ice and that none of the defendants undertook any efforts to clear the area where the fall occurred that would have made it safer or worse than it naturally was. On the plaintiff's motion to alter, amend or vacate, the circuit court found his temperature evidence was not truly newly discovered; it granted the motion in part only to make a specific finding on whether Hollin Construction assumed a duty, and found that it assumed no duty on this occasion.",
+        "The Court of Appeals, in an opinion by Judge Easton, held that the plaintiff was a licensee. A licensee is owed a duty not to be knowingly allowed onto a hidden peril and not to be harmed willfully or wantonly. The court added that even if he had been an invitee, no defendant would be liable. It agreed that the shopping center never gave up control of its parking lots, but said the fall happened in the car wash area itself, not the parking lot. The court held that Hollin Construction owed the plaintiff no direct duty: it did not own the lot, it did not cause the black ice, and the court found no grounds for holding a contractor liable for failing to remove snow and ice from a lot someone else owns. The plaintiff had argued that the contractor should have treated the spot where he fell. The court said salt alone may not have worked in those temperatures.",
+        "As for breach, the court held that the shopping center and the car wash operator did all that was reasonable. The car wash was closed because of the weather. Warning signs cautioned customers about icy or slippery conditions. The shopping center had hired Hollin Construction to treat its parking lot, but attempts to melt the ice that day were futile in the extreme arctic temperatures. Ruling otherwise, the court wrote, \"would make the Appellees insurers rather than parties responsible for any proven negligence.\""
+      ],
+      tags: ["premises liability", "black ice", "snow removal", "shopping center", "kentucky"],
+      parties: [
+        { name: "Manchester Shopping Center, LLC", role: "Appellee / property owner" },
+        { name: "Manchester Rentals, LLC", role: "Appellee / property owner" },
+        { name: "Hollin Construction, LLC", role: "Appellee / snow-removal contractor" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 24, 2022", label: "Man slips and falls on black ice at the closed car wash (Christmas Eve 2022)" },
+        { when: "August 2023", label: "Original complaint filed" },
+        { when: "September 19, 2023", label: "Amended complaint names Manchester Shopping Center, LLC and Manchester Rentals, LLC" },
+        { when: "November 22, 2023", label: "Second amended complaint adds Hollin Construction, LLC" },
+        { when: "April 2025", label: "Clay Circuit Court hears the defendants' summary-judgment motions, which it later grants" },
+        { when: "December 18, 2026", label: "Kentucky Court of Appeals affirms summary judgment (to be published)", current: true }
+      ]
+    },
+    {
+      id: "live-520",
+      seoTitle: "SBH v. 7th Avenue Village: Court Revives Escrow Damage Suit",
+      seoDescription: "California Court of Appeal reverses dismissal of SBH Real Estate Group's suit against 7th Avenue Village LP over utility work on a parcel in escrow.",
+      addedDate: "2026-12-19",
+      title: "SBH Real Estate Group v. 7th Avenue Village LP: Court of Appeal Revives Buyer's Claims Over Utility Work on Parcel in Escrow",
+      brief: "The California Court of Appeal revived SBH Real Estate Group's interference and negligence claims against neighboring apartment developer 7th Avenue Village LP over utility work it allegedly did on a parcel SBH had in escrow.",
+      category: "construction-defect",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "California Court of Appeal, Second Appellate District",
+      state: "CA",
+      amount: "Unspecified damages",
+      source: "live",
+      sourceUrl: "https://www.courts.ca.gov/opinions/documents/B351671.PDF",
+      summary: "SBH Real Estate Group alleges that while it had a commercial parcel in escrow, the owners of the neighboring apartment project entered the parcel without permission or permits and installed electrical infrastructure, leading SBH to cancel escrow. The Los Angeles County Superior Court sustained 7th Avenue's demurrer without leave to amend. On December 18, 2026, the California Court of Appeal reversed and directed the trial court to enter a new order overruling the demurrer.",
+      significance: "The Court of Appeal held that a defendant can interfere with a contractual relationship even where its conduct causes the plaintiff to exercise a right to terminate the contract. It also held that the economic loss rule does not apply to negligence claims where the defendant damages property the plaintiff has contracted to purchase and has an equitable interest in.",
+      body: [
+        "According to the complaint as described by the Court of Appeal, SBH Real Estate Group entered into a written contract in November 2024 to buy a parcel of commercial property next to land where 7th Avenue Village LP and 7th Ave MGP, LLC (together, 7th Avenue) were working on a new apartment project. SBH alleges that during escrow 7th Avenue asked SBH and the sellers to expand existing utility easements for electrical work, and they refused. SBH alleges that in early January 2025, a few days before escrow was to close, 7th Avenue entered the property, dug a trench and placed a concrete utility vault without permission or permits, and that the work went beyond the easements. According to the complaint, SBH found the work on January 8, 2025, and 7th Avenue refused its demand to stop and repair the damage. 7th Avenue said it had legal authority for the work and was doing it at the utility company's request under the existing easements. SBH alleges the utility company never authorized it. SBH says it then canceled escrow and lost what it called a \"multi-million dollar development opportunity\" with a multinational coffee-house chain that wanted to lease the property.",
+        "SBH filed suit in February 2025 against 7th Avenue and several other defendants, and ultimately asserted claims for intentional interference with contractual relations, negligent interference with prospective economic advantage, and negligence. 7th Avenue demurred. It argued that SBH chose on its own to terminate the purchase agreement and that 7th Avenue owed SBH no duty of care. The Los Angeles County Superior Court sustained the demurrer to SBH's third amended complaint without leave to amend, and SBH appealed the order of dismissal.",
+        "On December 18, 2026, the California Court of Appeal, Second Appellate District, reversed the judgment in an opinion by Justice Segal. The court held that a defendant can interfere with a contract even where its conduct causes the plaintiff to exercise a right to terminate. It also held that the economic loss rule does not bar negligence claims where the defendant damages property the plaintiff has contracted to buy and holds an equitable interest in. It found SBH's allegations of a future economic benefit sufficient. It directed the trial court to vacate its order and enter a new order overruling the demurrer, and it awarded SBH its costs on appeal."
+      ],
+      tags: ["tortious interference", "economic loss rule", "escrow", "utility easement", "demurrer"],
+      parties: [
+        { name: "SBH Real Estate Group", role: "Plaintiff/Appellant" },
+        { name: "7th Avenue Village LP", role: "Defendant/Respondent" },
+        { name: "7th Ave MGP, LLC", role: "Defendant/Respondent" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 2024", label: "SBH enters into contract to buy the parcel (as alleged)" },
+        { when: "January 8, 2025", label: "SBH discovers 7th Avenue's electrical work on the parcel (as alleged)" },
+        { when: "February 2025", label: "SBH files suit against 7th Avenue and several other defendants" },
+        { when: "December 18, 2026", label: "Court of Appeal reverses and directs trial court to overrule the demurrer", current: true }
+      ]
     }
   ],
 
