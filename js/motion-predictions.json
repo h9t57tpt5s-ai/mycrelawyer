@@ -1,5 +1,12 @@
 {
  "note": "Predictions made after both sides filed, before the court ruled; scored when the order is entered. Probabilities come from fixed strength bands, set in code.",
  "predictions": [],
- "summary": {"predictions": 0, "open": 0, "scored": 0, "hits": 0, "brier": null}
+ "summary": {
+  "predictions": 0,
+  "open": 0,
+  "scored": 0,
+  "hits": 0,
+  "brier": null
+ },
+ "updatedAt": "2026-12-19T20:20:10Z"
 }
