@@ -1,0 +1,47 @@
+name: Find fully briefed motions
+
+# Runs scripts/find_briefed_motions.py: pending motions (dismiss, summary
+# judgment, injunction, remand, arbitration, receiver) in tracked federal
+# cases where the opposition is on file and the court has not ruled. The
+# prediction scoreboard predicts these from both sides' briefs and scores
+# them when the court rules. Budget 30 CourtListener requests from the
+# token's 125/day; it runs at midday, after the morning docket and
+# surveillance jobs.
+
+on:
+  schedule:
+    - cron: "17 17 * * 1,4" # Mon and Thu ~11am Central
+  workflow_dispatch:
+
+permissions:
+  contents: write # commits ops/briefed-motions.json
+
+concurrency:
+  group: briefed-motions
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Find briefed motions
+        env:
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+        run: python3 -u scripts/find_briefed_motions.py --budget 30
+      - name: Commit the list
+        run: |
+          git add ops/briefed-motions.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "credocket-docket-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Briefed motions: record pending fully briefed motions"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then ok=1; break; fi
+            sleep $((i * 10))
+          done
+          [ "$ok" = 1 ]
