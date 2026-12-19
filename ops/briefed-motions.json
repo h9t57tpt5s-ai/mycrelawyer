@@ -1,0 +1,17 @@
+{
+ "updatedAt": "2026-12-19T00:09:34Z",
+ "note": "Pending motions with an opposition filed and no order yet, in tracked federal cases (CourtListener RECAP). bothPdfs: the motion and opposition are free to read.",
+ "docketsChecked": 241,
+ "requestsUsed": 30,
+ "errors": [
+  "63136467..: 'list' object has no attribute 'get'",
+  "71982156..: 'list' object has no attribute 'get'",
+  "73738334..: 'list' object has no attribute 'get'",
+  "74810397..: 'list' object has no attribute 'get'",
+  "74861790..: 'list' object has no attribute 'get'",
+  "74935610..: 'list' object has no attribute 'get'",
+  "74967305..: 'list' object has no attribute 'get'",
+  "75010384..: CourtListener request budget used up"
+ ],
+ "motions": []
+}
