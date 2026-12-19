@@ -32,9 +32,10 @@ import os
 import pathlib
 import re
 import sys
+import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from track_dockets import Client, BATCH, DOCKET_RE  # noqa: E402
+from track_dockets import API, BATCH, Client  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "ops" / "briefed-motions.json"
@@ -142,16 +143,16 @@ def main():
         chunk = ids[i:i + BATCH]
         q = f"docket_id:({' OR '.join(chunk)}) AND entry_date_filed:[{since} TO *] AND {KEYWORDS}"
         try:
-            res = cl.search({"type": "rd", "q": q, "order_by": "entry_date_filed desc"})
-            pages = 1
-            while True:
+            # Client.get directly, at most 2 pages per chunk: Client.search
+            # pages to the end and would spend the whole budget on one chunk.
+            url = API + "?" + urllib.parse.urlencode({"type": "rd", "q": q, "order_by": "entry_date_filed desc"})
+            for _ in range(2):
+                res = cl.get(url)
                 for d in res.get("results", []):
                     by_docket.setdefault(str(d.get("docket_id")), []).append(d)
-                nxt = res.get("next")
-                if not nxt or pages >= 2:
+                url = res.get("next")
+                if not url:
                     break
-                res = cl.get(nxt)
-                pages += 1
         except Exception as e:  # keep what we have
             errors.append(f"{chunk[0]}..: {e}"[:200])
             if "budget" in str(e):
