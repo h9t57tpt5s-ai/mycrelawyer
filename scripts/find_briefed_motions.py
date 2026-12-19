@@ -39,6 +39,7 @@ from track_dockets import API, BATCH, Client  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "ops" / "briefed-motions.json"
+PREDICTIONS = ROOT / "js" / "motion-predictions.json"
 SOURCES = [ROOT / "ops" / "docket-activity.json", ROOT / "ops" / "suit-activity.json"]
 STORAGE = "https://storage.courtlistener.com/"
 SITE = "https://www.courtlistener.com"
@@ -142,6 +143,23 @@ def main():
     since = (dt.date.today() - dt.timedelta(days=a.days)).isoformat()
     by_docket, errors = {}, []
     ids = sorted(dockets)
+    # Stage 0 (first, so scoring never waits): for every open prediction, any
+    # order, opinion, withdrawal or recommendation filed since the motion.
+    orders = {}
+    preds = json.loads(PREDICTIONS.read_text()).get("predictions", []) if PREDICTIONS.exists() else []
+    for p in [p for p in preds if not p.get("resolved")]:
+        n = p["motion"]["entry"]
+        q = (f"docket_id:{p['docketId']} AND entry_date_filed:[{p['motion']['date']} TO *] AND "
+             "(order OR opinion OR judgment OR withdraw OR withdrawn OR moot OR recommendation OR dismissed OR granted OR denied)")
+        try:
+            res = cl.get(API + "?" + urllib.parse.urlencode({"type": "rd", "q": q, "order_by": "entry_date_filed asc"}))
+            hits = [d for d in res.get("results", []) if (d.get("entry_number") or 0) > n and not d.get("attachment_number")
+                    and ORDER.search(text_of(d)[:80]) and (n in refs(text_of(d)) or kind_of(text_of(d)) == p["kind"])]
+            orders[p["id"]] = [short(d) for d in hits]
+        except Exception as e:
+            errors.append(f"orders {p['id']}: {e}"[:200])
+            if "budget" in str(e):
+                break
     # Stage 1: oppositions and responses filed in the window (few per docket,
     # so one page per chunk of 20 dockets covers them).
     opps = []
@@ -196,7 +214,7 @@ def main():
     found.sort(key=lambda c: c["motion"]["date"], reverse=True)
     out = {"updatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "note": "Pending motions with an opposition filed and no order yet, in tracked federal cases (CourtListener RECAP). bothPdfs: the motion and opposition are free to read.",
-           "docketsChecked": len(ids), "requestsUsed": a.budget - cl.remaining, "errors": errors, "motions": found}
+           "docketsChecked": len(ids), "orders": orders, "requestsUsed": a.budget - cl.remaining, "errors": errors, "motions": found}
     print(f"{len(found)} briefed motions ({sum(c['bothPdfs'] for c in found)} with both PDFs) in {len(ids)} dockets; {out['requestsUsed']} requests; {len(errors)} errors")
     if not a.dry_run:
         OUT.write_text(json.dumps(out, indent=1) + "\n")

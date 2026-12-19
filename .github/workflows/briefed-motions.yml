@@ -44,9 +44,13 @@ jobs:
           else
             python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget || '20' }}"
           fi
+      - name: Score open predictions against new orders
+        if: ${{ github.event.inputs.dump == '' || github.event.inputs.dump == '0' }}
+        run: python3 scripts/score_motion_predictions.py
       - name: Commit the list
         run: |
           git add ops/briefed-motions.json
+          git add js/motion-predictions.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           git config user.name "credocket-docket-bot"
           git config user.email "actions@users.noreply.github.com"

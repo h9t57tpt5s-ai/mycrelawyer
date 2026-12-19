@@ -1914,3 +1914,22 @@ h3, .h3 {
 /* Calculator cue on write-ups (2026-12-18) */
 .matter-calc-cue { margin: 10px 0 4px; font-size: 13.5px; color: var(--text-secondary); }
 .matter-calc-cue a { color: var(--accent-deep); font-weight: 600; }
+
+/* Ruling predictions scoreboard (2026-12-18) */
+.rp-stats { display: flex; flex-wrap: wrap; gap: 14px 36px; margin-top: 26px; }
+.rp-stat-v { font-family: var(--font-display, inherit); font-size: 1.7rem; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
+.rp-stat-l { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
+.rp-card { padding: 22px 24px; margin-bottom: 16px; }
+.rp-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.rp-title { font-size: 1.15rem; margin: 8px 0 10px; line-height: 1.35; }
+.rp-call { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; }
+.rp-call-label { font-weight: 700; color: var(--text-primary); }
+.rp-p { font-size: 13.5px; color: var(--text-secondary); }
+.rp-summary { margin: 10px 0 8px; font-size: 14.5px; line-height: 1.6; }
+.rp-points { margin: 0 0 10px; padding-left: 0; list-style: none; font-size: 13.5px; line-height: 1.6; color: var(--text-secondary); }
+.rp-points li { margin-bottom: 6px; }
+.rp-side { display: inline-block; min-width: 82px; font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+.rp-foot { font-size: 12.5px; color: var(--text-muted); }
+.rp-result { margin-top: 12px; padding: 10px 12px; border-radius: 10px; font-size: 13.5px; background: var(--surface); border: 1px solid var(--border); }
+.rp-result.is-hit { border-color: color-mix(in srgb, #1f9d55 45%, transparent); }
+.rp-result.is-miss { border-color: color-mix(in srgb, #c0392b 45%, transparent); }
