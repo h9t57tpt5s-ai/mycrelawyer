@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:50:54Z",
+  "generated": "2026-12-19T16:08:08Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -31,7 +31,8 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFACBS"
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFACBS",
+      "stale": true
     },
     {
       "id": "fred-drcrelexft100s",
@@ -62,7 +63,8 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFT100S"
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFT100S",
+      "stale": true
     },
     {
       "id": "fred-drcrelexfobs",
@@ -93,7 +95,8 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFOBS"
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFOBS",
+      "stale": true
     },
     {
       "id": "fred-corcrexfacbs",
@@ -124,7 +127,8 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CORCREXFACBS"
+      "sourceUrl": "https://fred.stlouisfed.org/series/CORCREXFACBS",
+      "stale": true
     },
     {
       "id": "fred-creacbw027sbog",
@@ -153,7 +157,8 @@
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CREACBW027SBOG"
+      "sourceUrl": "https://fred.stlouisfed.org/series/CREACBW027SBOG",
+      "stale": true
     },
     {
       "id": "fred-cldacbw027sbog",
@@ -182,7 +187,8 @@
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CLDACBW027SBOG"
+      "sourceUrl": "https://fred.stlouisfed.org/series/CLDACBW027SBOG",
+      "stale": true
     },
     {
       "id": "fred-smpacbw027sbog",
@@ -211,7 +217,8 @@
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SMPACBW027SBOG"
+      "sourceUrl": "https://fred.stlouisfed.org/series/SMPACBW027SBOG",
+      "stale": true
     },
     {
       "id": "fred-snfacbw027sbog",
@@ -240,7 +247,8 @@
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SNFACBW027SBOG"
+      "sourceUrl": "https://fred.stlouisfed.org/series/SNFACBW027SBOG",
+      "stale": true
     },
     {
       "id": "fred-sublpdrcsn",
@@ -271,7 +279,8 @@
         }
       ],
       "source": "Federal Reserve Board, Senior Loan Officer Opinion Survey on Bank Lending Practices, via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSN"
+      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSN",
+      "stale": true
     },
     {
       "id": "fred-sublpdrcsm",
@@ -302,7 +311,8 @@
         }
       ],
       "source": "Federal Reserve Board, Senior Loan Officer Opinion Survey on Bank Lending Practices, via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSM"
+      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSM",
+      "stale": true
     },
     {
       "id": "fred-sublpdrcsc",
@@ -333,7 +343,8 @@
         }
       ],
       "source": "Federal Reserve Board, Senior Loan Officer Opinion Survey on Bank Lending Practices, via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSC"
+      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSC",
+      "stale": true
     },
     {
       "id": "fred-dgs10",
@@ -367,7 +378,8 @@
         }
       ],
       "source": "Federal Reserve Board, H.15 Selected Interest Rates, via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
+      "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
+      "stale": true
     },
     {
       "id": "fdic-noncurrent-cre-rate",
@@ -1389,5 +1401,18 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "FRED DRCRELEXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED DRCRELEXFT100S: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFT100S&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED DRCRELEXFOBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFOBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED CORCREXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORCREXFACBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED CREACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CREACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED CLDACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLDACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED SMPACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SMPACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED SNFACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNFACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSN: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSN&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSM: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSM&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSC: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSC&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
+    "FRED DGS10: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10: curl: (22) The requested URL returned error: 403"
+  ]
 }
