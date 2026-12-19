@@ -4,18 +4,18 @@ name: Find fully briefed motions
 # judgment, injunction, remand, arbitration, receiver) in tracked federal
 # cases where the opposition is on file and the court has not ruled. The
 # prediction scoreboard predicts these from both sides' briefs and scores
-# them when the court rules. Budget 30 CourtListener requests from the
-# token's 125/day; it runs at midday, after the morning docket and
-# surveillance jobs.
+# them when the court rules. Budget 20 CourtListener requests a day from
+# the token's 125/day: the other jobs use about 103 (docket activity ~23,
+# court-filings ingest 35 x 2, opinion leads ~5 x 2).
 
 on:
   schedule:
-    - cron: "17 17 * * 1,4" # Mon and Thu ~11am Central
+    - cron: "17 17 * * *" # daily ~11am Central
   workflow_dispatch:
     inputs:
       budget:
         description: CourtListener requests to spend
-        default: "30"
+        default: "20"
       dump:
         description: Print the court text of the first N filings per docket (0 = off; a test run commits nothing)
         default: "0"
@@ -42,7 +42,7 @@ jobs:
           if [ "${{ github.event.inputs.dump || '0' }}" != "0" ]; then
             python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget }}" --dump "${{ github.event.inputs.dump }}" --dry-run
           else
-            python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget || '30' }}"
+            python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget || '20' }}"
           fi
       - name: Commit the list
         run: |

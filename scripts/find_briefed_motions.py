@@ -22,7 +22,7 @@ Writes ops/briefed-motions.json. Only the court's own entry text and the
 docket's case name are kept (no filer or attorney names); the scoreboard
 shows the tracker matter's title, never an individual's name.
 
-  python3 scripts/find_briefed_motions.py [--days 180] [--budget 30] [--dry-run]
+  python3 scripts/find_briefed_motions.py [--days 180] [--budget 20] [--dry-run]
 """
 
 import argparse
@@ -52,6 +52,7 @@ KIND = [
     ("arbitration", re.compile(r"compel arbitration", re.I)),
     ("receiver", re.compile(r"appoint(ment of)? (a )?receiver", re.I)),
 ]
+OPP_QUERY = '(opposition OR "response in opposition" OR "response to motion" OR "memorandum in opposition" OR "brief in opposition")'
 KEYWORDS = '("summary judgment" OR dismiss OR "judgment on the pleadings" OR "preliminary injunction" OR "restraining order" OR remand OR "compel arbitration" OR receiver)'
 OPPOSITION = re.compile(r"\b(response|opposition|oppose|memorandum in opposition|brief in opposition)\b", re.I)
 REPLY = re.compile(r"\breply\b", re.I)
@@ -93,7 +94,8 @@ def candidates(docs):
     out = []
     for m in main:
         t = text_of(m)
-        if not re.match(r"^\s*(\w+\s+){0,4}motion\b", t, re.I) or NOT_MOTION.search(t.split("filed by")[0][:90]):
+        head = re.sub(r"^\s*notice of motion and\s+", "", t, flags=re.I)
+        if not re.match(r"^\s*(\w+\s+){0,4}motion\b", head, re.I) or NOT_MOTION.search(head.split("filed by")[0][:90]):
             continue
         k = kind_of(t)
         if not k:
@@ -101,7 +103,7 @@ def candidates(docs):
         n = m["entry_number"]
         later = [d for d in main if d["entry_number"] > n]
         about = lambda d: n in refs(text_of(d)) or (not refs(text_of(d)) and kind_of(text_of(d)) == k)
-        opp = [d for d in later if OPPOSITION.search(text_of(d)) and not ORDER.search(text_of(d)[:40]) and about(d)]
+        opp = [d for d in later if OPPOSITION.search(text_of(d)) and not REPLY.search(text_of(d)[:60]) and not ORDER.search(text_of(d)[:40]) and about(d)]
         if not opp:
             continue
         orders = [d for d in later if ORDER.search(text_of(d)[:60]) and about(d)]
@@ -130,7 +132,7 @@ def load_dockets():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=180)
-    ap.add_argument("--budget", type=int, default=30)
+    ap.add_argument("--budget", type=int, default=20)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--dump", type=int, default=0, help="print the court text of the first N filings found (for checking the matching)")
     a = ap.parse_args()
@@ -140,24 +142,45 @@ def main():
     since = (dt.date.today() - dt.timedelta(days=a.days)).isoformat()
     by_docket, errors = {}, []
     ids = sorted(dockets)
+    # Stage 1: oppositions and responses filed in the window (few per docket,
+    # so one page per chunk of 20 dockets covers them).
+    opps = []
     for i in range(0, len(ids), BATCH):
         chunk = ids[i:i + BATCH]
-        q = f"docket_id:({' OR '.join(chunk)}) AND entry_date_filed:[{since} TO *] AND {KEYWORDS}"
+        q = f"docket_id:({' OR '.join(chunk)}) AND entry_date_filed:[{since} TO *] AND {OPP_QUERY}"
         try:
-            # Client.get directly, at most 2 pages per chunk: Client.search
-            # pages to the end and would spend the whole budget on one chunk.
-            url = API + "?" + urllib.parse.urlencode({"type": "rd", "q": q, "order_by": "entry_date_filed desc"})
-            for _ in range(2):
-                res = cl.get(url)
-                for d in res.get("results", []):
-                    by_docket.setdefault(str(d.get("docket_id")), []).append(d)
-                url = res.get("next")
-                if not url:
-                    break
+            res = cl.get(API + "?" + urllib.parse.urlencode({"type": "rd", "q": q, "order_by": "entry_date_filed desc"}))
+            for d in res.get("results", []):
+                by_docket.setdefault(str(d.get("docket_id")), []).append(d)
+                t = text_of(d)
+                if OPPOSITION.search(t) and not REPLY.search(t[:60]) and kind_of(t) and refs(t):
+                    opps.append(d)
         except Exception as e:  # keep what we have
-            errors.append(f"{chunk[0]}..: {e}"[:200])
+            errors.append(f"stage1 {chunk[0]}..: {e}"[:200])
             if "budget" in str(e):
                 break
+    # Stage 2: for each opposition, the motion it answers (by entry number)
+    # plus any later order, reply or withdrawal on the docket.
+    seen = set()
+    for o in opps:
+        did, n = str(o.get("docket_id")), min(refs(text_of(o)))
+        if (did, n) in seen or did not in dockets:
+            continue
+        seen.add((did, n))
+        q = (f"docket_id:{did} AND (entry_number:{n} OR ((order OR opinion OR reply OR withdraw OR moot OR recommendation)"
+             f" AND entry_date_filed:[{(o.get('entry_date_filed') or since)[:10]} TO *]))")
+        try:
+            res = cl.get(API + "?" + urllib.parse.urlencode({"type": "rd", "q": q, "order_by": "entry_date_filed desc"}))
+            by_docket.setdefault(did, []).extend(res.get("results", []))
+        except Exception as e:
+            errors.append(f"stage2 {did}: {e}"[:200])
+            if "budget" in str(e):
+                break
+    for did in by_docket:  # the same filing can come back from both stages
+        uniq = {}
+        for d in by_docket[did]:
+            uniq[(d.get("entry_number"), d.get("document_number"), d.get("attachment_number"))] = d
+        by_docket[did] = list(uniq.values())
     if a.dump:
         for docs in by_docket.values():
             for d in docs[:a.dump]:

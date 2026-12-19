@@ -36,6 +36,18 @@ def test_missing_pdf_flagged():
     assert len(c) == 1 and c[0]["kind"] == "injunction" and not c[0]["bothPdfs"]
 
 
+def test_notice_of_motion_and_reply_not_opposition():
+    c = candidates([doc(15, "NOTICE OF MOTION AND MOTION to Dismiss Case filed by Defendants Acme Inc."),
+                    doc(17, "BRIEF in Opposition filed by All Plaintiffs re 15 MOTION to Dismiss"),
+                    doc(20, "REPLY BRIEF to Opposition to Motion filed by Board re 15 MOTION to Dismiss")])
+    assert len(c) == 1 and c[0]["opposition"]["entry"] == 17 and c[0]["reply"]["entry"] == 20
+
+
+def test_reply_alone_is_not_an_opposition():
+    assert candidates([doc(15, "MOTION to Dismiss filed by Acme Inc."),
+                       doc(20, "REPLY BRIEF to Opposition to Motion re 15 MOTION to Dismiss")]) == []
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
