@@ -33,7 +33,7 @@
     const scored = all.filter((p) => p.resolved);
     const s = d.summary || {};
     const stats = document.getElementById("rp-stats");
-    if (stats) {
+    if (stats && all.length) { // no row of zeros before the first call
       stats.innerHTML = [
         [all.length, "calls made"],
         [open.length, "waiting on the court"],
