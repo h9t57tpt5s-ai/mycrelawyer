@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-18T16:57:17+00:00",
+ "updatedAt": "2026-12-19T01:41:46+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Gylmar Developments, Inc.",
+   "court": "United States Bankruptcy Court, S.D. Florida.",
+   "courtId": "flsb",
+   "docketNumber": "26-26771",
+   "dateFiled": "2026-12-18",
+   "docketUrl": "https://www.courtlistener.com/docket/75548169/gylmar-developments-inc/",
+   "docketId": 75548169,
+   "slug": "gylmar-developments-inc-flsb-26-26771",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "175 Ave LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "1-26-45799",
+   "dateFiled": "2026-12-18",
+   "docketUrl": "https://www.courtlistener.com/docket/75541871/175-ave-llc/",
+   "docketId": 75541871,
+   "slug": "175-ave-llc-nyeb-1-26-45799",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Ceravolo CP Property, LLC",
    "court": "United States Bankruptcy Court, M.D. Florida",
@@ -110,28 +132,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75514689/126-holding-llc/",
    "docketId": 75514689,
    "slug": "126-holding-llc-njb-26-23966",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "943 Normandie LLC",
-   "court": "United States Bankruptcy Court, C.D. California",
-   "courtId": "cacb",
-   "docketNumber": "2:26-bk-22498",
-   "dateFiled": "2026-12-14",
-   "docketUrl": "https://www.courtlistener.com/docket/75511248/943-normandie-llc/",
-   "docketId": 75511248,
-   "slug": "943-normandie-llc-cacb-2-26-bk-22498",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "3 Quogue LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "8-26-74830",
-   "dateFiled": "2026-12-14",
-   "docketUrl": "https://www.courtlistener.com/docket/75506979/3-quogue-llc/",
-   "docketId": 75506979,
-   "slug": "3-quogue-llc-nyeb-8-26-74830",
    "type": "Chapter 11 petition"
   }
  ]
