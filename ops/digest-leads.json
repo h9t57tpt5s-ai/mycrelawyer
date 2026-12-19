@@ -1,4 +1,23 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-19",
+      "title": "SBH Real Estate Group, Inc. v. 7th Ave. Village LP",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11451217/sbh-real-estate-group-inc-v-7th-ave-village-lp/"
+      ],
+      "why": "California Court of Appeal, Second District, Division Seven, certified-for-publication opinion filed Dec. 18, 2026 (No. B351671, L.A. County Super. Ct. No. 25PSCV00617). SBH Real Estate Group, Inc. had a contract to buy a commercial parcel it planned to develop and lease to a retail tenant; while the sale was in escrow, the neighboring developer, 7th Avenue Village LP (and its general partner, 7th Ave MGP, LLC), which was building an adjacent apartment project, entered the property without permission, permits or notice and installed utility infrastructure after SBH refused to expand an existing utility easement. SBH abandoned the purchase and sued for intentional interference with contract, negligent interference with prospective economic advantage, and negligence; the trial court sustained a demurrer and entered judgment for 7th Avenue. The Court of Appeal reversed, holding (1) a defendant can tortiously interfere with a contract even where its conduct causes the plaintiff to exercise its own right to terminate, and (2) the economic loss rule does not bar a negligence claim where the defendant damages property the plaintiff has contracted to buy and has an equitable interest in. Real commercial-property purchase/escrow dispute with a precedential published holding relevant to CRE deals where a third party damages property mid-escrow; category would be lease-disputes or a new 'commercial contract/escrow interference' angle -- newsroom's call. Primary source only (published appellate opinion); no secondary press found.",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "found": "2026-12-19",
+      "title": "City of Morris v. County of Grundy (Illinois)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11451122/city-of-morris-v-grundy-county/"
+      ],
+      "why": "Appellate Court of Illinois, Third District, opinion filed Dec. 18, 2026, 2026 IL App (3d) 260022 (Appeal No. 3-26-0022, Circuit No. 25-MR-29). The City of Morris sued Grundy County, Smith Land Holdings, LLC (the landowner) and Gore Road Community Energy Initiative, LLC (the developer/lessee under a Nov. 2024 lease) after the County Board approved a special use permit for a commercial solar energy facility (CSEF) on agriculturally-zoned land about 1.5 miles outside Morris's border. The circuit court dismissed Morris's challenge with prejudice for lack of standing; the Court of Appeal affirmed, rejecting Morris's argument that two Counties Code provisions (55 ILCS 5/5-12020, 5/5-12009.5) gave it standing, since those provisions address commercial wind energy facilities and notice, not a basis to sue over a solar facility, and Morris did not show the development would affect city services or obligations. A real zoning/special-use-permit fight over commercial energy-facility development with named business and government parties and a reasoned appellate holding on municipal standing -- category zoning-land-use, in the same vein as the data-center/warehouse zoning fights this site already covers, though a solar facility rather than a traditional CRE property type; flagging that property-type edge case for the newsroom's scope call. Primary source only (published appellate opinion); no secondary press found.",
+      "eventDate": "2026-12-18"
+    }
+  ]
 }
