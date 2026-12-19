@@ -12,6 +12,13 @@ on:
   schedule:
     - cron: "17 17 * * 1,4" # Mon and Thu ~11am Central
   workflow_dispatch:
+    inputs:
+      budget:
+        description: CourtListener requests to spend
+        default: "30"
+      dump:
+        description: Print the court text of the first N filings per docket (0 = off; a test run commits nothing)
+        default: "0"
 
 permissions:
   contents: write # commits ops/briefed-motions.json
@@ -31,7 +38,12 @@ jobs:
       - name: Find briefed motions
         env:
           COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
-        run: python3 -u scripts/find_briefed_motions.py --budget 30
+        run: |
+          if [ "${{ github.event.inputs.dump || '0' }}" != "0" ]; then
+            python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget }}" --dump "${{ github.event.inputs.dump }}" --dry-run
+          else
+            python3 -u scripts/find_briefed_motions.py --budget "${{ github.event.inputs.budget || '30' }}"
+          fi
       - name: Commit the list
         run: |
           git add ops/briefed-motions.json

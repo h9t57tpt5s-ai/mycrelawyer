@@ -132,6 +132,7 @@ def main():
     ap.add_argument("--days", type=int, default=180)
     ap.add_argument("--budget", type=int, default=30)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--dump", type=int, default=0, help="print the court text of the first N filings found (for checking the matching)")
     a = ap.parse_args()
     token = os.environ.get("COURTLISTENER_TOKEN", "")
     cl = Client(token, a.budget)
@@ -157,6 +158,10 @@ def main():
             errors.append(f"{chunk[0]}..: {e}"[:200])
             if "budget" in str(e):
                 break
+    if a.dump:
+        for docs in by_docket.values():
+            for d in docs[:a.dump]:
+                print("  DUMP", d.get("docket_id"), d.get("entry_number"), d.get("attachment_number"), d.get("is_available"), bool(d.get("filepath_local")), "|", text_of(d)[:150])
     found = []
     for did, docs in by_docket.items():
         if did not in dockets:
