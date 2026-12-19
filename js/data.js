@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-18",
+  lastUpdatedDate: "2026-12-19",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17470,6 +17470,52 @@ const RELAW_DATA = {
         { when: "December 14, 2026", label: "ZP 359 Perla LLC files a 28-count suit in Leon County Circuit Court, per Fox 49", current: true },
         { when: "December 15, 2026", label: "Fox 49 and WCTV report the suit; Hedrick tells WCTV it looks forward to responding" },
         { when: "December 16, 2026", label: "Hedrick issues a statement disputing the allegations, per WCTV" }
+      ]
+    },
+    {
+      id: "live-518",
+      seoTitle: "Lofts 160 Nashville Loses Bid to Collect Fees From Guarantors",
+      seoDescription: "Tennessee Court of Appeals: Lofts 160 Nashville LP’s $88,615.00 fee judgment runs against tenant Bartella Food & Beverage, Inc. only, not its guarantors.",
+      addedDate: "2026-12-19",
+      title: "Bartella Food & Beverage, Inc. v. Lofts 160 Nashville LP: Tennessee Court of Appeals Holds $88,615.00 Fee Judgment Runs Against Tenant, Not Guarantors",
+      brief: "The Tennessee Court of Appeals affirmed that an $88,615.00 attorneys’ fee judgment for landlord Lofts 160 Nashville LP runs against tenant Bartella Food & Beverage, Inc., not the lease’s two individual guarantors.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "Tennessee Court of Appeals",
+      state: "TN",
+      amount: "$88,615.00 attorneys’ fee judgment",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/18/bartella_food__beverage_inc._v._lofts_160_nashville_lp.pdf",
+      summary: "The Davidson County Circuit Court awarded Lofts 160 Nashville LP $88,615.00 in attorneys’ fees against its tenant, Bartella, and separately entered a $13,702.00 deferred-rent judgment against Bartella and the lease’s two individual guarantors. That rent judgment was later satisfied. When the guarantors refused to respond to post-judgment discovery, the landlord moved to compel them and, as an alternative, asked the court to correct the fee order to cover them. The trial court denied both requests, and on December 18, 2026 the Tennessee Court of Appeals affirmed.",
+      significance: "The Court of Appeals held that the $88,615.00 fee judgment does not run against the lease’s two individual guarantors: the written order imposed it on Bartella alone, and the record showed the trial court meant to award fees against Bartella and not against the guarantors. The court said the only judgment against the guarantors was the $13,702.00 rent judgment, and once it was satisfied there was no further need for discovery from them.",
+      body: [
+        "According to the Tennessee Court of Appeals opinion, Lofts 160 Nashville LP signed a commercial lease as landlord with Bartella in August 2018. On December 25, 2020, an explosion on Second Avenue North damaged the leased building, and in January 2021 the landlord attempted to terminate the lease. Bartella sued in the Davidson County Circuit Court on April 29, 2021. Its claims included negligence, trespass and conversion over the removal of its property, and it sought up to $250,000.00. On September 22, 2021, the landlord counterclaimed for unpaid rent against Bartella and the lease’s two individual guarantors.",
+        "On April 12, 2023, the trial court granted the landlord summary judgment on Bartella’s claims. On September 18, 2023, it ordered the plaintiff, Bartella, to pay $88,615.00 in attorneys’ fees; the opinion notes that Bartella was the only plaintiff in the case. On November 14, 2023, the trial court granted the landlord summary judgment on its counterclaims and held Bartella and the guarantors liable for $13,702.00 in deferred rent after a security-deposit credit. The landlord filed a notice that this judgment had been satisfied on December 4, 2024. It then moved to compel the guarantors to respond to post-judgment discovery and, as an alternative, asked the court to correct the fee order. On October 9, 2025, the trial court denied the motion. It found that the plain meaning of the fee orders was to award fees “against the corporation but not against the [G]uarantors.”",
+        "The Court of Appeals affirmed. It said a court speaks through its written orders, not its statements from the bench. When the trial court imposed liability on the guarantors, it did so expressly, and the record showed it intended to award fees against Bartella alone. The court said that whether the lease and guaranty agreements could support guarantor liability for the fees does not determine whether the trial court abused its discretion in refusing the correction. It also held that the fee order was final. Because the satisfied $13,702.00 judgment was the only judgment against the guarantors, it found no further need for discovery from them. Costs of the appeal were assessed to the landlord."
+      ],
+      tags: ["guaranty", "attorneys fees", "commercial lease", "post-judgment discovery", "tennessee"],
+      parties: [
+        { name: "Lofts 160 Nashville LP", role: "Landlord/Appellant" },
+        { name: "Bartella Food & Beverage, Inc.", role: "Tenant/Appellee" }
+      ],
+      judge: "Steven W. Maroney",
+      amountUsd: 88615,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "August 2018", label: "Lofts 160 Nashville LP and Bartella sign a commercial lease" },
+        { when: "December 25, 2020", label: "Explosion on Second Avenue North damages the leased building" },
+        { when: "January 2021", label: "Landlord attempts to terminate the lease" },
+        { when: "April 29, 2021", label: "Bartella files suit in Davidson County Circuit Court" },
+        { when: "September 22, 2021", label: "Landlord counterclaims for unpaid rent against Bartella and the guarantors" },
+        { when: "April 12, 2023", label: "Trial court grants landlord summary judgment on Bartella's claims" },
+        { when: "September 18, 2023", label: "Trial court orders the plaintiff, Bartella, to pay $88,615.00 in attorneys' fees" },
+        { when: "November 14, 2023", label: "Trial court grants landlord summary judgment on counterclaims; Bartella and guarantors ordered to pay $13,702.00" },
+        { when: "April 9, 2024", label: "Trial court amends both judgments to allow execution" },
+        { when: "December 4, 2024", label: "Landlord files notice of satisfaction of the $13,702.00 judgment" },
+        { when: "September 5, 2025", label: "Landlord renews motion to compel guarantors' post-judgment discovery" },
+        { when: "October 9, 2025", label: "Trial court denies motion to compel and declines to amend fee order" },
+        { when: "December 18, 2026", label: "Tennessee Court of Appeals affirms", current: true }
       ]
     }
   ],

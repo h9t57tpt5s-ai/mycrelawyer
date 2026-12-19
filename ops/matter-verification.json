@@ -1817,6 +1817,22 @@
      "https://bytewire.news/tallahassee-student-housing-developer-sues-contractor-over-missed-deadlines-safety-defects/"
     ]
    }
+  },
+  "live-518": {
+   "verifiedOn": "2026-12-19",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/18/bartella_food__beverage_inc._v._lofts_160_nashville_lp.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/18/bartella_food__beverage_inc._v._lofts_160_nashville_lp.pdf"
+   ],
+   "quotes": 27,
+   "confirmedByChecker": 27,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/18/bartella_food__beverage_inc._v._lofts_160_nashville_lp.pdf"
+    ]
+   }
   }
  }
 }
