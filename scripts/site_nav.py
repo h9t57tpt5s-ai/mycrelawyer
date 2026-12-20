@@ -42,6 +42,7 @@ MENU = [
     ])]),
     ("Distress", "distress-radar.html", [(None, [
         ("Distress Radar", "distress-radar.html"),
+        ("CRE Distress Index (Monthly)", "cre-distress-index.html"),
         ("Markets by State &amp; Metro", "markets.html"),
         ("Texas Foreclosure Sales", "texas-foreclosures.html"),
         ("CMBS Distress Watch", "cmbs-watch.html"),

@@ -25,7 +25,7 @@ const FOLDERS: Record<string, string> = {
 // Root pages worth finding by name that are not in search.js's tool list.
 const ROOT_PAGES = ["distress-radar.html", "texas-foreclosures.html", "cmbs-watch.html", "bankruptcy-watch.html", "lawsuit-watch.html",
   "state-court-watch.html", "bank-cre-stress.html", "outcomes.html", "markets.html", "newsletter.html", "briefs.html", "corrections.html",
-  "data-center-litigation-tracker.html", "office-foreclosure-tracker.html", "cmbs-litigation-tracker.html", "litigation-index.html"];
+  "data-center-litigation-tracker.html", "office-foreclosure-tracker.html", "cmbs-litigation-tracker.html", "litigation-index.html", "cre-distress-index.html"];
 
 const decode = (s: string) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
   .replace(/&ndash;/g, "–").replace(/&mdash;/g, "—").replace(/&nbsp;/g, " ");

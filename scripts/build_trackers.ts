@@ -292,6 +292,7 @@ ${TABLE_CSS}
     <h2 class="matter-h2" style="margin-top:36px;">Every tracker matter dated ${esc(fmtMonth(s.ym))}</h2>
     ${table(s.matters)}
     <p class="tracker-note" style="margin-top:24px;">Other months: ${stats.map((o) => o.ym === s.ym ? `<strong>${esc(fmtMonth(o.ym))}</strong>` : `<a href="/${monthFile(o.ym)}">${esc(fmtMonth(o.ym))}</a>`).join(" · ")} · <a href="/litigation-index.html">All months</a></p>
+    <p class="tracker-note">Bankruptcy and CMBS distress counts for the month: <a href="/cre-distress-index-${esc(s.ym)}.html">CRE Distress Index, ${esc(fmtMonth(s.ym))}</a>.</p>
     ${newsletter("index:" + s.ym)}`;
   const ld = [
     { "@type": "Article", headline: name, description: desc, url: `${SITE}/${monthFile(s.ym)}`, dateModified: lastUpdated,
@@ -324,7 +325,7 @@ ${TABLE_CSS}
       </table>
     </div>
     <p class="tracker-note">Counts start in ${esc(fmtMonth(INDEX_START))}, the first full month of Chapter 11 Watch and Federal Lawsuit Watch. They describe what CREdocket tracks, not every case filed. Updated ${esc(fmtDate(lastUpdated))}.</p>
-    <p class="body-text" style="margin-top:28px;">Topic trackers: ${TOPICS.map((t) => `<a href="/${t.slug}.html">${esc(t.name)}</a>`).join(" · ")}</p>
+    <p class="body-text" style="margin-top:28px;">Topic trackers: ${TOPICS.map((t) => `<a href="/${t.slug}.html">${esc(t.name)}</a>`).join(" · ")} · <a href="/cre-distress-index.html">CRE Distress Index</a> (monthly bankruptcy and CMBS counts)</p>
     ${newsletter("index:hub")}`;
   const ld = [{ "@type": "CollectionPage", name, description: desc, url: `${SITE}/litigation-index.html`, dateModified: lastUpdated }];
   await Deno.writeTextFile("litigation-index.html", page("litigation-index.html", name, desc, "CRE Litigation Index", body, ld));
