@@ -17678,6 +17678,44 @@ const RELAW_DATA = {
         { when: "March 18, 2025", label: "Fayette Circuit Court enters summary judgment for Stone" },
         { when: "December 18, 2026", label: "Kentucky Court of Appeals affirms on statute-of-limitations grounds", current: true }
       ]
+    },
+    {
+      id: "live-523",
+      seoTitle: "Loudoun County Data Center Pause: Corscale-Tied Kincora Sues",
+      seoDescription: "US Kincora Purchaser LLC, tied to Corscale Data Centers and Affinius Capital, sued Loudoun County, Va., over its pause on data center applications.",
+      property: {"name": "Kincora data center site", "address": "45695 Russell Branch Parkway", "city": "Sterling", "state": "VA"},
+      addedDate: "2026-12-20",
+      title: "US Kincora Purchaser LLC Sues Loudoun County, Va., Calling Its Pause on Data Center Applications an Illegal Moratorium",
+      brief: "US Kincora Purchaser LLC, an entity tied to Corscale Data Centers and Affinius Capital, sued in Loudoun County Circuit Court, claiming the county's pause on data center applications is a moratorium Virginia law forbids, Bisnow reported.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-17",
+      jurisdiction: "Loudoun County Circuit Court",
+      state: "VA",
+      amount: "Declaratory and injunctive relief",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/corscale-affinius-sue-loudoun-county-201619663.html",
+      propertyType: "Data Center",
+      summary: "Bisnow reported on Dec. 18, 2026 that the developers behind a planned 80-megawatt data center in Sterling, Va., filed a lawsuit on Thursday, Dec. 17, asking a judge to rule that Loudoun County's pause on data center applications violates Virginia law. The plaintiff, US Kincora Purchaser LLC, is described as an entity tied to Corscale Data Centers and Affinius Capital. Bisnow called the suit the county's first legal challenge over the pause.",
+      significance: "According to Bisnow, the suit claims the county's up-to-one-year pause on legislative applications is a moratorium, which Virginia municipalities are forbidden from imposing. Kincora asks that the pause be declared void and not enforced against its applications. Bisnow reported that 28 legislative applications had been submitted but not yet approved when the pause took effect.",
+      body: [
+        "Bisnow, in a story republished by Yahoo News on Dec. 18, 2026, reported that the developers behind a planned 80-megawatt data center in Sterling filed a lawsuit Thursday asking a judge to rule that Loudoun County's pause on data center applications violates Virginia law. Thursday was Dec. 17. The suit was filed in Loudoun County Circuit Court by US Kincora Purchaser LLC, which Bisnow describes as an entity tied to Corscale Data Centers and Affinius Capital. Bisnow said the developers are planning a two-story, 480K SF data center on 23.8 acres at 45695 Russell Branch Parkway in Sterling.",
+        "According to Bisnow, the suit claims that the county's up-to-one-year pause on legislative applications constitutes a moratorium, which Virginia municipalities are forbidden from imposing. Kincora also claimed that its applications have been pending for more than 13 months, even though Virginia requires decisions to be made within 12 months. \"The Board calls it a 'pause.' The label changes nothing,\" the suit says, as quoted by Bisnow. Kincora is asking the court to declare that the pause is void and to stop the county from enforcing it against its applications.",
+        "Bisnow reported that the Loudoun County Board of Supervisors voted on Nov. 17 to halt consideration of legislative applications for data centers and substations through as late as next September, and that 28 legislative applications had been submitted but not yet approved at the time. Spokespeople for Loudoun County, Corscale and Affinius didn't immediately respond to Bisnow's requests for comment on the complaint."
+      ],
+      tags: ["data center", "moratorium", "loudoun county", "virginia", "zoning"],
+      parties: [
+        { name: "US Kincora Purchaser LLC", role: "Plaintiff" },
+        { name: "Loudoun County", role: "Defendant" },
+        { name: "Corscale Data Centers", role: "Tied to plaintiff, per Bisnow" },
+        { name: "Affinius Capital", role: "Tied to plaintiff, per Bisnow" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 17, 2026", label: "Loudoun County Board of Supervisors votes to halt consideration of legislative applications for data centers and substations, per Bisnow" },
+        { when: "December 17, 2026", label: "US Kincora Purchaser LLC files suit in Loudoun County Circuit Court challenging the pause (reported by Bisnow on Dec. 18 as filed Thursday)", current: true }
+      ]
     }
   ],
 

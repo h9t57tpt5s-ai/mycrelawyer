@@ -1898,6 +1898,22 @@
      "/Users/jeffnovel/RELAW/.task-tmp/cocktails-lexington-1219.pdf"
     ]
    }
+  },
+  "live-523": {
+   "verifiedOn": "2026-12-20",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/corscale-affinius-sue-loudoun-county-201619663.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/corscale-affinius-sue-loudoun-county-201619663.html"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/corscale-affinius-sue-loudoun-county-201619663.html"
+    ]
+   }
   }
  }
 }
