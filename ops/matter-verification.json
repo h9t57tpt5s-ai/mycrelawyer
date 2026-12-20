@@ -1881,6 +1881,23 @@
      "https://www.wtae.com/article/south-huntingdon-township-sued-by-data-center-developers/74712316"
     ]
    }
+  },
+  "live-522": {
+   "verifiedOn": "2026-12-20",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11451400/cocktails-of-lexington-inc-v-stone-commercial-real-estate-llc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11451400/cocktails-of-lexington-inc-v-stone-commercial-real-estate-llc/"
+   ],
+   "quotes": 33,
+   "confirmedByChecker": 33,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11451400/cocktails-of-lexington-inc-v-stone-commercial-real-estate-llc/",
+     "/Users/jeffnovel/RELAW/.task-tmp/cocktails-lexington-1219.pdf"
+    ]
+   }
   }
  }
 }
