@@ -34,6 +34,7 @@ on:
       - "ops/cmbs-distress.json"
       - "cmbs-watch.html"
       - "scripts/build_tx_list.ts"
+      - "scripts/build_distress_index.ts"
       - "ops/tx-foreclosures.json"
       - "texas-foreclosures.html"
       - "bankruptcy-watch.html"
@@ -63,6 +64,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # A queued run starts only after the run before it has pushed its
+          # pages. Build on main as it is now, not on the commit that
+          # triggered this run, or the two runs' generated pages collide at
+          # the rebase below (2026-12-20: two newsroom pushes a minute apart,
+          # the second run failed and live-523 had no page until the next push).
+          ref: main
           fetch-depth: 0 # build_sitemap.py dates each page by its last commit
       - uses: denoland/setup-deno@v2
         with:
@@ -130,7 +137,11 @@ jobs:
           git status --short
           ok=0
           for i in 1 2 3; do
-            if git pull --rebase --autostash origin main && git push; then ok=1; break; fi
+            # -X theirs: in a rebase "theirs" is this job's commit, so a clash
+            # over a generated page keeps the copy just built. A failed
+            # rebase is aborted so the next try starts clean.
+            if git pull --rebase --autostash -X theirs origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
             sleep $((i * 10))
           done
           [ "$ok" = 1 ]
