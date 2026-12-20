@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:08:08Z",
+  "generated": "2026-12-20T16:23:41Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -1402,17 +1402,17 @@
     ]
   },
   "errors": [
-    "FRED DRCRELEXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED DRCRELEXFT100S: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFT100S&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED DRCRELEXFOBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFOBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED CORCREXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORCREXFACBS&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED CREACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CREACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED CLDACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLDACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED SMPACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SMPACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED SNFACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNFACBW027SBOG&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED SUBLPDRCSN: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSN&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED SUBLPDRCSM: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSM&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED SUBLPDRCSC: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSC&cosd=2024-10-10: curl: (22) The requested URL returned error: 403",
-    "FRED DGS10: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-10: curl: (22) The requested URL returned error: 403"
+    "FRED DRCRELEXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED DRCRELEXFT100S: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFT100S&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED DRCRELEXFOBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFOBS&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED CORCREXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORCREXFACBS&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED CREACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CREACBW027SBOG&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED CLDACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLDACBW027SBOG&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED SMPACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SMPACBW027SBOG&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED SNFACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNFACBW027SBOG&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSN: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSN&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSM: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSM&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED SUBLPDRCSC: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSC&cosd=2024-10-11: curl: (22) The requested URL returned error: 403",
+    "FRED DGS10: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-10-11: curl: (22) The requested URL returned error: 403"
   ]
 }
