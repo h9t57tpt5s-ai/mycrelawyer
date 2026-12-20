@@ -1865,6 +1865,22 @@
      "https://www.courts.ca.gov/opinions/documents/B351671.PDF"
     ]
    }
+  },
+  "live-521": {
+   "verifiedOn": "2026-12-20",
+   "sourceUrl": "https://www.wtae.com/article/south-huntingdon-township-sued-by-data-center-developers/74712316",
+   "urls": [
+    "https://www.wtae.com/article/south-huntingdon-township-sued-by-data-center-developers/74712316"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.wtae.com/article/south-huntingdon-township-sued-by-data-center-developers/74712316"
+    ]
+   }
   }
  }
 }

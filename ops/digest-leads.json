@@ -3,24 +3,6 @@
   "leads": [
     {
       "found": "2026-12-19",
-      "title": "SBH Real Estate Group, Inc. v. 7th Ave. Village LP",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11451217/sbh-real-estate-group-inc-v-7th-ave-village-lp/"
-      ],
-      "why": "California Court of Appeal, Second District, Division Seven, certified-for-publication opinion filed Dec. 18, 2026 (No. B351671, L.A. County Super. Ct. No. 25PSCV00617). SBH Real Estate Group, Inc. had a contract to buy a commercial parcel it planned to develop and lease to a retail tenant; while the sale was in escrow, the neighboring developer, 7th Avenue Village LP (and its general partner, 7th Ave MGP, LLC), which was building an adjacent apartment project, entered the property without permission, permits or notice and installed utility infrastructure after SBH refused to expand an existing utility easement. SBH abandoned the purchase and sued for intentional interference with contract, negligent interference with prospective economic advantage, and negligence; the trial court sustained a demurrer and entered judgment for 7th Avenue. The Court of Appeal reversed, holding (1) a defendant can tortiously interfere with a contract even where its conduct causes the plaintiff to exercise its own right to terminate, and (2) the economic loss rule does not bar a negligence claim where the defendant damages property the plaintiff has contracted to buy and has an equitable interest in. Real commercial-property purchase/escrow dispute with a precedential published holding relevant to CRE deals where a third party damages property mid-escrow; category would be lease-disputes or a new 'commercial contract/escrow interference' angle -- newsroom's call. Primary source only (published appellate opinion); no secondary press found.",
-      "eventDate": "2026-12-18"
-    },
-    {
-      "found": "2026-12-19",
-      "title": "City of Morris v. County of Grundy (Illinois)",
-      "urls": [
-        "https://www.courtlistener.com/opinion/11451122/city-of-morris-v-grundy-county/"
-      ],
-      "why": "Appellate Court of Illinois, Third District, opinion filed Dec. 18, 2026, 2026 IL App (3d) 260022 (Appeal No. 3-26-0022, Circuit No. 25-MR-29). The City of Morris sued Grundy County, Smith Land Holdings, LLC (the landowner) and Gore Road Community Energy Initiative, LLC (the developer/lessee under a Nov. 2024 lease) after the County Board approved a special use permit for a commercial solar energy facility (CSEF) on agriculturally-zoned land about 1.5 miles outside Morris's border. The circuit court dismissed Morris's challenge with prejudice for lack of standing; the Court of Appeal affirmed, rejecting Morris's argument that two Counties Code provisions (55 ILCS 5/5-12020, 5/5-12009.5) gave it standing, since those provisions address commercial wind energy facilities and notice, not a basis to sue over a solar facility, and Morris did not show the development would affect city services or obligations. A real zoning/special-use-permit fight over commercial energy-facility development with named business and government parties and a reasoned appellate holding on municipal standing -- category zoning-land-use, in the same vein as the data-center/warehouse zoning fights this site already covers, though a solar facility rather than a traditional CRE property type; flagging that property-type edge case for the newsroom's scope call. Primary source only (published appellate opinion); no secondary press found.",
-      "eventDate": "2026-12-18"
-    },
-    {
-      "found": "2026-12-19",
       "title": "Cocktails of Lexington, Inc. v. Stone Commercial Real Estate, LLC",
       "urls": [
         "https://www.courtlistener.com/opinion/11451400/cocktails-of-lexington-inc-v-stone-commercial-real-estate-llc/"
@@ -36,17 +18,6 @@
       ],
       "why": "Michigan Court of Appeals, unpublished per curiam opinion filed Dec. 17, 2026 (No. 375594; Marquette Circuit Court LC No. 24-063471-CH; related Oakland Circuit Court receivership). HRS Founders Landing, LLC developed a condominium complex in Marquette, Michigan, financing construction with loans from Builders Capital Finance, LLC (mortgage recorded June 11, 2021) and the 'Sakwa parties' (Sakwa Legacy, LLC and three individuals; mortgage recorded June 14, 2021), while multiple contractors -- including Takalo Plumbing & Heating, Inc., Niemi Electric, Inc., Fraco Concrete Products, Inc., Cody Norquist, Moyle Trucking & Excavating, Karki Drywall, and Vienna Faye, Inc. -- recorded construction liens after HRS allegedly defaulted on payments to both lenders and the lien claimants. The Sakwa parties obtained a receiver in Oakland Circuit Court, which sold the last four condo units for about $1.4 million with proceeds escrowed pending a priority determination in Marquette Circuit Court under Michigan's Construction Lien Act (CLA). Builders Capital moved in the trial court for distribution of the escrowed proceeds or, alternatively, for leave to foreclose its own lien on those proceeds under Article 9 of the Uniform Commercial Code rather than the CLA; the trial court granted that leave over the Sakwa parties' and HRS's objections. The Court of Appeals vacated the order, holding the trial court failed to follow the CLA's statutory framework for determining lien validity and priority before allowing an alternative UCC Article 9 foreclosure remedy, and remanded for further proceedings. A real, business-party commercial-construction-lien-priority dispute (developer, two mortgage lenders and seven construction-lien claimants) with a reasoned published-record appellate holding on CLA vs. UCC Article 9 priority mechanics that would interest CRE lenders and contractors alike; category construction-defect or lending-foreclosure -- newsroom's call. Primary source only (published appellate opinion, text truncated at 12,000 of 43,582 characters in ops/opinion-leads.json so the court's full CLA-priority reasoning past the procedural background is not yet captured); no secondary press found.",
       "eventDate": "2026-12-17"
-    },
-    {
-      "found": "2026-12-19",
-      "title": "SEC v. Preston Earl Byrd and Horizon Companies, LLC",
-      "urls": [
-        "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26720",
-        "https://www.sec.gov/files/litigation/complaints/2026/comp26720.pdf",
-        "https://www.investmentnews.com/regulation-legal-compliance/sec-sues-tennessee-developer-over-alleged-17m-housing-investment-scheme/269522"
-      ],
-      "why": "SEC Litigation Release No. 26720 (released Dec. 16, 2026); complaint filed in the U.S. District Court for the Western District of Tennessee against Preston Earl Byrd and his Atlanta/Tennessee-based company Horizon Companies, LLC. The SEC alleges an approximately $17 million real estate offering fraud that solicited at least 130 investors to fund low-income-housing-tax-credit (LIHTC) real estate development projects in Alabama and Tennessee, alleging fabricated documents and Ponzi-like payments to earlier investors from later investors' money; the complaint also alleges Byrd was on extended supervised release from a prior felony conviction (54 months served) and had no direct experience procuring LIHTCs, none of which was disclosed to investors. Secondary coverage: InvestmentNews, 'SEC sues Tennessee developer over alleged $17M housing investment scheme.' Same shape as the site's existing American Ventures and RAD Diversified REIT SEC-fraud matters (category would likely be reit-securities) -- a real estate development company and its principal accused of defrauding investors who funded real estate projects, not a residential tenant dispute. Checked js/data.js: neither 'Horizon Companies' nor 'Byrd' is already tracked. Not independently verified beyond the SEC release/complaint and the one press report found; newsroom should open the complaint PDF to confirm the exact filing date and dollar figures before publishing.",
-      "eventDate": "2026-12-15"
     }
   ]
 }

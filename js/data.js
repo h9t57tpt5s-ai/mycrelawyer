@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-19",
+  lastUpdatedDate: "2026-12-20",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17593,6 +17593,45 @@ const RELAW_DATA = {
         { when: "January 8, 2025", label: "SBH discovers 7th Avenue's electrical work on the parcel (as alleged)" },
         { when: "February 2025", label: "SBH files suit against 7th Avenue and several other defendants" },
         { when: "December 18, 2026", label: "Court of Appeal reverses and directs trial court to overrule the demurrer", current: true }
+      ]
+    },
+    {
+      id: "live-521",
+      seoTitle: "South Huntingdon, Pa. Data Center Ordinance: TriEnergy, Stanton Farm Sue",
+      seoDescription: "TriEnergy Development LLC and Stanton Farm LLC ask two Westmoreland County judges to void South Huntingdon Township's data center ordinance, WTAE reported.",
+      property: {"name": "Stanton Farm data center site", "address": null, "city": "South Huntingdon Township", "state": "PA"},
+      addedDate: "2026-12-20",
+      title: "TriEnergy Development and Stanton Farm Sue South Huntingdon Township, Pa., Over Data Center Ordinance",
+      brief: "The owners of the Stanton Farm data center site filed two suits, in October and November, asking Westmoreland County judges to void South Huntingdon Township's ordinance on data center sites, WTAE reported Dec. 15.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-15",
+      jurisdiction: "Pennsylvania state court, Westmoreland County",
+      state: "PA",
+      amount: "Suits ask judges to void the ordinance",
+      source: "live",
+      sourceUrl: "https://www.wtae.com/article/south-huntingdon-township-sued-by-data-center-developers/74712316",
+      propertyType: "Data Center",
+      summary: "WTAE reported on Dec. 15, 2026 that TriEnergy Development LLC and Stanton Farm LLC filed suits in October and November asking two Westmoreland County judges to void a South Huntingdon Township ordinance that sets requirements for data center sites. The report gives no filing days and does not name the court, so this entry is dated to the report.",
+      significance: "According to WTAE, the site owners say the ordinance is a targeted effort and was adopted illegally, and they believe its terms should not apply to them because the permit for the site was submitted in May and the ordinance was adopted in September. The township's lawyer told the station the supervisors are looking out for their residents, and WTAE reported that the township presented an alternative agreement that would exempt Stanton Farm from the ordinance's requirements.",
+      body: [
+        "WTAE reported on Dec. 15, 2026 that the owners of the Stanton Farm data center site have multiple lawsuits against South Huntingdon Township. The station said TriEnergy Development LLC and Stanton Farm LLC co-wrote the suits, which were filed in October and November, and are asking two Westmoreland County judges to void the local legislation. The report does not give the filing days or name the court, so this entry is dated to the report.",
+        "According to WTAE, the ordinance was adopted in September and lists a number of requirements for such sites. The station reported that the owners say the ordinance is a targeted effort and was done illegally, and that the developers believe the rules specifically target data centers. WTAE described the property as a 183-acre site near Route 70 and said that, because the permit for the site was submitted in May and the ordinance was adopted in September, the developers believe the terms should not apply to them.",
+        "The lawyer representing the township in the litigation told WTAE that the supervisors \"are simply looking out for the betterment of their residents.\" WTAE also reported that the township presented an alternative agreement that would exempt Stanton Farm from the ordinance's requirements, though some regulations surrounding noise and environmental impact would remain."
+      ],
+      tags: ["data center", "zoning", "ordinance challenge", "pennsylvania"],
+      parties: [
+        { name: "TriEnergy Development LLC", role: "Plaintiff" },
+        { name: "Stanton Farm LLC", role: "Plaintiff" },
+        { name: "South Huntingdon Township", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "May 2026", label: "Permit for the site submitted, per WTAE" },
+        { when: "September 2026", label: "Township adopts the ordinance, per WTAE" },
+        { when: "October and November 2026", label: "Two suits filed (days not reported)" },
+        { when: "December 15, 2026", label: "WTAE reports the suits and the township's response", current: true }
       ]
     }
   ],
