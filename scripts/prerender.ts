@@ -129,9 +129,14 @@ const cases = [...data.cases].sort(byDateDesc);
 const states = new Set(data.cases.map((c) => c.state).filter(Boolean));
 // D.C. is not a state: counting it as one produced "51 states" (Jeff,
 // 2026-09-26: "this make us look like complete idiots").
-const realStates = [...states].filter((s) => s !== "DC").length;
+// Puerto Rico and the other territories are not states either: counting PR
+// made "49 states" when only 48 had a matter (found 2026-12-19).
+const NOT_STATES: Record<string, string> = { DC: "D.C.", PR: "Puerto Rico", GU: "Guam", VI: "the U.S. Virgin Islands", AS: "American Samoa", MP: "the Northern Mariana Islands" };
+const realStates = [...states].filter((s) => !!s && !(s in NOT_STATES)).length;
 const withDC = states.has("DC");
-const statesLabel = `${realStates} state${realStates === 1 ? "" : "s"}${withDC ? " and D.C." : ""}`;
+const extras = Object.keys(NOT_STATES).filter((k) => states.has(k)).map((k) => NOT_STATES[k]);
+const statesLabel = `${realStates} state${realStates === 1 ? "" : "s"}${extras.length ? (extras.length === 1 ? " and " : ", ") + extras.slice(0, -1).join(", ") + (extras.length > 1 ? " and " : "") + extras[extras.length - 1] : ""}`;
+const statesShort = withDC ? "States + D.C." : "States";
 const written: string[] = [];
 
 // ---- companies.html / judges.html: A-Z link lists -----------------------
@@ -171,7 +176,7 @@ async function azList(entries: { name: string; slug?: string }[], prefix: string
   let h = await Deno.readTextFile(f);
   h = h.replace(/(<span id="stat-matters" data-count=")\d+(">)\d*(<\/span>)/, `$1${data.cases.length}$2${data.cases.length}$3`);
   h = setText(h, "hero-stat-states", String(realStates), f);
-  h = setText(h, "hero-stat-states-label", withDC ? "States + D.C." : "States", f);
+  h = setText(h, "hero-stat-states-label", statesShort, f);
   h = setText(h, "hero-stat-categories", String(data.categories.length), f);
   {
     // The updates button's no-JavaScript label: the date of the latest
@@ -218,7 +223,7 @@ async function azList(entries: { name: string; slug?: string }[], prefix: string
   // JavaScript; D.C. is counted separately from the states.
   h = setText(h, "stat-tracker-matters", String(data.cases.length), f);
   h = setText(h, "stat-tracker-states", String(realStates), f);
-  h = setText(h, "stat-tracker-states-label", withDC ? "States + D.C." : "States", f);
+  h = setText(h, "stat-tracker-states-label", statesShort, f);
   h = setText(h, "stat-tracker-categories", String(data.categories.length), f);
   h = fill(h, "case-grid", cases.slice(0, PAGE).map(caseCard).join("") +
     `<p class="text-muted" style="grid-column:1 / -1; font-size:12.5px;">Showing the ${PAGE} most recent of ${data.cases.length} matters. Filters and the full list load with JavaScript.</p>`, f);
@@ -326,8 +331,12 @@ for await (const entry of Deno.readDir(".")) {
   const f = "judges.html";
   const h0 = await Deno.readTextFile(f);
   const n = (data.judges ?? []).length;
-  const h = setHead(h0, `Judges in Commercial Real Estate Cases: ${n} Profiles — CREdocket`,
-    `${n} judges who have ruled in commercial real estate lawsuits tracked by CREdocket, with their courts and every matter before them: leases, foreclosures, zoning, condemnation and construction.`);
+  // The page lists every judge named on a matter (judges.html groups
+  // data.cases by c.judge); n of them also have a full profile page. The
+  // title said only "${n} Profiles" while the page showed 227 judges.
+  const named = new Set(data.cases.map((c) => c.judge).filter(Boolean)).size;
+  const h = setHead(h0, `${named} Judges in Commercial Real Estate Cases — CREdocket`,
+    `${named} judges who have ruled in commercial real estate lawsuits tracked by CREdocket, ${n} with full profiles, with their courts and every matter before them: leases, foreclosures, zoning, condemnation and construction.`);
   if (h !== h0) { await Deno.writeTextFile(f, h); written.push(f); }
 }
 

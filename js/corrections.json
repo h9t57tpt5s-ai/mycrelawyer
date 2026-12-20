@@ -3,6 +3,26 @@
  "startedOn": "2026-09-12",
  "entries": [
   {
+   "date": "2026-12-19",
+   "scope": "site",
+   "caseId": null,
+   "subject": "State count on the homepage, tracker, coverage and state guides pages",
+   "kind": "Corrected: displayed count",
+   "was": "49 states and D.C.",
+   "now": "48 states, D.C. and Puerto Rico. Puerto Rico had been counted as a state; North Dakota and Vermont have no tracked matter yet.",
+   "basis": "Count of the state field across all tracked matters in js/data.js"
+  },
+  {
+   "date": "2026-12-19",
+   "scope": "site",
+   "caseId": null,
+   "subject": "Judges index page title",
+   "kind": "Corrected: displayed count",
+   "was": "Judges in Commercial Real Estate Cases: 65 Profiles",
+   "now": "227 Judges in Commercial Real Estate Cases. The page lists every judge named on a tracked matter; 65 of them have a full profile page.",
+   "basis": "Count of distinct judges named on tracked matters in js/data.js"
+  },
+  {
    "date": "2026-12-07",
    "scope": "live-410",
    "caseId": "live-410",

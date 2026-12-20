@@ -46,7 +46,8 @@
     const statesWithMatters = new Set(RELAW_DATA.cases.map((c) => c.state).filter(Boolean));
     const hasDC = statesWithMatters.has("DC");
     statMatters.textContent = RELAW_DATA.cases.length;
-    statStates.textContent = statesWithMatters.size - (hasDC ? 1 : 0);
+    // Not states: D.C., Puerto Rico and the other territories.
+    statStates.textContent = [...statesWithMatters].filter((s) => !["DC", "PR", "GU", "VI", "AS", "MP"].includes(s)).length;
     statCategories.textContent = RELAW_DATA.categories.length;
     const statesLabel = document.getElementById("stat-tracker-states-label");
     if (statesLabel) statesLabel.textContent = hasDC ? "States + D.C." : "States";

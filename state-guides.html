@@ -386,10 +386,13 @@
       byState[name].categories[c.category] = (byState[name].categories[c.category] || 0) + 1;
     });
     const stateNames = Object.keys(byState).sort();
+    // D.C. and Puerto Rico have guides here too, but are not states.
+    const realStateCount = Object.keys(RELAW_DATA.states).filter((k) => !["DC", "PR", "GU", "VI", "AS", "MP"].includes(k) && byState[RELAW_DATA.states[k]]).length;
+    const otherPlaces = stateNames.length - realStateCount;
 
     const host = document.getElementById("state-guides-host");
     document.getElementById("state-guides-count").textContent =
-      `${stateNames.length} states with tracked matters` + (Object.keys(guidesByState).length ? ` · ${GUIDES.length} deep-dive guides across ${Object.keys(guidesByState).length} of them` : "");
+      `${realStateCount} states${otherPlaces ? ` and ${otherPlaces} other jurisdiction${otherPlaces === 1 ? "" : "s"}` : ""} with tracked matters` + (Object.keys(guidesByState).length ? ` · ${GUIDES.length} deep-dive guides across ${Object.keys(guidesByState).length} of them` : "");
 
     host.innerHTML = stateNames.map((name) => {
       const s = byState[name];

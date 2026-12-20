@@ -246,12 +246,15 @@
     const statesWithMatters = new Set(RELAW_DATA.cases.map((c) => c.state).filter(Boolean));
     if (statCategories) statCategories.textContent = RELAW_DATA.categories.length;
     // D.C. is not a state; count it separately (it had made "51 states").
-    const stateCount = [...statesWithMatters].filter((s) => s !== "DC").length;
+    // Nor are Puerto Rico and the other territories (PR made "49 states").
+    const NOT_STATES = ["DC", "PR", "GU", "VI", "AS", "MP"];
+    const stateCount = [...statesWithMatters].filter((s) => !NOT_STATES.includes(s)).length;
+    const hasPR = statesWithMatters.has("PR");
     const hasDC = statesWithMatters.has("DC");
     if (statStates) statStates.textContent = stateCount;
     const statStatesLabel = document.getElementById("hero-stat-states-label");
     if (statStatesLabel) statStatesLabel.textContent = hasDC ? "States + D.C." : "States";
-    if (heroMapSub) heroMapSub.textContent = `Matters in ${stateCount} state${stateCount === 1 ? "" : "s"}${hasDC ? " and D.C." : ""}`;
+    if (heroMapSub) heroMapSub.textContent = `Matters in ${stateCount} state${stateCount === 1 ? "" : "s"}${hasDC && hasPR ? ", D.C. and Puerto Rico" : hasDC ? " and D.C." : hasPR ? " and Puerto Rico" : ""}`;
 
     if (heroMapHost && window.RELAW_UTILS.renderUsMap) {
       window.RELAW_UTILS.renderUsMap("hero-usmap-host", (code) => {
@@ -408,7 +411,9 @@
      aggregate on contribute-settlement.html -- same honesty discipline:
      don't show a rate computed from 1-2 data points. */
   function judgeSettlementStats(matters, minSample) {
-    minSample = minSample || 3;
+    // 5, not 3: a judge with three appellate rulings showed "0% settlement
+    // rate", which says nothing about that judge (2026-12-19).
+    minSample = minSample || 5;
     const RESOLVED_STATUSES = ["settled", "ruling"];
     const resolved = (matters || []).filter((c) => RESOLVED_STATUSES.indexOf(c.status) !== -1);
     const settledCount = resolved.filter((c) => c.status === "settled").length;
