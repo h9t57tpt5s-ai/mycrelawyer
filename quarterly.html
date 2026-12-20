@@ -417,20 +417,24 @@
     }).sort((a, b) => new Date(b.date) - new Date(a.date));
 
     document.getElementById("stat-q3-matters").setAttribute("data-count", q3Cases.length);
+    document.getElementById("stat-q3-matters").textContent = q3Cases.length;
 
     const byCat = {};
     q3Cases.forEach((c) => { byCat[c.category] = (byCat[c.category] || 0) + 1; });
     const topCatId = Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a])[0];
     document.getElementById("stat-q3-category").textContent = topCatId ? catMap[topCatId].label : "—";
 
-    const states = new Set(q3Cases.map((c) => c.state).filter(Boolean));
+    // D.C., Puerto Rico and the other territories are not states.
+    const states = new Set(q3Cases.map((c) => c.state).filter((s) => s && !["DC", "PR", "GU", "VI", "AS", "MP"].includes(s)));
     document.getElementById("stat-q3-states").setAttribute("data-count", states.size);
+    document.getElementById("stat-q3-states").textContent = states.size;
 
     const q3Trends = (RELAW_DATA.trends || []).filter((t) => {
       const d = new Date(t.date + "T00:00:00");
       return d >= Q_START && d <= Q_END;
     });
     document.getElementById("stat-q3-signals").setAttribute("data-count", q3Trends.length);
+    document.getElementById("stat-q3-signals").textContent = q3Trends.length;
 
     // Re-run the count-up animation now that real values are set (main.js already
     // wired the observer on load, but these spans' data-count changed after that).

@@ -121,22 +121,16 @@
     revealEls.forEach((el) => el.classList.add("in-view"));
   }
 
-  /* ---------- Count-up stats ---------- */
+  /* ---------- Stats ---------- */
+  // No count-up from 0 any more (2026-12-19): a crawler or screenshot taken
+  // mid-animation recorded a partial number (Google's summary of the site
+  // said "73 tracked matters" when there were 431). The final number is
+  // shown at once.
   function animateCount(el) {
     const target = parseFloat(el.getAttribute("data-count"));
     const suffix = el.getAttribute("data-suffix") || "";
-    const duration = 1400;
-    const start = performance.now();
-    const isInt = Number.isInteger(target);
-
-    function tick(now) {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      const val = target * eased;
-      el.textContent = (isInt ? Math.round(val) : val.toFixed(1)) + suffix;
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
+    if (!Number.isFinite(target)) return;
+    el.textContent = (Number.isInteger(target) ? target : target.toFixed(1)) + suffix;
   }
 
   const countEls = document.querySelectorAll("[data-count]");
