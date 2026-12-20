@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:05:34+00:00",
+ "updatedAt": "2026-12-20T01:22:09+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -88,50 +88,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75522369/2-hillard-ave-llc/",
    "docketId": 75522369,
    "slug": "2-hillard-ave-llc-njb-26-24024",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Mountain Valley Realty, LLC",
-   "court": "United States Bankruptcy Court, D. Arizona",
-   "courtId": "arb",
-   "docketNumber": "0:26-bk-12837",
-   "dateFiled": "2026-12-15",
-   "docketUrl": "https://www.courtlistener.com/docket/75518748/mountain-valley-realty-llc/",
-   "docketId": 75518748,
-   "slug": "mountain-valley-realty-llc-arb-0-26-bk-12837",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Fairway House Property Owners Association",
-   "court": "United States Bankruptcy Court, M.D. Pennsylvania",
-   "courtId": "pamb",
-   "docketNumber": "5:26-bk-03586",
-   "dateFiled": "2026-12-15",
-   "docketUrl": "https://www.courtlistener.com/docket/75517675/fairway-house-property-owners-association/",
-   "docketId": 75517675,
-   "slug": "fairway-house-property-owners-association-pamb-5-26-bk-03586",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "DePuy House Property Owners Association",
-   "court": "United States Bankruptcy Court, M.D. Pennsylvania",
-   "courtId": "pamb",
-   "docketNumber": "5:26-bk-03582",
-   "dateFiled": "2026-12-15",
-   "docketUrl": "https://www.courtlistener.com/docket/75517155/depuy-house-property-owners-association/",
-   "docketId": 75517155,
-   "slug": "depuy-house-property-owners-association-pamb-5-26-bk-03582",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "126 Holding LLC",
-   "court": "United States Bankruptcy Court, D. New Jersey",
-   "courtId": "njb",
-   "docketNumber": "26-23966",
-   "dateFiled": "2026-12-15",
-   "docketUrl": "https://www.courtlistener.com/docket/75514689/126-holding-llc/",
-   "docketId": 75514689,
-   "slug": "126-holding-llc-njb-26-23966",
    "type": "Chapter 11 petition"
   }
  ]
