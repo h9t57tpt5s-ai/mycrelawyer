@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-521.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>TriEnergy Development and Stanton Farm Sue South Huntingdon Township, Pa., Over Data Center Ordinance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-520.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
@@ -54,54 +62,6 @@
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18</news:publication_date>
       <news:title>Sylvan Hospitality Group, Inc. v. St. Giles Hotel, LLC: First Department Dismisses Tenant's Breach-of-Lease Claim After Nonpayment and 2021 Flood</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-513.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Talbot County, Ga. Commissioners Sued Again Over Re-Adopted Data Center Zoning Text Amendment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-512.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>RealtyLink LLC v. City of Lebanon: Federal Judge Closes $25 Million Suit Over Scrapped Cedars of Lebanon Business Park</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-511.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Torchlight Takes Ownership of The Park Santa Monica After Buying Nonperforming Senior Loan for $245M</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-510.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Long Island Raceway, LLC v. 40 Daniel Street, LLC: Court Says Building's Buyer Could Cancel Tenant's Renewal Options</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-509.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Cellular Plus &amp; Accessories v. BH South Dixie SL Mall, LLC: Florida Court Lets Mall Buyer Collect Rent Owed to Prior Owner</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://credocket.com/matters/live-508.html</loc>
-    <news:news>
-      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>City of Miami Beach v. Clevelander Ocean, LP: Florida Appeals Court Upholds Injunction Against Ocean Drive Closures</news:title>
     </news:news>
   </url>
 </urlset>
