@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css" />
+<script type="application/ld+json" id="ld-collectionpage"></script>
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
@@ -599,5 +600,29 @@
 <script src="/js/supabase-client.js"></script>
 <script src="/js/auth.js"></script>
 <script src="/js/motion.js"></script>
+<script>
+  // G46 (ops/improvement-playbook.md, added 2026-12-18): this page had no
+  // structured data at all. A CollectionPage needs a real dateModified;
+  // this page isn't baked by scripts/prerender.ts, so a static date here
+  // would go stale as js/radar-data.json refreshes daily. Fetched
+  // independently (not via js/distress-radar.js, to stay isolated) and
+  // sourced from that file's own "generated" timestamp, the same
+  // self-correcting pattern already used on coverage.html/alert-log.html
+  // for the same file.
+  (function () {
+    var el = document.getElementById("ld-collectionpage");
+    if (!el) return;
+    fetch("js/radar-data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+      el.textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: "Distress Radar",
+        description: "A live feed of commercial real estate distress: Texas foreclosure postings, CMBS loans in default, real estate Chapter 11 petitions and lender lawsuits.",
+        url: "https://credocket.com/distress-radar.html",
+        dateModified: String(d.generated).slice(0, 10)
+      });
+    }).catch(function () {});
+  })();
+</script>
 </body>
 </html>
