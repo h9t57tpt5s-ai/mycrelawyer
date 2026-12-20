@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T18:46:52+00:00",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T18:48:27+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 1338,
-    "googleLandings7": 222,
-    "visits28": 3107,
-    "visits7Adjusted": 1315
+    "visits7": 1326,
+    "googleLandings7": 220,
+    "visits28": 3127,
+    "visits7Adjusted": 1309
    },
    "targets": {
     "visits7": 350,
@@ -29,14 +29,14 @@
     "follows7",
     "multiPageRate7"
    ],
-   "gap": 0.308,
+   "gap": 0.328,
    "metrics": {
-    "signUps7": 10,
+    "signUps7": 8,
     "follows7": 0,
-    "newsletterSignups7": 5,
-    "multiPageRate7": 0.0613,
+    "newsletterSignups7": 3,
+    "multiPageRate7": 0.0551,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0608,
+    "multiPageRate7Adjusted": 0.0581,
     "botFlaggedDays7": []
    },
    "targets": {
@@ -51,12 +51,12 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 27,
-    "freshSourcedMatters7": 24,
-    "medianDaysEventToAdded": 2,
-    "leadsReviewedTotal": 1254,
+    "sourcedMatters7": 30,
+    "freshSourcedMatters7": 27,
+    "medianDaysEventToAdded": 2.0,
+    "leadsReviewedTotal": 1263,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 167,
+    "leadsReviewedWindow7": 138,
     "leadsToMattersWindow7": 0,
     "leadsToMattersRatio7": 0.0
    },
