@@ -222,6 +222,16 @@ async function azList(entries: { name: string; slug?: string }[], prefix: string
   h = setText(h, "stat-tracker-categories", String(data.categories.length), f);
   h = fill(h, "case-grid", cases.slice(0, PAGE).map(caseCard).join("") +
     `<p class="text-muted" style="grid-column:1 / -1; font-size:12.5px;">Showing the ${PAGE} most recent of ${data.cases.length} matters. Filters and the full list load with JavaScript.</p>`, f);
+  // G46 (playbook, added 2026-12-18): a CollectionPage needs a real
+  // dateModified, which a shallow clone's git history can't supply --
+  // sourced instead from the data's own freshness (the newest addedDate
+  // or date across every tracked matter), the same way build_trackers.ts
+  // already computes its own lastUpdated.
+  const litigationUpdated = data.cases.map((c) => c.addedDate || c.date).sort().at(-1)!;
+  const litigationLd = { "@context": "https://schema.org", "@type": "CollectionPage",
+    name: "CRE Litigation Tracker", description: `Search ${data.cases.length} commercial real estate lawsuits, rulings and settlements.`,
+    url: "https://credocket.com/litigation.html", dateModified: litigationUpdated };
+  h = fill(h, "ld-collectionpage", JSON.stringify(litigationLd), f);
   await Deno.writeTextFile(f, h); written.push(f);
 }
 
