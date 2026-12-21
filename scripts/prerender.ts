@@ -475,7 +475,17 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
       rows.map(([l, n]) => row(esc(l), n.toLocaleString("en-US"))).join("") +
       `</tbody></table>`;
     h = fill(h, "cov-outcomes", table, f);
-    h = fill(h, "cov-outcomes-states", `<p style="font-size:14px; margin:0;">At least one opinion exists in <strong>${allStates.size} states</strong>; a state/category only gets its own page at ${oo.minN}+ opinions. Outcome data last generated ${esc(oo.generated)}.</p>`, f);
+    // mine-opinions.yml runs quarterly (2 days after each quarter end) and the
+    // outcome extraction itself is a local, manual step, so a 2-day staleness
+    // threshold (right for the daily radar/bank-cre jobs above) would mislabel
+    // every normal day as stale here -- deliberately not applied (see the
+    // 2026-12-12 comment on coverage.html's client-side fallback). But with no
+    // ceiling at all, a genuinely dead pipeline (the local step silently never
+    // run for months) would never be flagged either. 120 days = one quarter
+    // (~91 days) plus a month's buffer for the manual step to catch up.
+    const outcomesDays = Math.round((Date.now() - new Date(`${oo.generated.slice(0, 10)}T00:00:00Z`).getTime()) / 86400000);
+    const outcomesStale = Number.isFinite(outcomesDays) && outcomesDays > 120;
+    h = fill(h, "cov-outcomes-states", `<p style="font-size:14px; margin:0;">At least one opinion exists in <strong>${allStates.size} states</strong>; a state/category only gets its own page at ${oo.minN}+ opinions. Outcome data last generated ${esc(oo.generated)}${outcomesStale ? ` <span style="color:#b45309;">&mdash; ${outcomesDays} days ago, longer than its quarterly refresh should take</span>` : ""}.</p>`, f);
     await Deno.writeTextFile(f, h); written.push(f);
   } catch { /* opinion-outcomes data not present in this checkout */ }
 }

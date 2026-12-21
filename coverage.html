@@ -356,6 +356,12 @@
   // alert-log.html. Not applied to the Bank CRE or Court Outcomes lines
   // below: both refresh quarterly/periodically by design, so a 2-day
   // threshold would mislabel normal data as stale.
+  // 2026-12-21: Court Outcomes had no ceiling at all, though -- a dead
+  // pipeline (mine-opinions.yml's extraction step is local/manual) could go
+  // stale for months with nothing public ever saying so. Added a 120-day
+  // threshold (one quarter plus a month's buffer) here and in
+  // scripts/prerender.ts's own build of this same card, instead of the 2-day
+  // one used above.
   (function () {
     var radarEl = document.getElementById("cov-radar");
     var statesEl = document.getElementById("cov-radar-states");
@@ -396,7 +402,10 @@
         for (var j = 0; j < rows.length; j++) table += row(esc(rows[j][0]), rows[j][1].toLocaleString("en-US"));
         table += "</tbody></table>";
         outcomesEl.innerHTML = table;
-        outcomesStatesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">At least one opinion exists in <strong>" + Object.keys(stateSet).length + " states</strong>; a state/category only gets its own page at " + oo.minN + "+ opinions. Outcome data last generated " + esc(String(oo.generated).slice(0, 10)) + ".</p>";
+        var ooDate = String(oo.generated).slice(0, 10);
+        var ooDays = Math.round((Date.now() - new Date(ooDate + "T00:00:00Z").getTime()) / 86400000);
+        var ooStale = isFinite(ooDays) && ooDays > 120;
+        outcomesStatesEl.innerHTML = "<p style=\"font-size:14px; margin:0;\">At least one opinion exists in <strong>" + Object.keys(stateSet).length + " states</strong>; a state/category only gets its own page at " + oo.minN + "+ opinions. Outcome data last generated " + esc(ooDate) + (ooStale ? " <span style=\"color:#b45309;\">&mdash; " + ooDays + " days ago, longer than its quarterly refresh should take</span>" : "") + ".</p>";
       }).catch(function () { /* leave the prerendered card in place */ });
     }
     if (corrEl) {
