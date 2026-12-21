@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T18:48:27+00:00",
- "pagesChecked": 1136,
+ "generatedAt": "2026-12-21T22:12:37+00:00",
+ "pagesChecked": 1140,
  "pagesByFolder": {
-  "root": 246,
-  "matters": 433,
-  "chapter-11": 265,
+  "root": 247,
+  "matters": 435,
+  "chapter-11": 266,
   "federal-cases": 192
  },
  "summary": {
@@ -26,15 +26,15 @@
   "staleFeeds": 1
  },
  "freshness": {
-  "matters": 433,
-  "newestMatterAdded": "2026-12-20",
+  "matters": 435,
+  "newestMatterAdded": "2026-12-21",
   "daysSinceNewestMatter": 0,
-  "ch11Petitions": 265,
-  "newestCh11Petition": "2026-12-18",
-  "daysSinceNewestCh11": 2,
+  "ch11Petitions": 266,
+  "newestCh11Petition": "2026-12-21",
+  "daysSinceNewestCh11": 0,
   "federalSuits": 194,
   "newestFederalSuit": "2026-12-17",
-  "daysSinceNewestSuit": 3
+  "daysSinceNewestSuit": 4
  },
  "findings": {
   "zeroStatCounters": [],
@@ -46,27 +46,27 @@
    {
     "page": "cre-distress-index-2026-09.html",
     "chars": 337,
-    "title": "CRE Distress Index: September 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 47October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
+    "title": "CRE Distress Index: September 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 48October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
    },
    {
     "page": "cre-distress-index-2026-10.html",
     "chars": 335,
-    "title": "CRE Distress Index: October 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 47October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
+    "title": "CRE Distress Index: October 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 48October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
    },
    {
     "page": "cre-distress-index-2026-11.html",
     "chars": 336,
-    "title": "CRE Distress Index: November 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 47October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
+    "title": "CRE Distress Index: November 2026 \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 48October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
    },
    {
     "page": "cre-distress-index-2026-12.html",
     "chars": 352,
-    "title": "CRE Distress Index: December 2026 (month to date) \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 47October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
+    "title": "CRE Distress Index: December 2026 (month to date) \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 48October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
    },
    {
     "page": "cre-distress-index.html",
     "chars": 378,
-    "title": "CRE Distress Index: Monthly Chapter 11, CMBS Foreclosure and Lawsuit Counts \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 47October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
+    "title": "CRE Distress Index: Monthly Chapter 11, CMBS Foreclosure and Lawsuit Counts \u2014 CREdocketSeptember 2026: 59October 2026: 74November 2026: 57December 2026 (to date): 48October 2026: 29November 2026: 15December 2026 (to date): 12October 2026: $640.4MNovember 2026: $329.2MDecember 2026 (to date): $240.0MSeptember 2026: 40October 2026: 60November 2026: 55December 2026 (to date): 39"
    }
   ],
   "missingDescription": [
@@ -87,7 +87,7 @@
     "file": "ops/tx-foreclosures.json",
     "label": "Texas foreclosure-sale notices",
     "lastUpdated": "2026-11-12",
-    "daysStale": 38
+    "daysStale": 39
    }
   ]
  }
