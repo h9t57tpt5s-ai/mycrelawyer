@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-20",
+  lastUpdatedDate: "2026-12-21",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17715,6 +17715,45 @@ const RELAW_DATA = {
       timeline: [
         { when: "November 17, 2026", label: "Loudoun County Board of Supervisors votes to halt consideration of legislative applications for data centers and substations, per Bisnow" },
         { when: "December 17, 2026", label: "US Kincora Purchaser LLC files suit in Loudoun County Circuit Court challenging the pause (reported by Bisnow on Dec. 18 as filed Thursday)", current: true }
+      ]
+    },
+    {
+      id: "live-524",
+      seoTitle: "Lea County Project Rancho: NM Sues Over Google Data Center Bonds",
+      seoDescription: "The New Mexico Department of Justice sued Lea County, Google LLC and developers over $130 billion in industrial revenue bonds for a data center near Hobbs.",
+      property: {"name": "Project Rancho", "address": null, "city": "Hobbs", "state": "NM"},
+      addedDate: "2026-12-21",
+      title: "New Mexico Department of Justice Sues Lea County, Google LLC and Developers Over $130 Billion in Bonds for the Project Rancho Data Center",
+      brief: "The New Mexico Department of Justice sued Lea County, Google LLC and developers, alleging the county violated state laws when it approved $130 billion in industrial revenue bonds for the Project Rancho data center near Hobbs.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-17",
+      jurisdiction: "New Mexico Fifth Judicial District Court, Lea County",
+      state: "NM",
+      amount: "Validity of $130 billion in industrial revenue bonds",
+      source: "live",
+      sourceUrl: "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515",
+      propertyType: "Data Center",
+      summary: "The Albuquerque Journal reported that the New Mexico Department of Justice filed a 68-page civil complaint in New Mexico's 5th Judicial District in Lea County against the county, Google LLC and developers behind a Google data center proposed for land northwest of Hobbs, known as Project Rancho. The state alleges that county officials violated state laws in their haste to support the development. Lea County commissioners voted 4-1 on Nov. 19 to approve $130 billion in industrial revenue bonds, the Journal reported. A Google spokesperson told the Journal the company was reviewing the complaint.",
+      significance: "According to the Journal, the complaint asks the court to declare the county's ordinances invalid, to decide whether county officials exceeded their legal authority, and to halt the transactions while the case is pending. The Journal reported that similar criticisms were aimed at Doña Ana County when it approved $165 billion in industrial revenue bonds for Project Jupiter, a data center under construction in Santa Teresa.",
+      body: [
+        "The New Mexico Department of Justice is taking Lea County to court along with developers behind a Google data center proposed for land northwest of Hobbs, the Albuquerque Journal reported. The Journal's article, published Friday, Dec. 18, 2026, says the lawsuit was filed Thursday, which was Dec. 17. The 68-page civil complaint was filed in New Mexico's 5th Judicial District in Lea County. In addition to the county and its board of commissioners, the Journal reported, the lawsuit names Google LLC, investment firm Mosaic Ventures LLC, Design LLC, which the Journal describes as a Google subsidiary, and developers behind the Caprock Plains solar projects.",
+        "According to the Journal, Lea County commissioners voted 4-1 on Nov. 19 to approve $130 billion in industrial revenue bonds, under which the county leases the project property to the developer in exchange for direct payments in lieu of taxes and other community investments or services. Commissioners then approved $4.8 billion in bonds for the solar projects. The complaint alleges that the deed transferring county land did not disclose a purchase price, that other documentation lacked details on contractual terms, and that the ordinances authorized county officials to negotiate and finalize terms after the public vote, the Journal reported. It also alleges that the county did not establish required payments to local school districts and violated statutes including the County Industrial Revenue Bond Act, the Local Economic Development Act, the Open Meetings Act and the Joint Powers Agreements Act, as well as the New Mexico Constitution's anti-donation clause.",
+        "The complaint asks the court to declare the ordinances invalid and decide whether county officials exceeded their legal authority, and it seeks an order halting the transactions while the case is pending, according to the Journal. A Google spokesperson told the Journal that the company has been open and transparent about its Lea County data center and that Google was reviewing the complaint. Other defendants did not immediately respond to queries from the Journal."
+      ],
+      tags: ["data center", "industrial revenue bonds", "open meetings act", "google", "new mexico"],
+      parties: [
+        { name: "New Mexico Department of Justice", role: "Plaintiff" },
+        { name: "Lea County", role: "Defendant" },
+        { name: "Google LLC", role: "Defendant" },
+        { name: "Mosaic Ventures LLC", role: "Defendant" },
+        { name: "Design LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "November 19, 2026", label: "Lea County commissioners vote 4-1 to approve $130 billion in industrial revenue bonds, per the Albuquerque Journal" },
+        { when: "December 17, 2026", label: "New Mexico Department of Justice files a 68-page civil complaint in the 5th Judicial District in Lea County (the Journal's Dec. 18 article says it was filed Thursday)", current: true }
       ]
     }
   ],

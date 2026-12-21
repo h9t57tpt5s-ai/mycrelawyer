@@ -1914,6 +1914,22 @@
      "https://www.yahoo.com/news/us/articles/corscale-affinius-sue-loudoun-county-201619663.html"
     ]
    }
+  },
+  "live-524": {
+   "verifiedOn": "2026-12-21",
+   "sourceUrl": "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515",
+   "urls": [
+    "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515"
+    ]
+   }
   }
  }
 }
