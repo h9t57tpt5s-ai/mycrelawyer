@@ -37,6 +37,15 @@ instead of a silent $0. This is the single most-evidenced, most
 generalized gap found so far — one mechanical cause, confirmed on both
 sides, in three of the calculator's eight categories.
 
+**Sized (2026-12-21 entry, below): smaller and more specific than it
+looked.** A free replay of the proposed discount, done honestly (not
+applied case-wide — see the entry for why that overclaims), only
+recovers 1 of ~28 affected v4.3 cases as currently framed, and doesn't
+even recover the two cases that first motivated it. The real fix needs
+an explicit defense→claim link (most affected cases have 2+ claims, so
+"discount the claim" is ambiguous about which one) and may need to let a
+strong-enough defense zero the floor out entirely, not just scale it.
+
 **B. `v6IssueRange()`'s handling of `credit`-role figures has three
 separate, confirmed bugs — all specific to the backtest-only v6
 generation, which has never been served to a real visitor (decisions 3, 6,
@@ -1418,3 +1427,94 @@ changed by this entry — this is a correction to how existing evidence
 should be read, found by reading the deployed function directly, with no
 new API calls. The decision summary section above has a short pointer to
 this entry under A.
+
+## 2026-12-21 — sizing decision D's fix: a mechanical discount only reliably helps single-claim cases; most of decision D's affected cases need issue-to-issue linking, not a blanket discount
+
+Decision D (summary section, group D) has sat as "the single most-evidenced,
+most generalized gap" since 2026-11-19 with no aggregate size estimate —
+only 5 hand-confirmed cases. Built a free replay experiment (no API calls,
+no live-code change) to put a number on it: for every case in the four
+scored, saved generations (`results-v4.3`, `results-v4.5`, `results-v6`,
+`results-v6.1`), when a represented claim issue sits alongside a
+figure-less opposing `defense`-kind issue (the exact shape decision D
+describes — `basis: null`, `figures: []`, but a real `probabilityRange`),
+discount that claim's probability-weighted floor and best-guess
+contribution by the chance the defense succeeds outright (independence
+assumption across multiple defenses in the same case), instead of letting
+the defense contribute nothing.
+
+**First pass (discarded): discounting every represented claim issue in an
+affected case overclaims badly.** Applied the discount case-wide at first
+and got a dramatic-looking result — v4.3's final-hit rate jumping from
+19/32 (59.4%) to 24/32 (75.0%), hitting the goal target exactly. Checked
+the mechanism on `kks-properties-slingerlands-bypass-2020` before trusting
+it: the case has 3 represented claim issues and 2 unpriced opposing
+defenses, one of them ("Collateral estoppel: western parcel not legally
+landlocked," conceded 95–99%) that is specific to the severance-damage
+claim on one parcel — it has nothing to do with the case's other two claim
+issues (direct-taking strip value, whole-property value). Applying its
+96%+ discount to all three claims anyway cut the case's floor by over 99%
+(1,128,558 → 6,771), the kind of result that looks like a win but is
+actually a modeling error: the fix was pairing a defense with a claim it
+was never about. This would have overclaimed decision D's real size by a
+wide margin — flagging it rather than reporting the 75.0% headline.
+
+**Refined, honest pass: only apply the discount where the case has exactly
+one represented `claim` issue, so there's no ambiguity about which claim a
+dispositive defense would zero out.** Multi-claim cases (26 of 28 v4.3
+cases with an eligible defense; 24 of 25 in v4.5; 49 of 55 in v6; 13 of 15
+in v6.1) are left untouched and reported separately as "ambiguous" —
+decision D's own fix, as currently proposed (a probability-floor
+instruction with no issue-linking), can't resolve them correctly either,
+since neither the model nor this replay can tell which of several claims
+a given defense actually defeats without that link.
+
+Results, single-claim-only:
+
+| generation | baseline final hits | adjusted final hits | cases affected (eligible / ambiguous) |
+|---|---|---|---|
+| results-v4.3 | 19/32 (59.4%) | 20/32 (62.5%) | 2 eligible, 26 ambiguous |
+| results-v4.5 | 23/33 (69.7%) | 23/33 (69.7%, ranges tightened, no flip) | 1 eligible, 24 ambiguous |
+| results-v6 | 52/71 (73.2%) | 52/71 (73.2%, ranges tightened, no flip) | 6 eligible, 49 ambiguous |
+| results-v6.1 | 14/23 (60.9%) | 14/23 (60.9%, ranges tightened, no flip) | 2 eligible, 13 ambiguous |
+
+Only one case flips: `elpa-builders-v-state-ny-2021` (v4.3), floor
+287,337 → 71,834 against a final of 283,920, miss → hit. Trial-hit rate
+moves the same direction, same size (v4.3: 23/38 → 24/38).
+
+**This also sharpens, not just confirms, decision D's own root-cause
+finding.** Neither of the two cases decision D originally cited as
+confirmed instances (`architectural-stainless-v-tm-partridge-creek-mall-2021`,
+`franciscan-cvs-i69-2023`) flips under this honest version.
+`architectural-stainless` *is* single-claim-eligible (3 unpriced defenses,
+one claim) — even compounding all three defenses' survival probabilities
+at their most favorable reading (0.45 × 0.6 × 0.8 ≈ 21.6%), the floor only
+drops to 20,741, nowhere near the actual $0 outcome. That is exactly
+decision D's own point restated numerically: a probability-weighted floor
+is structurally incapable of reaching $0 unless a defense's probability of
+success is read as (near-)100%, which an "even"/"unfavorable"/"weak"-banded
+defense, by definition, never is. Fixing this case needs more than a
+discount — it needs the model to recognize when a defense is strong enough
+that the claim's own floor should be allowed to go to zero, not just be
+scaled down.
+
+**Bottom line for Jeff's decision:** decision D is real but narrower than
+"confirmed on 5 cases" suggested — a case-wide discount is not a safe
+mechanical fix (it mis-pairs defenses with unrelated claims in the common
+multi-claim case, as KKS showed) and even where it is safe (single-claim
+cases), it only recovers about 1 case in 30 at this evidence size, and
+doesn't even recover the two cases that originally motivated it. The
+earlier proposed direction (instruct the model that a claim's own
+probability floor must reflect a complete-defense-win chance) still stands
+as the right diagnosis, but needs an explicit defense→claim link (which
+specific claim(s) a given defense would zero out) to be applied correctly
+in the common multi-claim case, and may need to let the floor reach
+literal $0 rather than only scale it down. Scripts used for this
+(`/tmp` scratch files, not committed — a crude re-implementation of
+`replay()` with the discount added; nothing in `scripts/replay_backtest.py`
+itself was changed) are reproducible from this entry's description alone.
+
+Nothing in code, any public page, or `ops/metrics/goals.json` was changed.
+No API calls were made (saved results only). The decision summary's group
+D entry above should be read together with this refinement before Jeff
+rules on it.

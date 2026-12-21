@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T18:48:27+00:00",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T15:34:58+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -51,10 +51,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 30,
-    "freshSourcedMatters7": 27,
+    "sourcedMatters7": 28,
+    "freshSourcedMatters7": 25,
     "medianDaysEventToAdded": 2.0,
-    "leadsReviewedTotal": 1263,
+    "leadsReviewedTotal": 1268,
     "leadsToMattersTotal": 79,
     "leadsReviewedWindow7": 138,
     "leadsToMattersWindow7": 0,
