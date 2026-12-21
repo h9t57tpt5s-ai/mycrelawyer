@@ -1,7 +1,45 @@
 {
- "updatedAt": "2026-12-21T01:33:10+00:00",
+ "updatedAt": "2026-12-21T20:28:42+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "261100558193",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-21",
+   "caseName": "CTV Investments LLC d/b/a Milam Investments v. Lou-Chi Lounge & Bistro LLC",
+   "plaintiffs": [
+    "CTV Investments LLC d/b/a Milam Investments"
+   ],
+   "defendants": [
+    "Lou-Chi Lounge & Bistro LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "ctv-investments-llc-d-b-a-milam-investments-v-lou-chi-lounge-bistro-ll-tx-harris-261100558193"
+  },
+  {
+   "source": "harris_jp_tx",
+   "state": "TX",
+   "county": "Harris",
+   "court": "Harris County Justice Court, Texas",
+   "caseNumber": "267100558432",
+   "caseType": "Commercial eviction",
+   "dateFiled": "2026-12-18",
+   "caseName": "HARRIS COUNTY, TEXAS v. JOHN HILL INDIVIDUALLY AND D/B/A HF TEXAS, LLC",
+   "plaintiffs": [
+    "HARRIS COUNTY, TEXAS"
+   ],
+   "defendants": [
+    "JOHN HILL INDIVIDUALLY AND D/B/A HF TEXAS, LLC"
+   ],
+   "sourceName": "Harris County Justice Courts, Public Data Extract",
+   "sourceUrl": "https://jpwebsite.harriscountytx.gov/PublicExtracts/search.jsp",
+   "slug": "harris-county-texas-v-john-hill-individually-and-d-b-a-hf-texas-llc-tx-harris-267100558432"
+  },
   {
    "source": "harris_jp_tx",
    "state": "TX",
