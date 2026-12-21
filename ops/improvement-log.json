@@ -2841,7 +2841,12 @@
       "window": "14 days (Google-dependent, per imp-088/imp-113's precedent for this kind of page)",
       "baseline": "visits7=554, googleLandings7=230 (2026-12-07 snapshot, ops/metrics/goals.json)",
       "checkAfter": "2026-12-21",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-21",
+        "value": "visits7=1326 (+139.4%), googleLandings7=220 (-4.3%)",
+        "note": "visits7 clears the mechanical threshold but the rise isn't attributable to this page: googleLandings7 (the organic-search channel a new indexed page should actually move) is flat-to-down since baseline, the entire visits7 rise traces to 'direct or unknown' landings (219 on 2026-12-06 -> 1002+ by 2026-12-19/20, per ops/metrics/history/), and cre-distress-report-november-2026.html itself never appears in last7Days.topPages on any recent day -- no evidence of real traffic reaching it. The 'direct or unknown' surge starts 2026-12-11, four days after this page shipped, and coincides with contact.html spiking to the top of topPages (132 views on 2026-12-20 vs. a normal 21-31), the same automated-contact-page-burst shape G19 diagnosed in October. Not reverted (the page is accurate and real, just not shown to be the cause of the traffic rise)."
+      }
     },
     {
       "id": "imp-118",
@@ -3184,7 +3189,12 @@
       "window": "7 days",
       "baseline": "newsletterSignups7 3, signUps7 9 (2026-12-14)",
       "checkAfter": "2026-12-21",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-21",
+        "value": "newsletterSignups7=3 (0%), signUps7=8 (-11.1%)",
+        "note": "Neither metric clears the mechanical 25% threshold in either direction (newsletterSignups7 unchanged from baseline, signUps7 down just 11%) -- a flat read, not a decline. Not reverted (a real, previously-missing capture surface on 4 subscription-relevant pages plus 51 builder-owned pages; nothing cluttered about it)."
+      }
     },
     {
       "id": "imp-135",
@@ -3465,6 +3475,23 @@
       },
       "checkAfter": "2026-12-21",
       "status": "no-op"
+    },
+    {
+      "id": "imp-148",
+      "date": "2026-12-20",
+      "track": "subscription",
+      "title": "coverage.html: add a 120-day staleness ceiling to the Court Outcomes 'last generated' card",
+      "why": "Subscription's last tracked change (imp-133) was 2026-12-14, exactly 7 days ago -- the playbook's 'every goal every 7 days' rule puts it first regardless of mostBehind order (calculator/conversion were otherwise ranked ahead, but both already carry open watchers covering their only behind metrics: calculator's calculatorViews7 via imp-143 until 2027-01-01, finalRangeHitRate Jeff-gated; conversion's follows7/multiPageRate7 via imp-137/141/144). Per G7's own standing note ('check whether any other live-rendered table or card ... displays a status/count without checking it against a freshness or correctness condition'), read every subscription-relevant card in scripts/prerender.ts and found one: coverage.html's Court Outcomes card ('Outcome data last generated <date>') had no staleness check at all, in both the server-rendered builder and coverage.html's own client-side fallback -- unlike the radar/bank-cre cards right above it (>2-day check) and alert-log.html's al-flagship-freshness table. Checked before copying that exact 2-day pattern: coverage.html's own 2026-12-12 comment already explains why a 2-day threshold isn't used on Court Outcomes (mine-opinions.yml runs quarterly and the outcome extraction is a manual local step, so 2 days would mislabel every normal day as stale) -- confirmed this reasoning is correct by reading mine-opinions.yml directly (cron 2 days after each quarter end) rather than reintroducing that exact mistake. But no ceiling at all means a genuinely dead pipeline (the local extraction step never run for months) would never be flagged publicly, the gap checklist item 4 is about. Added a 120-day threshold (one quarter plus a month's buffer) instead, to both scripts/prerender.ts and coverage.html's client-side fallback, consistently.",
+      "files": [
+        "coverage.html",
+        "scripts/prerender.ts"
+      ],
+      "commit": "6d84e74a364e8e023dc1ebc52f7f46cb8fd772cc",
+      "metric": "no goals.json metric (subscription has no dedicated numeric gap) -- judged by whether the staleness text actually renders and fires correctly, same shape as imp-115/132/133/135/145",
+      "window": "next run, by direct inspection",
+      "baseline": "js/opinion-outcomes.json generated 2026-12-17 (4 days old at ship time, correctly not flagged); logic verified directly: 4 days -> not stale, 81 days -> not stale, 142 days -> stale",
+      "checkAfter": "2027-01-15",
+      "status": "watching"
     }
   ]
 }
