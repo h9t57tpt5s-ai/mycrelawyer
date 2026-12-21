@@ -17755,6 +17755,38 @@ const RELAW_DATA = {
         { when: "November 19, 2026", label: "Lea County commissioners vote 4-1 to approve $130 billion in industrial revenue bonds, per the Albuquerque Journal" },
         { when: "December 17, 2026", label: "New Mexico Department of Justice files a 68-page civil complaint in the 5th Judicial District in Lea County (the Journal's Dec. 18 article says it was filed Thursday)", current: true }
       ]
+    },
+    {
+      id: "live-525",
+      seoTitle: "Arbor Realty Trust: Shareholder Suit Over Loans, Buybacks (D. Md.)",
+      seoDescription: "A shareholder sued 11 Arbor Realty Trust officers and directors in Maryland federal court over statements on non-performing assets and share buybacks.",
+      addedDate: "2026-12-21",
+      title: "Shareholder Sues Arbor Realty Trust Officers and Directors on the Company's Behalf Over Non-Performing Loan Statements and Share Buybacks (D. Md.)",
+      brief: "A shareholder suit filed Dec. 16, 2026 in Maryland federal court names Arbor Realty Trust, as a nominal defendant, and 11 of its officers and directors over 2026 statements about non-performing assets and share buybacks.",
+      category: "reit-securities",
+      status: "filed",
+      date: "2026-12-16",
+      jurisdiction: "U.S. District Court, District of Maryland",
+      state: "MD",
+      amount: "Buybacks alleged to have overpaid by approximately $100.9 million",
+      source: "live",
+      sourceUrl: "https://www.mpamag.com/us/news/general/shareholder-sues-arbor-realty-over-alleged-billion-dollar-loan-crisis/601643",
+      summary: "Mortgage Professional America reported that a shareholder suit filed on December 16, 2026, in the U.S. District Court for the District of Maryland names Arbor Realty Trust, a publicly traded mortgage REIT, and 11 of its current officers and directors. The outlet reported that Arbor is named only as a nominal defendant and that the suit is brought on the company's behalf. The shareholder alleges that the company's 2026 assurances to investors about its non-performing assets were misleading. The outlet noted that none of the allegations have been proven.",
+      significance: "According to the outlet, the suit brings nine causes of action, including alleged violations of federal securities laws, breach of fiduciary duties, unjust enrichment, gross mismanagement and waste of corporate assets. The filing states that a related securities fraud class action is separately pending in the U.S. District Court for the Eastern District of New York, the outlet reported.",
+      body: [
+        "A shareholder sued on December 16, 2026, in the U.S. District Court for the District of Maryland, naming Arbor Realty Trust and 11 of its current officers and directors, Mortgage Professional America reported. The outlet said Arbor Realty is named in the case only as a nominal defendant and that the suit is brought on the company's behalf, not against it.",
+        "According to the outlet, the shareholder alleges Arbor Realty Trust spent most of 2026 giving investors assurances about its non-performing assets, and the lawsuit alleges those assurances were misleading. The article gives total non-performing assets as approximately $1.25 billion. The suit also alleges that between March and August 2026 the board caused Arbor Realty to repurchase approximately 29.3 million of its own shares at a total cost of roughly $163.5 million, at prices the lawsuit claims were artificially inflated, and that the company overpaid by approximately $100.9 million on those buybacks, the outlet reported.",
+        "The outlet reported that the lawsuit brings nine causes of action and that, according to the filing, a related securities fraud class action is separately pending in the U.S. District Court for the Eastern District of New York. The article states that none of the allegations in the lawsuit have been proven and that no court has made any findings on the merits."
+      ],
+      tags: ["mortgage reit", "shareholder suit", "non-performing loans", "share buybacks"],
+      parties: [
+        { name: "Arbor Realty Trust", role: "Nominal Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 16, 2026", label: "Shareholder suit filed in the U.S. District Court for the District of Maryland naming Arbor Realty Trust and 11 of its current officers and directors, per Mortgage Professional America", current: true }
+      ]
     }
   ],
 
@@ -18323,6 +18355,19 @@ const RELAW_DATA = {
       summary: "CRE Daily, citing GlobeSt, reported on December 16, 2026, that more than $640B of commercial real estate debt matures in 2027 and that many owners will have to add equity, sell or restructure. Apartments carry the largest share, at about $224B, or 35%. Nearly 12% of office CMBS loans are delinquent.",
       significance: "The total counts all debt coming due in 2027, not debt that cannot be refinanced. Owners, lenders and guarantors with 2027 maturities should review extension conditions, default provisions and guaranty triggers before the maturity date.",
       tags: ["2027 maturities", "multifamily", "office", "cmbs", "refinancing"]
+    },
+    {
+      id: "trend-047",
+      title: "MSCI: Commercial Property Sales Fall 27% in November to $33.4B, a Second Straight Monthly Decline, as Apartment Volume Drops 47%",
+      category: "lending-foreclosure",
+      date: "2026-12-18",
+      scope: "U.S. commercial real estate sales, all property types (MSCI November 2026 capital trends data, as reported by Bisnow and Multifamily Dive)",
+      metric: "$33.4B in November sales (-27% year over year; -38% excluding entity-level deals); apartments $8.7B (-47%); prices falling at a 2% annualized pace",
+      source: "live",
+      sourceUrl: "https://finance.yahoo.com/real-estate/articles/cre-sales-volume-dips-again-173823379.html",
+      summary: "Bisnow reported on Dec. 18, 2026 that MSCI's November capital trends report counted $33.4 billion of U.S. commercial real estate sales, down 27% from a year earlier, with prices falling at an annualized pace of 2% from October. It was the second straight month behind 2025. Excluding entity-level deals such as Brookfield and Canada Pension Plan Investment Board's $5.2 billion take-private of LXP Industrial Trust, volume was down 38%. Industrial (+25%) and data centers (+17%) were the only sectors to grow; hotels fell 60%, development sites 57% and apartments 47%. Multifamily Dive, citing MSCI Real Assets, put apartment sales at $8.7 billion, with apartment prices down 6.7% over the past year and cap rates up 20 basis points. Year-to-date volume is still up 35% at $653.1 billion, and MSCI revised October up 25% to $44.1 billion.",
+      significance: "Fewer sales at lower prices tend to produce disputes over pending purchase contracts, including price reductions, financing conditions, closing extensions and earnest money. Lower values also feed into new appraisals, which can affect loan-to-value tests, cash-management triggers and extension conditions on existing loans. Apartment executives quoted by Multifamily Dive said most current sales involve a loan maturity, so owners who cannot sell at a price that clears the debt face a choice among new equity, a modification or enforcement. Buyers and sellers with open contracts, apartment sponsors with 2027 maturities and their lenders and guarantors should review those provisions.",
+      tags: ["transaction volume", "msci", "property prices", "multifamily", "cap rates"]
     }
   ],
 
