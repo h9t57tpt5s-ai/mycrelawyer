@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-20T15:22:54+00:00",
+ "updatedAt": "2026-12-21T19:16:58+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 23,
+ "requestsUsed": 22,
  "errors": [],
  "dockets": {
   "14669317": {
@@ -1565,6 +1565,13 @@
   "73687065": {
    "entries": [
     {
+     "date": "2026-12-21",
+     "number": null,
+     "text": "Order on Motion for Extension of Time to File",
+     "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-18",
      "number": 40,
      "text": "Extension of Time to File",
@@ -1612,13 +1619,6 @@
      "text": "Order",
      "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 33,
-     "text": "Strike",
-     "url": "https://www.courtlistener.com/docket/73687065/33/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1628,7 +1628,7 @@
    "docketNumber": "8:26-cv-02186",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73687065/securities-and-exchange-commission-v-rad-diversified-reit-inc/",
-   "lastEntryDate": "2026-12-18"
+   "lastEntryDate": "2026-12-21"
   },
   "73737749": {
    "entries": [
