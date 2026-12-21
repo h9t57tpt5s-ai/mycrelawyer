@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-21",
+      "title": "Arcolo Hackensack LLC v. City of Hackensack (eminent domain/redevelopment challenge, former Sears site)",
+      "urls": [
+        "https://www.aol.com/news/former-sears-building-hackensack-sparks-185353034.html",
+        "https://news.yahoo.com/hackensack-left-them-settlement-agreement-082811964.html"
+      ],
+      "why": "Four related ownership entities led by Arcolo Hackensack LLC sued the City of Hackensack, its Planning Board, and other defendants in Bergen County (NJ) Superior Court around Nov. 26, 2026, challenging the city's 'area in need of redevelopment with condemnation' designation on the former Sears site at 440-68 Main St. as unconstitutional -- arguing the property isn't blighted and the city used the eminent-domain threat to coerce private redevelopment without proper notice. Checked js/data.js: not already tracked (no Hackensack/Sears/Bergen County hits). Only secondary coverage found so far (aol.com, news.yahoo.com) -- no primary docket/complaint number located yet; one more targeted search for the actual filing is recommended before publishing. Likely category: eminent-domain. State: NJ.",
+      "eventDate": "2026-11-26"
+    }
+  ]
 }
