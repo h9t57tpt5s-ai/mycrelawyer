@@ -23,6 +23,16 @@ window.CV_REPORT = (function () {
   }
   function pct(range) { return Math.round(range[0] * 100) + "–" + Math.round(range[1] * 100) + "%"; }
 
+  // Every result carries this label, on screen and in the PDF, until a
+  // licensed reviewer signs it (build brief, 2026-12-20). No review
+  // workflow exists yet, so nothing in the code removes it. The same
+  // wording is written into the static pages by
+  // scripts/build_value_pages.ts -- change both together.
+  const UNREVIEWED_LABEL = "AI estimate for information only. Not legal advice. Not reviewed by a licensed professional.";
+  function unreviewedLabelHtml(style) {
+    return `<p class="cv-unreviewed" role="note"${style ? ` style="${style}"` : ""}>${UNREVIEWED_LABEL}</p>`;
+  }
+
   function requestFullReport(evalResult, ctx) {
     if (!evalResult || !evalResult.claims || !evalResult.claims.length) {
       notify("Estimate a matter first to generate a report.", { error: true });
@@ -133,6 +143,10 @@ window.CV_REPORT = (function () {
     doc.setFont("helvetica", "bold"); doc.setFontSize(10); doc.setTextColor("#B45309");
     doc.text("BETA — MODELING IN ACTIVE DEVELOPMENT", marginX, y);
     y += 18;
+    doc.setFont("helvetica", "bold"); doc.setFontSize(11); doc.setTextColor("#B45309");
+    const coverLabel = doc.splitTextToSize(UNREVIEWED_LABEL, maxW);
+    doc.text(coverLabel, marginX, y);
+    y += coverLabel.length * 14 + 6;
     doc.setFont("helvetica", "normal"); doc.setFontSize(10); doc.setTextColor(MUTED);
     doc.text(`Prepared ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} — CREdocket Case Value Calculator`, marginX, y);
     y += 40;
@@ -169,6 +183,7 @@ window.CV_REPORT = (function () {
     doc.addPage(); y = 64;
 
     heading("Disclaimer", 13);
+    body(UNREVIEWED_LABEL, { size: 10.5, color: "#B45309", bold: true, gap: 10 });
     body("This is a beta tool. The underlying probability and damages modeling is still being actively developed and refined as more real case data is incorporated — the ranges in this report should be treated as an early, evolving estimate, not a finished or stable model.", { size: 9, color: "#B45309", bold: true, gap: 10 });
     body("This report is an informational estimate for negotiation and planning purposes only. It is not legal advice, does not predict the outcome of any specific case, and does not create an attorney-client relationship. Every probability and damages range is anchored to a specific legal rule and/or cited comparable case outcomes — but real outcomes depend on facts, evidence, judge, venue, and arguments an automated tool cannot fully weigh. Consult qualified local counsel before making any decision based on this estimate.", { size: 9, color: MUTED, gap: 16 });
 
@@ -315,9 +330,21 @@ window.CV_REPORT = (function () {
     heading("About CREdocket", 13);
     body("CREdocket tracks litigation, regulatory actions, and legal developments affecting commercial real estate owners, managers, developers, and REITs. Learn more at credocket.com.", { size: 9.5, color: MUTED });
 
+    // The label again at the foot of every page, so a single page pulled
+    // out of the report still carries it.
+    const pageH = doc.internal.pageSize.getHeight();
+    const pages = doc.getNumberOfPages();
+    for (let i = 1; i <= pages; i++) {
+      doc.setPage(i);
+      doc.setFont("helvetica", "bold"); doc.setFontSize(8); doc.setTextColor("#B45309");
+      doc.text(UNREVIEWED_LABEL, marginX, pageH - 30);
+      doc.setFont("helvetica", "normal"); doc.setTextColor(MUTED);
+      doc.text(`${i} of ${pages}`, pageW - marginX, pageH - 30, { align: "right" });
+    }
+
     const fname = `Case_Value_Report_${(ctx.categoryLabel || "report").replace(/[^a-zA-Z0-9]+/g, "_")}_${new Date().toISOString().slice(0, 10)}.pdf`;
     doc.save(fname);
   }
 
-  return { requestFullReport };
+  return { requestFullReport, UNREVIEWED_LABEL, unreviewedLabelHtml };
 })();

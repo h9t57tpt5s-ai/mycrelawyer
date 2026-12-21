@@ -1933,3 +1933,22 @@ h3, .h3 {
 .rp-result { margin-top: 12px; padding: 10px 12px; border-radius: 10px; font-size: 13.5px; background: var(--surface); border: 1px solid var(--border); }
 .rp-result.is-hit { border-color: color-mix(in srgb, #1f9d55 45%, transparent); }
 .rp-result.is-miss { border-color: color-mix(in srgb, #c0392b 45%, transparent); }
+
+/* The label every Case Value Calculator result carries until a licensed
+   reviewer signs it (build brief, 2026-12-20). In the global sheet because
+   calculator results also appear on pages that do not load
+   case-valuation.css. The wording lives in CV_REPORT.UNREVIEWED_LABEL
+   (js/case-valuation-report.js) and scripts/build_value_pages.ts. */
+.cv-unreviewed {
+  display: block;
+  margin: 0 0 14px;
+  padding: 9px 14px;
+  border: 1px solid color-mix(in srgb, var(--ui-warning) 45%, transparent);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--ui-warning) 8%, var(--surface));
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+}

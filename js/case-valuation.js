@@ -706,6 +706,15 @@
       </div>`;
   }
 
+  // The label every result carries until a licensed reviewer signs it.
+  // Wording and markup come from js/case-valuation-report.js so the screen
+  // and the PDF cannot drift apart; the fallback covers that script
+  // failing to load, since the label must never be missing.
+  function unreviewedLabelHtml(style) {
+    if (window.CV_REPORT && window.CV_REPORT.unreviewedLabelHtml) return window.CV_REPORT.unreviewedLabelHtml(style);
+    return `<p class="cv-unreviewed" role="note"${style ? ` style="${style}"` : ""}>AI estimate for information only. Not legal advice. Not reviewed by a licensed professional.</p>`;
+  }
+
   function renderAiResult(json, emptyFiles, followupContext, truncationNote) {
     if (lastFreshFragmentHtml) resultHistory.push(lastFreshFragmentHtml);
     const a = json.analysis || {};
@@ -808,6 +817,7 @@
       ${truncationNoteHtml}
       ${missingInfoHtml}
       <div class="cv-summary card">
+        ${unreviewedLabelHtml("text-align:center;")}
         <div class="eyebrow" style="margin-bottom:8px;">AI Analysis — Probability-Weighted Prediction${a.roleLabel ? ` — ${a.roleLabel} view` : ""}</div>
         ${typeof a.bestGuessValue === "number" ? `<div class="cv-net">${V.fmt(a.bestGuessValue)}</div><p class="text-muted" style="font-size:12px; margin-top:2px;">Best-guess case value</p>` : (a.damagesRange ? `<div class="cv-net">${V.fmtRange(a.damagesRange[0], a.damagesRange[1])}</div>` : `<div class="cv-net" style="font-size:1.3rem; color:var(--text-muted);">No estimate yet</div><p class="text-muted" style="font-size:12px; margin-top:2px;">See "Can't Estimate a Dollar Value Yet" above</p>`)}
         ${a.damagesRange && typeof a.bestGuessValue === "number" ? `<div style="margin-top:12px;"><span class="detail-tag" title="Kept alongside the single figure above because the range itself is informative, not just noise around a guess.">Full range: ${V.fmtRange(a.damagesRange[0], a.damagesRange[1])}</span></div>` : ""}
@@ -837,7 +847,8 @@
         <p class="text-muted" style="font-size:12px; line-height:1.6; margin-bottom:10px;">The same fixed-formula engine the manual form uses, run on the facts extracted from your documents — a mechanical cross-check, not the AI's conclusion. ${baseline.damagesRange ? `Baseline net position: <strong>${V.fmtRange(baseline.damagesRange[0], baseline.damagesRange[1])}</strong>.` : ""}</p>
         ${baselineClaimsHtml}
       </div>
-      <p class="text-muted" style="font-size:12px; margin-top:14px;">This is a probability-weighted prediction generated from the documents you provided, not a legal opinion, adjudication, or substitute for counsel.</p>`;
+      ${unreviewedLabelHtml("margin-top:16px; margin-bottom:8px;")}
+      <p class="text-muted" style="font-size:12px;">This is a probability-weighted prediction generated from the documents you provided, not a legal opinion, adjudication, or substitute for counsel.</p>`;
 
     lastFreshFragmentHtml = freshFragmentHtml;
     resultsHost.innerHTML = historyHtml() + freshFragmentHtml + followupFormHtml();

@@ -119,6 +119,12 @@ const CSS = `<style>
   .vp-q li { margin-bottom:6px; break-inside:avoid; }
 </style>`;
 
+// The label every calculator result carries until a licensed reviewer signs
+// it (build brief, 2026-12-20). Same wording as CV_REPORT.UNREVIEWED_LABEL
+// in js/case-valuation-report.js -- change both together. The .cv-unreviewed
+// style is in css/styles.css.
+const UNREVIEWED = `<p class="cv-unreviewed" role="note" style="max-width:860px;">AI estimate for information only. Not legal advice. Not reviewed by a licensed professional.</p>`;
+
 function caseItem(c: BtCase): string {
   const f = c.final!;
   const [lo, hi] = f.predictedRange!;
@@ -187,7 +193,7 @@ ${CSS}
 
     <h2 class="matter-h2" style="margin-top:32px;">How it did on real cases</h2>
     <p class="body-text">${esc(statLine)} Each case below was run through the live calculator on a verbatim excerpt of the court's statement of facts and each side's contentions, with every sentence stating an award, finding or holding removed, then scored against the final result after any appeal.</p>
-    ${cases.length ? `<ul class="vp-cases">${cases.map(caseItem).join("")}
+    ${cases.length ? `${UNREVIEWED}<ul class="vp-cases">${cases.map(caseItem).join("")}
     </ul>` : ""}
     <p style="margin-top:14px;"><a href="/case-valuation-calibration.html">Full backtest results and method →</a></p>
 
@@ -259,6 +265,7 @@ for (const p of PAGES) {
     </div>
     ${CSS}
     <p class="body-text" style="max-width:760px;">We ran the live calculator on real commercial real estate cases from published appellate opinions, giving it only the opinion's facts and each side's contentions with every statement of the award or holding removed, then compared its range with the final result after any appeal. Its range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} scored cases (${VERSION}${liveNote}). Three recent examples:</p>
+    ${UNREVIEWED}
     <ul class="vp-cases" style="max-width:860px;">${picks.map(caseItem).join("")}
     </ul>
     <p style="margin-top:14px;"><a href="/case-valuation-calibration.html">Every case, hits and misses →</a></p>
