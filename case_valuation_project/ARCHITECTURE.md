@@ -1,0 +1,86 @@
+# Case Value Calculator: how a run works
+
+Written 2026-12-20 from the code, for the build brief. Update it when any of
+this changes. Line references are to the files as of that date.
+
+## Where a run starts
+
+1. The visitor signs in on `case-valuation.html` and accepts the terms gate
+   (`js/terms-gate.js`).
+2. `js/case-valuation.js` reads each uploaded PDF or Word file **in the
+   browser** (pdf.js, mammoth) and keeps only its text. The file itself is
+   never uploaded.
+3. The browser cuts the combined document text to **18,000 characters**
+   (`MAX_DOC_CHARS` in `js/case-valuation.js`), about six pages, and shows a
+   "part of your document wasn't read" note when it cuts. The description box
+   is capped at 8,000 characters.
+4. One POST goes to the Supabase Edge Function `case-valuation-analyze`
+   (`supabase/functions/case-valuation-analyze/index.ts`) and the browser
+   waits for the whole answer. There is no job id and no progress state.
+
+## What the function does
+
+1. Checks the sign-in token and a 15-a-day burst cap. `FREE_MODE = true`, so
+   no credit check runs.
+2. Classifies the dispute into one of the eight categories and extracts the
+   form facts: `claude-haiku-4-5` (`EXTRACTION_MODEL`).
+3. Runs the fixed-formula engine on those facts (the "baseline" shown at the
+   bottom of a result).
+4. Runs the analysis: `claude-sonnet-5` (`NARRATIVE_MODEL`), adaptive
+   thinking, up to 32,000 output tokens. The model picks a strength band per
+   claim and quotes each dollar figure; code verifies the quotes and does all
+   the arithmetic (`valuation-math.ts`, `valuation-v6.ts`,
+   `statutory-interest.ts`, `state-rules.ts`).
+5. Returns one JSON response that names the model and `ANALYSIS_VERSION`
+   (`v4.4.2`).
+
+Both model names are constants in the file. Neither is a setting.
+
+## How long it can run
+
+Supabase stops an Edge Function at 150 seconds of wall-clock time on the free
+plan (400 on Pro), and sending partial output does not extend it. The code is
+written for the 150-second limit. On
+Opus 5 about half of real-length inputs ran past that, which is why the
+analysis moved to Sonnet 5 on 2026-09-23. The server accepts up to 50,000
+characters of document text, but the browser's 18,000 cap is the limit a
+visitor actually hits.
+
+## What is stored
+
+- `case_valuation_analyses`: one row per run with the user id, category, tool
+  and credit source. Nothing else.
+- Not stored anywhere: the description, the document text, the uploaded
+  files, the model's output, the model name, the version. The result lives in
+  the open page; the PDF is built in the browser by
+  `js/case-valuation-report.js`.
+- So a past result cannot be reproduced or compared today, and
+  `data-security.html` tells visitors their documents are not kept. Saving
+  runs changes that promise and the page has to change with it.
+
+## The unreviewed label
+
+Every result carries "AI estimate for information only. Not legal advice. Not
+reviewed by a licensed professional." The wording is `UNREVIEWED_LABEL` in
+`js/case-valuation-report.js` (live result and PDF) and `UNREVIEWED` in
+`scripts/build_value_pages.ts` (published test results). No review workflow
+exists, so nothing removes it.
+
+## How the backtest runs
+
+- Cases: `case_valuation_project/backtest/cases.json` (98 cases, all eight
+  categories), each a verbatim excerpt of a published opinion with the award
+  removed and the outcome stored separately.
+- Runner: `scripts/backtest_case_valuation.py` sends each case to the **live**
+  function with the automation secret, refuses any case whose award appears
+  in its input, and writes one file per case to `backtest/results-<version>/`.
+  It is started by hand from `.github/workflows/case-valuation-backtest.yml`
+  and every call costs API money.
+- Scoring: `scripts/score_backtest.py` writes `js/backtest-results-data.js`,
+  which `case-valuation-calibration.html` draws in the browser and
+  `scripts/build_value_pages.ts` bakes into `case-valuation.html` and the
+  eight "what is it worth" pages during `prerender.yml`.
+- Free checks: `scripts/replay_backtest.py` re-scores saved runs under a
+  changed formula without calling the model.
+- State on 2026-12-20: the newest version with a full published run is v4.3
+  (47 cases). v4.4.2, the live version, has been run on one case; v6.1 on 25.
