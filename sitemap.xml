@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://credocket.com/bankruptcy-watch.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1157,7 +1157,7 @@
   </url>
   <url>
     <loc>https://credocket.com/state-court-watch.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3374,6 +3374,11 @@
     <loc>https://credocket.com/matters/live-525.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/chapter-11/rochester-development-group-llc-nywb-2-26-21052.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://credocket.com/chapter-11/gylmar-developments-inc-flsb-26-26771.html</loc>
@@ -5668,6 +5673,16 @@
   <url>
     <loc>https://credocket.com/federal-cases/fam-jam-01-properties-llc-v-united-states-of-america-the-alnd-5-26-cv-01613.html</loc>
     <lastmod>2026-09-08</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/state-cases/ctv-investments-llc-d-b-a-milam-investments-v-lou-chi-lounge-bistro-ll-tx-harris-261100558193.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/state-cases/harris-county-texas-v-john-hill-individually-and-d-b-a-hf-texas-llc-tx-harris-267100558432.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
