@@ -156,8 +156,17 @@
 
 <section class="section-tight">
   <div class="container" style="max-width:900px;">
-    <p class="text-secondary corr-summary"><!--prerender:corr-summary-->360 entries since Sep 12, 2026: 307 corrections and 53 removals. Last entry Dec 19, 2026.<!--/prerender:corr-summary--></p>
+    <p class="text-secondary corr-summary"><!--prerender:corr-summary-->361 entries since Sep 12, 2026: 308 corrections and 53 removals. Last entry Dec 22, 2026.<!--/prerender:corr-summary--></p>
     <ul class="corr-list"><!--prerender:corr-list-->
+      <li class="corr-entry">
+        <div class="corr-meta"><span class="corr-date">Dec 22, 2026</span><span class="corr-kind">Corrected: displayed figures</span><span class="corr-scope">Tool</span></div>
+        <div class="corr-subject">Sample result on the Case Value Calculator page</div>
+        <dl class="corr-body">
+          <dt>Was</dt><dd>The made-up sample showed a range of $580,000 to $740,000 and a best guess of $655,000, with claim values that did not add up to that range and likelihoods (90-97%, 65-90%) the calculator does not use.</dd>
+          <dt>Now</dt><dd>The sample shows $400,000 to $797,000 and a best guess of $554,600, computed from its two claims the way the live calculator computes them, with the arithmetic stated. Its likelihoods are two of the calculator&#x27;s fixed bands (80-90%, 60-75%).</dd>
+          <dt>Checked against</dt><dd>The range and best-guess rules in supabase/functions/case-valuation-analyze/index.ts and the fixed bands in valuation-math.ts</dd>
+        </dl>
+      </li>
       <li class="corr-entry">
         <div class="corr-meta"><span class="corr-date">Dec 19, 2026</span><span class="corr-kind">Corrected: displayed count</span><span class="corr-scope">Site label</span></div>
         <div class="corr-subject">State count on the homepage, tracker, coverage and state guides pages</div>
