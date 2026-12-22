@@ -18032,6 +18032,45 @@ const RELAW_DATA = {
         { when: "October 20, 2026", label: "Lead plaintiff moves for summary judgment" },
         { when: "December 18, 2026", label: "Court grants the defendants' motion and denies the plaintiff's motion; joint proposed judgment due on or before December 30, 2026", current: true }
       ]
+    },
+    {
+      id: "live-532",
+      seoTitle: "Miami Seaquarium: Judge Rules Terra Lease Needs No Voter Approval",
+      seoDescription: "A circuit court judge denied a temporary injunction in a challenge to Terra's 99-year lease of the county-owned Miami Seaquarium site, per The Real Deal.",
+      property: {"name": "Miami Seaquarium", "address": "4400 Rickenbacker Causeway", "city": null, "state": "FL"},
+      addedDate: "2026-12-22",
+      title: "Miami Seaquarium Redevelopment: Judge Denies Temporary Injunction, Rules Terra's 99-Year County Lease Plan Is Exempt From Voter-Approval Requirement",
+      brief: "A circuit court judge ruled that Terra's redevelopment of the county-owned Miami Seaquarium site under a 99-year lease is exempt from a county charter voter-approval requirement and denied a temporary injunction, The Real Deal reported.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-17",
+      jurisdiction: "Florida circuit court, Miami-Dade County",
+      state: "FL",
+      amount: "Temporary injunction denied (99-year county lease)",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/",
+      propertyType: "Mixed-Use",
+      summary: "Circuit Court Judge Peter Lopez sided with Miami-Dade County on Dec. 17, 2026 in a legal challenge to Terra's 99-year lease on the Miami Seaquarium property on Virginia Key, The Real Deal reported, citing the Miami Herald. According to the report, the judge said the Seaquarium's existing exemption from a county charter provision requiring voter approval for major changes to county parkland also applies to the plan to develop a marina. The case has not been dismissed: the judge only denied a request for a temporary injunction, The Real Deal reported.",
+      significance: "According to The Real Deal, the ruling means Terra can move forward with the redevelopment without voter approval, but the judge deferred a decision on the county and developer's joint motion to dismiss and wrote that he expects his ruling to be reviewed by the Third District Court of Appeal. The project must still go through local, state and federal permitting, the outlet reported.",
+      body: [
+        "Circuit Court Judge Peter Lopez sided with Miami-Dade County in a legal challenge to Terra's 99-year lease on the Miami Seaquarium property on Virginia Key, The Real Deal reported on Dec. 18, 2026, citing the Miami Herald. The article, published on a Friday, says the ruling came on Thursday, which was Dec. 17. According to the report, the judge said the Seaquarium's existing exemption also applies to the plan to develop a marina; the exemption, granted to the theme park more than 30 years ago, waives a county charter provision requiring voter approval for major changes to county parkland.",
+        "The plaintiffs, two individuals, filed their lawsuit against Miami-Dade County and Terra affiliate Resilient Aquarium in October, The Real Deal reported. They argued that the marina represents a significant expansion of the original attraction and falls outside the scope of the exemption, according to the Miami Herald's account as relayed by The Real Deal. The case has not been dismissed: The Real Deal reported that the judge only denied a request for a temporary injunction, wrote that he expects his ruling to be reviewed by the Third District Court of Appeal, and deferred a decision on the county and developer's joint motion to dismiss until the appeals court weighs in.",
+        "Miami-Dade County commissioners approved Terra's 99-year lease takeover of the county-owned property at 4400 Rickenbacker Causeway in a 9-2 vote on Dec. 8, according to The Real Deal. The outlet described the plan as a mixed-use destination with a 242,000-square-foot marina, an 83,000-square-foot accredited aquarium and a 118,000-square-foot marine research and innovation center, and said the project must still go through local, state and federal permitting.",
+        "One of the plaintiffs said in a statement that the order does not decide whether the 56 acres of submerged land the county proposes to lease for the marina lie within the Biscayne Bay Aquatic Preserve, The Real Deal reported. Terra's principal said in a statement to the outlet that Terra is grateful for the decision and respects the residents who raised the legal questions."
+      ],
+      tags: ["ground lease", "county parkland", "voter approval", "marina", "injunction"],
+      parties: [
+        { name: "Miami-Dade County", role: "Defendant" },
+        { name: "Resilient Aquarium", role: "Defendant" },
+        { name: "Terra", role: "Developer" }
+      ],
+      judge: "Peter Lopez",
+      amountUsd: null,
+      timeline: [
+        { when: "October 2026", label: "Plaintiffs file suit against Miami-Dade County and Terra affiliate Resilient Aquarium, per The Real Deal" },
+        { when: "December 8, 2026", label: "Miami-Dade County commissioners approve Terra's 99-year lease takeover in a 9-2 vote, per The Real Deal" },
+        { when: "December 17, 2026", label: "Judge denies a temporary injunction and rules the Seaquarium's exemption applies to the marina plan; motion to dismiss deferred", current: true }
+      ]
     }
   ],
 

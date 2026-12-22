@@ -2047,6 +2047,22 @@
      "https://www.courtlistener.com/docket/18446228/cardone-capital-securities-class-action/"
     ]
    }
+  },
+  "live-532": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/",
+   "urls": [
+    "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/"
+    ]
+   }
   }
  }
 }
