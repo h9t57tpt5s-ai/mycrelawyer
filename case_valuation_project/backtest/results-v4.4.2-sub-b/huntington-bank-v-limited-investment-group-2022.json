@@ -1,0 +1,609 @@
+{
+ "id": "huntington-bank-v-limited-investment-group-2022",
+ "ranAt": "2026-12-22T17:05:24+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   231372.8396,
+   561492.48
+  ],
+  "bestGuessValue": 314150.9140500001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Huntington is likely to keep its cognovit judgment of $521,052.41 and win on the mortgage foreclosures, with the borrower's breach, fraud and conversion counterclaims likely failing. The net recovery to the bank is reduced by the $109,859.36 in receiver sale proceeds that must be credited and by modest risk on the counterclaims; the numbers describe the lender's net position.",
+  "issues": [
+   {
+    "label": "Note Enforcement / Cognovit Judgment and Foreclosure",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     521052.41,
+     521052.41
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 521052.41,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "cognovit judgment entered February 27, 2013",
+      "value": 521052.41,
+      "disputed": false,
+      "quote": "a cognovit judgment in the amount of $521,052.41",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Creditor's Bill on Insurance Check",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     40440.07,
+     40440.07
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": 40440.07,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "second State Auto insurance check",
+      "value": 40440.07,
+      "disputed": false,
+      "quote": "a check in the amount of $40,440.07 issued by State Auto Insurance",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Credit for Central Avenue Sale Proceeds",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     -109859.36,
+     -109859.36
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": -109859.36,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "receiver's sale proceeds in escrow",
+      "value": 109859.36,
+      "disputed": false,
+      "quote": "proceeds of the sale, $109,859.36,",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrower's Breach of Contract and Fraud Counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -365000,
+     -146910
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -365000,
+    "kind": "claim",
+    "claimType": "lender_liability_claim",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "rehabilitation work proposal Limited asked the bank to fund",
+      "value": 146910,
+      "disputed": false,
+      "quote": "in the amount of $146,910",
+      "computed": null
+     },
+     {
+      "label": "undisbursed loan balance",
+      "value": 365000,
+      "disputed": false,
+      "quote": "approximately $365,000 remained available to Limited",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrower's Conversion Counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -139861.82,
+     -139861.82
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -139861.82,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "insurance proceeds check",
+      "value": 139861.82,
+      "disputed": false,
+      "quote": "in the amount of $139,861.82 made payable to Limited and Huntington",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Receivership",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "receivership_dispute",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney Fees and Late Charges",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Renewed Challenge to the Cognovit Warrant",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    357808.09225,
+    524510.0221
+   ],
+   "claims": [
+    {
+     "claimKey": "foreclosure_deficiency_judgment",
+     "label": "Foreclosure / Deficiency Judgment",
+     "probability": [
+      0.85,
+      0.97
+     ],
+     "damagesRange": [
+      411193.05,
+      411193.05
+     ],
+     "expectedValueRange": [
+      349514.09249999997,
+      398857.2585
+     ],
+     "note": "This is the legal deficiency the court would enter judgment for, not a prediction of what will actually be collected. Whether a judgment is ultimately collectable depends heavily on the borrower/guarantor's post-judgment asset picture and is outside the scope of this calculator -- treat this figure as case value, not a collection forecast. Ohio's deficiency-judgment rules were applied (Ohio Rev. Code \u00a7\u00a7 2329.17, 2329.20). A fair-value offset applies here (the credit against the debt is the greater of sale proceeds or a court-determined fair value) -- enter a fair-value figure if one has been determined and it exceeds the sale proceeds, which would reduce this deficiency.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "The Ardent Companies (Ardent Cos.) v. Baruch Broad Street LLC / Zamir Equities",
+       "citation": "Franklin County Court of Common Pleas, Ohio (case no. not independently verified)",
+       "year": 2026,
+       "outcome": "Ardent's complaint sought a money judgment of $9,320,807 against the borrower/guarantor in addition to foreclosure. After more than a year under receivership, the property was sold at a April 2026 foreclosure auction for $5.1M \u2014 less than half its 2022 purchase price of roughly $12M and well short of the ~$9.3M owed, leaving a substantial unrecovered deficiency.",
+       "dollarAmount": 9320807,
+       "sourceUrl": "https://www.aol.com/news/downtown-columbus-keybank-building-sold-194109422.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "AFF IV 200 Miami LLC v. SRCTD 44-200 LLC and FS Equity Investments II LLC",
+       "citation": "Miami-Dade County Circuit Court (Fla.), stipulated foreclosure judgment entered June 11, 2026",
+       "year": 2026,
+       "outcome": "Miami-Dade Circuit Judge Joseph Perkins granted a stipulated final foreclosure judgment in favor of the lender (through affiliate AFF IV 200 Miami LLC) for $65.7M \u2014 $41.1M principal plus accrued interest and fees \u2014 clearing the way for both buildings to be sold at online auction.",
+       "dollarAmount": 65700000,
+       "sourceUrl": "https://therealdeal.com/miami/2026/06/23/stonerock-capital-loses-downtown-miami-office-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Emerald Creek Capital 3 LLC v. BH3-affiliated ownership entities (Hillsboro Beach Resort)",
+       "citation": "Broward County Circuit Court (Fla.), final foreclosure judgment entered April 2026",
+       "year": 2026,
+       "outcome": "Broward County Circuit Judge Martin Bidwill entered a $40M final foreclosure judgment in April 2026. Emerald Creek Capital itself acquired the resort at the resulting July 16, 2026 foreclosure sale.",
+       "dollarAmount": 40000000,
+       "sourceUrl": "https://therealdeal.com/miami/2026/07/30/hillsboro-beach-resort-sold-to-lender-in-foreclosure-sale/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "LNR Partners (special servicer) v. Cohen Brothers Realty Corp. (750 Lexington Avenue)",
+       "citation": "Supreme Court of the State of New York, New York County (foreclosure judgment ~$155.9M, entered 2025)",
+       "year": 2026,
+       "outcome": "The property's appraised value had collapsed to roughly $41M (down 86% from a pre-pandemic value of about $300M). At the January 21, 2026 foreclosure auction, with an upset price of $161,854,848.66, no bidder appeared \u2014 the property reverted to lender U.S. Bank for a nominal $1,000, leaving the loan's full ~$155.9M-plus balance effectively unrecovered from the collateral.",
+       "dollarAmount": 155900000,
+       "sourceUrl": "https://www.crainsnewyork.com/real-estate/750-lexington-ave-fetches-nominal-sum-foreclosure-auction/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "First Bank v. Fischer & Frichtel, Inc.",
+       "citation": "364 S.W.3d 216 (Mo. 2012) (en banc)",
+       "year": 2012,
+       "outcome": "Missouri Supreme Court held a deficiency judgment after a commercial foreclosure sale must be measured by the actual foreclosure sale price ($466,000), not the property's fair market value (appraised ~$918,000), rejecting the borrower's fair-value theory and reversing a jury verdict that had used the higher figure.",
+       "dollarAmount": 466000,
+       "sourceUrl": "https://caselaw.findlaw.com/court/mo-supreme-court/1599098.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Roseleaf Corp. v. Chierighino",
+       "citation": "59 Cal. 2d 35, 378 P.2d 97 (Cal. 1963)",
+       "year": 1963,
+       "outcome": "Foundational, still-controlling California decision on the anti-deficiency rule and its limits after nonjudicial foreclosure: a creditor secured by a junior deed of trust rendered valueless by a senior lienholder's power-of-sale foreclosure may sue on the note directly for the full unpaid balance, an exception to California's general bar on deficiency judgments after nonjudicial foreclosure.",
+       "dollarAmount": null,
+       "sourceUrl": "https://scocal.stanford.edu/opinion/roseleaf-corp-v-chierighino-27196",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Black Sky Capital, LLC v. Cobb",
+       "citation": "7 Cal. 5th 156, 439 P.3d 1149 (Cal. 2019)",
+       "year": 2019,
+       "outcome": "California Supreme Court held a creditor holding both a senior and junior deed of trust on the same commercial property may nonjudicially foreclose the senior lien and still sue for a deficiency judgment on the junior note -- overturning roughly 30 years of contrary appellate precedent and substantially narrowing the state's anti-deficiency protection in this scenario. The lender bought the property at foreclosure for $7.5 million, then sued on a $1.5 million junior note.",
+       "dollarAmount": 1500000,
+       "sourceUrl": "https://www.eanetpc.com/news-insights/2020/september/california-supreme-court-expands-lenders-deficie/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "First Commerce Realty Investors v. K-F Land Co.",
+       "citation": "617 S.W.2d 806 (Tex. Civ. App.-Houston [14th Dist.] 1981)",
+       "year": 1981,
+       "outcome": "After a Houston commercial property securing a $1,561,000 loan was foreclosed, leaving a $572,761.85 deficiency, the court held Texas law (the parties' chosen law) rather than a stricter out-of-state anti-deficiency statute governed enforcement of the underlying debt/guaranty -- an early illustration of the state-law-choice problem in cross-border commercial deficiency suits.",
+       "dollarAmount": 572761.85,
+       "sourceUrl": "https://case-law.vlex.com/vid/first-commerce-realty-investors-887182330",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "receivership_dispute",
+     "label": "Receivership Grant/Denial",
+     "probability": [
+      0.65,
+      0.85
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Not a dollar claim -- operational-control relief. Sample has grown to 10 real matters; of the 8 with a reported ruling, 7 resulted in a receiver appointed and 1 (Brick Air Capital v. NLD Props.) was denied outright even with a consent-to-receivership clause, on the court's equitable discretion.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "U.S. Bank National Association v. Brookfield Republic Plaza LLC",
+       "citation": "Denver District Court, Colorado, filed August 10, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking appointment of a receiver rather than proceeding directly to foreclosure; as of this research, no ruling on the receivership motion had been reported.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.denvergazette.com/2026/08/14/downtown-denvers-tallest-building-faces-receivership-after-loan-default/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Citibank, N.A. / LNR Partners v. Golub & Company and BlueFive Capital (625 North Michigan Avenue)",
+       "citation": "Cook County Circuit Court, Illinois, receiver appointed June 16, 2026",
+       "year": 2026,
+       "outcome": "Cook County court granted the lender's request and appointed Scott Shefman of Friedman Real Estate Management as receiver on June 16, 2026, giving the special servicer (LNR Partners) operational control of the office component pending resolution.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/06/27/receiver-appointed-in-625-n-michigan-ave-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells Fargo Bank, N.A. (as trustee) v. Hertz Investment Group (Riverfront Plaza)",
+       "citation": "Richmond Circuit Court, Virginia, receiver appointed August 27, 2025",
+       "year": 2025,
+       "outcome": "The court granted the receivership motion on August 27, 2025, installing Lewis Taulbee of JLL as receiver. As of March 2026, the property remained under receivership, with the receiver managing operations and positioning the asset for sale; no foreclosure auction had yet been scheduled.",
+       "dollarAmount": null,
+       "sourceUrl": "https://richmondbizsense.com/2025/08/21/lawsuit-looks-to-put-riverfront-plaza-office-towers-into-receivership-ahead-of-potential-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CWCapital (special servicer) v. Kawa Capital (One Parkway North Boulevard, Deerfield)",
+       "citation": "Lake County Circuit Court, Illinois, receiver granted February 11, 2026",
+       "year": 2026,
+       "outcome": "Lake County Judge Daniel Jasica granted CWCapital's emergency motion on February 11, 2026, appointing Matthew Tarshis of Frontline Real Estate Partners as receiver over the property while the underlying foreclosure litigation proceeds.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/04/23/cwcapital-hits-suburban-chicago-office-with-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SKW Hillside Bleecker Lender, LLC v. 145 Bleecker LLC",
+       "citation": "217 A.D.3d 536 (N.Y. App. Div., 1st Dep't 2023)",
+       "year": 2023,
+       "outcome": "Affirmed appointment of a receiver in a commercial mortgage foreclosure. Under the mortgage's contract language and New York Real Property Law Section 254(10), the lender could obtain a receiver 'without regard for adequacy of the security for the debt' -- illustrating that New York does not require an equitable showing of waste when the loan documents contain a receivership consent clause.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ny-supreme-court-appellate-division/2276280.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "M&T Bank v. 428 Hartford Turnpike Associates, LLP",
+       "citation": "Docket No. TTD-CV-24-6028908-S (Conn. Super. Ct. Feb. 19, 2026)",
+       "year": 2026,
+       "outcome": "The borrower argued the lender hadn't shown the property was in danger of waste, loss, dissipation, or impairment as required for a receiver. The court held Connecticut's Uniform Commercial Real Estate Receivership Act makes receiver appointment mandatory (not discretionary/waste-dependent) once the loan documents contain a receivership-consent provision -- a notable departure from Connecticut's older multi-factor balancing test.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.pullcom.com/newsroom-publications-BANKRUPTCY-BEAT-Landmark-Connecticut-Superior-Court-Decision-Holds-That-Appointment-of-Reciever-Mandatory",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McHenry Savings Bank v. Margaret Daniel Trust",
+       "citation": "2021 IL App (1st) 210070-U (Ill. App. Ct., July 27, 2021) (non-precedential Rule 23 order)",
+       "year": 2021,
+       "outcome": "After a trust failed to pay property taxes ($251,451.11 owed), the borrower argued the property's $1.2 million appraised value (far exceeding the loan balance) was 'good cause' to deny a receiver. The court affirmed the receiver appointment, holding a receiver may issue on a showing of contractual authorization and reasonable probability of prevailing, with no separate waste showing required, and that adequate collateral value alone is not good cause to block a receiver.",
+       "dollarAmount": 251451.11,
+       "sourceUrl": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/2fb87fe3-6cfe-4af7-b524-95f165eefea0/1210070_R23.pdf",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "lender_liability_claim",
+     "label": "Lender Liability (borrower-asserted)",
+     "probability": [
+      0.1,
+      0.25
+     ],
+     "damagesRange": [
+      27972.364,
+      76924.001
+     ],
+     "expectedValueRange": [
+      2797.2364000000002,
+      19231.00025
+     ],
+     "note": "Historically borrower-unfriendly absent clear bad faith; recent real cases trend toward procedural wins rather than dollar outcomes. Damages, if any, are typically limited to contract damages and out-of-pocket costs.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "111 West 57th Investment LLC v. 111 W57 Mezz Investor LLC (Steinway Tower)",
+       "citation": "New York Court of Appeals, 2026 NY Slip Op 03376, decided May 28, 2026",
+       "year": 2026,
+       "outcome": "New York's highest court held that the lender's contractual 'sole discretion' to assign the loan does not categorically exculpate it from implied-covenant-of-good-faith claims where the discretion is alleged to have been exercised as part of a scheme to strip a joint-venture partner's equity, reinstating the good-faith claim and remitting the case to the Supreme Court, New York County for further proceedings (while affirming dismissal of a related tortious-interference claim).",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_03376.shtml",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Via Mizner Owner III LLC v. Via Mizner Lender 1 LLC (Mandarin Oriental Residences, Boca Raton)",
+       "citation": "Supreme Court of the State of New York, New York County, Commercial Division, filed August 17, 2026",
+       "year": 2026,
+       "outcome": "Justice Andrew Borrok signed a temporary restraining order blocking the UCC Article 9 equity sale and set a hearing on preliminary relief for October 1, 2026. The case remains pending with no ruling on the merits of the $500M+ lender-liability claim.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/miami/2026/08/17/mandarin-oriental-boca-raton-developer-sues-lender-madison/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "K.M.C. Co., Inc. v. Irving Trust Co.",
+       "citation": "757 F.2d 752 (6th Cir. 1985)",
+       "year": 1985,
+       "outcome": "Jury found Irving Trust breached an implied duty of good faith by cutting off funding without notice, and awarded $7.5M in damages plus pre-judgment interest; the Sixth Circuit affirmed, holding the lender owed a duty to give notice before exercising discretion to stop funding.",
+       "dollarAmount": 7500000,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/757/752/426206/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Barrett v. Bank of America",
+       "citation": "183 Cal. App. 3d 1362, 229 Cal. Rptr. 16 (Ct. App. 1986)",
+       "year": 1986,
+       "outcome": "After a three-month trial, the jury found the bank liable for improperly controlling the construction project and awarded $6.6M in punitive damages (with compensatory damages determined separately); the Court of Appeal later reversed on an unrelated jury-instruction issue regarding constructive fraud and remanded.",
+       "dollarAmount": 6600000,
+       "sourceUrl": "https://law.justia.com/cases/california/court-of-appeal/3d/183/1362.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Dooley Developments USA LLC and Colin Dooley v. Stallion Funding, LLC et al.",
+       "citation": "Cause No. DC-20-06471, 193rd Civil District Court, Dallas County, Texas (jury verdict Oct. 10, 2024)",
+       "year": 2024,
+       "outcome": "Jury found the lender liable for fraud, breach of contract, usury, wrongful foreclosure, and promissory estoppel (with malice) over 'loan-to-own' construction-loan tactics that engineered a default and foreclosure on a 25-unit condo development; awarded the developer over $6M (growing to ~$12.79M at final judgment) and rejected the lender's $16M counterclaims entirely. A fully-tried, borrower-favorable jury verdict on a bad-faith, loan-to-own workout/foreclosure fact pattern.",
+       "dollarAmount": 12790000,
+       "sourceUrl": "https://www.prnewswire.com/news-releases/reese-marketos-secures-trial-win-for-dallas-real-estate-developer-302280476.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Beaumont Lamar Apartments, LLC v. Wallis Bank et al.",
+       "citation": "No. 4:23-cv-00341-O (N.D. Tex. Feb. 6, 2024) (Memorandum Opinion and Order on Motion for Partial Summary Judgment)",
+       "year": 2024,
+       "outcome": "Denied the bank's motion for partial summary judgment on the borrower's breach of contract, fraud, conspiracy, gross negligence, breach of fiduciary duty, and Texas Insurance Code claims arising from a student-housing construction loan, allowing the fiduciary-duty and other tort claims to proceed toward trial. Notable summary-judgment survival of a borrower fiduciary-duty theory against a construction lender in a state (Texas) historically hostile to such claims.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.kslaw.com/news-and-insights/lender-liability-quarterly-april-2024",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Newage Garden Grove, LLC v. Wells Fargo Bank, N.A. (as Trustee) and Rialto Capital Advisors, LLC",
+       "citation": "2024 NY Slip Op 30855(U) (Sup. Ct., N.Y. Cnty., Commercial Div., Mar. 11, 2024)",
+       "year": 2024,
+       "outcome": "Allowed a borrower's breach of implied covenant of good faith and fair dealing claim against a CMBS trustee/special servicer to proceed on allegations the servicer 'stonewalled and delayed' workout negotiations on a defaulted $20.5M hotel loan during COVID, allowing ~$6.1M in default interest/fees to accumulate; fraud and UCL claims were dismissed. Directly on point for the delay/stonewalling-during-workout theory common in distressed CMBS loans; a pleading-stage win, not a final judgment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://lundinpllc.com/commercial-case-notes/contracts/court-upholds-covenant-of-good-faith-and-fair-dealing-claim-based-on-alleged-refusal-to-engage-in-settlement-negotiations/",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "attorney_fees",
+     "label": "Attorney's Fees",
+     "probability": [
+      0.5505,
+      0.6422500000000001
+     ],
+     "damagesRange": [
+      50000,
+      200000
+     ],
+     "expectedValueRange": [
+      27525,
+      128450.00000000001
+     ],
+     "note": "Posture-tiered flat-dollar estimate (went to trial) -- fees are driven by procedural effort, not claim size, for a typical matter in this range; a large or unusually complex matter can run higher.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Rohrmoos Venture v. UTSW DVA Healthcare, LLP",
+       "citation": "578 S.W.3d 469 (Tex. 2019)",
+       "year": 2019,
+       "outcome": "The Texas Supreme Court affirmed that UTSW was the prevailing party but reversed the attorney's-fee award for legally insufficient evidence, holding fee-shifting claimants must prove fees under the lodestar method (reasonable hours x reasonable rate, supported by contemporaneous billing records), not generalized testimony about a fee range; the case was remanded for a new fee determination.",
+       "dollarAmount": 800000,
+       "sourceUrl": "https://www.txcourts.gov/media/1443994/160006.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells & McElwee, P.C. v. Tiffany & Tomato, Inc. (companion appeals: Tiffany & Tomato, Inc. v. Wells & McElwee, P.C.)",
+       "citation": "358 Ga. App. 311, 855 S.E.2d 55 (Ga. Ct. App. 2021) (Case Nos. A20A2042 & A20A2043)",
+       "year": 2021,
+       "outcome": "The trial court granted the landlord's fee motion in part but denied the tenant's competing fee motion, rejecting the tenant's argument that it was the 'prevailing party' merely because the landlord had separately failed on a bad-faith fee claim under O.C.G.A. \u00a7 13-6-11; the Court of Appeals affirmed both rulings in companion appeals.",
+       "dollarAmount": 45667,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/2021/a20a2043.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "RadioShack Corp. v. Cascade Crossing II, LLC",
+       "citation": "282 Ga. 841, 653 S.E.2d 680 (Ga. 2007) (answering a certified question from the U.S. Court of Appeals for the Eleventh Circuit)",
+       "year": 2007,
+       "outcome": "The Georgia Supreme Court held that O.C.G.A. \u00a7 13-1-11 \u2014 a statute historically applied to promissory notes \u2014 also applies to commercial leases, capping recoverable attorney's fees at the statutory formula (15% of the first $500 collected plus 10% of the remainder) rather than the actual contractual fee amount, cutting the landlord's fee recovery to roughly $17,000\u2013$17,288 instead of the ~$280,000 sought.",
+       "dollarAmount": 280000,
+       "sourceUrl": "https://www.deflaw.com/insights/georgia-supreme-court-affirms-application-of-attorney-fees-cap-commercial-leases/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Oak Park Investment Co. v. Lundy's, Inc.",
+       "citation": "6 Kan. App. 2d 133, 626 P.2d 1236 (Kan. Ct. App. 1981)",
+       "year": 1981,
+       "outcome": "The Court of Appeals held that an agreement in a commercial lease for recovery of reasonable attorney's fees is valid and enforceable under Kansas law.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.poolehuffman.com/blog/commercial-leases-attorneys-fees-provisions-and-breach-of-lease-cases-in-georgia/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1374413.88,
+  "amountIsTheRequestedAmount": false,
+  "date": "2022-10-13",
+  "description": "After a January 2017 bench trial the court entered judgment for Huntington in all four actions, rejected the borrower's claims, held the cognovit judgment could not be collaterally attacked and that Huntington was entitled to recover the full amount of the cognovit note, $1,374,413.88 (per diem $97.69733), and later awarded Huntington $928,593.73 in attorney fees and expenses. The Tenth District affirmed.",
+  "attorneysFeesAtTrial": 928593.73,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1374413.88,
+  "finalNote": "Affirmed in full."
+ },
+ "source": {
+  "caseName": "Limited Investment Group Corp. v. Huntington National Bank (consolidated with Franklin County Treasurer v. Limited Investment Group Corp. and two Huntington National Bank v. Limited Investment Group Corp. actions)",
+  "court": "Court of Appeals of Ohio, Tenth Appellate District (Franklin County)",
+  "docket": "Nos. 21AP-61, 21AP-62, 21AP-63, 21AP-64, 2022-Ohio-3657 (C.P.C. Nos. 10CV-3000, 12CV-1454, 12CV-1602, 12CV-6175)",
+  "decided": "2022-10-13",
+  "url": "https://storage.courtlistener.com/pdf/2022/10/13/ltd._invest._group_corp._v._huntington_natl._bank.pdf",
+  "excerptNote": "documentText is verbatim from paragraphs 2-20 (the loan, the draw dispute, the fire and insurance check, the cognovit judgments, the borrower's suit, the foreclosure, receivership and creditor's-bill actions, and consolidation). Removed: paragraph 1 (which states the appeal is affirmed), footnotes 1 and 2 and their markers, running headers, paragraph 21 onward (the bench-trial findings, the amount the court held due, the fee award, and all appellate analysis). Note: the facts are recited after a bench trial the bank won, so they lean toward the bank's version."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

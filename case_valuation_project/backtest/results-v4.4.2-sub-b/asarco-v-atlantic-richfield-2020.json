@@ -1,0 +1,371 @@
+{
+ "id": "asarco-v-atlantic-richfield-2020",
+ "ranAt": "2026-12-22T17:06:54+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "environmental",
+  "roleLabel": "Property Owner / PRP",
+  "damagesRange": [
+   9210000,
+   45674000
+  ],
+  "bestGuessValue": 30829950.000000004,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "ASARCO is likely to win some contribution from Atlantic Richfield, but the share and the cost base are both contested, so I expect a recovery well below the full $111.4 million paid. Net position described is the plaintiff ASARCO's recovery; the range reflects a 25% to 41% share applied to costs between $61.4 million and $111.4 million.",
+  "issues": [
+   {
+    "label": "CERCLA Contribution Claim (Section 113)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     15350000,
+     45674000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 45674000,
+    "kind": "claim",
+    "claimType": "cercla_contribution_claim",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "25% share of Atlantic Richfield's expert's total cleanup cost",
+      "value": 15350000,
+      "disputed": true,
+      "quote": "the total cleanup cost for the Site would approximate $61.4 million",
+      "computed": "61400000 x 0.25"
+     },
+     {
+      "label": "41% share of the amount ASARCO paid",
+      "value": 45674000,
+      "disputed": true,
+      "quote": "the entire sum paid in settlement, $111.4 million, was intended",
+      "computed": "111400000 x 0.41"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "CERCLA Cost Recovery (Section 107)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "cercla_cost_recovery",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Costs Not Yet Incurred / Future Costs Defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Zero-Share Allocation Defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 24,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    26736000,
+    110286000
+   ],
+   "claims": [
+    {
+     "claimKey": "cercla_cost_recovery",
+     "label": "CERCLA Cost Recovery",
+     "probability": [
+      0.65,
+      0.85
+     ],
+     "damagesRange": [
+      22280000,
+      66840000
+     ],
+     "expectedValueRange": [
+      14482000,
+      56814000
+     ],
+     "note": "Liability is strict/joint/several once PRP status attaches -- allocation share is the real question, not whether liability exists at all. Because this plaintiff is itself a PRP (owner operator) rather than a qualifying Sec. 107(b) innocent landowner (Advanced Tech. Corp. v. Eliskim, Inc., No. 1:96CV755 (N.D. Ohio 2000)), it is functionally limited to a contribution-style claim -- recovering only the OTHER parties' equitable share, not the full cost -- modeled here in the same range as this category's own CERCLA Contribution claim.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "United States v. Columbia Falls Aluminum Company, LLC",
+       "citation": "Consent Decree, U.S. District Court for the District of Montana (Missoula Division), lodged July 2026",
+       "year": 2026,
+       "outcome": "647-page consent decree between EPA/Montana DEQ and CFAC requiring a $57.6 million cleanup, including a groundwater slurry wall and low-permeability landfill caps to stop contaminant migration toward the Flathead River. Open for public comment through Aug. 6, 2026.",
+       "dollarAmount": 57600000,
+       "sourceUrl": "https://www.epa.gov/newsreleases/columbia-falls-aluminum-corporation-llc-agrees-57-million-cleanup-former-smelter-site",
+       "confidence": "high"
+      },
+      {
+       "caseName": "United States v. Alden Leeds, Inc., et al. (Lower Passaic River Study Area / Diamond Alkali Superfund Site)",
+       "citation": "Consent Decree, D.N.J., approved and entered Dec. 18, 2024 (Judge Madeline Cox Arleo)",
+       "year": 2024,
+       "outcome": "Consent decree requiring a $150 million collective payment toward EPA's past and anticipated future cleanup response costs; approved and entered by the district court Dec. 18, 2024.",
+       "dollarAmount": 150000000,
+       "sourceUrl": "https://www.epa.gov/newsreleases/parties-agree-pay-150-million-toward-clean-lower-passaic-river-new-jersey",
+       "confidence": "high"
+      },
+      {
+       "caseName": "United States v. NL Industries, Inc., et al. (Raritan Bay Slag Superfund Site)",
+       "citation": "Proposed Consent Decree, D.N.J., lodged Sept. 5, 2024",
+       "year": 2024,
+       "outcome": "Proposed consent decree totaling $151.1 million: $132.4 million to reimburse EPA for past and future cleanup costs, plus $18.7 million to resolve natural resource damage claims.",
+       "dollarAmount": 151100000,
+       "sourceUrl": "https://www.epa.gov/newsreleases/epa-proposes-settlement-provide-151-million-cleanup-raritan-bay-slag-superfund-site",
+       "confidence": "high"
+      },
+      {
+       "caseName": "United States v. Boeing Co., City of Seattle, and King County (Lower Duwamish Waterway Superfund Site)",
+       "citation": "Settlement Agreement, W.D. Wash., announced March 2026",
+       "year": 2026,
+       "outcome": "$668 million settlement requiring the Group to design and perform the in-water cleanup remedy (dredging and capping), estimated to take at least 10 years; the Group will receive roughly $130 million from other PRPs and $140 million from federal agencies toward the total.",
+       "dollarAmount": 668000000,
+       "sourceUrl": "https://www.justice.gov/opa/pr/justice-department-reaches-668m-settlement-agreement-continued-cleanup-lower-duwamish",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "claimKey": "cercla_contribution_claim",
+     "label": "CERCLA Contribution (PRP vs. PRP)",
+     "probability": [
+      0.55,
+      0.8
+     ],
+     "damagesRange": [
+      22280000,
+      66840000
+     ],
+     "expectedValueRange": [
+      12254000.000000002,
+      53472000
+     ],
+     "note": "Courts apply equitable factors that typically REDUCE a mechanically-calculated share, and an unrecoverable 'orphan share' for defunct/judgment-proof historical operators is common.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Trinity Industries, Inc. v. Greenlease Holding Co.",
+       "citation": "903 F.3d 333 (3d Cir. 2018)",
+       "year": 2018,
+       "outcome": "The district court allocated 62% of the $9 million cleanup cost to Greenlease and 38% to Trinity under CERCLA Section 113(f). The Third Circuit affirmed the parent-subsidiary/operator liability findings (applying United States v. Bestfoods) while addressing related allocation issues.",
+       "dollarAmount": 9000000,
+       "sourceUrl": "https://www.taftlaw.com/news-events/law-bulletins/trinity-the-corporate-form-and-how-to-avoid-parent-subsidiary-cercla-liability/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Barclay Lofts LLC v. PPG Industries, Inc.",
+       "citation": "No. 20-CV-1694, 2024 WL 4224731 (E.D. Wis. Sept. 18, 2024)",
+       "year": 2024,
+       "outcome": "Court awarded $1.17 million of $1.43 million in past response costs claimed, and allocated future response-cost shares: PPG 50%, Hydrite 20%, an unrecoverable \"orphan share\" of 20% assigned to plaintiff, Barclay/Sherman 10%, and 0% each to two other defendants. Hydrite separately settled for $550,000 (past costs) plus a $3 million escrow (future costs).",
+       "dollarAmount": 1170000,
+       "sourceUrl": "https://www.mgkflitigationblog.com/Barclay_Lofts_PPG_Allocation_CERCLA_Superfund",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Walnut Creek Manor, LLC v. Mayhew Center, LLC",
+       "citation": "No. 4:07-cv-05664-CW (N.D. Cal.); related appeal GP Vincent II v. Estate of Beard, No. 21-16555 (9th Cir. May 17, 2023)",
+       "year": 2023,
+       "outcome": "A jury awarded Walnut Creek Manor $350,000 in past damages and $1,597,000 in future damages ($1,947,000 total) against Mayhew; the district court held Mayhew 100% liable for future response costs. A successor entity, GP Vincent II, later pursued a related CERCLA cost-recovery claim against the Beard estate; the Ninth Circuit reversed a claim-preclusion dismissal in 2023 and remanded for further proceedings.",
+       "dollarAmount": 1947000,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/ca9/21-16555/21-16555-2023-05-17.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Cooper Industries, Inc. v. Aviall Services, Inc.",
+       "citation": "543 U.S. 157 (2004)",
+       "year": 2004,
+       "outcome": "Landmark U.S. Supreme Court decision on the threshold requirement for a CERCLA Section 113(f) contribution claim: a PRP may seek Section 113(f) contribution only during or following a civil action under Section 106 or 107(a) -- a party who cleans up voluntarily (here, over $5 million in costs) cannot bring a standalone Section 113(f) claim. Remains the controlling starting point for every Section 113(f) analysis.",
+       "dollarAmount": 5000000,
+       "sourceUrl": "https://www.courtlistener.com/opinion/137734/cooper-industries-inc-v-aviall-services-inc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "United States v. Atlantic Research Corp.",
+       "citation": "551 U.S. 128 (2007)",
+       "year": 2007,
+       "outcome": "The necessary companion landmark to Cooper Industries: a unanimous Court held that Section 107(a)(4)(B) gives a PRP that has itself incurred cleanup costs a direct cost-recovery cause of action, and that Section 113(f) is not the exclusive remedy -- clarifying which avenue a paying PRP must use depending on whether it was sued or settled first.",
+       "dollarAmount": null,
+       "sourceUrl": "https://en.wikipedia.org/wiki/United_States_v._Atlantic_Research_Corp.",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Territory of Guam v. United States",
+       "citation": "593 U.S. 310 (2021)",
+       "year": 2021,
+       "outcome": "The most recent Supreme Court landmark refining Section 113(f)(3)(B): unanimously held a contribution claim arises only when a settlement expressly resolves CERCLA-specific liability -- a non-CERCLA settlement does not trigger it. Revived Guam's Section 107 cost-recovery claim over an estimated $160 million in dump-remediation costs; the U.S. later agreed to pay Guam $48.9 million toward past cleanup costs.",
+       "dollarAmount": 48900000,
+       "sourceUrl": "https://www.arnoldporter.com/en/perspectives/blogs/environmental-edge/2021/05/guam-v-us",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Niagara Mohawk Power Corp. v. Chevron U.S.A., Inc.",
+       "citation": "596 F.3d 112 (2d Cir. 2010)",
+       "year": 2010,
+       "outcome": "Second Circuit addressed whether a state (non-CERCLA) settlement can support a Section 113(f)(3)(B) contribution claim and how courts should apply equitable allocation factors among multiple PRPs at a contaminated site with several current/former owners.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/1303724/niagara-mohawk-power-corp-v-chevron-usa-inc/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Hobart Corp. v. Waste Management of Ohio, Inc.",
+       "citation": "758 F.3d 757 (6th Cir. 2014)",
+       "year": 2014,
+       "outcome": "PRPs that settled via an Administrative Settlement Agreement and Order on Consent sued other PRPs for cost recovery under Section 107(a) rather than contribution under Section 113(f)(3)(B). The Sixth Circuit held Sections 107 and 113(f) remedies are mutually exclusive, that a party settling via an ASAOC is confined to a Section 113(f)(3)(B) claim, and that plaintiffs' contribution claims here were time-barred -- plaintiffs recovered nothing.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-6th-circuit/1672722.html",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "claimKey": "state_cleanup_consent_decree",
+     "label": "State Cleanup Order / Consent Decree",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Benchmark only, not an adversarial probability -- nearly all consent decrees are negotiated.",
+     "isBenchmark": true,
+     "citations": [
+      {
+       "caseName": "New Jersey Dep't of Environmental Protection v. Solvay Specialty Polymers USA, LLC",
+       "citation": "Proposed Judicial Consent Order, NJ state enforcement action (West Deptford PFAS matter)",
+       "year": 2025,
+       "outcome": "Proposed Judicial Consent Order: Solvay to pay $75 million for natural resource damages, $100 million to fund NJDEP-directed PFAS remediation projects in the area, and post $214 million in financial assurance to guarantee completion of its own ongoing remediation obligations (total $393 million).",
+       "dollarAmount": 393000000,
+       "sourceUrl": "https://www.njoag.gov/attorney-general-platkin-and-dep-commissioner-latourette-announce-proposed-settlement-with-solvay-polymers-regarding-forever-chemical-pollution-in-and-around-west-deptford/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "New Jersey Dep't of Environmental Protection v. Sigma Realty, Inc.",
+       "citation": "NJDEP civil enforcement action, filed 2022, settled 2025 (Ewing Township, Mercer County, NJ)",
+       "year": 2025,
+       "outcome": "After selling the property to a third party in July 2025 (who separately agreed with NJDEP to complete remediation and pay outstanding fees), Sigma Realty and its owners paid a $117,500 civil penalty to resolve the enforcement lawsuit.",
+       "dollarAmount": 117500,
+       "sourceUrl": "https://www.njoag.gov/ag-platkin-and-dep-commissioner-latourette-announce-resolution-of-two-environmental-lawsuits-and-the-filing-of-six-new-enforcement-actions-including-four-in-environmental-justice-communities/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "People of the State of California v. Bay Area/Diablo Petroleum Co. (dba Golden Gate Petroleum), et al.",
+       "citation": "Civil complaint filed 2018; settlement announced Mar. 6, 2023 (Northern California)",
+       "year": 2023,
+       "outcome": "$1.7 million settlement requiring civil penalties plus employment of an environmental compliance coordinator and ongoing annual compliance reporting.",
+       "dollarAmount": 1700000,
+       "sourceUrl": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-announces-17-million-settlement-five-gas-station-owners",
+       "confidence": "high"
+      },
+      {
+       "caseName": "New Jersey Dep't of Environmental Protection v. Estate of Kenneth Knapp / Solomon Dwek (Chatsworth Deli site)",
+       "citation": "NJDEP civil enforcement action, Woodland Township, Burlington County, NJ",
+       "year": 2025,
+       "outcome": "$85,000 civil administrative penalty docketed as a judgment against the Knapp estate/heirs.",
+       "dollarAmount": 85000,
+       "sourceUrl": "https://www.njoag.gov/ag-platkin-and-dep-commissioner-latourette-announce-resolution-of-two-environmental-lawsuits-and-the-filing-of-six-new-enforcement-actions-including-four-in-environmental-justice-communities/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 28850936,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-09-14",
+  "description": "After an eight-day bench trial the district court found ASARCO had incurred $111,403,743 in necessary response costs (the full consent-decree payment) and held Atlantic Richfield liable for 25 percent of them, $27,850,936, adopting the most conservative of ASARCO's expert's allocation strategies (25 to 41 percent) and rejecting Atlantic Richfield's zero allocation; it added a separate $1 million award for Atlantic Richfield's non-cooperation and misrepresentations, so the stated awards total $28,850,936. The Ninth Circuit affirmed the 25 percent allocation (and the unchallenged $1 million award) but vacated the finding that the whole $111.4 million was recoverable now, because about $50 million of trust funds had not been and might never be spent, and remanded to determine which costs were actually incurred. Atlantic Richfield had argued recoverable costs should be limited to about $61.4 million.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "vacated-in-part",
+  "finalAmount": null,
+  "finalNote": "Allocation affirmed; cost base vacated and remanded, so no final figure (25 percent of the remand cost base plus the $1 million award)."
+ },
+ "source": {
+  "caseName": "ASARCO LLC v. Atlantic Richfield Company, LLC",
+  "court": "United States Court of Appeals for the Ninth Circuit, on appeal from the United States District Court for the District of Montana (bench trial)",
+  "docket": "No. 18-35934 (D.C. No. 6:12-cv-00053-DLC)",
+  "decided": "2020-09-14",
+  "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2020/09/14/18-35934.pdf",
+  "excerptNote": "documentText is verbatim from the Ninth Circuit's published opinion (the court's PDF; text taken from the CourtListener mirror of the same file): the opening two sentences, Part I.A-B (site operations, EPA involvement, the settlement payment and its components, the competing remediation-cost estimates), Part I.C through the 2017 remand, the parties' positions on 'incurred' costs recited in Part II.A, and the parties' experts' allocation positions from Part II.B. Removed: the summary; every sentence stating the district court's findings, allocation percentage, award or additional premium; the Ninth Circuit's analysis and holdings; page headers; footnotes other than footnotes 1 and 2 (kept as separate lines). Where a footnote fell inside a sentence the sentence is kept with a line break at that point."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

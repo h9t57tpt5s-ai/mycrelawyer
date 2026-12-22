@@ -1,0 +1,315 @@
+{
+ "id": "universal-shopping-plaza-v-hong-2026",
+ "ranAt": "2026-12-22T17:04:08+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   185451
+  ],
+  "bestGuessValue": 23181.375,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord is likely to lose on the three-day notice because the rent it relies on dates from January and February 2023, more than a year before the notice, and the oldest-balance allocation clause is a thin way around that. Possession, holdover damages and fees all fall with the notice, leaving a low expected value on the landlord's side.",
+  "issues": [
+   {
+    "label": "Unpaid Rent Demanded in Three-Day Notice",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     65989
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 65989,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "past-due rent in complaint and notice",
+      "value": 65989,
+      "disputed": true,
+      "quote": "past-due rent of $65,989",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2023-01-01",
+     "throughDate": "2023-02-01",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Holdover Damages at $1,219 per Day",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     119462
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 119462,
+    "kind": "claim",
+    "claimType": "holdover_damages",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "holdover damages per day, March 1 to June 6, 2025",
+      "value": 119462,
+      "disputed": true,
+      "quote": "holdover damages of $1,219 per day",
+      "computed": "1219 x 98"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2025-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Possession of the Premises",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney's Fees",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Section 1161(2) One-Year Bar and Defective Notice",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's 2022 Rent-Discount Credit",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    36293.950000000004,
+    49491.75
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      65989,
+      65989
+     ],
+     "expectedValueRange": [
+      36293.950000000004,
+      49491.75
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "CA",
+   "ratePct": 10,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Cal. Civ. Code \u00a7\u00a7 3287(a)-(b), 3289(a)-(b) (contract rate remains chargeable after breach; if contract made after 1/1/1986 stipulates no rate, 10% per annum after breach; 'contract' in 3289(b) excludes a note secured by a deed of trust on real property)",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3289",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    0,
+    25944
+   ],
+   "best": 3243,
+   "issues": [
+    {
+     "label": "Unpaid Rent Demanded in Three-Day Notice",
+     "claimant": "represented",
+     "from": "2023-01-16",
+     "years": 3.93,
+     "interestBest": 3243
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Holdover Damages at $1,219 per Day",
+     "reason": "statutory interest on this kind of claim is usually set by the court, so it is not estimated"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 189100,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-09-09",
+  "description": "After a three-day court trial the trial court entered judgment for the landlord on July 3, 2025 awarding possession, $65,989 in past-due rent (the amount demanded in the notice) and $123,111 in holdover damages, $189,100 in total; no fee award is stated in the opinion. The Court of Appeal reversed, holding the three-day notice void because the unpaid rent fell due more than one year before service, and remanded for entry of judgment in favor of the tenant.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "reversed",
+  "finalAmount": 0,
+  "finalNote": "Reversed: the three-day notice was void, so the landlord takes nothing in this action."
+ },
+ "source": {
+  "caseName": "Universal Shopping Plaza v. Piong Bin Hong",
+  "court": "California Court of Appeal, Second District, Division Seven, on appeal from Los Angeles County Superior Court",
+  "docket": "B348490 (Super. Ct. No. 25NNCV01228)",
+  "decided": "2026-09-09",
+  "url": "https://www.courts.ca.gov/opinions/documents/B348490.PDF",
+  "excerptNote": "Verbatim from the landlord's contention in the introduction and from Factual and Procedural Background parts A, B and C through the trial testimony. Removed: the sentences stating the trial court's rulings (demurrer, findings, July 3, 2025 judgment), the closing arguments, the introduction's reference to the holdover award, lease paragraph 27.1, footnotes, and all appellate analysis/holdings. One sentence is stitched across a footnote break in the PDF."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

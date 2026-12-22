@@ -1,0 +1,136 @@
+{
+ "id": "kks-properties-slingerlands-bypass-2020",
+ "ranAt": "2026-12-22T17:06:18+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Each appraiser's after-appropriation value for the remaining eastern parcel (3.736 acres) and western parcel (18.464 acres), or the total damages figure the claimant is asking the Court of Claims to award; the value of the 9.5-acre strip taken; and any advance payment or offer the State has already made. The pre-appropriation values in the record are before-taking values, not damages.",
+  "likelyOutcome": "The owner will recover at least compensation for the 9.5-acre strip, and the real fight is how much more the court allows for damage to the remainder. The landlocked theory is foreclosed and the State's expert says the western parcel supports multifamily use, so the consequential component is far from certain. No dollar estimate is given because the record contains no after-appropriation value or claimed award.",
+  "issues": [
+   {
+    "label": "Just compensation for the strip and the remainder",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2006-05-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Collateral estoppel on the landlocked theory",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "State's lower valuation and multifamily feasibility",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 744500,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-10-29",
+  "description": "After a four-day January 2018 trial the Court of Claims credited the State's appraiser (with its own adjustments, preappropriation value $52,339 per acre or $1,662,810), found the western remainder's post-taking highest and best use was multifamily residential, and awarded KKS $744,500 in direct and consequential damages. The Third Department affirmed the amended judgment on October 29, 2020. (An earlier award of $532,000 had been reversed in 2014.)",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 744500,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Matter of Acquisition of Real Property by the State of New York (KKS Properties, LLC, claimant)",
+  "court": "Supreme Court of the State of New York, Appellate Division, Third Department, on appeal from the Court of Claims",
+  "docket": "529374; 2020 NY Slip Op 06185",
+  "decided": "2020-10-29",
+  "url": "https://storage.courtlistener.com/html/2020/10/29/matter_of_acquisition_of_real_prop._by_the_state_of_new_york.html",
+  "excerptNote": "Verbatim from the background (property, 2006 appropriation, prior proceedings) and the decision's descriptions of the parties' trial evidence (both appraisers' preappropriation valuations, the State appraiser's post-taking multifamily testimony, the claimant's access argument and engineer's opinion). Removed: the sentence reporting the first trial's award (reversed in 2014), the sentence reporting the 2018 award, the Court of Claims' findings (its own per-acre value and treatment of each appraisal), footnotes and all appellate reasoning. Two sentences are cut at a semicolon before the court's evaluation of them (the cut is marked by a period), so their second halves are omitted. The decision does not state either appraiser's after-taking value or damages total. Official reporter copy: 2020 NY Slip Op 06185."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

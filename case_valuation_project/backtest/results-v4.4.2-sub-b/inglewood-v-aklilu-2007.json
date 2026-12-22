@@ -1,0 +1,171 @@
+{
+ "id": "inglewood-v-aklilu-2007",
+ "ranAt": "2026-12-22T17:07:58+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   8750,
+   270095
+  ],
+  "bestGuessValue": 98664.125,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The owner most likely recovers the tangible improvements and equipment in some amount and a goodwill award well below the $239,000 demanded, possibly nothing if the jury accepts Ms. Mamaux's profit-based view. Total recovery is capped at the $355,668 pretrial demand.",
+  "issues": [
+   {
+    "label": "Loss of business goodwill (CCP 1263.510)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     35000,
+     239000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 239000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Owner's demanded lost goodwill",
+      "value": 239000,
+      "disputed": true,
+      "quote": "$239,000 for lost goodwill",
+      "computed": null
+     },
+     {
+      "label": "Agency's offer for lost goodwill",
+      "value": 35000,
+      "disputed": true,
+      "quote": "The Agency offered Aklilu $35,000 for lost goodwill.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Improvements and moveable equipment",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     31095
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 31095,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Improvements to the real property",
+      "value": 31095,
+      "disputed": true,
+      "quote": "$31,095 for improvements to the real property",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 1,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Nguyen cross-complaint (resolved)",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": [
+     {
+      "label": "Settlement payment to Nguyen",
+      "value": 2000,
+      "disputed": false,
+      "quote": "Aklilu paid Nguyen $2,000",
+      "computed": null
+     }
+    ]
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 355668,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 200000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2007-07-30",
+  "description": "The jury found Aklilu suffered lost goodwill of $200,000 (his expert said $238,716; the Agency's said none). In a separate proceeding the court apportioned $4,265 of the $34,525 paid for fixtures and equipment to Aklilu (not included here), denied his motion for litigation expenses, and gave the Agency a setoff against interest for post-possession rent. The Second District affirmed on July 30, 2007 (rehearing denied and opinion modified August 20, 2007), approving the 'cost to create' goodwill valuation.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 200000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Inglewood Redevelopment Agency v. Elias Aklilu, d/b/a Auto Inn Lube and Oil",
+  "court": "California Court of Appeal, Second Appellate District, Division Three",
+  "docket": "B185107 (153 Cal.App.4th 1095)",
+  "decided": "2007-07-30",
+  "url": "https://static.case.law/cal-app-4th/153/cases/1095-01.json",
+  "excerptNote": "Verbatim from Facts and Procedural Background parts 1 (redevelopment plan, condemnation, settlements with the fee owners and the subtenant, the demand and the offer) and 2.a-2.c (Aklilu's testimony, his business-valuation expert, the Agency's expert). Removed: the Summary (states the verdict and holdings), part 2.d (jury instructions), part 2.e (verdict and fixtures allocation), part 3 (post-verdict proceedings), and all analysis. Source text is the Caselaw Access Project copy of the official report (no court-hosted PDF for this 2007 opinion; CourtListener opinion 2250303). The reviewer should confirm the source URL resolves; the saved text is the CAP case body."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,221 @@
+{
+ "id": "hall-ca-nv-v-radovan-2022",
+ "ranAt": "2026-12-22T17:05:15+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   6888223.216,
+   8610279.02
+  ],
+  "bestGuessValue": 7318737.167,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Hall should win a joint and several judgment on the guaranties because non-payment is stipulated and section nine of the guaranties waives the Penta-settlement, collateral and bankruptcy defenses. The fight is over credits (about $194,000 of retained furniture, fixtures and equipment and the roughly $171,000 insurer fee reimbursement) and default interest, so expect a judgment somewhat under the $8.6 million testified balance.",
+  "issues": [
+   {
+    "label": "Guaranty enforcement: unpaid loan balance, accrued interest and default interest",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     8610279.02,
+     8610279.02
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 8610279.02,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Loan balance per amortization schedule",
+      "value": 7439342.7,
+      "disputed": false,
+      "quote": "the loan balance, which was $7,439,342.70",
+      "computed": null
+     },
+     {
+      "label": "Accrued interest",
+      "value": 639570.83,
+      "disputed": false,
+      "quote": "the interest accrued, which was $639,570.83",
+      "computed": null
+     },
+     {
+      "label": "Default interest",
+      "value": 531365.49,
+      "disputed": false,
+      "quote": "the default interest, which was $531,365.49",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guarantors' credit for retained furniture, fixtures and equipment and insurer fee reimbursement",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: Penta settlement, impaired collateral, material alteration, mitigation",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: bankruptcy court exculpation order",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: guarantors' understanding of scope and reliance (estoppel, waiver)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Hall's attorney's fees and bankruptcy advances as additional indebtedness",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 0.0,
+  "amountIsTheRequestedAmount": true,
+  "date": "2022-05-25",
+  "description": "After a bench trial the trial court ruled for the guarantors and ordered that Hall take nothing, finding among other things that Hall's settlement with the contractor Penta materially altered the agreements, that Hall had no damages, and that the guarantors were exculpated and discharged. The Dallas Court of Appeals reversed, held the guarantors had waived their defenses and Hall conclusively proved liability and the amount owed, and rendered judgment that Hall recover $8,610,279.02 plus post-judgment interest.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 8610279.02,
+  "finalNote": "Reversed and rendered for the lender for $8,610,279.02 (the balance it proved at trial). The final judgment equals the lender's stated demand, a pre-outcome fact in the input."
+ },
+ "source": {
+  "caseName": "Hall CA-NV, LLC v. Robert Radovan and William Criswell",
+  "court": "Texas Fifth Court of Appeals (Dallas), on appeal from the 134th Judicial District Court, Dallas County",
+  "docket": "No. 05-19-01412-CV (trial cause No. DC-18-02395)",
+  "decided": "2022-05-25",
+  "url": "https://storage.courtlistener.com/pdf/2022/05/25/hall_ca-nv_llc_v._robert_radovan_and_william_criswell.pdf",
+  "excerptNote": "documentText is verbatim from Part I.a (loan and guaranty agreements) and Part I.b (bankruptcy, litigation and the bench-trial testimony of both sides). Removed: the opening paragraph stating the take-nothing judgment and the appellate conclusion, the subsection headings, Part I.c (the trial court's findings and take-nothing ruling) and all of Part II. The lender's own trial figure ($8,610,279,02 as printed, i.e. its claimed balance) remains because it is the lender's evidence at trial; the court of appeals later rendered judgment for exactly that amount, so outcome.finalAmount equals the lender's demand. Whitespace and page-number artifacts normalized only."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

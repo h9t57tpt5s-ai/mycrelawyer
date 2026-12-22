@@ -1,0 +1,152 @@
+{
+ "id": "odot-v-trade-winds-motor-hotel-2020",
+ "ranAt": "2026-12-22T17:06:06+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   37875,
+   1003000
+  ],
+  "bestGuessValue": 351050,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The jury is likely to award more than ODOT's $126,250 but less than the owner's $1,003,000, with real risk of a figure near the low end if it credits ODOT's view that the remainder lost nothing. The water-damage exclusion keeps the largest piece of the owner's loss out of this trial. The numbers describe the owner's net recovery.",
+  "issues": [
+   {
+    "label": "Just compensation: part taken and damage to remainder",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     126250,
+     1003000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1003000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "ODOT's appraisal evidence of total just compensation",
+      "value": 126250,
+      "disputed": true,
+      "quote": "just compensation to TWE was no more than approximately $126,250",
+      "computed": null
+     },
+     {
+      "label": "Owner's evidence of compensation excluding water damage",
+      "value": 1003000,
+      "disputed": true,
+      "quote": "it adduced evidence that it was entitled to $1,003,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Water damage excluded from condemnation trial; inverse-condemnation counterclaim",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "pre_condemnation_access_dispute",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   },
+   {
+    "label": "ODOT defenses: prior insurer compensation, assignment, and untimely tort claim",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 340000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-07-23",
+  "description": "At the February 2018 trial the Tulsa County jury returned a verdict of $340,000 for TWE (ODOT's evidence: about $126,250; TWE's: $1,003,000), and the court entered judgment for ODOT for $420,000 of withdrawn deposit in excess of the verdict. The Court of Civil Appeals vacated the judgment and remanded on July 23, 2020 (mandate March 2021), holding the exclusion of the water-damage evidence was reversible error.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "reversed",
+  "finalAmount": null,
+  "finalNote": "Vacated and remanded for a new trial; no final figure."
+ },
+ "source": {
+  "caseName": "State of Oklahoma ex rel. Department of Transportation v. Trade Winds Motor Hotel East, Inc., et al.",
+  "court": "Court of Civil Appeals of the State of Oklahoma, Division IV, on appeal from the District Court of Tulsa County",
+  "docket": "No. 117,756; 2021 OK CIV APP 6, 484 P.3d 301",
+  "decided": "2020-07-23",
+  "url": "https://storage.courtlistener.com/html/2020/07/23/state_ex_rel._dept._of_transportation_v._trade_winds_motor_hotel_east_5.html",
+  "excerptNote": "Verbatim from the Background, paras. 2-17 (paragraph numbers retained as they appear in the source). Removed: para. 1 (disposition), para. 18 (jury verdict, judgment and refund judgment), para. 19 (post-trial rulings), and all analysis; inline footnote-reference numerals stripped from nine words; footnote texts not included. Also available on OSCN as 2021 OK CIV APP 6."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

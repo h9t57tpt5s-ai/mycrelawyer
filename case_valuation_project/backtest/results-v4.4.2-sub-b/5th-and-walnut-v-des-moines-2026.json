@@ -1,0 +1,210 @@
+{
+ "id": "5th-and-walnut-v-des-moines-2026",
+ "ranAt": "2026-12-22T17:06:21+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "zoning-land-use",
+  "roleLabel": "Property Owner / Developer",
+  "damagesRange": [
+   0,
+   19621222
+  ],
+  "bestGuessValue": 6591694.925,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A close bench-trial call on whether the City or the Developers breached first, with the Developers' uncured Tower/Theater construction-start default as the City's best fact. If the Developers prevail, speculative garage lost profits are likely to be discounted and documented reliance spending is the more realistic recovery. The City's counterclaim is unpriced in the record, so these numbers describe only the Developers' claims.",
+  "issues": [
+   {
+    "label": "Breach of Development Agreement: Lost Garage Operations Profits",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     11029311
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 11029311,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "2-A net present value of garage cash flow",
+      "value": 4357750,
+      "disputed": true,
+      "quote": "a sum of $4,357,750",
+      "computed": null
+     },
+     {
+      "label": "2-B net present value of garage management fee",
+      "value": 3289859,
+      "disputed": true,
+      "quote": "a sum of $3,289,859",
+      "computed": null
+     },
+     {
+      "label": "2-D lost rental value of retail and restaurant space",
+      "value": 3381702,
+      "disputed": true,
+      "quote": "a sum of $3,381,702",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2021-01-25",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Reliance Damages: Tower and Theater Spending",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     8591911
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 8591911,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Tower reliance expenses (3-A, -B, -C)",
+      "value": 8063027,
+      "disputed": true,
+      "quote": "summing to $8,063,027",
+      "computed": null
+     },
+     {
+      "label": "Theater reliance expenses (4-A, -B, -C)",
+      "value": 528884,
+      "disputed": true,
+      "quote": "summing to $528,884",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tortious Interference with Bank Contract",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "City Counterclaim for Breach",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 20,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 4353677,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-06-12",
+  "description": "After an October 2022 bench trial the district court found the City breached the Development Agreement (and tortiously interfered with the construction loan) and awarded Parking LLC $4,353,677 in expectancy damages (garage development fee, savings under the stipulated price, and interest) against the City, rejecting all other claimed damages and the City's counterclaims; court costs were taxed to the City. The Iowa Supreme Court affirmed the breach-of-contract judgment and the $4,353,677 award on June 12, 2026, vacated the tortious-interference judgment, and affirmed the denial of the Developers' additional damages.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 4353677,
+  "finalNote": "Damages affirmed; tortious-interference liability vacated without changing the amount.",
+  "interest": {
+   "status": "included-not-separated",
+   "prejudgment": null,
+   "inAmount": true,
+   "quote": "savings under the stipulated price, and interest)",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "5th and Walnut Parking LLC, 5th and Walnut Tower LLC, 5th and Court LLC, Justin Mandelbaum, and Sean Mandelbaum v. City of Des Moines",
+  "court": "Iowa Supreme Court, on appeal from the Iowa District Court for Polk County (Business Specialty Court)",
+  "docket": "No. 24-1886",
+  "decided": "2026-06-12",
+  "url": "https://storage.courtlistener.com/pdf/2026/06/12/5th_and_walnut_parking_llc_5th_and_walnut_tower_llc_5th_and_court_llc_1.pdf",
+  "excerptNote": "Verbatim from Part I (Background Facts and Proceedings, sections A-E, selected paragraphs) plus the neutral list of the Developers' damages categories and the sentences stating the amounts they requested for categories (1-D), (2-A/B/D), (3) and (4), taken from Part III.B. Removed: the introduction, the Lincoln Savings/Bankers Trust financing and alley-delay paragraph and the May-September 2019 extension talks (length) (award and disposition), the Section 10.1(A)/10.4 contract text, several correspondence paragraphs, the City's counterclaims and summary-judgment procedure, the district court's findings and judgment, footnotes 1-2 and their markers, the sentence stating the affirmed Category (1) award, every sentence reporting how the district court ruled on each damages category, and all analysis and holdings. The foreclosure-fees figure is omitted because the only sentence stating it reports the court's finding."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

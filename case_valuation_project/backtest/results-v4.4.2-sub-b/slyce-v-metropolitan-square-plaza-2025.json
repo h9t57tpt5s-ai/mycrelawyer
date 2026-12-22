@@ -1,0 +1,367 @@
+{
+ "id": "slyce-v-metropolitan-square-plaza-2025",
+ "ranAt": "2026-12-22T17:07:15+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   325982.47,
+   855994.88
+  ],
+  "bestGuessValue": 585326.3110000001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Metro most likely wins judgment on the unpaid rent, taxes and utilities, since Slyce's own witness acknowledged the nonpayment breach, and has a better-than-even chance on the section 13.2 liquidated damages. The reletting commission and construction costs are less certain, and fees depend on an unstated amount. The numbers describe Metro's net position.",
+  "issues": [
+   {
+    "label": "Accrued unpaid rent, taxes and utilities",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     365255,
+     365255
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 365255,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Outstanding rent, taxes and utilities as of April 30, 2022",
+      "value": 365255,
+      "disputed": false,
+      "quote": "the sum of outstanding rent, taxes, and utilities was $365,255",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-06-01",
+     "throughDate": "2022-04-30",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Lump Sum Liquidated Damages under section 13.2",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     327626
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 327626,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Lump Sum Liquidated Damages",
+      "value": 327626,
+      "disputed": true,
+      "quote": "Metro sought $327,626 for",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Brokerage commission for reletting",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     28000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 28000,
+    "kind": "claim",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Expected brokerage commission",
+      "value": 28000,
+      "disputed": true,
+      "quote": "Jim expected Metro would have to pay $28,000 for a brokerage commission",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Construction expenses to customize the premises",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     135113.88,
+     135113.88
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 135113.88,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Construction expenses paid by Metro",
+      "value": 135113.88,
+      "disputed": false,
+      "quote": "Metro paid $135,113.88 in construction expenses",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Contractual attorney's fees and costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Slyce's breach-of-lease claim and prior-breach defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    46905,
+    176050
+   ],
+   "claims": [
+    {
+     "claimKey": "releasing_mitigation_costs",
+     "label": "Re-Leasing / Mitigation Costs",
+     "probability": [
+      0.6,
+      0.85
+     ],
+     "damagesRange": [
+      23800,
+      28000
+     ],
+     "expectedValueRange": [
+      14280,
+      23800
+     ],
+     "note": "Landlord's work, tenant-improvement allowances, and leasing commissions incurred to re-lease the space -- usually actual, invoiced costs, so recovery tends to run close to the amount claimed.",
+     "isBenchmark": false,
+     "citations": []
+    },
+    {
+     "claimKey": "attorney_fees",
+     "label": "Attorney's Fees",
+     "probability": [
+      0.6525,
+      0.76125
+     ],
+     "damagesRange": [
+      50000,
+      200000
+     ],
+     "expectedValueRange": [
+      32625,
+      152250
+     ],
+     "note": "Posture-tiered flat-dollar estimate (went to trial) -- fees are driven by procedural effort, not claim size, for a typical matter in this range; a large or unusually complex matter can run higher.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Rohrmoos Venture v. UTSW DVA Healthcare, LLP",
+       "citation": "578 S.W.3d 469 (Tex. 2019)",
+       "year": 2019,
+       "outcome": "The Texas Supreme Court affirmed that UTSW was the prevailing party but reversed the attorney's-fee award for legally insufficient evidence, holding fee-shifting claimants must prove fees under the lodestar method (reasonable hours x reasonable rate, supported by contemporaneous billing records), not generalized testimony about a fee range; the case was remanded for a new fee determination.",
+       "dollarAmount": 800000,
+       "sourceUrl": "https://www.txcourts.gov/media/1443994/160006.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells & McElwee, P.C. v. Tiffany & Tomato, Inc. (companion appeals: Tiffany & Tomato, Inc. v. Wells & McElwee, P.C.)",
+       "citation": "358 Ga. App. 311, 855 S.E.2d 55 (Ga. Ct. App. 2021) (Case Nos. A20A2042 & A20A2043)",
+       "year": 2021,
+       "outcome": "The trial court granted the landlord's fee motion in part but denied the tenant's competing fee motion, rejecting the tenant's argument that it was the 'prevailing party' merely because the landlord had separately failed on a bad-faith fee claim under O.C.G.A. \u00a7 13-6-11; the Court of Appeals affirmed both rulings in companion appeals.",
+       "dollarAmount": 45667,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/2021/a20a2043.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "RadioShack Corp. v. Cascade Crossing II, LLC",
+       "citation": "282 Ga. 841, 653 S.E.2d 680 (Ga. 2007) (answering a certified question from the U.S. Court of Appeals for the Eleventh Circuit)",
+       "year": 2007,
+       "outcome": "The Georgia Supreme Court held that O.C.G.A. \u00a7 13-1-11 \u2014 a statute historically applied to promissory notes \u2014 also applies to commercial leases, capping recoverable attorney's fees at the statutory formula (15% of the first $500 collected plus 10% of the remainder) rather than the actual contractual fee amount, cutting the landlord's fee recovery to roughly $17,000\u2013$17,288 instead of the ~$280,000 sought.",
+       "dollarAmount": 280000,
+       "sourceUrl": "https://www.deflaw.com/insights/georgia-supreme-court-affirms-application-of-attorney-fees-cap-commercial-leases/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Oak Park Investment Co. v. Lundy's, Inc.",
+       "citation": "6 Kan. App. 2d 133, 626 P.2d 1236 (Kan. Ct. App. 1981)",
+       "year": 1981,
+       "outcome": "The Court of Appeals held that an agreement in a commercial lease for recovery of reasonable attorney's fees is valid and enforceable under Kansas law.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.poolehuffman.com/blog/commercial-leases-attorneys-fees-provisions-and-breach-of-lease-cases-in-georgia/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "IL",
+   "ratePct": 5,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "815 ILCS 205/2 (Interest Act)",
+   "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=081502050K2",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    89161,
+    111452
+   ],
+   "best": 94734,
+   "issues": [
+    {
+     "label": "Accrued unpaid rent, taxes and utilities",
+     "claimant": "represented",
+     "from": "2020-11-14",
+     "years": 6.1,
+     "interestBest": 94734
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Lump Sum Liquidated Damages under section 13.2",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    },
+    {
+     "label": "Brokerage commission for reletting",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    },
+    {
+     "label": "Construction expenses to customize the premises",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 852421.64,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-03-31",
+  "description": "After a bench trial the court rejected the tenant's breach claim (and dismissed unjust enrichment), found the tenant and guarantors liable, and entered judgment for the landlord of $852,421.64: $365,255.76 rent, taxes and utilities through April 30, 2022; $111,910.38 construction expenses; $327,626.48 lump-sum liquidated damages; $28,000 brokerage fees; and $19,629.02 prejudgment interest. It later awarded $202,034.79 in attorney fees and costs without an evidentiary hearing. The Appellate Court affirmed liability and damages except the $28,000 brokerage fee, which it reversed, and reversed and remanded the fee award for an evidentiary hearing.",
+  "attorneysFeesAtTrial": 202034.79,
+  "attorneysFeesOnAppeal": "reversed and remanded for evidentiary hearing",
+  "appellateChange": "modified",
+  "finalAmount": 824421.64,
+  "finalNote": "Affirmed except the $28,000 brokerage-fee component, which was reversed; fee award remanded.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 19629.02,
+   "inAmount": true,
+   "quote": "and $19,629.02 prejudgment interest",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Slyce Coal Fired Pizza Company v. Metropolitan Square Plaza, LLC (Laurie Barth and Brittany Barth-Niggemann, counterdefendants)",
+  "court": "Appellate Court of Illinois, First District, First Division (2025 IL App (1st) 221279), on appeal from the Circuit Court of Cook County",
+  "docket": "Nos. 1-22-1279 & 1-22-1868 (consolidated)",
+  "decided": "2025-03-31",
+  "url": "https://www.illinoiscourts.gov/resources/a6e89c4f-4ca1-4fbd-b6a1-6e70253d0bbb/file",
+  "excerptNote": "Verbatim from the Background (paragraphs 4-6, 8, 12, 14-16, 18, 20-23, 25-26, 28-29, 36, 42, 44-45, 48-49), selected trial testimony (65, 73, 97-102) and Metro's closing and Slyce's posttrial arguments (112-113). Paragraph numbers, section headings, page headers, footnotes 1-3 (including the quoted section 14.5 text) and footnote markers removed. Removed: the introduction (which states the award and disposition), the remaining testimony paragraphs, the Trial Court Findings (114-124, which state the liability findings and the itemized $852,421.64 judgment), the fee proceedings, and all appellate analysis and holdings."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

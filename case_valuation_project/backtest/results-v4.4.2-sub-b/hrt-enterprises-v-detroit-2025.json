@@ -1,0 +1,332 @@
+{
+ "id": "hrt-enterprises-v-detroit-2025",
+ "ranAt": "2026-12-22T17:06:00+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   1425000,
+   5000000
+  ],
+  "bestGuessValue": 4850000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "HRT most likely recovers just compensation in the low-to-mid seven figures, with its appraiser's $3,008,000 as the best-supported value if the January 1, 2009 date is accepted. The taking-date dispute and the preclusion defenses are the main risks.",
+  "issues": [
+   {
+    "label": "Just compensation for the de facto taking",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     1500000,
+     5000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 5000000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "HRT appraiser value as of January 1, 2009",
+      "value": 3008000,
+      "disputed": true,
+      "quote": "valued the property at $3,008,000 as of January 1, 2009",
+      "computed": null
+     },
+     {
+      "label": "Owner's testimony of value",
+      "value": 5000000,
+      "disputed": true,
+      "quote": "testified that the property was worth $5 million",
+      "computed": null
+     },
+     {
+      "label": "City expert 2005 value",
+      "value": 3190000,
+      "disputed": true,
+      "quote": "$3,190,000 in 2005",
+      "computed": null
+     },
+     {
+      "label": "City expert 2010 value",
+      "value": 1500000,
+      "disputed": true,
+      "quote": "$1.5 million in 2010",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2009-01-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Date of the taking (January 1, 2009 vs August 13, 2015)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "City's preclusion and exhaustion defenses",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    270720,
+    752000
+   ],
+   "claims": [
+    {
+     "claimKey": "quick_take_challenge",
+     "label": "Quick-Take / Public-Use Challenge",
+     "probability": [
+      0.05,
+      0.15
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Courts are highly deferential to public-use determinations post-Kelo -- this rarely blocks a taking outright.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Medical Acquisition Company, Inc. v. Superior Court (Tri-City Healthcare District)",
+       "citation": "20 Cal. App. 5th 34, D072509 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 11, 2018)",
+       "year": 2018,
+       "outcome": "The jury found the property's fair market value to be $16.83 million \u2014 nearly 3.6x the quick-take deposit \u2014 and separately awarded MAC $2,933,700 for the district's breach of the implied covenant of good faith and fair dealing. The court ordered the district to increase its deposit by about $12.2 million to match the verdict, and the Court of Appeal addressed the novel procedural question of what security/bonding the owner could be required to post to withdraw the increased post-judgment deposit.",
+       "dollarAmount": 16830000,
+       "sourceUrl": "https://www4.courts.ca.gov/opinions/documents/D072509.PDF",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Los Angeles County Metropolitan Transportation Authority v. Alameda Produce Market, LLC",
+       "citation": "52 Cal. 4th 1100 (Cal. 2011)",
+       "year": 2011,
+       "outcome": "The California Supreme Court held that a party's withdrawal of a quick-take deposit does not, by itself, waive the right to continue challenging the condemnor's right to take. The underlying valuation dispute was ultimately resolved through a confidential settlement in 2011 after the property owner's parent entity went through bankruptcy, ending seven years of litigation.",
+       "dollarAmount": null,
+       "sourceUrl": "https://scocal.stanford.edu/opinion/la-cty-metro-trans-v-alameda-produce-34028",
+       "confidence": "high"
+      },
+      {
+       "caseName": "PKO Ventures, LLC v. Norfolk Redevelopment & Housing Authority (Norva Properties)",
+       "citation": "747 S.E.2d 826 (Va. 2013)",
+       "year": 2013,
+       "outcome": "The Virginia Supreme Court unanimously held NRHA had no right to take the property because it was not validly part of a blighted redevelopment area, voiding the condemnation and ordering the property returned to the owner \u2014 mooting the earlier jury compensation verdict since no taking occurred.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/8686764/norfolk-redevelopment-housing-authority-v-norva-properties-lc/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Kelo v. City of New London",
+       "citation": "545 U.S. 469 (2005)",
+       "year": 2005,
+       "outcome": "Landmark U.S. Supreme Court decision, 5-4, holding economic development itself satisfies the constitutional 'public use' requirement for eminent domain, deferring to legislative judgment on a taking that transferred land to private developers. Property owners lost the litigation, though the ruling triggered a nationwide wave of state legislative reforms restricting eminent domain.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-supreme-court/545/469.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "County of Wayne v. Hathcock",
+       "citation": "471 Mich. 445, 684 N.W.2d 765 (Mich. 2004)",
+       "year": 2004,
+       "outcome": "Michigan Supreme Court unanimously overruled its own 1981 Poletown precedent, holding a private entity's profit-driven use of condemned land does not qualify as constitutional 'public use' merely because it benefits the general economy. Property owners won; the county's attempted condemnation for a business/technology park was blocked.",
+       "dollarAmount": null,
+       "sourceUrl": "https://ij.org/press-release/county-of-wayne-v-hathcock-release-7-31-2004/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Southwestern Illinois Development Authority v. National City Environmental, L.L.C.",
+       "citation": "199 Ill. 2d 225, 768 N.E.2d 1 (Ill. 2002)",
+       "year": 2002,
+       "outcome": "Illinois Supreme Court affirmed that a development authority exceeded its constitutional authority in attempting to condemn a commercial property to give it to a private motor-racing company for parking expansion, because the taking was intended primarily to benefit a private party rather than serve genuine public use. The condemnee prevailed and the taking was blocked.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/il-supreme-court/1013692.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Matter of Goldstein v. New York State Urban Development Corp. (Atlantic Yards)",
+       "citation": "13 N.Y.3d 511, 921 N.E.2d 164 (N.Y. 2009)",
+       "year": 2009,
+       "outcome": "Property owners in the footprint of the Atlantic Yards/Barclays Center project challenged a condemnation as based on a pretextual 'blight' finding meant to benefit a private developer. The Court of Appeals affirmed the condemnation 7-1, holding blight/public-use determinations get strong judicial deference unless 'irrational and baseless.' Property owners lost; taking upheld over a vigorous dissent.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.law.cornell.edu/nyctap/I09_0180.htm",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of Norwood v. Horney",
+       "citation": "110 Ohio St. 3d 353, 2006-Ohio-3799",
+       "year": 2006,
+       "outcome": "Ohio Supreme Court unanimously held economic benefit alone cannot satisfy the public-use requirement, striking a 'deteriorating area' finding as unconstitutionally vague and voiding a condemnation for private mixed-use redevelopment. A trial jury had set compensation for the properties at $233,000, but that valuation was rendered moot once the taking itself was invalidated.",
+       "dollarAmount": null,
+       "sourceUrl": "https://en.wikipedia.org/wiki/City_of_Norwood_v._Horney",
+       "confidence": "high"
+      },
+      {
+       "caseName": "99 Cents Only Stores v. Lancaster Redevelopment Agency",
+       "citation": "237 F. Supp. 2d 1123 (C.D. Cal. 2001)",
+       "year": 2001,
+       "outcome": "Federal district court granted summary judgment for a leaseholder, holding a city's attempted condemnation of its store site (to hand to a competing retailer that had threatened to relocate) was a 'naked transfer' of property between private parties with no genuine public purpose, not a valid exercise of eminent domain. Property owner (leaseholder) won; taking blocked.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/FSupp2/237/1123/2463023/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Matter of Kaur v. New York State Urban Development Corp. (Columbia University Manhattanville)",
+       "citation": "15 N.Y.3d 235, 933 N.E.2d 721 (N.Y. 2010)",
+       "year": 2010,
+       "outcome": "Commercial property owners in West Harlem challenged a condemnation for Columbia University's campus expansion, arguing the supporting 'blight' study was manufactured in bad faith to justify a private university's benefit. The Court of Appeals affirmed the taking, holding the blight and 'civic purpose' findings were rationally based and entitled to deference. Property owners lost.",
+       "dollarAmount": null,
+       "sourceUrl": "https://nydailyrecord.com/2010/06/25/eminent-domain-matter-of-kaur-v-new-york-state-urban-development-corp/",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "claimKey": "regulatory_taking",
+     "label": "Regulatory Taking (Penn Central/Lucas)",
+     "probability": [
+      0.1,
+      0.25
+     ],
+     "damagesRange": [
+      2707200,
+      3008000
+     ],
+     "expectedValueRange": [
+      270720,
+      752000
+     ],
+     "note": "Rarely succeeds absent a near-total wipeout of economic value; when it does, damages tend toward full pre-regulation value.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Lost Tree Village Corp. v. United States",
+       "citation": "787 F.3d 1111 (Fed. Cir. 2015)",
+       "year": 2015,
+       "outcome": "The Federal Circuit affirmed the Court of Federal Claims' finding that the permit denial was a categorical (Lucas-type) regulatory taking of the parcel, entitling the owner to compensation for the full pre-denial value.",
+       "dollarAmount": 4200000,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-federal-circuit/1702560.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Sheetz v. County of El Dorado, California",
+       "citation": "601 U.S. 267 (2024)",
+       "year": 2024,
+       "outcome": "The Supreme Court unanimously held that the Nollan/Dolan 'unconstitutional conditions' framework applies to permit conditions imposed by legislation, not just individualized administrative conditions, rejecting the county's argument that legislatively-set fees are categorically exempt from heightened takings scrutiny. Remanded for further proceedings on whether this specific fee satisfies Nollan/Dolan.",
+       "dollarAmount": 23420,
+       "sourceUrl": "https://www.ballardspahr.com/insights/alerts-and-articles/2024/04/us-supreme-court-rules-in-favor-of-property-owner-in-exaction-takings-case",
+       "confidence": "high"
+      },
+      {
+       "caseName": "DeVillier v. Texas",
+       "citation": "601 U.S. 285 (2024)",
+       "year": 2024,
+       "outcome": "The Supreme Court unanimously held the case should proceed under the cause of action available under Texas law rather than a freestanding federal one, vacating and remanding for the claims to continue in the lower courts; the case did not resolve or disclose any compensation figure.",
+       "dollarAmount": null,
+       "sourceUrl": "https://supreme.justia.com/cases/federal/us/601/22-913/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Arkansas Game & Fish Commission v. United States",
+       "citation": "568 U.S. 23 (2012); on remand, 736 F.3d 1364 (Fed. Cir. 2013)",
+       "year": 2013,
+       "outcome": "The Supreme Court held 8-0 that temporary, government-induced flooding is not automatically exempt from Takings Clause liability and remanded for a multi-factor analysis; on remand, the Federal Circuit affirmed that a compensable taking had occurred and upheld the original damages calculation.",
+       "dollarAmount": 5700000,
+       "sourceUrl": "https://en.wikipedia.org/wiki/Arkansas_Game_%26_Fish_Commission_v._United_States",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1976820,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-12-22",
+  "description": "The first jury fixed the taking date at January 1, 2009 and awarded $4.25 million; the district court ordered a remittitur to $2,008,000, the City rejected it, and a second jury awarded HRT $1,976,820 in just compensation. The Sixth Circuit affirmed on December 22, 2025 (ripeness, res judicata, liability, bifurcation and the remittitur all upheld; Thapar, J., dissenting on res judicata). Amount used is the operative second verdict.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1976820,
+  "finalNote": "Affirmed; the operative judgment is the second jury's $1,976,820 (first verdict of $4.25 million was remitted and retried)."
+ },
+ "source": {
+  "caseName": "HRT Enterprises v. City of Detroit, Michigan",
+  "court": "United States Court of Appeals for the Sixth Circuit, on appeal from the U.S. District Court for the Eastern District of Michigan",
+  "docket": "Nos. 23-1847/1855 (E.D. Mich. No. 2:12-cv-13710)",
+  "decided": "2025-12-22",
+  "url": "https://storage.courtlistener.com/pdf/2025/12/22/hrt_enterprises_v._city_of_detroit_mich._1.pdf",
+  "excerptNote": "Verbatim from Part I.A-C (facts, prior litigation, the district court's list of post-2005 developments and its liability ruling) and the Part VI.B paragraph describing the parties' valuation testimony at the first trial. Removed: the opening summary paragraph (both jury awards, the remittitur and the disposition), the sentences reporting the first jury's date finding and $4.25 million award, the remittitur figure, the second trial and second verdict, the district court's and panel's evaluation of each valuation witness, all holdings, and the dissent. Running page headers removed; whitespace normalized."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

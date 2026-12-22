@@ -14229,6 +14229,1905 @@ window.BACKTEST_RESULTS = {
      "finalHits": 1,
      "finalScorable": 1
     }
+   },
+   "consistency": {
+    "pairs": 85,
+    "sameDecline": 85,
+    "medianBestGuessDiff": 0.01820921917316834,
+    "bestGuessWithin5": 40,
+    "bestGuessWithin10": 44,
+    "bestGuessCompared": 73,
+    "medianBoundDiff": 0.0,
+    "sameHitVerdict": 66,
+    "verdictsCompared": 73,
+    "cases": [
+     {
+      "id": "1215-superior-v-berger-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        1006814,
+        1258518
+       ],
+       "bestGuess": 1069740.232
+      },
+      "repeat": {
+       "range": [
+        1006814,
+        1258518
+       ],
+       "bestGuess": 1069740.232
+      }
+     },
+     {
+      "id": "1700-market-v-common-grounds-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3908169607001526,
+      "lowDiff": 0.0,
+      "highDiff": 0.3506927437093883,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        626803,
+        3238505
+       ],
+       "bestGuess": 1478478.5275
+      },
+      "repeat": {
+       "range": [
+        626803,
+        4987631
+       ],
+       "bestGuess": 2426985.7040000004
+      }
+     },
+     {
+      "id": "5th-and-walnut-v-des-moines-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.03278514165670877,
+      "lowDiff": 0.0,
+      "highDiff": 0.06213786173675706,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        20921222
+       ],
+       "bestGuess": 6815129.925
+      },
+      "repeat": {
+       "range": [
+        0,
+        19621222
+       ],
+       "bestGuess": 6591694.925
+      }
+     },
+     {
+      "id": "721-st-charles-crd-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        106078
+       ],
+       "bestGuess": 71602.57575
+      },
+      "repeat": {
+       "range": [
+        0,
+        106078
+       ],
+       "bestGuess": 71602.57575
+      }
+     },
+     {
+      "id": "asarco-v-atlantic-richfield-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.59,
+      "lowDiff": 0.75,
+      "highDiff": 0.59,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        36840000,
+        111400000
+       ],
+       "bestGuess": 75195000.0
+      },
+      "repeat": {
+       "range": [
+        9210000,
+        45674000
+       ],
+       "bestGuess": 30829950.000000004
+      }
+     },
+     {
+      "id": "brandon-v-wells-fargo-midland-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -75357,
+        444000
+       ],
+       "bestGuess": 52638.2435
+      },
+      "repeat": {
+       "range": [
+        -75357,
+        444000
+       ],
+       "bestGuess": 52638.2435
+      }
+     },
+     {
+      "id": "burns-concrete-v-teton-county-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3041237113402061,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        1810077,
+        1905345
+       ],
+       "bestGuess": 1848184.4366
+      },
+      "repeat": {
+       "range": [
+        0,
+        1905345
+       ],
+       "bestGuess": 1286107.7265
+      }
+     },
+     {
+      "id": "buyers-choice-v-palm-beach-motors-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        87863
+       ],
+       "bestGuess": 10982.8125
+      },
+      "repeat": {
+       "range": [
+        0,
+        87863
+       ],
+       "bestGuess": 10982.8125
+      }
+     },
+     {
+      "id": "cajun-contractors-v-laguerre-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.6666666666666666,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        45000,
+        1000000
+       ],
+       "bestGuess": 675000.0
+      },
+      "repeat": {
+       "range": [
+        15000,
+        1000000
+       ],
+       "bestGuess": 675000.0
+      }
+     },
+     {
+      "id": "caltrans-v-acosta-2009",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.7787610619469026,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        90000,
+        705000
+       ],
+       "bestGuess": 493425.00000000006
+      },
+      "repeat": {
+       "range": [
+        406800,
+        705000
+       ],
+       "bestGuess": 493425.00000000006
+      }
+     },
+     {
+      "id": "caltrans-v-hansens-truck-stop-2015",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3838284477670668,
+      "lowDiff": 0.6970663265306123,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        190000,
+        2990000
+       ],
+       "bestGuess": 1566000.0
+      },
+      "repeat": {
+       "range": [
+        627200,
+        2990000
+       ],
+       "bestGuess": 2541500.0000000005
+      }
+     },
+     {
+      "id": "can-iv-packard-square-v-schubiner-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -400355,
+        54000000
+       ],
+       "bestGuess": 18574712.26775
+      },
+      "repeat": {
+       "range": [
+        -400355,
+        54000000
+       ],
+       "bestGuess": 18574712.26775
+      }
+     },
+     {
+      "id": "carmel-barham-dealership-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        154850,
+        163000
+       ],
+       "bestGuess": 158110.0
+      },
+      "repeat": {
+       "range": [
+        154850,
+        163000
+       ],
+       "bestGuess": 158110.0
+      }
+     },
+     {
+      "id": "cle-venture-fund-v-coventry-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        2446776
+       ],
+       "bestGuess": 2373372.6618
+      },
+      "repeat": {
+       "range": [
+        0,
+        2446776
+       ],
+       "bestGuess": 2373372.6618
+      }
+     },
+     {
+      "id": "cumberland-lakefront-blackwing-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": -10440.625
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -27145.625
+      }
+     },
+     {
+      "id": "cvs-v-carmichael-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        435480,
+        725800
+       ],
+       "bestGuess": 489915.00000000006
+      },
+      "repeat": {
+       "range": [
+        435480,
+        725800
+       ],
+       "bestGuess": 489915.00000000006
+      }
+     },
+     {
+      "id": "donegal-v-christie-scott-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.8849129210889948,
+      "lowDiff": 0.14572886752868006,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -67207,
+        146563
+       ],
+       "bestGuess": 6194.864500000003
+      },
+      "repeat": {
+       "range": [
+        -57413,
+        146563
+       ],
+       "bestGuess": 53827.62825000001
+      }
+     },
+     {
+      "id": "dover-mall-v-tang-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.12371134020618546,
+      "lowDiff": 0.1578969441637913,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        220871,
+        276090
+       ],
+       "bestGuess": 234676.262
+      },
+      "repeat": {
+       "range": [
+        262285,
+        276090
+       ],
+       "bestGuess": 267807.02839999995
+      }
+     },
+     {
+      "id": "edgemere-lawal-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "elpa-builders-v-state-ny-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.6320035958505776,
+      "lowDiff": 0.6,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        226845,
+        2000000
+       ],
+       "bestGuess": 1902192.5
+      },
+      "repeat": {
+       "range": [
+        90738,
+        2000000
+       ],
+       "bestGuess": 700000.0
+      }
+     },
+     {
+      "id": "empower-school-v-covenant-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.48148148148148157,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        96292
+       ],
+       "bestGuess": 33701.881499999996
+      },
+      "repeat": {
+       "range": [
+        0,
+        96292
+       ],
+       "bestGuess": 64996.48575
+      }
+     },
+     {
+      "id": "exhibit-source-v-wells-avenue-2018",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        11824,
+        14780
+       ],
+       "bestGuess": 12563.000000000002
+      },
+      "repeat": {
+       "range": [
+        0,
+        14780
+       ],
+       "bestGuess": 12563.000000000002
+      }
+     },
+     {
+      "id": "exxon-mobil-v-united-states-2020",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": [
+        0,
+        77000000
+       ],
+       "bestGuess": 51975000.0
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "franciscan-cvs-i69-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3978003882531789,
+      "lowDiff": 0.9250693802035153,
+      "highDiff": 0.40282514703117867,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        513475,
+        4447400
+       ],
+       "bestGuess": 1475978.0
+      },
+      "repeat": {
+       "range": [
+        38475,
+        7447400
+       ],
+       "bestGuess": 2450978.0
+      }
+     },
+     {
+      "id": "frye-v-raphaelson-estate-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.5693606755126659,
+      "lowDiff": 0.5,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -28000,
+        160000
+       ],
+       "bestGuess": 44625.0
+      },
+      "repeat": {
+       "range": [
+        -14000,
+        160000
+       ],
+       "bestGuess": 103625.0
+      }
+     },
+     {
+      "id": "gba-associates-v-united-states-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 1.406273654012693e-06,
+      "lowDiff": 1.0,
+      "highDiff": 1.171894684168523e-06,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        853317,
+        3413276
+       ],
+       "bestGuess": 1109314.674
+      },
+      "repeat": {
+       "range": [
+        0,
+        3413272
+       ],
+       "bestGuess": 1109313.114
+      }
+     },
+     {
+      "id": "globe-contracting-v-hour-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        33319,
+        61902
+       ],
+       "bestGuess": 41783.796
+      },
+      "repeat": {
+       "range": [
+        33319,
+        61902
+       ],
+       "bestGuess": 41783.796
+      }
+     },
+     {
+      "id": "griffith-v-hemphill-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.21722366434599386,
+      "lowDiff": 0.7554011179936546,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        1619,
+        19365
+       ],
+       "bestGuess": 9008.875
+      },
+      "repeat": {
+       "range": [
+        6619,
+        19365
+       ],
+       "bestGuess": 11508.875
+      }
+     },
+     {
+      "id": "gsl-investments-v-bella-nails-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        107295,
+        107296
+       ],
+       "bestGuess": 107295.8
+      },
+      "repeat": {
+       "range": [
+        107295,
+        107296
+       ],
+       "bestGuess": 107295.8
+      }
+     },
+     {
+      "id": "hall-ca-nv-v-radovan-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.025714951514940795,
+      "lowDiff": 0.027885566422573716,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        6696141,
+        8610280
+       ],
+       "bestGuess": 7130536.1956
+      },
+      "repeat": {
+       "range": [
+        6888223,
+        8610280
+       ],
+       "bestGuess": 7318737.167
+      }
+     },
+     {
+      "id": "holcomb-dunbar-v-mad-hatter-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.48148148148148145,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        130000
+       ],
+       "bestGuess": 87750.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        130000
+       ],
+       "bestGuess": 45500.0
+      }
+     },
+     {
+      "id": "howard-town-center-v-howard-university-2017",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 1.3362068965517253,
+      "lowDiff": 0.5478723404255319,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -3760000,
+        1475000
+       ],
+       "bestGuess": -289999.99999999977
+      },
+      "repeat": {
+       "range": [
+        -1700000,
+        1475000
+       ],
+       "bestGuess": 97500.00000000023
+      }
+     },
+     {
+      "id": "hrt-enterprises-v-detroit-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        1425000,
+        5000000
+       ],
+       "bestGuess": 4850000.0
+      },
+      "repeat": {
+       "range": [
+        1425000,
+        5000000
+       ],
+       "bestGuess": 4850000.0
+      }
+     },
+     {
+      "id": "huntington-bank-v-limited-investment-group-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.19069277019623637,
+      "lowDiff": 0.19633757906473495,
+      "highDiff": 0.07202226920015031,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        287897,
+        521053
+       ],
+       "bestGuess": 388172.62775000004
+      },
+      "repeat": {
+       "range": [
+        231372,
+        561493
+       ],
+       "bestGuess": 314150.9140500001
+      }
+     },
+     {
+      "id": "igcfco-iii-v-one-way-loans-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        5287812
+       ],
+       "bestGuess": 3569273.1
+      },
+      "repeat": {
+       "range": [
+        0,
+        5287812
+       ],
+       "bestGuess": 3569273.1
+      }
+     },
+     {
+      "id": "inglewood-v-aklilu-2007",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.1024270473183642,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        8750,
+        270095
+       ],
+       "bestGuess": 88558.25
+      },
+      "repeat": {
+       "range": [
+        8750,
+        270095
+       ],
+       "bestGuess": 98664.125
+      }
+     },
+     {
+      "id": "island-girl-outfitters-v-allied-development-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        17955,
+        146910
+       ],
+       "bestGuess": 142502.69999999998
+      },
+      "repeat": {
+       "range": [
+        17955,
+        146910
+       ],
+       "bestGuess": 142502.69999999998
+      }
+     },
+     {
+      "id": "j-nazzaro-partnership-v-state-ny-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        17047,
+        1700000
+       ],
+       "bestGuess": 595000.0
+      },
+      "repeat": {
+       "range": [
+        17047,
+        1700000
+       ],
+       "bestGuess": 595000.0
+      }
+     },
+     {
+      "id": "jack-v-eldorado-casino-2019",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        109915,
+        692802
+       ],
+       "bestGuess": 467641.35000000003
+      },
+      "repeat": {
+       "range": [
+        109915,
+        692802
+       ],
+       "bestGuess": 467641.35000000003
+      }
+     },
+     {
+      "id": "jmr-construction-v-ear-2015",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.5068251169151311,
+      "lowDiff": 0.0,
+      "highDiff": 0.4656526104706529,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        -43566,
+        185729
+       ],
+       "bestGuess": 106307.24575000002
+      },
+      "repeat": {
+       "range": [
+        -43566,
+        347581
+       ],
+       "bestGuess": 215556.89349999998
+      }
+     },
+     {
+      "id": "khalia-v-rosebud-2019",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "kks-properties-slingerlands-bypass-2020",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "kotis-associates-v-united-states-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        44744774
+       ],
+       "bestGuess": 43402430.78
+      },
+      "repeat": {
+       "range": [
+        0,
+        44744774
+       ],
+       "bestGuess": 43402430.78
+      }
+     },
+     {
+      "id": "lagoon-partners-landmark-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3654344352526036,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        291369,
+        1808470
+       ],
+       "bestGuess": 1284454.35
+      },
+      "repeat": {
+       "range": [
+        291369,
+        1808470
+       ],
+       "bestGuess": 815070.5
+      }
+     },
+     {
+      "id": "lbj-venture-v-kolaj-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        78098,
+        905000
+       ],
+       "bestGuess": 292092.4778
+      },
+      "repeat": {
+       "range": [
+        78098,
+        905000
+       ],
+       "bestGuess": 292092.4778
+      }
+     },
+     {
+      "id": "lcra-st-louis-v-osher-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        171900,
+        4930000
+       ],
+       "bestGuess": 1725500.0
+      },
+      "repeat": {
+       "range": [
+        171900,
+        4930000
+       ],
+       "bestGuess": 1725500.0
+      }
+     },
+     {
+      "id": "marchbanks-v-ice-house-ventures-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        111000,
+        2509777
+       ],
+       "bestGuess": 878421.95
+      },
+      "repeat": {
+       "range": [
+        111000,
+        2509777
+       ],
+       "bestGuess": 878421.95
+      }
+     },
+     {
+      "id": "marchbanks-v-neema-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.12219092203521784,
+      "lowDiff": 0.44058744993324434,
+      "highDiff": 0.01599437991145093,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        13827,
+        612090
+       ],
+       "bestGuess": 214231.5
+      },
+      "repeat": {
+       "range": [
+        24717,
+        602300
+       ],
+       "bestGuess": 244052.5
+      }
+     },
+     {
+      "id": "marion-armar-drive-rausch-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.07142857142857142,
+      "lowDiff": 0.16666666666666666,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        24870,
+        800000
+       ],
+       "bestGuess": 280000.0
+      },
+      "repeat": {
+       "range": [
+        20725,
+        800000
+       ],
+       "bestGuess": 260000.0
+      }
+     },
+     {
+      "id": "mckinney-v-park-plaza-properties-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        13720,
+        302896
+       ],
+       "bestGuess": 78028.21625
+      },
+      "repeat": {
+       "range": [
+        0,
+        302896
+       ],
+       "bestGuess": 78028.21625
+      }
+     },
+     {
+      "id": "mdha-v-nashville-downtown-platinum-2017",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        1685585,
+        2306590
+       ],
+       "bestGuess": 2237392.3
+      },
+      "repeat": {
+       "range": [
+        1685585,
+        2306590
+       ],
+       "bestGuess": 2237392.3
+      }
+     },
+     {
+      "id": "mhtc-v-boer-potted-steer-2016",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        720000,
+        3300000
+       ],
+       "bestGuess": 2227500.0
+      },
+      "repeat": {
+       "range": [
+        720000,
+        3300000
+       ],
+       "bestGuess": 2227500.0
+      }
+     },
+     {
+      "id": "morale-v-state-texas-2018",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.413557742572949,
+      "lowDiff": 0.3684260091605668,
+      "highDiff": 0.1566283676703645,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        73771,
+        1064335
+       ],
+       "bestGuess": 718426.125
+      },
+      "repeat": {
+       "range": [
+        116805,
+        1262000
+       ],
+       "bestGuess": 1225058.5899999999
+      }
+     },
+     {
+      "id": "navient-v-bpg-office-partners-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.01820921917316834,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        95493,
+        503823
+       ],
+       "bestGuess": 314468.91339999996
+      },
+      "repeat": {
+       "range": [
+        95493,
+        503823
+       ],
+       "bestGuess": 320301.35089999996
+      }
+     },
+     {
+      "id": "nco-montgomery-park-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        313663
+       ],
+       "bestGuess": 211722.363
+      },
+      "repeat": {
+       "range": [
+        188197,
+        313663
+       ],
+       "bestGuess": 211722.363
+      }
+     },
+     {
+      "id": "odot-v-trade-winds-motor-hotel-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.7818387214238943,
+      "lowDiff": 0.5,
+      "highDiff": 0.7264166665984754,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        75750,
+        3666159
+       ],
+       "bestGuess": 1609130.65
+      },
+      "repeat": {
+       "range": [
+        37875,
+        1003000
+       ],
+       "bestGuess": 351050.0
+      }
+     },
+     {
+      "id": "piedmont-gas-v-blueroad-fontanel-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        46265,
+        98700
+       ],
+       "bestGuess": 95739.0
+      },
+      "repeat": {
+       "range": [
+        46265,
+        98700
+       ],
+       "bestGuess": 95739.0
+      }
+     },
+     {
+      "id": "pilot-travel-centers-v-womack-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "pml-development-v-hawthorn-woods-2023",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": -74219.69375
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -71719.69375
+      }
+     },
+     {
+      "id": "preston-hollow-v-senior-care-living-vi-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.018272356296664984,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        27862385,
+        44675000
+       ],
+       "bestGuess": 31345183.440000005
+      },
+      "repeat": {
+       "range": [
+        0,
+        44675000
+       ],
+       "bestGuess": 30772433.080000002
+      }
+     },
+     {
+      "id": "pryority-v-amt-properties-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0931752039633197,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        87529,
+        193007
+       ],
+       "bestGuess": 119175.12012500002
+      },
+      "repeat": {
+       "range": [
+        87529,
+        193007
+       ],
+       "bestGuess": 108070.95400000001
+      }
+     },
+     {
+      "id": "quantum-concrete-v-plaza-de-kaza-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        14507,
+        24180
+       ],
+       "bestGuess": 16321.06125
+      },
+      "repeat": {
+       "range": [
+        14507,
+        24180
+       ],
+       "bestGuess": 16321.06125
+      }
+     },
+     {
+      "id": "san-francisco-v-pcf-acquisitionco-2015",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        4750000,
+        8600000
+       ],
+       "bestGuess": 8342000.0
+      },
+      "repeat": {
+       "range": [
+        4750000,
+        8600000
+       ],
+       "bestGuess": 8342000.0
+      }
+     },
+     {
+      "id": "sharpe-trust-v-south-florida-pool-spa-2016",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "shaw-v-am-development-2026",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "slyce-v-metropolitan-square-plaza-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.2911163769639599,
+      "lowDiff": 0.3277144136792829,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        219153,
+        855995
+       ],
+       "bestGuess": 414928.23600000003
+      },
+      "repeat": {
+       "range": [
+        325982,
+        855995
+       ],
+       "bestGuess": 585326.3110000001
+      }
+     },
+     {
+      "id": "south-pacific-lumber-v-imperial-pacific-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.6269411148723056,
+      "lowDiff": 0.3734567901234568,
+      "highDiff": 0.7037477283896998,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        186624,
+        233280
+       ],
+       "bestGuess": 198288.00000000003
+      },
+      "repeat": {
+       "range": [
+        116928,
+        787437
+       ],
+       "bestGuess": 531519.30675
+      }
+     },
+     {
+      "id": "state-v-skyway-holdings-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        44657,
+        508548
+       ],
+       "bestGuess": 343269.9
+      },
+      "repeat": {
+       "range": [
+        44657,
+        508548
+       ],
+       "bestGuess": 343269.9
+      }
+     },
+     {
+      "id": "state-v-speedway-grapevine-2017",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.6391752577319587,
+      "lowDiff": 0.6842121949479658,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        79684,
+        2748822
+       ],
+       "bestGuess": 962087.7
+      },
+      "repeat": {
+       "range": [
+        252334,
+        2748822
+       ],
+       "bestGuess": 2666357.34
+      }
+     },
+     {
+      "id": "tank-car-v-springfield-township-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        225000,
+        2100000
+       ],
+       "bestGuess": 735000.0
+      },
+      "repeat": {
+       "range": [
+        225000,
+        2100000
+       ],
+       "bestGuess": 735000.0
+      }
+     },
+     {
+      "id": "tres-botes-v-shree-maa-krupa-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.5864634235285537,
+      "lowDiff": 1.0,
+      "highDiff": 0.3686671862821512,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        324000
+       ],
+       "bestGuess": 113400.0
+      },
+      "repeat": {
+       "range": [
+        151360,
+        513200
+       ],
+       "bestGuess": 274220.0
+      }
+     },
+     {
+      "id": "trout-v-shani-dev8-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "udot-boggess-draper-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": -385000.0
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -385000.0
+      }
+     },
+     {
+      "id": "universal-shopping-plaza-v-hong-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0748424112029593,
+      "lowDiff": 0.0,
+      "highDiff": 0.6441701581549844,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        65989
+       ],
+       "bestGuess": 21446.425
+      },
+      "repeat": {
+       "range": [
+        0,
+        185451
+       ],
+       "bestGuess": 23181.375
+      }
+     },
+     {
+      "id": "usbank-br-penn-realty-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        27774540,
+        46290901
+       ],
+       "bestGuess": 31246357.668750003
+      },
+      "repeat": {
+       "range": [
+        27774540,
+        46290901
+       ],
+       "bestGuess": 31246357.668750003
+      }
+     },
+     {
+      "id": "walmart-v-howell-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.8545236103896103,
+      "lowDiff": 0.4454620462046205,
+      "highDiff": 0.8545220779220779,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        60600,
+        385000
+       ],
+       "bestGuess": 259875.00000000003
+      },
+      "repeat": {
+       "range": [
+        33605,
+        56009
+       ],
+       "bestGuess": 37805.676750000006
+      }
+     },
+     {
+      "id": "walmart-v-leverette-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.48148148148148157,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        5596168
+       ],
+       "bestGuess": 3777413.4000000004
+      },
+      "repeat": {
+       "range": [
+        0,
+        5596168
+       ],
+       "bestGuess": 1958658.7999999998
+      }
+     },
+     {
+      "id": "waterwood-v-long-beach-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        24000,
+        150000
+       ],
+       "bestGuess": 101250.0
+      },
+      "repeat": {
+       "range": [
+        24000,
+        150000
+       ],
+       "bestGuess": 101250.0
+      }
+     },
+     {
+      "id": "wax-nj2-v-gf55-partners-2015",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "westdale-northwest-v-united-states-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        567377
+       ],
+       "bestGuess": 184397.46000000002
+      },
+      "repeat": {
+       "range": [
+        0,
+        567377
+       ],
+       "bestGuess": 184397.46000000002
+      }
+     },
+     {
+      "id": "wheeler-reit-khoshaba-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.6585365853658537,
+      "lowDiff": 0.0,
+      "highDiff": 0.5,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        0,
+        14000000
+       ],
+       "bestGuess": 7175000.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        7000000
+       ],
+       "bestGuess": 2450000.0
+      }
+     },
+     {
+      "id": "williams-alaska-flint-hills-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.20588235294117643,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        76438473
+       ],
+       "bestGuess": 64972702.050000004
+      },
+      "repeat": {
+       "range": [
+        0,
+        76438473
+       ],
+       "bestGuess": 51595969.275000006
+      }
+     },
+     {
+      "id": "williamson-music-v-eqyinvest-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        115968,
+        170485
+       ],
+       "bestGuess": 137780.682
+      },
+      "repeat": {
+       "range": [
+        115968,
+        170485
+       ],
+       "bestGuess": 137780.682
+      }
+     },
+     {
+      "id": "windsor-tower-v-speedy-maintenance-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.1596574621720672,
+      "lowDiff": 0.9060955518945635,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        1368,
+        69260
+       ],
+       "bestGuess": 34738.5
+      },
+      "repeat": {
+       "range": [
+        14568,
+        69260
+       ],
+       "bestGuess": 41338.5
+      }
+     },
+     {
+      "id": "wvdoh-v-pifer-2019",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.08454386984311447,
+      "lowDiff": 0.16099585062240665,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        96400,
+        829500
+       ],
+       "bestGuess": 301175.0
+      },
+      "repeat": {
+       "range": [
+        80880,
+        829500
+       ],
+       "bestGuess": 275712.5
+      }
+     }
+    ]
    }
   }
  },

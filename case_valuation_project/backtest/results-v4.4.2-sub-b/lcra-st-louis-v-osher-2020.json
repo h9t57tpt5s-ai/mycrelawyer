@@ -1,0 +1,164 @@
+{
+ "id": "lcra-st-louis-v-osher-2020",
+ "ranAt": "2026-12-22T17:06:09+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   171900,
+   4930000
+  ],
+  "bestGuessValue": 1725500,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury will likely set value somewhere between LCRA's $573,000 and the owner's $4.93 million, with the hotel highest-and-best-use theory and the unwound 2011 sale as the main points of attack. The owner should plan around a verdict materially above the $817,589.59 award only if the jury credits redevelopment potential; that is roughly a coin flip.",
+  "issues": [
+   {
+    "label": "Just compensation at date of taking",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     573000,
+     4930000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 4930000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Commissioners' award, already deposited",
+      "value": 817589.59,
+      "disputed": false,
+      "quote": "the commissioners awarded $817,589.59",
+      "computed": null
+     },
+     {
+      "label": "Owner's appraiser Spence",
+      "value": 4930000,
+      "disputed": true,
+      "quote": "the fair market value of the Property at the time of the taking was $4.93 million",
+      "computed": null
+     },
+     {
+      "label": "LCRA appraiser Neff",
+      "value": 573000,
+      "disputed": true,
+      "quote": "the fair market value of the Property at the time of the taking was $573,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2016-07-07",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Reliance on the 2011 sale and credibility",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Post-taking condition evidence and excluded evidence",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 573000,
+  "amountIsTheRequestedAmount": true,
+  "date": "2020-04-21",
+  "description": "After a seven-day jury trial in May 2018 the jury awarded $573,000, the value given by LCRA's appraiser and $244,589.59 below the commissioners' $817,589.59 award (the owner's appraiser said $4.93 million); the court denied a post-trial homestead allowance and taxed $21,207.13 costs against the owner. The Eastern District affirmed on April 21, 2020.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 573000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Land Clearance for Redevelopment Authority of the City of St. Louis v. James Townsend Osher",
+  "court": "Missouri Court of Appeals, Eastern District, Division Two, on appeal from the Circuit Court of the City of St. Louis",
+  "docket": "No. ED107081",
+  "decided": "2020-04-21",
+  "url": "https://storage.courtlistener.com/pdf/2020/04/21/land_clearance_for_redevelopment_authority_of_the_city_of_st._louis_v..pdf",
+  "excerptNote": "Verbatim from the Factual and Procedural Background: Pre-Trial (condemnation filing, commissioners' award, exceptions) and Trial (each side's evidence, including both appraisers). Removed: the Introduction (judgment amount and costs), the judge-assignment/recusal motions, footnotes 1-4 and one footnote marker, the 'Jury Verdict and Homestead Allowance' section and everything after it. LCRA's appraiser's figure, which the jury adopted, is retained as a party's stated position, so amountIsTheRequestedAmount is true. The building was zoned industrial; the owner's post-verdict homestead (primary-residence) claim was denied and is not part of the input."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

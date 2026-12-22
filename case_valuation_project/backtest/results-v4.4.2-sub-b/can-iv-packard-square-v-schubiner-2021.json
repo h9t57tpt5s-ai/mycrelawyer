@@ -1,0 +1,387 @@
+{
+ "id": "can-iv-packard-square-v-schubiner-2021",
+ "ranAt": "2026-12-22T17:05:33+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   -400354.132,
+   54000000
+  ],
+  "bestGuessValue": 18574712.26775,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The lender likely establishes that the bankruptcy-related recourse triggers occurred, but the dollar outcome turns on whether the $75 million credit bid and the receiver loan balance leave a real deficiency; that is not in the record. Schubiner's $1,000,885.33 counterclaim is more likely to fail than succeed. The numbers describe the lender's net position: its guaranty claim less its exposure on that counterclaim.",
+  "issues": [
+   {
+    "label": "Guaranty enforcement: full-recourse triggers",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     54000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 54000000,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "construction loan amount (full-recourse exposure as pleaded)",
+      "value": 54000000,
+      "disputed": true,
+      "quote": "a nearly $54 million loan",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guarantor counterclaim: DACA funds wired to lender",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     -1000885.33,
+     -1000885.33
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -1000885.33,
+    "kind": "claim",
+    "claimType": "lender_liability_claim",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "funds wired from DACA account to lender",
+      "value": 1000885.33,
+      "disputed": false,
+      "quote": "which amounted to $1,000,885.33",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-02-24",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: credit bid discharged the original debt",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: material alteration and lack of authority for receiver loan",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: lender's first breach and failure to fund construction",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "lender_liability_claim",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "receivership_dispute",
+     "label": "Receivership Grant/Denial",
+     "probability": [
+      0.65,
+      0.85
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Not a dollar claim -- operational-control relief. Sample has grown to 10 real matters; of the 8 with a reported ruling, 7 resulted in a receiver appointed and 1 (Brick Air Capital v. NLD Props.) was denied outright even with a consent-to-receivership clause, on the court's equitable discretion.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "U.S. Bank National Association v. Brookfield Republic Plaza LLC",
+       "citation": "Denver District Court, Colorado, filed August 10, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking appointment of a receiver rather than proceeding directly to foreclosure; as of this research, no ruling on the receivership motion had been reported.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.denvergazette.com/2026/08/14/downtown-denvers-tallest-building-faces-receivership-after-loan-default/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Citibank, N.A. / LNR Partners v. Golub & Company and BlueFive Capital (625 North Michigan Avenue)",
+       "citation": "Cook County Circuit Court, Illinois, receiver appointed June 16, 2026",
+       "year": 2026,
+       "outcome": "Cook County court granted the lender's request and appointed Scott Shefman of Friedman Real Estate Management as receiver on June 16, 2026, giving the special servicer (LNR Partners) operational control of the office component pending resolution.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/06/27/receiver-appointed-in-625-n-michigan-ave-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells Fargo Bank, N.A. (as trustee) v. Hertz Investment Group (Riverfront Plaza)",
+       "citation": "Richmond Circuit Court, Virginia, receiver appointed August 27, 2025",
+       "year": 2025,
+       "outcome": "The court granted the receivership motion on August 27, 2025, installing Lewis Taulbee of JLL as receiver. As of March 2026, the property remained under receivership, with the receiver managing operations and positioning the asset for sale; no foreclosure auction had yet been scheduled.",
+       "dollarAmount": null,
+       "sourceUrl": "https://richmondbizsense.com/2025/08/21/lawsuit-looks-to-put-riverfront-plaza-office-towers-into-receivership-ahead-of-potential-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CWCapital (special servicer) v. Kawa Capital (One Parkway North Boulevard, Deerfield)",
+       "citation": "Lake County Circuit Court, Illinois, receiver granted February 11, 2026",
+       "year": 2026,
+       "outcome": "Lake County Judge Daniel Jasica granted CWCapital's emergency motion on February 11, 2026, appointing Matthew Tarshis of Frontline Real Estate Partners as receiver over the property while the underlying foreclosure litigation proceeds.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/04/23/cwcapital-hits-suburban-chicago-office-with-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SKW Hillside Bleecker Lender, LLC v. 145 Bleecker LLC",
+       "citation": "217 A.D.3d 536 (N.Y. App. Div., 1st Dep't 2023)",
+       "year": 2023,
+       "outcome": "Affirmed appointment of a receiver in a commercial mortgage foreclosure. Under the mortgage's contract language and New York Real Property Law Section 254(10), the lender could obtain a receiver 'without regard for adequacy of the security for the debt' -- illustrating that New York does not require an equitable showing of waste when the loan documents contain a receivership consent clause.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ny-supreme-court-appellate-division/2276280.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "M&T Bank v. 428 Hartford Turnpike Associates, LLP",
+       "citation": "Docket No. TTD-CV-24-6028908-S (Conn. Super. Ct. Feb. 19, 2026)",
+       "year": 2026,
+       "outcome": "The borrower argued the lender hadn't shown the property was in danger of waste, loss, dissipation, or impairment as required for a receiver. The court held Connecticut's Uniform Commercial Real Estate Receivership Act makes receiver appointment mandatory (not discretionary/waste-dependent) once the loan documents contain a receivership-consent provision -- a notable departure from Connecticut's older multi-factor balancing test.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.pullcom.com/newsroom-publications-BANKRUPTCY-BEAT-Landmark-Connecticut-Superior-Court-Decision-Holds-That-Appointment-of-Reciever-Mandatory",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McHenry Savings Bank v. Margaret Daniel Trust",
+       "citation": "2021 IL App (1st) 210070-U (Ill. App. Ct., July 27, 2021) (non-precedential Rule 23 order)",
+       "year": 2021,
+       "outcome": "After a trust failed to pay property taxes ($251,451.11 owed), the borrower argued the property's $1.2 million appraised value (far exceeding the loan balance) was 'good cause' to deny a receiver. The court affirmed the receiver appointment, holding a receiver may issue on a showing of contractual authorization and reasonable probability of prevailing, with no separate waste showing required, and that adequate collateral value alone is not good cause to block a receiver.",
+       "dollarAmount": 251451.11,
+       "sourceUrl": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/2fb87fe3-6cfe-4af7-b524-95f165eefea0/1210070_R23.pdf",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "lender_liability_claim",
+     "label": "Lender Liability (borrower-asserted)",
+     "probability": [
+      0.1,
+      0.25
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Historically borrower-unfriendly absent clear bad faith; recent real cases trend toward procedural wins rather than dollar outcomes. Damages, if any, are typically limited to contract damages and out-of-pocket costs.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "111 West 57th Investment LLC v. 111 W57 Mezz Investor LLC (Steinway Tower)",
+       "citation": "New York Court of Appeals, 2026 NY Slip Op 03376, decided May 28, 2026",
+       "year": 2026,
+       "outcome": "New York's highest court held that the lender's contractual 'sole discretion' to assign the loan does not categorically exculpate it from implied-covenant-of-good-faith claims where the discretion is alleged to have been exercised as part of a scheme to strip a joint-venture partner's equity, reinstating the good-faith claim and remitting the case to the Supreme Court, New York County for further proceedings (while affirming dismissal of a related tortious-interference claim).",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_03376.shtml",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Via Mizner Owner III LLC v. Via Mizner Lender 1 LLC (Mandarin Oriental Residences, Boca Raton)",
+       "citation": "Supreme Court of the State of New York, New York County, Commercial Division, filed August 17, 2026",
+       "year": 2026,
+       "outcome": "Justice Andrew Borrok signed a temporary restraining order blocking the UCC Article 9 equity sale and set a hearing on preliminary relief for October 1, 2026. The case remains pending with no ruling on the merits of the $500M+ lender-liability claim.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/miami/2026/08/17/mandarin-oriental-boca-raton-developer-sues-lender-madison/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "K.M.C. Co., Inc. v. Irving Trust Co.",
+       "citation": "757 F.2d 752 (6th Cir. 1985)",
+       "year": 1985,
+       "outcome": "Jury found Irving Trust breached an implied duty of good faith by cutting off funding without notice, and awarded $7.5M in damages plus pre-judgment interest; the Sixth Circuit affirmed, holding the lender owed a duty to give notice before exercising discretion to stop funding.",
+       "dollarAmount": 7500000,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/757/752/426206/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Barrett v. Bank of America",
+       "citation": "183 Cal. App. 3d 1362, 229 Cal. Rptr. 16 (Ct. App. 1986)",
+       "year": 1986,
+       "outcome": "After a three-month trial, the jury found the bank liable for improperly controlling the construction project and awarded $6.6M in punitive damages (with compensatory damages determined separately); the Court of Appeal later reversed on an unrelated jury-instruction issue regarding constructive fraud and remanded.",
+       "dollarAmount": 6600000,
+       "sourceUrl": "https://law.justia.com/cases/california/court-of-appeal/3d/183/1362.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Dooley Developments USA LLC and Colin Dooley v. Stallion Funding, LLC et al.",
+       "citation": "Cause No. DC-20-06471, 193rd Civil District Court, Dallas County, Texas (jury verdict Oct. 10, 2024)",
+       "year": 2024,
+       "outcome": "Jury found the lender liable for fraud, breach of contract, usury, wrongful foreclosure, and promissory estoppel (with malice) over 'loan-to-own' construction-loan tactics that engineered a default and foreclosure on a 25-unit condo development; awarded the developer over $6M (growing to ~$12.79M at final judgment) and rejected the lender's $16M counterclaims entirely. A fully-tried, borrower-favorable jury verdict on a bad-faith, loan-to-own workout/foreclosure fact pattern.",
+       "dollarAmount": 12790000,
+       "sourceUrl": "https://www.prnewswire.com/news-releases/reese-marketos-secures-trial-win-for-dallas-real-estate-developer-302280476.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Beaumont Lamar Apartments, LLC v. Wallis Bank et al.",
+       "citation": "No. 4:23-cv-00341-O (N.D. Tex. Feb. 6, 2024) (Memorandum Opinion and Order on Motion for Partial Summary Judgment)",
+       "year": 2024,
+       "outcome": "Denied the bank's motion for partial summary judgment on the borrower's breach of contract, fraud, conspiracy, gross negligence, breach of fiduciary duty, and Texas Insurance Code claims arising from a student-housing construction loan, allowing the fiduciary-duty and other tort claims to proceed toward trial. Notable summary-judgment survival of a borrower fiduciary-duty theory against a construction lender in a state (Texas) historically hostile to such claims.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.kslaw.com/news-and-insights/lender-liability-quarterly-april-2024",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Newage Garden Grove, LLC v. Wells Fargo Bank, N.A. (as Trustee) and Rialto Capital Advisors, LLC",
+       "citation": "2024 NY Slip Op 30855(U) (Sup. Ct., N.Y. Cnty., Commercial Div., Mar. 11, 2024)",
+       "year": 2024,
+       "outcome": "Allowed a borrower's breach of implied covenant of good faith and fair dealing claim against a CMBS trustee/special servicer to proceed on allegations the servicer 'stonewalled and delayed' workout negotiations on a defaulted $20.5M hotel loan during COVID, allowing ~$6.1M in default interest/fees to accumulate; fraud and UCL claims were dismissed. Directly on point for the delay/stonewalling-during-workout theory common in distressed CMBS loans; a pleading-stage win, not a final judgment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://lundinpllc.com/commercial-case-notes/contracts/court-upholds-covenant-of-good-faith-and-fair-dealing-claim-based-on-alleged-refusal-to-engage-in-settlement-negotiations/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "MI",
+   "ratePct": 4.959,
+   "formula": true,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "MCL \u00a7 600.6013(1), (7), (8)",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-6013",
+   "valuationDate": "2026-12-22",
+   "filedDate": "2018-07-30",
+   "range": [
+    -166710,
+    0
+   ],
+   "best": -135452,
+   "issues": [
+    {
+     "label": "Guarantor counterclaim: DACA funds wired to lender",
+     "claimant": "opposing",
+     "from": "2018-07-30",
+     "years": 8.4,
+     "interestBest": -135452
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Guaranty enforcement: full-recourse triggers",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 13992936.05,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-04-29",
+  "description": "On cross-motions, the trial court granted summary disposition to the lender on its guaranty claim and on Schubiner's counterclaims and on December 17, 2019 entered judgment against him for $13,992,936.05 (the original-loan balance left after the lender applied its $75 million credit bid first to the receiver loan), plus attorney fees, consultant fees, continuing interest and costs. The Court of Appeals affirmed the judgment (Docket No. 352510), while vacating a separate postjudgment order on intervenors' properties.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 13992936.05,
+  "finalNote": "Judgment affirmed."
+ },
+ "source": {
+  "caseName": "Can IV Packard Square, LLC v. Craig Schubiner (and BCL Properties Limited Partnership and 305 Associates, LLC, proposed intervenors)",
+  "court": "Michigan Court of Appeals (unpublished), on appeal from the Oakland County Circuit Court",
+  "docket": "Nos. 352510, 354185, 354821, 354186 (LC No. 2018-167408-CB)",
+  "decided": "2021-04-29",
+  "url": "https://www.courts.michigan.gov/4a4fa7/siteassets/case-documents/uploads/opinions/final/coa/20210429_c352510_72_352510.opn.pdf",
+  "excerptNote": "documentText is verbatim from Part I (Background) through the parties' cross-motions for summary disposition, plus sentences from Part II that state the parties' positions (the guarantor's material-alteration and credit-bid arguments, and the subcontractor liens and the borrower's answer from the related foreclosure case). Removed: the opening paragraph with the dispositions, footnotes 1-4 and their markers, the sentences stating the trial court's summary-disposition ruling and the judgment amount, the lender's affidavit accounting (which states the amount), the postjudgment collection history, and all appellate holdings. Note: the judgment was entered on cross-motions for summary disposition, not after trial."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

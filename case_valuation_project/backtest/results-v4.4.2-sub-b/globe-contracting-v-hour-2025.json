@@ -1,0 +1,222 @@
+{
+ "id": "globe-contracting-v-hour-2025",
+ "ranAt": "2026-12-22T17:05:21+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Contractor / Design Professional",
+  "damagesRange": [
+   33319.901999999995,
+   61901.92
+  ],
+  "bestGuessValue": 41783.796,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Globe is more likely than not to recover a balance in the neighborhood of its stated $55,533.17 to $61,901.92, because Hour stopped paying while Globe kept working, shifted the schedule with his own changes, and treated the building as substantially complete. The main risks are the unquantified defect and fire-door issues, the written-change-order requirement for time extensions, and the two-way prevailing-party fee clause.",
+  "issues": [
+   {
+    "label": "Globe's claim for unpaid contract balance",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     55533.17,
+     61901.92
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 61901.92,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Construction lien amount Globe believed Hour owed",
+      "value": 55533.17,
+      "disputed": false,
+      "quote": "he had previously filed a construction lien on the project for $55,533.17",
+      "computed": null
+     },
+     {
+      "label": "Globe's 2023 damages exhibit after change-order adjustments",
+      "value": 61901.92,
+      "disputed": false,
+      "quote": "Globe submitted a damages exhibit that requested $61,901.92 in damages",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Hour's first-breach counterclaim (delay, defects, subcontractors)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Hour's defense: Globe breached first, termination justified",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Lien foreclosure",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Prevailing-party attorney fees",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Alternative counts (unjust enrichment, warranty, good faith, interference)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 61901.92,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 61901.92,
+  "amountIsTheRequestedAmount": true,
+  "date": "2025-07-03",
+  "description": "After a bench trial the district court held Hour materially breached by withholding the July-September 2016 pay applications without justification, awarded Globe $61,901.92 in damages (the amount in its damages exhibit) with lien foreclosure, and later awarded $108,798.14 prejudgment interest, $98,531.00 attorney fees and $32,179.97 costs. The Utah Court of Appeals affirmed liability and the damages award but vacated the prejudgment interest, costs and fee awards and remanded them.",
+  "attorneysFeesAtTrial": 98531.0,
+  "attorneysFeesOnAppeal": "vacated and remanded",
+  "finalAmount": 61901.92,
+  "finalNote": "Damages affirmed; interest, costs and fees vacated and remanded.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 108798.14,
+   "inAmount": false,
+   "quote": "later awarded $108,798.14 prejudgment interest",
+   "note": "Vacated on appeal and remanded.",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Globe Contracting LLC v. Raymond R. Hour, Kimberly Taing, Hour Taing Enterprise LLC, and Hour Chiropractic Clinic Inc.",
+  "court": "Utah Court of Appeals, on appeal from the Third District Court, Salt Lake Department",
+  "docket": "No. 20240058-CA, 2025 UT App 98 (district court No. 170900003)",
+  "decided": "2025-07-03",
+  "url": "https://storage.courtlistener.com/pdf/2025/07/03/globe_contracting_v._hour.pdf",
+  "excerptNote": "documentText is verbatim from the Background, paragraphs 3-16 (contract and dispute; complaint, counterclaim and pretrial litigation), ending before 'Trial and Ruling'. Removed: the summary of the appellate rulings in paragraphs 1-2, footnotes 1-5 and their markers, running page headers, one section heading, and paragraphs 17 onward (the court's findings, damages award, post-trial rulings and all appellate analysis). Note: the damages awarded equal the figure Globe requested in its pretrial damages exhibit, which remains in the text as Globe's demand."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

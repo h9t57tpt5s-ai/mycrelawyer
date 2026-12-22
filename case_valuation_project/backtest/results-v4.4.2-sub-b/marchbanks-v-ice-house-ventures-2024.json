@@ -1,0 +1,115 @@
+{
+ "id": "marchbanks-v-ice-house-ventures-2024",
+ "ranAt": "2026-12-22T17:08:31+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   111000,
+   2509777
+  ],
+  "bestGuessValue": 878421.95,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Compensation is likely to land above ODOT's $370,000 and well below IHV's $2,509,777, because the dispute is almost entirely about how much value the lost parking takes from the residue. The deposit of $343,280 is already paid and credits against any award. The outcome depends on the appraisal methodology, which this record does not show.",
+  "issues": [
+   {
+    "label": "Just compensation: land taken and damage to the residue (lost parking)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     370000,
+     2509777
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 2509777,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "ODOT appraiser's total compensation",
+      "value": 370000,
+      "disputed": true,
+      "quote": "opined the total compensation due IHV was $370,000",
+      "computed": null
+     },
+     {
+      "label": "IHV appraiser's total compensation",
+      "value": 2509777,
+      "disputed": true,
+      "quote": "opined the total compensation due IHV was $2,509,777",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2016-08-17",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1800000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-02-06",
+  "description": "The case settled before trial by an October 11, 2018 agreed judgment entry: ODOT would pay $900,000 'as partial consideration' and convey a 12-space parking lot (the Parking Mitigation Property). ODOT could not convey the lot because the City of Columbus would not transfer it, and on June 18, 2019 (re-entered with Civ.R. 54(B) language on January 12, 2021) the trial court held ODOT in breach and awarded $900,000 damages for the failure to convey, plus attorney fees and costs to be set later. The Tenth District first reversed (2021-Ohio-4195), the Supreme Court of Ohio reversed that decision (2023-Ohio-1866), and on remand the Tenth District affirmed the trial court on February 6, 2024.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1800000,
+  "finalNote": "JUDGMENT CALL, reviewer to confirm: amount = $900,000 settlement cash + $900,000 court-found damages standing in for the undelivered parking lot = $1,800,000 total compensation for the taking, fees excluded (fees awarded, amount not stated). Settlement, not a verdict. The opinion does not say whether ODOT's $343,280 deposit is part of the $900,000 cash or paid on top of it; if on top, the total would be $2,143,280. Final outcome is after the Supreme Court remand and the 2024 affirmance."
+ },
+ "source": {
+  "caseName": "Marchbanks v. Ice House Ventures, L.L.C.",
+  "court": "Court of Appeals of Ohio, Tenth Appellate District (Franklin County), on remand from the Supreme Court of Ohio, on appeal from the Franklin County Court of Common Pleas",
+  "docket": "No. 21AP-24, 2024-Ohio-417 (trial court No. 16CV-7726)",
+  "decided": "2024-02-06",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2024/2024-Ohio-417.pdf",
+  "excerptNote": "Verbatim from the first quoted paragraph of the background (quoting Ice House II/Ice House I): the project, the appropriation and ODOT's deposit, both appraisals with their components, and the parking-loss sentence. Removed: the record citations in parentheses (the first of which spans a line the PDF splits), and everything from 'Ultimately, the parties reached a settlement prior to trial' on: the settlement terms, the Parking Mitigation Property, ODOT's failure to convey, the motion to enforce and the $900,000 breach award, the appellate history, footnotes and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

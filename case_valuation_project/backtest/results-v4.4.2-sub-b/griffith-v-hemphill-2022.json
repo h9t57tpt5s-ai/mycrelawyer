@@ -1,0 +1,463 @@
+{
+ "id": "griffith-v-hemphill-2022",
+ "ranAt": "2026-12-22T17:07:24+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   6619,
+   19365
+  ],
+  "bestGuessValue": 11508.875,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The tenants should recover most of their documented repair and insurance costs (about $19,365 on the testimony) because the written lease put maintenance and insurance on the landlord, and the landlord's oral triple-net theory contradicts the document it signed. The landlord's $25,000 roof claim is a long shot, so the net position is positive but modest, with proof of the repair costs resting on one witness.",
+  "issues": [
+   {
+    "label": "Breach of repair and maintenance covenant",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     17950,
+     17950
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 17950,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Wall repair after roof water damage",
+      "value": 6500,
+      "disputed": false,
+      "quote": "spent $6,500 to repair the wall that had suffered water damage from the roof failure",
+      "computed": null
+     },
+     {
+      "label": "Painting costs to finish the repairs",
+      "value": 11450,
+      "disputed": false,
+      "quote": "spent $11,450 in painting costs to finish those repairs",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Breach of insurance covenant",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     1415,
+     1415
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1415,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Property insurance paid in 2016",
+      "value": 1173,
+      "disputed": false,
+      "quote": "paid $1,173 for property insurance in 2016 and $242 in 2017",
+      "computed": null
+     },
+     {
+      "label": "Property insurance paid in 2017",
+      "value": 242,
+      "disputed": false,
+      "quote": "paid $1,173 for property insurance in 2016 and $242 in 2017",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Good faith and fair dealing / unjust enrichment",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Refusal to honor purchase option / specific performance",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   },
+   {
+    "label": "Landlord's roof-failure damages claim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -25000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -25000,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Landlord's roof-failure damages claim",
+      "value": 25000,
+      "disputed": true,
+      "quote": "claimed $25,000 in damages due to the roof failure",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's oral triple-net lease / fraud theory",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's eviction and holdover claim",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "holdover_damages",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   },
+   {
+    "label": "Rule 68 offer of judgment",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "attorney_fees",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    -14539.5,
+    -10052
+   ],
+   "claims": [
+    {
+     "claimKey": "property_damage",
+     "label": "Property Damage / Repairs",
+     "probability": [
+      0.7,
+      0.9
+     ],
+     "damagesRange": [
+      14360,
+      16155
+     ],
+     "expectedValueRange": [
+      10052,
+      14539.5
+     ],
+     "note": "Reduced for a typical 10-20% normal-wear-and-tear haircut.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Oxford Campus I, LLC v. Michael",
+       "citation": "2024-Ohio-5614, 259 N.E.3d 54 (Ohio Ct. App., 10th Dist., Franklin County, Nov. 27, 2024)",
+       "year": 2024,
+       "outcome": "Court of Appeals affirmed summary judgment for the landlord, awarding roughly $26,930 in repair costs (graffiti/wall damage, damaged gates and windows, removal of interior doors and a rooftop signage box) after applying a $1,000 security deposit offset (total judgment including a separate unpaid-rent component was $29,043.23). The court held a commercial landlord need not prove diminution in market value to recover the reasonable cost of repair.",
+       "dollarAmount": 26930,
+       "sourceUrl": "https://www.courtlistener.com/opinion/10285114/oxford-campus-i-llc-v-michael/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Valco Building and Maintenance Supplies Corp. v. Werwaiss & Co., Inc.",
+       "citation": "215 A.D.3d 890, 188 N.Y.S.3d 95 (N.Y. App. Div., 2d Dep't, Apr. 19, 2023)",
+       "year": 2023,
+       "outcome": "The Second Department affirmed the landlord's right to recover restoration costs after the tenant failed to replace offices and bathrooms it had removed during the tenancy, but reduced the award from $596,894 to $128,487.50 because several major cost-estimate line items (masonry, electrical, HVAC, contractor fees) lacked adequate evidentiary support.",
+       "dollarAmount": 128487.5,
+       "sourceUrl": "https://www.courtlistener.com/opinion/9392652/valco-bldg-maintenance-supplies-corp-v-werwaiss-co-inc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Lobell v. Rosenberg (sub nom. 2025 Canal Street, L.L.C. v. Lobell)",
+       "citation": "2014-0060 (La. App. 4 Cir. 1/27/16), 184 So. 3d 850",
+       "year": 2016,
+       "outcome": "Part of a long-running Louisiana commercial lease dispute over a Hurricane Katrina-damaged New Orleans building; the Fourth Circuit affirmed a trial court award against the tenant of $3,230,126.72 in restoration costs (the lower of two competing cost estimates) plus $193,749.69 in back rent and $166,484.73 in attorney fees, for failing to maintain required insurance and restore the property as the lease and a consent agreement required.",
+       "dollarAmount": 3230126.72,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7699749/lobell-v-denn/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Boatright v. S-R Plaza, LLC",
+       "citation": "2021 Ark. App. 47, 617 S.W.3d 726 (Ark. Ct. App., Feb. 3, 2021)",
+       "year": 2021,
+       "outcome": "The Arkansas Court of Appeals affirmed a jury verdict awarding the landlord $8,326 for a dental-office tenant's removal of millwork, cabinets, and fixtures at lease end, plus $78,439.72 in attorney fees to the landlord as prevailing party. The court held damages for breach of a commercial lease are measured as of lease termination, so a subsequent tenant's later repairs (or lack thereof) were properly excluded from evidence.",
+       "dollarAmount": 8326,
+       "sourceUrl": "https://caselaw.findlaw.com/court/crt-app-ark-div-iii/2109409.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Kimp v. Fire Lake Plaza II, LLC",
+       "citation": "484 P.3d 80 (Alaska 2021, decided Mar. 5, 2021)",
+       "year": 2021,
+       "outcome": "The Alaska Supreme Court affirmed summary judgment for the landlord against a brewpub tenant and its guarantor, including $2,525.98 specifically for property repairs and cleanup after the tenant defaulted and was locked out (that repair figure was part of a larger $221,980.24 total judgment that also included unpaid rent, late fees, a contractor settlement, and a broker's commission). The court held the landlord's detailed affidavit adequately supported each itemized amount, which the tenant did not specifically dispute.",
+       "dollarAmount": 2525.98,
+       "sourceUrl": "https://www.courtlistener.com/opinion/10635391/danyelle-d-kimp-v-fire-lake-plaza-ii-llc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Zeeman Manufacturing Co. v. L.R. Sams Co.",
+       "citation": "123 Ga. App. 99, 179 S.E.2d 552 (Ga. Ct. App. 1970)",
+       "year": 1970,
+       "outcome": "Landmark, still frequently-cited decision defining 'ordinary wear and tear' as normal depreciation from ordinary use, while damage from a tenant's willful, negligent, or accidental acts remains compensable. The court remanded for a new trial on damages because the landlord's evidence on roof-restoration costs failed to account for the roof's pre-existing depreciation at lease inception.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/1970/45748-0.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Pointe West Center, LLC v. It's Alive, Inc.",
+       "citation": "476 S.W.3d 141 (Tex. App. \u2014 Houston [1st Dist.] 2015, decided Sept. 10, 2015)",
+       "year": 2015,
+       "outcome": "Houston's First Court of Appeals reversed a $15,000 jury award to a landlord for a restaurant tenant's alleged property damage (mold, drywall holes, damaged bar and booths, exposed wiring), holding the landlord's sole damages witness could not segregate which repair costs were attributable specifically to the tenant's space versus other spaces in the shopping center. Remanded for a new trial on both liability and damages.",
+       "dollarAmount": 15000,
+       "sourceUrl": "https://www.courtlistener.com/opinion/2924262/pointe-west-center-llc-v-its-alive-inc-and-shamil-qureshi/",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "claimKey": "quiet_enjoyment_breach",
+     "label": "Breach of Quiet Enjoyment / Constructive Eviction",
+     "probability": [
+      0.5,
+      0.8
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Fact-intensive claim, informed by comparable cases rather than a formula -- see cited cases.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Tenants of Mint Urban Infinity Apartments v. Cardinal Group Management, Glendale Properties I & II",
+       "citation": "Jury verdict, U.S. District Court for the District of Colorado (Denver) (filed Oct. 22, 2021; verdict Mar. 2025)",
+       "year": 2025,
+       "outcome": "After an 8-day jury trial, tenants of the 561-unit Mint Urban Infinity complex won $13.5 million against property manager Cardinal Group Management (30% at fault) and owner entities Glendale Properties I and II (70% at fault, Mapletree Investments affiliates) for violating Colorado's warranty of habitability statute (chronic nonfunctional AC, elevators, pool, plumbing, pests, mold over ~4 years); damages included a 31.42% rent abatement for Oct. 22, 2018-June 28, 2022 plus $200/unit/month. Large-scale, multi-hundred-unit implied warranty of habitability jury verdict against an institutional owner/manager.",
+       "dollarAmount": 13500000,
+       "sourceUrl": "https://www.multifamilydive.com/news/denver-mint-urban-lawsuit-cardinal/744664/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Genesco, Inc. v. Monumental Life Insurance Co. (aff'd sub nom. Jaffe-Spindler Co. v. Genesco, Inc.)",
+       "citation": "577 F. Supp. 72 (D.S.C. 1983), aff'd, 747 F.2d 253 (4th Cir. 1984)",
+       "year": 1983,
+       "outcome": "The most frequently cited federal landmark on commercial constructive eviction: the landlord's roughly 4.5-year failure to fix a leaking roof at a retail strip-center store (despite an express covenant to keep the building watertight) constituted constructive eviction. The tenant was awarded $120,309 in rent restitution for rent paid after the constructive-eviction date (a separate $449,115.57 waste award went to the mortgagee, not the tenant). The Fourth Circuit affirmed in full.",
+       "dollarAmount": 120309,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/FSupp/577/72/1497107/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McKinney/Pearl Restaurant Partners, L.P. v. Metropolitan Life Insurance Co.",
+       "citation": "241 F. Supp. 3d 737 (N.D. Tex. 2017, decided Mar. 15, 2017)",
+       "year": 2017,
+       "outcome": "The court denied summary judgment on a restaurant tenant's breach of the express warranty of quiet enjoyment claim based on the landlord's multi-year failure to repair a structural defect, holding that a tenant asserting the claim affirmatively (rather than defensively against a rent claim) is not required to prove the traditional elements, including abandonment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7324716/mckinneypearl-restaurant-partners-lp-v-metropolitan-life-insurance-co/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Whole Foods Market Group, Inc. v. Wical Limited Partnership",
+       "citation": "288 F. Supp. 3d 176 (D.D.C. 2018, decided Jan. 23, 2018)",
+       "year": 2018,
+       "outcome": "The court denied the landlord's motion to dismiss quiet enjoyment and constructive eviction claims where the landlord's refusal to engage with or approve the tenant's renovation plans -- needed to obtain permits to reopen a Georgetown, D.C. store closed after a rodent infestation -- adequately alleged an interruption of the tenant's possession and enjoyment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7328251/whole-foods-mkt-grp-inc-v-wical-ltd-pship/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Southern Motors, Inc. v. Virginia National Bank (aff'd sub nom. Mullins v. Southern Motors, Inc.)",
+       "citation": "73 B.R. 261 (W.D. Va. 1987), aff'd, 829 F.2d 1120 (4th Cir. 1987)",
+       "year": 1987,
+       "outcome": "Recurring sewage backups flooded an auto dealership's showroom, service area, and customer lounge because the landlord failed to repair the septic system as the lease required. The court held the tenant was constructively evicted and that its roughly one-year delay before vacating was reasonable given the recurring nature of the problem. The Fourth Circuit affirmed.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/2026280/southern-motors-inc-v-virginia-national-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Leeber Realty LLC v. Trustco Bank",
+       "citation": "316 F. Supp. 3d 594 (S.D.N.Y. 2018, decided June 4, 2018)",
+       "year": 2018,
+       "outcome": "The court granted summary judgment for the LANDLORD against the tenant's constructive-eviction defense over sewage and mold problems, holding the tenant failed to show the problems were caused by a wrongful act of the landlord within the scope of its express repair obligation, and separately failed to give the written notice the lease required. An instructive example of what defeats the doctrine, not just what supports it.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7330689/leeber-realty-llc-v-trustco-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "In re Print Harmony, LLC",
+       "citation": "567 B.R. 632 (Bankr. M.D. Fla. 2017, decided Apr. 4, 2017)",
+       "year": 2017,
+       "outcome": "A flood affected only 3.84% of the tenant's leased premises. The court held the landlord breached the lease by failing to make insurance proceeds available for repairs, but that breach was not material enough to excuse the tenant's entire rent obligation -- the tenant was instead entitled to a proportional 3.84% rent abatement ($4,918.57) under the lease's own abatement clause, an exact, real-dollar illustration of the partial constructive eviction / proportional remedy doctrine.",
+       "dollarAmount": 4918.57,
+       "sourceUrl": "https://www.courtlistener.com/opinion/8528009/in-re-print-harmony-llc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "American National Bank & Trust Co. of Chicago v. K-Mart Corp.",
+       "citation": "717 F.2d 394 (7th Cir. 1983, decided Sept. 13, 1983)",
+       "year": 1983,
+       "outcome": "The Seventh Circuit affirmed the landlord's liability for breach of its covenant to repair and maintain five retail stores, holding that diminution in rental value is a proper measure of damages for breach of a landlord's repair covenant and that a tenant need not actually sublease the property to prove such damages. The court vacated the jury's $205,700 verdict and remanded for a new trial on damages only, because the trial court had wrongly excluded the tenant's expert testimony on diminution in rental value.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/717/394/74827/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 19330,
+  "amountIsTheRequestedAmount": false,
+  "date": "2022-12-16",
+  "description": "After a two-day bench trial the court held the written lease governed, found the landlord breached its insurance and maintenance covenants, and awarded the tenants $19,330 in damages (2016-2017 insurance premiums and the 2016 roof-failure repair and painting costs; earlier claims were time-barred), dismissed the landlord's claims, and awarded the tenants $59,604.75 in attorney's fees under Civil Rule 68, for a final judgment of $85,895.62. The Alaska Supreme Court affirmed on December 16, 2022.",
+  "attorneysFeesAtTrial": 59604.75,
+  "attorneysFeesOnAppeal": "affirmed",
+  "appellateChange": "affirmed",
+  "finalAmount": 19330,
+  "finalNote": "Affirmed.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "accounting for the damages award, prejudgment interest on the damages award",
+   "quoteFrom": "source"
+  }
+ },
+ "source": {
+  "caseName": "David Griffith v. Roger Hemphill and Donald Davis",
+  "court": "Supreme Court of Alaska, on appeal from the Superior Court, Third Judicial District, Anchorage (No. 3AN-19-04477 CI)",
+  "docket": "No. S-18041, Opinion No. 7634",
+  "decided": "2022-12-16",
+  "url": "https://storage.courtlistener.com/pdf/2022/12/16/david_griffith_v._roger_hemphill_and_donald_davis.pdf",
+  "excerptNote": "Verbatim from Part II.A (Facts) and Part II.B.1 (pleadings and the tenants' Rule 68 offer of judgment), the first two sentences of Part II.B.2 (dismissal of the specific-performance counterclaim), and three sentences of Hemphill's damages testimony recited in Part IV.B. Removed: the introduction; footnotes 1-5 and markers; page numbers; the rest of the summary-judgment order; the superior court's findings, damages award, dismissal rulings and attorney's-fee award; the appellate arguments and all holdings. Source is the court's slip opinion as archived by CourtListener (the Alaska courts' own document link is session-tokenized)."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

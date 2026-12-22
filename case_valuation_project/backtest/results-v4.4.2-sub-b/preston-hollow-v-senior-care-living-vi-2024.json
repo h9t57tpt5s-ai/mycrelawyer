@@ -1,0 +1,465 @@
+{
+ "id": "preston-hollow-v-senior-care-living-vi-2024",
+ "ranAt": "2026-12-22T17:05:51+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   0,
+   44675000
+  ],
+  "bestGuessValue": 30772433.080000002,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Preston Hollow is more likely than not to establish default and acceleration of the $44,675,000 principal against Senior Care, but the validity of the successor trustees' appointment and the non-signatory standing question make the guaranty against Bouldin a genuine toss-up. Expect a binary result that turns on contract language I have not seen.",
+  "issues": [
+   {
+    "label": "Breach of Notes and Acceleration (Senior Care)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     44675000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 44675000,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Outstanding principal on the bonds",
+      "value": 44675000,
+      "disputed": true,
+      "quote": "the outstanding amount of principal on the bonds\u2014$44,675,000\u2014as well as interest, fees, and costs",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-05-31",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guaranty Enforcement Against Bouldin",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     1762308.8
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1762308.8,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Baxter lien claim as narrower guaranty measure",
+      "value": 1762308.8,
+      "disputed": true,
+      "quote": "Baxter had recorded a lien affidavit and claim in the amount of $1,762,308.80 with the Fort Bend County Clerk",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-05-31",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Validity of Successor Trustee Appointment",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Receiver Appointment",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "receivership_dispute",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Interest, Fees and Costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrower Tortious Interference, Breach and Conversion Claims",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "lender_liability_claim",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    33953000,
+    43334750
+   ],
+   "claims": [
+    {
+     "claimKey": "receivership_dispute",
+     "label": "Receivership Grant/Denial",
+     "probability": [
+      0.65,
+      0.85
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Not a dollar claim -- operational-control relief. Sample has grown to 10 real matters; of the 8 with a reported ruling, 7 resulted in a receiver appointed and 1 (Brick Air Capital v. NLD Props.) was denied outright even with a consent-to-receivership clause, on the court's equitable discretion.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "U.S. Bank National Association v. Brookfield Republic Plaza LLC",
+       "citation": "Denver District Court, Colorado, filed August 10, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking appointment of a receiver rather than proceeding directly to foreclosure; as of this research, no ruling on the receivership motion had been reported.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.denvergazette.com/2026/08/14/downtown-denvers-tallest-building-faces-receivership-after-loan-default/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Citibank, N.A. / LNR Partners v. Golub & Company and BlueFive Capital (625 North Michigan Avenue)",
+       "citation": "Cook County Circuit Court, Illinois, receiver appointed June 16, 2026",
+       "year": 2026,
+       "outcome": "Cook County court granted the lender's request and appointed Scott Shefman of Friedman Real Estate Management as receiver on June 16, 2026, giving the special servicer (LNR Partners) operational control of the office component pending resolution.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/06/27/receiver-appointed-in-625-n-michigan-ave-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells Fargo Bank, N.A. (as trustee) v. Hertz Investment Group (Riverfront Plaza)",
+       "citation": "Richmond Circuit Court, Virginia, receiver appointed August 27, 2025",
+       "year": 2025,
+       "outcome": "The court granted the receivership motion on August 27, 2025, installing Lewis Taulbee of JLL as receiver. As of March 2026, the property remained under receivership, with the receiver managing operations and positioning the asset for sale; no foreclosure auction had yet been scheduled.",
+       "dollarAmount": null,
+       "sourceUrl": "https://richmondbizsense.com/2025/08/21/lawsuit-looks-to-put-riverfront-plaza-office-towers-into-receivership-ahead-of-potential-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CWCapital (special servicer) v. Kawa Capital (One Parkway North Boulevard, Deerfield)",
+       "citation": "Lake County Circuit Court, Illinois, receiver granted February 11, 2026",
+       "year": 2026,
+       "outcome": "Lake County Judge Daniel Jasica granted CWCapital's emergency motion on February 11, 2026, appointing Matthew Tarshis of Frontline Real Estate Partners as receiver over the property while the underlying foreclosure litigation proceeds.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/04/23/cwcapital-hits-suburban-chicago-office-with-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SKW Hillside Bleecker Lender, LLC v. 145 Bleecker LLC",
+       "citation": "217 A.D.3d 536 (N.Y. App. Div., 1st Dep't 2023)",
+       "year": 2023,
+       "outcome": "Affirmed appointment of a receiver in a commercial mortgage foreclosure. Under the mortgage's contract language and New York Real Property Law Section 254(10), the lender could obtain a receiver 'without regard for adequacy of the security for the debt' -- illustrating that New York does not require an equitable showing of waste when the loan documents contain a receivership consent clause.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ny-supreme-court-appellate-division/2276280.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "M&T Bank v. 428 Hartford Turnpike Associates, LLP",
+       "citation": "Docket No. TTD-CV-24-6028908-S (Conn. Super. Ct. Feb. 19, 2026)",
+       "year": 2026,
+       "outcome": "The borrower argued the lender hadn't shown the property was in danger of waste, loss, dissipation, or impairment as required for a receiver. The court held Connecticut's Uniform Commercial Real Estate Receivership Act makes receiver appointment mandatory (not discretionary/waste-dependent) once the loan documents contain a receivership-consent provision -- a notable departure from Connecticut's older multi-factor balancing test.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.pullcom.com/newsroom-publications-BANKRUPTCY-BEAT-Landmark-Connecticut-Superior-Court-Decision-Holds-That-Appointment-of-Reciever-Mandatory",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McHenry Savings Bank v. Margaret Daniel Trust",
+       "citation": "2021 IL App (1st) 210070-U (Ill. App. Ct., July 27, 2021) (non-precedential Rule 23 order)",
+       "year": 2021,
+       "outcome": "After a trust failed to pay property taxes ($251,451.11 owed), the borrower argued the property's $1.2 million appraised value (far exceeding the loan balance) was 'good cause' to deny a receiver. The court affirmed the receiver appointment, holding a receiver may issue on a showing of contractual authorization and reasonable probability of prevailing, with no separate waste showing required, and that adequate collateral value alone is not good cause to block a receiver.",
+       "dollarAmount": 251451.11,
+       "sourceUrl": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/2fb87fe3-6cfe-4af7-b524-95f165eefea0/1210070_R23.pdf",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "guaranty_enforcement",
+     "label": "Guaranty Enforcement",
+     "probability": [
+      0.8,
+      0.97
+     ],
+     "damagesRange": [
+      42441250,
+      44675000
+     ],
+     "expectedValueRange": [
+      33953000,
+      43334750
+     ],
+     "note": "Once a carve-out (\"bad boy\") trigger is credibly found and undisputed -- no counterclaim or offset pled -- most sampled real cases (5 of 7 with a resolved outcome) show guarantors held liable for close to the full guaranteed balance, even for technical/non-fraud breaches. Two real exceptions cut the other way even on an undisputed trigger: a signature-formality defect can render the guaranty entirely unenforceable (Extech Building Materials v. E&N Construction), and a state's own post-hoc legislative fix can retroactively void the very trigger relied on (Michigan's Nonrecourse Mortgage Loan Act in Borman v. Schwebel). The harder questions -- proving the trigger occurred, and that the guaranty is enforceable in the first place -- aren't modeled as a separate probability here.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Wells Fargo Bank, N.A. v. Cherryland Mall Ltd. Partnership",
+       "citation": "300 Mich. App. 361, 813 N.W.2d 891 (Mich. Ct. App. 2011)",
+       "year": 2011,
+       "outcome": "Trial court and Court of Appeals held the guarantor personally liable for the full loan deficiency after the mall's foreclosure sale, because the borrower's insolvency breached the SPE covenant and triggered the springing full-recourse carve-out. (While on appeal, the Michigan legislature passed the Non-Recourse Mortgage Loan Act specifically to reverse this outcome prospectively, but it did not undo the judgment against Schostak.)",
+       "dollarAmount": 2100000,
+       "sourceUrl": "https://www.commercialsearch.com/news/guest-column-the-cherryland-decision-full-recourse-enforcement-of-non-recourse-loans/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CSFB 2001-CP-4 Princeton Park Corporate Center, LLC v. SB Rental I, LLC",
+       "citation": "410 N.J. Super. 114, 980 A.2d 1 (App. Div. 2009)",
+       "year": 2009,
+       "outcome": "Trial court granted summary judgment holding the borrower and guarantors personally liable for the full loan amount. Appellate Division affirmed, holding as a matter of first impression in New Jersey that a non-recourse carve-out triggered by unauthorized subordinate financing fixes liability (not merely an estimate of damages) and is fully enforceable even though the triggering breach (the $400K loan) had long since been cured.",
+       "dollarAmount": 5195933,
+       "sourceUrl": "https://www.quimbee.com/cases/csfb-2001-cp-4-princeton-park-corporate-center-llc-v-sb-rental-i-llc",
+       "confidence": "high"
+      },
+      {
+       "caseName": "51382 Gratiot Avenue Holdings, LLC v. Chesterfield Development Co., LLC",
+       "citation": "835 F. Supp. 2d 384 (E.D. Mich. 2011)",
+       "year": 2011,
+       "outcome": "Following the Cherryland precedent, the district court granted the lender summary judgment, holding that the borrower's insolvency breached the SPE covenant and triggered full-recourse liability against the guarantor for the entire deficiency.",
+       "dollarAmount": 12240109,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/michigan/miedce/2:2011cv12047/258665/99/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Bank Midwest, N.A. v. The Integritty Group",
+       "citation": "U.S. District Court, Eastern District of Pennsylvania, filed August 6, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking roughly $18.25M in principal, interest, and fees, plus appointment of a receiver over TIG's restaurant operations; no ruling had been reported as of this research.",
+       "dollarAmount": null,
+       "sourceUrl": "https://sbj.net/stories/kc-bank-sues-philadelphia-qdoba-operator,105343",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Blue Hills Office Park LLC v. J.P. Morgan Chase Bank",
+       "citation": "477 F. Supp. 2d 366 (D. Mass. 2007)",
+       "year": 2007,
+       "outcome": "On a $33 million non-recourse CMBS loan, the borrower transferred part of the mortgaged property without lender consent, breaching SPE/solvency covenants. The court held the individual guarantors personally and jointly/severally liable under the 'bad boy' guaranty for the full deficiency, converting the loan to full recourse.",
+       "dollarAmount": 33000000,
+       "sourceUrl": "https://www.leagle.com/decision/2007843477fsupp2d3661802",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "CP III Rincon Towers, Inc. v. Cohen",
+       "citation": "No. 10-cv-04638 (DAB) (S.D.N.Y. Apr. 7, 2014); reversed and remanded, 2d Cir. No. 14-1463 (Nov. 29, 2016)",
+       "year": 2016,
+       "outcome": "A $110 million non-recourse loan carried a 'bad boy' guaranty; after the loan was bought by a new lender for $83 million, it argued mechanic's liens triggered full-recourse carve-outs. The district court granted summary judgment for the guarantor, but the Second Circuit reversed, holding the guaranty language was genuinely ambiguous and the case required a factfinder -- illustrating how contested and fact-dependent 'bad boy' carve-out triggers can be.",
+       "dollarAmount": 110000000,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-2nd-circuit/1756076.html",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "claimKey": "lender_liability_claim",
+     "label": "Lender Liability (borrower-asserted)",
+     "probability": [
+      0.1,
+      0.25
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Historically borrower-unfriendly absent clear bad faith; recent real cases trend toward procedural wins rather than dollar outcomes. Damages, if any, are typically limited to contract damages and out-of-pocket costs.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "111 West 57th Investment LLC v. 111 W57 Mezz Investor LLC (Steinway Tower)",
+       "citation": "New York Court of Appeals, 2026 NY Slip Op 03376, decided May 28, 2026",
+       "year": 2026,
+       "outcome": "New York's highest court held that the lender's contractual 'sole discretion' to assign the loan does not categorically exculpate it from implied-covenant-of-good-faith claims where the discretion is alleged to have been exercised as part of a scheme to strip a joint-venture partner's equity, reinstating the good-faith claim and remitting the case to the Supreme Court, New York County for further proceedings (while affirming dismissal of a related tortious-interference claim).",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_03376.shtml",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Via Mizner Owner III LLC v. Via Mizner Lender 1 LLC (Mandarin Oriental Residences, Boca Raton)",
+       "citation": "Supreme Court of the State of New York, New York County, Commercial Division, filed August 17, 2026",
+       "year": 2026,
+       "outcome": "Justice Andrew Borrok signed a temporary restraining order blocking the UCC Article 9 equity sale and set a hearing on preliminary relief for October 1, 2026. The case remains pending with no ruling on the merits of the $500M+ lender-liability claim.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/miami/2026/08/17/mandarin-oriental-boca-raton-developer-sues-lender-madison/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "K.M.C. Co., Inc. v. Irving Trust Co.",
+       "citation": "757 F.2d 752 (6th Cir. 1985)",
+       "year": 1985,
+       "outcome": "Jury found Irving Trust breached an implied duty of good faith by cutting off funding without notice, and awarded $7.5M in damages plus pre-judgment interest; the Sixth Circuit affirmed, holding the lender owed a duty to give notice before exercising discretion to stop funding.",
+       "dollarAmount": 7500000,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/757/752/426206/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Barrett v. Bank of America",
+       "citation": "183 Cal. App. 3d 1362, 229 Cal. Rptr. 16 (Ct. App. 1986)",
+       "year": 1986,
+       "outcome": "After a three-month trial, the jury found the bank liable for improperly controlling the construction project and awarded $6.6M in punitive damages (with compensatory damages determined separately); the Court of Appeal later reversed on an unrelated jury-instruction issue regarding constructive fraud and remanded.",
+       "dollarAmount": 6600000,
+       "sourceUrl": "https://law.justia.com/cases/california/court-of-appeal/3d/183/1362.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Dooley Developments USA LLC and Colin Dooley v. Stallion Funding, LLC et al.",
+       "citation": "Cause No. DC-20-06471, 193rd Civil District Court, Dallas County, Texas (jury verdict Oct. 10, 2024)",
+       "year": 2024,
+       "outcome": "Jury found the lender liable for fraud, breach of contract, usury, wrongful foreclosure, and promissory estoppel (with malice) over 'loan-to-own' construction-loan tactics that engineered a default and foreclosure on a 25-unit condo development; awarded the developer over $6M (growing to ~$12.79M at final judgment) and rejected the lender's $16M counterclaims entirely. A fully-tried, borrower-favorable jury verdict on a bad-faith, loan-to-own workout/foreclosure fact pattern.",
+       "dollarAmount": 12790000,
+       "sourceUrl": "https://www.prnewswire.com/news-releases/reese-marketos-secures-trial-win-for-dallas-real-estate-developer-302280476.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Beaumont Lamar Apartments, LLC v. Wallis Bank et al.",
+       "citation": "No. 4:23-cv-00341-O (N.D. Tex. Feb. 6, 2024) (Memorandum Opinion and Order on Motion for Partial Summary Judgment)",
+       "year": 2024,
+       "outcome": "Denied the bank's motion for partial summary judgment on the borrower's breach of contract, fraud, conspiracy, gross negligence, breach of fiduciary duty, and Texas Insurance Code claims arising from a student-housing construction loan, allowing the fiduciary-duty and other tort claims to proceed toward trial. Notable summary-judgment survival of a borrower fiduciary-duty theory against a construction lender in a state (Texas) historically hostile to such claims.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.kslaw.com/news-and-insights/lender-liability-quarterly-april-2024",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Newage Garden Grove, LLC v. Wells Fargo Bank, N.A. (as Trustee) and Rialto Capital Advisors, LLC",
+       "citation": "2024 NY Slip Op 30855(U) (Sup. Ct., N.Y. Cnty., Commercial Div., Mar. 11, 2024)",
+       "year": 2024,
+       "outcome": "Allowed a borrower's breach of implied covenant of good faith and fair dealing claim against a CMBS trustee/special servicer to proceed on allegations the servicer 'stonewalled and delayed' workout negotiations on a defaulted $20.5M hotel loan during COVID, allowing ~$6.1M in default interest/fees to accumulate; fraud and UCL claims were dismissed. Directly on point for the delay/stonewalling-during-workout theory common in distressed CMBS loans; a pleading-stage win, not a final judgment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://lundinpllc.com/commercial-case-notes/contracts/court-upholds-covenant-of-good-faith-and-fair-dealing-claim-based-on-alleged-refusal-to-engage-in-settlement-negotiations/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 44675000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 52597040.06,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-05-14",
+  "description": "After a week-long bench trial the court rendered judgment for Preston Hollow against Senior Care and Bouldin, jointly and severally, for $52,597,040.06 ($44,675,000 principal plus $7,922,040.06 pre-judgment interest), $250,000 in attorney's fees and $520,000 conditional appellate fees, and reappointed a receiver. On rehearing the First Court of Appeals rendered judgment that Preston Hollow may not enforce the guaranty against Bouldin, reversed the $52.6 million breach-of-contract award against Senior Care and remanded that claim for a new trial, remanded the trustees' guaranty claims for trial, and vacated the fee awards.",
+  "attorneysFeesAtTrial": 250000.0,
+  "attorneysFeesOnAppeal": "vacated",
+  "finalAmount": null,
+  "finalNote": "Reversed and remanded for new trial on the contract claim; guaranty judgment reversed and rendered. Pending.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 7922040.06,
+   "inAmount": true,
+   "quote": "($44,675,000 principal plus $7,922,040.06 pre-judgment interest)",
+   "note": "Judgment later reversed and remanded for a new trial.",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Senior Care Living VI, LLC and Mark C. Bouldin v. Preston Hollow Capital, LLC, UMB Bank N.A., and TMI Trust Company",
+  "court": "Texas First Court of Appeals (Houston), opinion on rehearing, on appeal from the 458th District Court, Fort Bend County",
+  "docket": "No. 01-21-00602-CV (Trial Court Case No. 19-DCV-265897)",
+  "decided": "2024-05-14",
+  "url": "https://storage.courtlistener.com/pdf/2024/05/14/senior_care_living_vi_llc_v._preston_hollow_capital_llc_umb_bank_n.a..pdf",
+  "excerptNote": "documentText is verbatim from the Background (Parts A-C): the bond financing, loan agreement and guaranty, the construction-payment dispute with Baxter, the default notices and acceleration, and the pleadings and summary-judgment arguments. Removed for length: the detailed Bond Indenture, Master Indenture and CDMA paragraphs, the side-letter details, the trustee-resignation correspondence and the later default notices. Removed as outcome: the opening paragraphs (trial result and disposition), the summary-judgment and Rule 166(g) rulings, the bench-trial judgment and its components, and all appellate analysis. Footnotes 3-11 and markers removed. Note: the principal balance sought ($44,675,000) appears as the pleaded demand; the judgment amount does not."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

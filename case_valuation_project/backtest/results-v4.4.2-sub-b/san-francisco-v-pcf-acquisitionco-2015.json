@@ -1,0 +1,152 @@
+{
+ "id": "san-francisco-v-pcf-acquisitionco-2015",
+ "ranAt": "2026-12-22T17:08:07+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   4750000,
+   8600000
+  ],
+  "bestGuessValue": 8342000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict between the City's final offer of $5,000,000 and the owners' final demand of $8,600,000 is the most likely result, driven by the rezoning probability and remediation cost disputes. The owners cannot recover more than their stated demand on principal, and the range is built only from the offer and demand in the record.",
+  "issues": [
+   {
+    "label": "Just compensation for the Folsom Street parcel",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     5000000,
+     8600000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 8600000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "City's final offer",
+      "value": 5000000,
+      "disputed": false,
+      "quote": "offer, for $5,000,000, was expressly made",
+      "computed": null
+     },
+     {
+      "label": "Owners' final demand",
+      "value": 8600000,
+      "disputed": true,
+      "quote": "PCF demanded $8,600,000 plus statutory costs and interest",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Rezoning likelihood and environmental remediation cost",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Statutory costs and interest",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 8600000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 7319000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2015-05-26",
+  "description": "The jury determined total compensation of $7,319,000 (fair market value $7,400,000 minus $81,000 for environmental remediation), against the City's contingent $5,000,000 final offer and PCF's $8,600,000 final demand. The trial court denied PCF's motion for litigation expenses; the Court of Appeal reversed that order on May 26, 2015 (the contingent offer was unreasonable as a matter of law) and remanded. The verdict was not appealed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "none",
+  "finalAmount": 7319000,
+  "finalNote": "Verdict undisturbed; only the litigation-expense order was reversed and remanded."
+ },
+ "source": {
+  "caseName": "City and County of San Francisco v. PCF Acquisitionco, LLC, et al.",
+  "court": "California Court of Appeal, First Appellate District, Division Three, on appeal from San Francisco Superior Court (No. CGC11507339)",
+  "docket": "A139836",
+  "decided": "2015-05-26",
+  "url": "https://storage.courtlistener.com/pdf/2015/05/26/city_and_county_of_s.f._v._pcf_acquisitionco_ca13.pdf",
+  "excerptNote": "Verbatim from the Background (the property, the range of exchanged valuations, the City's contingent final offer, PCF's final demand and the two disputed value drivers). Removed: the introduction and holding; the sentence stating the jury's total compensation, fair market value and remediation deduction; the litigation-expense motion and the trial court's ruling (which states the City's final offer exceeded its own appraisal by $1,872,000); the discussion and disposition; footnotes. The PDF renders quotation marks as odd glyphs, which are kept as extracted. The appeal concerned only litigation expenses; the verdict was not disturbed."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

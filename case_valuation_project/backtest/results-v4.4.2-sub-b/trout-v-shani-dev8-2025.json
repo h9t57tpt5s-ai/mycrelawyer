@@ -1,0 +1,161 @@
+{
+ "id": "trout-v-shani-dev8-2025",
+ "ranAt": "2026-12-22T17:06:42+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical expenses to date (both surgeries, hospital, therapy), any lost wages or lost earning capacity, the treating surgeon's opinion on permanent impairment or future care, the amount demanded in the complaint or in settlement talks, and what the consortium claim seeks (the length and quality of the marriage and the effect of the injury on it).",
+  "likelyOutcome": "The case turns on whether the jury will infer notice from a wet spot nobody saw; I rate that unfavorable but live, with the missing video as the plaintiff's main lever. No dollar value can be given because the record contains no damages figures.",
+  "issues": [
+   {
+    "label": "Negligence: slip on liquid at Mr. Hero",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2021-06-07",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Loss of consortium (estate of David Trout)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2021-06-07",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "No evidence of source or duration of hazard",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Overwritten surveillance video",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1300000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-03-13",
+  "description": "The jury found the operator negligent and on February 12, 2024 awarded the claimant $1,300,000 in noneconomic damages; the trial court denied the operator's motion for JNOV or new trial. The Eighth District reversed on March 13, 2025, holding there was no evidence of constructive notice of the liquid, and reversed the denial of JNOV, which leaves the claimant with nothing; the operator's argument that Ohio's noneconomic-damages cap should have been applied was not reached. No later Ohio Supreme Court merits opinion appears in the Reporter of Decisions. No attorney's fees.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "reversed-rendered",
+  "finalAmount": 0,
+  "finalNote": "Reversed: JNOV should have been granted for the restaurant operator."
+ },
+ "source": {
+  "caseName": "Cheryl Trout, et al. v. Jay Shani DEV8, L.L.C., d.b.a. Mr. Hero",
+  "court": "Ohio Court of Appeals, Eighth Appellate District (Cuyahoga County), on appeal from the Cuyahoga County Court of Common Pleas (No. CV-21-955789)",
+  "docket": "113965 (2025-Ohio-832)",
+  "decided": "2025-03-13",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2025/2025-Ohio-832.pdf",
+  "excerptNote": "Verbatim from Part I (Facts and Procedural History), from the agreed statement of the case read to the jury through the defendant's directed-verdict motions. Removed: the opening paragraph (states the holding), the paragraph stating the jury's verdict and award and the post-trial motion, the assignments of error, footnote 1, and all of Part II (law and analysis)."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

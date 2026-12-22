@@ -1,0 +1,274 @@
+{
+ "id": "cle-venture-fund-v-coventry-2025",
+ "ranAt": "2026-12-22T17:05:39+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   0,
+   2446775.94
+  ],
+  "bestGuessValue": 2373372.6618,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The lender should win a deficiency-type judgment on the note and guaranty; liability is already decided and the trial only sets the credit for the property's March 2018 value. The result most likely lands between the borrowers' $2,030,000 valuation and the lender's $1,310,000 one, capped at the $2,446,775.94 the lender requested.",
+  "issues": [
+   {
+    "label": "Deficiency on Note After Deed in Lieu",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     0,
+     2446775.94
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 2446775.94,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Amount requested for breach of note and guaranty",
+      "value": 2446775.94,
+      "disputed": true,
+      "quote": "requesting $2,446,775.94 in damages",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-09-05",
+     "throughDate": null,
+     "includesInterest": true
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Retrospective Value Credit (Appraisal Contest)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guaranty Liability of Coventry II and Crigler",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Res Judicata and Debt-Extinguished Defenses",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney Fees",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    550524.5865,
+    1455831.6842999998
+   ],
+   "claims": [
+    {
+     "claimKey": "guaranty_enforcement",
+     "label": "Guaranty Enforcement",
+     "probability": [
+      0.45,
+      0.7
+     ],
+     "damagesRange": [
+      1223387.97,
+      2079759.5489999999
+     ],
+     "expectedValueRange": [
+      550524.5865,
+      1455831.6842999998
+     ],
+     "note": "A counterclaim or offset has been pled against the guaranty, which meaningfully reduces both the odds of full recovery and the likely dollar outcome -- this becomes a genuinely contested fact question rather than a clean carve-out breach.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Wells Fargo Bank, N.A. v. Cherryland Mall Ltd. Partnership",
+       "citation": "300 Mich. App. 361, 813 N.W.2d 891 (Mich. Ct. App. 2011)",
+       "year": 2011,
+       "outcome": "Trial court and Court of Appeals held the guarantor personally liable for the full loan deficiency after the mall's foreclosure sale, because the borrower's insolvency breached the SPE covenant and triggered the springing full-recourse carve-out. (While on appeal, the Michigan legislature passed the Non-Recourse Mortgage Loan Act specifically to reverse this outcome prospectively, but it did not undo the judgment against Schostak.)",
+       "dollarAmount": 2100000,
+       "sourceUrl": "https://www.commercialsearch.com/news/guest-column-the-cherryland-decision-full-recourse-enforcement-of-non-recourse-loans/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CSFB 2001-CP-4 Princeton Park Corporate Center, LLC v. SB Rental I, LLC",
+       "citation": "410 N.J. Super. 114, 980 A.2d 1 (App. Div. 2009)",
+       "year": 2009,
+       "outcome": "Trial court granted summary judgment holding the borrower and guarantors personally liable for the full loan amount. Appellate Division affirmed, holding as a matter of first impression in New Jersey that a non-recourse carve-out triggered by unauthorized subordinate financing fixes liability (not merely an estimate of damages) and is fully enforceable even though the triggering breach (the $400K loan) had long since been cured.",
+       "dollarAmount": 5195933,
+       "sourceUrl": "https://www.quimbee.com/cases/csfb-2001-cp-4-princeton-park-corporate-center-llc-v-sb-rental-i-llc",
+       "confidence": "high"
+      },
+      {
+       "caseName": "51382 Gratiot Avenue Holdings, LLC v. Chesterfield Development Co., LLC",
+       "citation": "835 F. Supp. 2d 384 (E.D. Mich. 2011)",
+       "year": 2011,
+       "outcome": "Following the Cherryland precedent, the district court granted the lender summary judgment, holding that the borrower's insolvency breached the SPE covenant and triggered full-recourse liability against the guarantor for the entire deficiency.",
+       "dollarAmount": 12240109,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/michigan/miedce/2:2011cv12047/258665/99/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Bank Midwest, N.A. v. The Integritty Group",
+       "citation": "U.S. District Court, Eastern District of Pennsylvania, filed August 6, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking roughly $18.25M in principal, interest, and fees, plus appointment of a receiver over TIG's restaurant operations; no ruling had been reported as of this research.",
+       "dollarAmount": null,
+       "sourceUrl": "https://sbj.net/stories/kc-bank-sues-philadelphia-qdoba-operator,105343",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Blue Hills Office Park LLC v. J.P. Morgan Chase Bank",
+       "citation": "477 F. Supp. 2d 366 (D. Mass. 2007)",
+       "year": 2007,
+       "outcome": "On a $33 million non-recourse CMBS loan, the borrower transferred part of the mortgaged property without lender consent, breaching SPE/solvency covenants. The court held the individual guarantors personally and jointly/severally liable under the 'bad boy' guaranty for the full deficiency, converting the loan to full recourse.",
+       "dollarAmount": 33000000,
+       "sourceUrl": "https://www.leagle.com/decision/2007843477fsupp2d3661802",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "CP III Rincon Towers, Inc. v. Cohen",
+       "citation": "No. 10-cv-04638 (DAB) (S.D.N.Y. Apr. 7, 2014); reversed and remanded, 2d Cir. No. 14-1463 (Nov. 29, 2016)",
+       "year": 2016,
+       "outcome": "A $110 million non-recourse loan carried a 'bad boy' guaranty; after the loan was bought by a new lender for $83 million, it argued mechanic's liens triggered full-recourse carve-outs. The district court granted summary judgment for the guarantor, but the Second Circuit reversed, holding the guaranty language was genuinely ambiguous and the case required a factfinder -- illustrating how contested and fact-dependent 'bad boy' carve-out triggers can be.",
+       "dollarAmount": 110000000,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-2nd-circuit/1756076.html",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 2446775.94,
+  "requestIncludesInterest": true,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1735579.45,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-07-10",
+  "description": "After a bench trial on value the court adopted the lender's expert's retrospective value of $1,310,000 as of the March 27, 2018 transfer, credited it against the debt, and on June 14, 2024 entered judgment against the borrowers and guarantor, jointly and severally, for $1,735,579.45 plus default-rate interest (the lender later withdrew its fee request). The Eighth District affirmed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1735579.45,
+  "finalNote": "Affirmed.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "contractRate": true,
+   "quote": "plus default-rate interest",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "CLE Venture Fund, L.P. v. Coventry Partners, L.L.C., et al. (Coventry Courts LLC, Coventry Court LLC and John Crigler)",
+  "court": "Court of Appeals of Ohio, Eighth Appellate District (Cuyahoga County)",
+  "docket": "No. 114383, 2025-Ohio-2451 (C.P. No. CV-21-952010)",
+  "decided": "2025-07-10",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2025/2025-Ohio-2451.pdf",
+  "excerptNote": "documentText is verbatim from the Factual and Procedural History: the loan, default, forbearance and deed in lieu, the lender's complaint and demand, the trial court's summary-judgment ruling on liability (which left the property's value at transfer for trial), and the trial testimony of both valuation experts. Removed: the opening summary, the trial court's valuation ruling and scrivener's-error correction, the damages judgment amount, the fee withdrawal, the assignments of error and all appellate analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,372 @@
+{
+ "id": "howard-town-center-v-howard-university-2017",
+ "ranAt": "2026-12-22T17:08:40+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   -1700000,
+   1475000
+  ],
+  "bestGuessValue": 97500.00000000023,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The University most likely prevails on the $1,475,000 ground-rent claim and on the validity of its termination, with the Developer's multi-million-dollar damages claims failing because the Developer chose not to pay. The numbers describe the University's net position (its rent claim less probability-weighted exposure on the Developer's claims), and actual collection depends on CastleRock's liability because the Developer LLC has no assets.",
+  "issues": [
+   {
+    "label": "Unpaid ground rent installment ($1,475,000)",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     1475000,
+     1475000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1475000,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Second ground-rent installment requested in the counterclaim",
+      "value": 1475000,
+      "disputed": false,
+      "quote": "in the amount of $1,475,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2013-05-30",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Validity of the lease termination / notice and cure",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney's fees and enforcement costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Developer's breach claim and lost-value damages",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -14400000,
+     -4100000
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -14400000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Developer's expert: value of the leasehold",
+      "value": 14400000,
+      "disputed": true,
+      "quote": "$14,400,000 for the leasehold",
+      "computed": null
+     },
+     {
+      "label": "Developer's expert: cost of delay as of June 1, 2017",
+      "value": 4100000,
+      "disputed": true,
+      "quote": "$4,100,000 for the cost of delay as of June 1, 2017",
+      "computed": null
+     },
+     {
+      "label": "Developer's expert: lost tax abatement",
+      "value": 6200000,
+      "disputed": true,
+      "quote": "$6,200,000 for the lost tax abatement",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2013-06-14",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Collectibility and CastleRock's liability",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    840500.0000000001,
+    1242750
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      1475000,
+      1475000
+     ],
+     "expectedValueRange": [
+      811250.0000000001,
+      1106250
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "attorney_fees",
+     "label": "Attorney's Fees",
+     "probability": [
+      0.5850000000000001,
+      0.6825000000000001
+     ],
+     "damagesRange": [
+      50000,
+      200000
+     ],
+     "expectedValueRange": [
+      29250.000000000004,
+      136500.00000000003
+     ],
+     "note": "Posture-tiered flat-dollar estimate (went to trial) -- fees are driven by procedural effort, not claim size, for a typical matter in this range; a large or unusually complex matter can run higher.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Rohrmoos Venture v. UTSW DVA Healthcare, LLP",
+       "citation": "578 S.W.3d 469 (Tex. 2019)",
+       "year": 2019,
+       "outcome": "The Texas Supreme Court affirmed that UTSW was the prevailing party but reversed the attorney's-fee award for legally insufficient evidence, holding fee-shifting claimants must prove fees under the lodestar method (reasonable hours x reasonable rate, supported by contemporaneous billing records), not generalized testimony about a fee range; the case was remanded for a new fee determination.",
+       "dollarAmount": 800000,
+       "sourceUrl": "https://www.txcourts.gov/media/1443994/160006.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells & McElwee, P.C. v. Tiffany & Tomato, Inc. (companion appeals: Tiffany & Tomato, Inc. v. Wells & McElwee, P.C.)",
+       "citation": "358 Ga. App. 311, 855 S.E.2d 55 (Ga. Ct. App. 2021) (Case Nos. A20A2042 & A20A2043)",
+       "year": 2021,
+       "outcome": "The trial court granted the landlord's fee motion in part but denied the tenant's competing fee motion, rejecting the tenant's argument that it was the 'prevailing party' merely because the landlord had separately failed on a bad-faith fee claim under O.C.G.A. \u00a7 13-6-11; the Court of Appeals affirmed both rulings in companion appeals.",
+       "dollarAmount": 45667,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/2021/a20a2043.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "RadioShack Corp. v. Cascade Crossing II, LLC",
+       "citation": "282 Ga. 841, 653 S.E.2d 680 (Ga. 2007) (answering a certified question from the U.S. Court of Appeals for the Eleventh Circuit)",
+       "year": 2007,
+       "outcome": "The Georgia Supreme Court held that O.C.G.A. \u00a7 13-1-11 \u2014 a statute historically applied to promissory notes \u2014 also applies to commercial leases, capping recoverable attorney's fees at the statutory formula (15% of the first $500 collected plus 10% of the remainder) rather than the actual contractual fee amount, cutting the landlord's fee recovery to roughly $17,000\u2013$17,288 instead of the ~$280,000 sought.",
+       "dollarAmount": 280000,
+       "sourceUrl": "https://www.deflaw.com/insights/georgia-supreme-court-affirms-application-of-attorney-fees-cap-commercial-leases/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Oak Park Investment Co. v. Lundy's, Inc.",
+       "citation": "6 Kan. App. 2d 133, 626 P.2d 1236 (Kan. Ct. App. 1981)",
+       "year": 1981,
+       "outcome": "The Court of Appeals held that an agreement in a commercial lease for recovery of reasonable attorney's fees is valid and enforceable under Kansas law.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.poolehuffman.com/blog/commercial-leases-attorneys-fees-provisions-and-breach-of-lease-cases-in-georgia/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "DC",
+   "ratePct": 6,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "D.C. Code \u00a7\u00a7 15-108 (judgment on a liquidated debt includes interest from when due, at the contract rate if any), 28-3302(a) (legal rate 6% absent expressed contract), 15-109 (contract damages: discretionary interest as element of damages)",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/15-108",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    960283,
+    1200353
+   ],
+   "best": 1020300,
+   "issues": [
+    {
+     "label": "Unpaid ground rent installment ($1,475,000)",
+     "claimant": "represented",
+     "from": "2013-05-30",
+     "years": 13.56,
+     "interestBest": 1020300
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Developer's breach claim and lost-value damages",
+     "reason": "statutory interest on this kind of claim is usually set by the court, so it is not estimated"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 1475000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1475000,
+  "amountIsTheRequestedAmount": true,
+  "date": "2017-08-14",
+  "description": "After an eight-day bench trial the court entered judgment for the University on its counterclaim and third-party complaint and against the Developer on its claim: the University's termination of the Ground Lease and Development Agreement was effective and a permissible forfeiture of all of the Developer's rights, and the University was awarded damages of $1,475,000 (the unpaid second rent installment, exactly its counterclaim demand), with interest and fees in an amount to be determined on a later submission. The Developer's claimed damages (leasehold $14.4M, delay $4.1M, lost tax abatement $6.2M) were not awarded. No appeal is reflected in the opinion.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "none",
+  "finalAmount": 1475000,
+  "finalNote": "No appeal reflected in the opinion text (subsequent history not otherwise checked). Interest and contractual fees were left to a later submission and are not stated, so attorneysFeesAtTrial is null; the non-monetary forfeiture of the Developer's ground-lease rights is not valued in the amount.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "with interest and fees in an amount to be determined on a later submission",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Howard Town Center Developer, LLC v. Howard University",
+  "court": "U.S. District Court for the District of Columbia (Chief Judge Beryl A. Howell; findings of fact and conclusions of law after an eight-day bench trial)",
+  "docket": "Civil Action No. 13-1075 (BAH)",
+  "decided": "2017-08-14",
+  "url": "https://storage.courtlistener.com/pdf/2017/08/14/howard_town_center_developer_llc_v._howard_university.pdf",
+  "excerptNote": "Verbatim from the opening paragraph (parties, property, posture; the closing 'For the reasons set forth below' sentence removed), Part I.A (both sides' pleaded claims and relief, including the University's counterclaim demand), Part I.B (TRO denial, the D.C. Circuit's vacatur and remand, the remand summary-judgment rulings left for trial), and selected Findings of Fact 1-4, 7-10, 24, 26, 36, 39-40, 46-47, 49, 51, 54, 56-57, 61, 63, 90, 94, 98, 110, 114-115, 117-119, 123 and 126 (ground lease and rent schedule, default/remedy clauses, Development Agreement timetable, escrow, deadline extensions, the four default notices, Term Sheet, final May 30, 2013 deadline, termination, the Closeline deposit, and the Developer's expert damages figures). Removed: the court's conclusion sentences, this Court's December 2013 summary-judgment grant and forfeiture ruling (only the appellate vacatur is kept), the court's characterizations of the Developer's conduct (e.g., 'feigned surprise', 'bluff called', 'bullying tactics'), the credibility assessment, the writ-of-attachment/evasion findings, all of Part III (Conclusions of Law) and Part IV, footnotes and markers, record-citation-only sentences, and page numbers. The University's counterclaim demand equals the award, so amountIsTheRequestedAmount is true (Skyway precedent)."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

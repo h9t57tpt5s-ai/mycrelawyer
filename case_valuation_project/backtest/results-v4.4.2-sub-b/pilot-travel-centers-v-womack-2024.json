@@ -1,0 +1,140 @@
+{
+ "id": "pilot-travel-centers-v-womack-2024",
+ "ranAt": "2026-12-22T17:06:39+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical expenses to date (ambulance, hospital, right-knee surgery, projected left-knee replacement), any lost wages or earning-capacity figure, and the amount demanded or pleaded; the Mississippi noneconomic cap amount can then be applied to pain and suffering.",
+  "likelyOutcome": "Liability is more likely than not to go the claimant's way on the notice evidence, with causation of the bilateral knee replacements a genuine toss-up for the jury. No dollar figure appears anywhere in the materials, so no value is stated.",
+  "issues": [
+   {
+    "label": "Premises liability for collapsed wet-floor sign",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2020-01-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Causation of bilateral knee replacements",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2020-01-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Pilot's notice and not-unreasonably-dangerous defenses",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1393000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-12-17",
+  "description": "The jury found the defendants' negligence the sole proximate cause of the fall and awarded $393,000 in economic damages (past and future medical expenses) and $3,000,000 in noneconomic damages. The circuit court reduced the noneconomic award to the $1,000,000 statutory cap (Miss. Code Ann. 11-1-60(2)(b)), entering an amended final judgment for $1,393,000, and denied JNOV or new trial. The Court of Appeals of Mississippi, en banc, affirmed on December 17, 2024, rejecting the dangerous-condition, notice, expert and further-remittitur arguments. No attorney's fees.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1393000,
+  "finalNote": "Affirmed at the capped $1,393,000."
+ },
+ "source": {
+  "caseName": "Pilot Travel Centers, LLC and Gina Franklin, Individually v. Willa Womack",
+  "court": "Court of Appeals of Mississippi (en banc), on appeal from the Circuit Court of Hinds County, First Judicial District",
+  "docket": "2023-CA-00035-COA",
+  "decided": "2024-12-17",
+  "url": "https://courts.ms.gov/images/Opinions/CO180911.pdf",
+  "excerptNote": "Verbatim from the FACTS (paragraphs 3-5), the defendants' contentions on dangerous condition and notice (paragraphs 8, 15, 18), record facts about the general manager, the vestibule doors and the video recited in paragraphs 21-23, and the orthopedic evidence and pretrial motion practice in paragraphs 32-38. Removed: paragraphs 1-2 and 6 (verdict, statutory reduction, judgment, post-trial motions), all standard-of-review and case-law discussion, the court's analysis and holdings, the expert-qualification rulings, and the damages-remittitur section (paragraphs 46-51, whose only medical-expense figure is stated together with the jury's award)."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

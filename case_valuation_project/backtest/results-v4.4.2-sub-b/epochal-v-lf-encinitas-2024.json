@@ -1,0 +1,204 @@
+{
+ "id": "epochal-v-lf-encinitas-2024",
+ "ranAt": "2026-12-22T17:07:21+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   72000,
+   324000
+  ],
+  "bestGuessValue": 113400,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The numbers describe the tenant's affirmative recovery and carry the landlord's cross-complaint unpriced. The tenant's concealment theory is a coin flip, and the limitation clause and weak lost-profit proof confine realistic recovery to the inventory measure of $240,000 to $324,000, with a meaningful chance of recovering nothing. The landlord's unpriced rent and fee claim could offset much of any award.",
+  "issues": [
+   {
+    "label": "Concealment and misrepresentation: orchid inventory loss",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     240000,
+     324000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 324000,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Inventory loss at 12,000 plants",
+      "value": 240000,
+      "disputed": true,
+      "quote": "plaintiff lost $240,000",
+      "computed": null
+     },
+     {
+      "label": "Inventory loss at 16,200 plants",
+      "value": 324000,
+      "disputed": true,
+      "quote": "then it lost $324,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2017-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Lost profits 2017-2019",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "tortious_interference_lost_profits",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2017-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's indemnity and limitation-of-liability defenses",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to mitigate and abandonment of inventory",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's cross-complaint for breach of lease",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 222000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-01-12",
+  "description": "The jury found the landlord liable for premises liability and negligence (no liability for concealment), awarded the tenant $144,300 in lost profits and $77,700 in other past economic loss ($222,000), and found the tenant's unpaid rent caused the landlord no harm on the cross-complaint. The trial court then granted JNOV for the landlord under the lease's limitation-of-liability clause. The Court of Appeal reversed the JNOV (the clause is invalid under Civil Code section 1668 as applied to the Health and Safety Code disclosure violations, and the indemnity clause does not reach gross negligence), affirmed the denial of the landlord's partial JNOV on the $77,700, and remanded.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "reversed JNOV; verdict reinstated",
+  "finalAmount": 222000,
+  "finalNote": "JNOV reversed and the $222,000 verdict upheld against the damages challenge; on remand the landlord may still ask the trial court to rule on its alternative new-trial motion, which had been denied as moot."
+ },
+ "source": {
+  "caseName": "Epochal Enterprises, Inc., dba Divine Orchids v. LF Encinitas Properties, LLC and Leichtag Foundation",
+  "court": "California Court of Appeal, Fourth Appellate District, Division One (certified for publication; modified Jan. 31, 2024 with no change in judgment), on appeal from San Diego County Superior Court (No. 37-2018-00027797-CU-CO-NC)",
+  "docket": "D079905",
+  "decided": "2024-01-12",
+  "url": "https://www.courts.ca.gov/opinions/archive/D079905.PDF",
+  "excerptNote": "Verbatim from the Factual and Procedural Background parts A-D (through 'Defendants filed a cross-complaint against plaintiff for breach of lease.') and the damages testimony in part III.A (Brinig's three lost-profit methods, Mr. Le's testimony, and the defense expert's criticisms). Removed: the introduction; footnote 2 (the lease's as-is clause) and footnote markers; inline page numbers; the jury's special-verdict findings and damages, the judgment, the JNOV proceedings, the jury instructions and verdict form, the parties' appellate arguments (including plaintiff's characterization of the award), and all appellate analysis and holdings. The Jan. 31, 2024 modification changed one sentence of the introduction, which is not excerpted."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

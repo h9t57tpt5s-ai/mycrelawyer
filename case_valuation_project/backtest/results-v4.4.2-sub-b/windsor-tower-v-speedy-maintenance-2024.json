@@ -1,0 +1,273 @@
+{
+ "id": "windsor-tower-v-speedy-maintenance-2024",
+ "ranAt": "2026-12-22T17:05:30+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Owner / Developer",
+  "damagesRange": [
+   14568,
+   69260
+  ],
+  "bestGuessValue": 41338.5,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Windsor is likely to defeat most or all of Speedy's $66,000 claim and recover on its breach counterclaim, with the net figures describing Windsor's position. Slander of title is a toss-up whose priced value is only the $3,960 bond cost; the claimed interest-rate loss is not quantified in the record.",
+  "issues": [
+   {
+    "label": "Windsor breach of contract counterclaim",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     44300,
+     65300
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 65300,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Amount paid to Speedy for no benefit",
+      "value": 44300,
+      "disputed": false,
+      "quote": "The total amount paid to Speedy by Windsor for this project was $44,300.",
+      "computed": null
+     },
+     {
+      "label": "Paid to Osorio to redo the fifth floor",
+      "value": 65300,
+      "disputed": true,
+      "quote": "Windsor paid Osorio a total of $65,300 for the work he completed on the fifth floor of the garage.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2019-11-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Windsor slander of title counterclaim",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     3960,
+     3960
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 3960,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Cost of bond to discharge lien",
+      "value": 3960,
+      "disputed": false,
+      "quote": "Windsor made two payments for a total of $3,960 to pay for the bond.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2019-11-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Speedy's contract, unjust enrichment and lien claims",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -66000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -66000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Balance Speedy demanded and liened",
+      "value": 66000,
+      "disputed": true,
+      "quote": "demanded payment of $66,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2019-11-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Termination without cure notice / oral contract defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "contractor_breach_negligence",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    30527.750000000004,
+    49628
+   ],
+   "claims": [
+    {
+     "claimKey": "contractor_breach_negligence",
+     "label": "Contractor Breach / Negligence",
+     "probability": [
+      0.55,
+      0.8
+     ],
+     "damagesRange": [
+      55505,
+      62035
+     ],
+     "expectedValueRange": [
+      30527.750000000004,
+      49628
+     ],
+     "note": "Post-occupancy latent defects clustered $10M-$116M in the research sample; defect pervasiveness across units mattered more than unit count. This defect type (structural framing) is a classic latent, slow-to-manifest fact pattern -- confirm years since substantial completion against this project's state statute-of-repose period (commonly 6-15 years, most often 8-10, running regardless of discovery in most states) before relying on this claim.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "CityCenter Holdings, LLC v. Tutor Perini Building Corp. (Harmon Hotel Construction Defect Litigation)",
+       "citation": "Case No. A-10-627691-B, Eighth Judicial District Court, Clark County, Nevada",
+       "year": 2014,
+       "outcome": "Global settlement reached on the eve of a trial expected to last over a year: MGM Resorts agreed to pay $153 million to Perini and $20 million to CityCenter/developer interests, which combined with roughly $85 million in prior insurance settlement proceeds brought CityCenter's total recovery on the Harmon defect claims to approximately $195 million.",
+       "dollarAmount": 195000000,
+       "sourceUrl": "https://www.enr.com/articles/2134-substantial-payouts-end-harmon-hotel-legal-battle-in-las-vegas",
+       "confidence": "high"
+      },
+      {
+       "caseName": "In re: Champlain Towers South Collapse Litigation",
+       "citation": "Case No. 2021-015089-CA-01, Circuit Court of the 11th Judicial Circuit, Miami-Dade County, Florida",
+       "year": 2022,
+       "outcome": "Global class-action settlement of $997 million (potentially rising to ~$1.1 billion with sale of the site), funded primarily by insurance policies plus a reported $400 million specifically contributed by the developer, contractor, engineer, and subcontractors on the adjacent Eighty Seven Park project.",
+       "dollarAmount": 997000000,
+       "sourceUrl": "https://www.enr.com/articles/54112-possible-funding-sources-for-the-997m-champlain-towers-settlement",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Regalia on the Ocean Condominium Association, Inc. v. Regalia Beach Developers, LLC et al.",
+       "citation": "Filed 2018, Circuit Court of the 11th Judicial Circuit, Miami-Dade County, Florida (settled 2021, docket number not independently verified)",
+       "year": 2021,
+       "outcome": "Settled for $17.5 million, funded by insurers of the developer/contractor/architect defendants and some subcontractors: $9.6 million cash for repairs plus an $8.5 million markdown on replacement sliding glass doors for all 39 units.",
+       "dollarAmount": 17500000,
+       "sourceUrl": "https://www.burnsandwilcox.com/insights/construction-defects-lawsuit-leads-to-17-5-million-settlement-for-condo-association/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Grandview at Riverwalk Port Imperial Condominium Association v. K. Hovnanian at Port Imperial Urban Renewal II, LLC et al.",
+       "citation": "Hudson County Superior Court, New Jersey (Judge Jeffrey Jablonski), verdict June 1, 2017",
+       "year": 2017,
+       "outcome": "Jury awarded $3 million against the developer under the Consumer Fraud Act, automatically trebled to $9 million, plus attorneys' fees and costs; separately awarded $1 million against architect RTKL for professional negligence. The jury also pierced the corporate veil, holding parent Hovnanian Enterprises liable for the full judgment against its subsidiary.",
+       "dollarAmount": 10000000,
+       "sourceUrl": "https://beckerlawyers.com/hudson-county-jury-awards-10m-in-consumer-fraud-case-against-builder/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 48260.0,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-12-13",
+  "description": "After a two-day bench trial the court found for Windsor, awarded it $44,300 (the amount it had paid Speedy) plus prejudgment and postjudgment interest on its breach-of-contract counterclaim and $3,960 on its slander-of-title counterclaim (bond premiums), a total of $48,260, voided Speedy's $66,000 mechanics lien and denied Speedy's claims. The Second District affirmed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 48260.0,
+  "finalNote": "Affirmed.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "plus prejudgment and postjudgment interest",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Speedy Maintenance Service, L.L.C. v. Windsor Tower, L.L.C., et al.",
+  "court": "Court of Appeals of Ohio, Second Appellate District (Montgomery County)",
+  "docket": "C.A. No. 29996, 2024-Ohio-5841 (Trial Court Case No. 2021 CV 01747)",
+  "decided": "2024-12-13",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/2/2024/2024-Ohio-5841.pdf",
+  "excerptNote": "documentText is verbatim from Part I (Procedural History and Facts): the pleadings and lien bond (paragraphs 2-5) and selected bench-trial testimony of both sides (paragraphs 6-8, 11, 15-16, 19-21, 27-31, 34, 39-41, 44), trimmed for length. Removed: paragraph 1 (which states the award), paragraph 45 (the trial court's judgment and amounts), and all appellate analysis; other testimony paragraphs were omitted only for length. Whitespace and page-number artifacts normalized only."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,311 @@
+{
+ "id": "westdale-northwest-v-united-states-2021",
+ "ranAt": "2026-12-22T17:08:43+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   567376.8
+  ],
+  "bestGuessValue": 184397.46000000002,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The court is more likely than not to reform paragraph 15 given the testimony of both original negotiators and the parties' agreement that $133,045 is wrong, which would leave Westdale with little of its $567,376.80 claim. Westdale's upside is enforcement as written, capped at the amount requested. The numbers describe Westdale's net recovery.",
+  "issues": [
+   {
+    "label": "Unpaid tax adjustments and withheld rent, 2014-2019",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     567376.8
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 567376.8,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "2014 tax adjustment balance",
+      "value": 95061.73,
+      "disputed": true,
+      "quote": "reducing the amount Westdale claims is due for 2014 taxes to $95,061.73",
+      "computed": null
+     },
+     {
+      "label": "2015 tax adjustment balance",
+      "value": 95035.8,
+      "disputed": true,
+      "quote": "decreases the amount Westdale alleges to be still due from GSA from $106,801.41 to $95,035.80",
+      "computed": null
+     },
+     {
+      "label": "2016 tax adjustment balance",
+      "value": 100688.26,
+      "disputed": true,
+      "quote": "decreases the amount Westdale alleges to be still due from GSA from $106,801.41 to $100,688.26",
+      "computed": null
+     },
+     {
+      "label": "2017 tax adjustment balance",
+      "value": 101244.97,
+      "disputed": true,
+      "quote": "decreasing the amount Westdale now alleges to be still due from GSA from $106,801.41 to $101,244.97",
+      "computed": null
+     },
+     {
+      "label": "2018 tax adjustment balance",
+      "value": 73873.32,
+      "disputed": true,
+      "quote": "decreases the amount Westdale alleges to be still due from GSA from $78,126.78 to $73,873.32",
+      "computed": null
+     },
+     {
+      "label": "2019 tax adjustment balance",
+      "value": 101472.72,
+      "disputed": true,
+      "quote": "decreases the amount Westdale now alleges to be still due from GSA from $107,409.13 to $101,472.72",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "other",
+     "fromDate": "2015-03-31",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "GSA's mutual mistake defense and reformation to $726,629",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Westdale's good-faith purchaser, ratification, waiver and unclean hands arguments",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Alternative reformation to actual 2012 taxes as the base",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Recouped 2012-2013 overpayments",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "other",
+     "fromDate": "2014-11-04",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": false,
+    "unpursuedFigures": [
+     {
+      "label": "2012 to May 2013 audit overpayment",
+      "value": 79027.78,
+      "disputed": true,
+      "quote": "overpaid in the amount of $79,027.78",
+      "computed": null
+     },
+     {
+      "label": "May to December 2013 audit overpayment",
+      "value": 13630.21,
+      "disputed": true,
+      "quote": "overpaid in the amount of $13,630.21",
+      "computed": null
+     }
+    ]
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    312057.24000000005,
+    425532.60000000003
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      567376.8,
+      567376.8
+     ],
+     "expectedValueRange": [
+      312057.24000000005,
+      425532.60000000003
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 567376.8,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 173226.14,
+  "amountIsTheRequestedAmount": false,
+  "date": "2022-05-25",
+  "description": "After a three-day bench trial the court (July 9, 2021) found the lease's $133,045 tax base was a mutual mistake of GSA and the former lessor but, protecting Westdale as a good-faith purchaser, reformed it to $541,020.95 (the 2012 first-year taxes) rather than GSA's $726,629, and had the parties compute damages under the reformed base. On the parties' calculation of damages and interest the Clerk entered final judgment for Westdale of $173,226.14 (inclusive of interest), against its $567,376.80 demand; costs of $5,919.12 were taxed against the government. On May 25, 2022 the court awarded Westdale $76,064.31 in EAJA fees and expenses (it sought $106,058.99), reduced for limited success. Neither party appealed.",
+  "attorneysFeesAtTrial": 76064.31,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "none",
+  "finalAmount": 173226.14,
+  "finalNote": "Neither party appealed. The amount is the final judgment, which includes interest; neither opinion states a principal-only figure. attorneysFeesAtTrial is the trial court's post-judgment EAJA award (fees and research expenses), not a contractual fee award.",
+  "interest": {
+   "status": "included-not-separated",
+   "prejudgment": null,
+   "inAmount": true,
+   "quote": "$173,226.14 (inclusive of interest)",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "Westdale Northwest Center, LP v. United States",
+  "court": "U.S. Court of Federal Claims (Judge Richard A. Hertling; three-day bench trial); later EAJA opinion of May 25, 2022 states the final judgment",
+  "docket": "No. 16-113C",
+  "decided": "2021-07-09",
+  "url": "https://storage.courtlistener.com/pdf/2021/07/09/westdale_northwest_center_lp_v._united_states_1.pdf",
+  "excerptNote": "source.decided is the trial opinion date (2021-07-09); the outcome date is the May 25, 2022 EAJA opinion that states the final judgment. Verbatim from the trial opinion's introduction (dispute and each side's position; the 'Based on the testimony' holding paragraph removed) and Part I Facts A-I (2004 lease, 2009 SFO and Forms 1364/1217, original lease terms and tax-adjustment clauses, tax history, the former lessor's and GSA's testimony on the tax base, Westdale's purchase and assumption, GSA's audit and withholding, Lease Amendments 17-18, yearly invoices/payments, certified claims, footnotes 11 and 13 on Westdale's alternative reformation claim, footnote 14 pre-trial rulings, procedural history), plus the EAJA opinion's statement of each side's post-trial position and the plaintiff's $567,376.80 demand. Removed: every sentence stating the 2012 first-year tax figure that the court adopted as the reformed base (it is the holding), the 2012 split-payment amounts that would let it be back-computed, the court's credibility finding and 'therefore fully integrated' conclusion, footnotes 1-10 and 12, Parts II-IV (jurisdiction, discussion, conclusion), the EAJA opinion's account of the merits ruling, judgment, costs and fee award, the unpaid-taxes table, and page numbers."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

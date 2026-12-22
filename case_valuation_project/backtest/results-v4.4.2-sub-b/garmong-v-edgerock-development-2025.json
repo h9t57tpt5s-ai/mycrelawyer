@@ -1,0 +1,36 @@
+{
+ "id": "garmong-v-edgerock-development-2025",
+ "ranAt": "2026-12-22T17:05:12+00:00",
+ "status": 400,
+ "prediction": null,
+ "error": {
+  "error": "unrecognized-category",
+  "message": "We couldn't confidently tell what kind of commercial real estate dispute this is \u2014 try adding a bit more detail, like the type of dispute (e.g. lease, injury on the property, construction defect, foreclosure) and who the parties are."
+ },
+ "outcome": {
+  "amount": 943042.64,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-06-03",
+  "description": "After an eight-day bench trial, the court held Garmong prevailed on its breach-of-contract claim against EdgeRock for $943,042.64 plus interest and costs, with lien foreclosure for the same amount (Fox separately won $1,301,531.37 against EdgeRock). On transfer the Indiana Supreme Court limited the construction liens to work benefiting each lot (invalidating Garmong's lien on EdgeRock's lots and reducing its lien on ZPS's lots to $520,509.70) and addressed mortgage priority; the in personam money judgment against EdgeRock on the contract claim was not disturbed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 943042.64,
+  "finalNote": "In personam contract judgment undisturbed; lien security narrowed on transfer.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "for $943,042.64 plus interest and costs",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "EdgeRock Development, LLC, ZPS Westfield, LLC, and First Bank Richmond v. C.H. Garmong & Son, Inc., Signworks, Inc., and Fox Contractors Corp.",
+  "court": "Indiana Supreme Court (on transfer from the Court of Appeals), on appeal from the Hamilton Superior Court 5",
+  "docket": "No. 24S-PL-184 (Ct. App. No. 22A-PL-1968; trial No. 29D05-1912-PL-11500)",
+  "decided": "2025-06-03",
+  "url": "https://storage.courtlistener.com/pdf/2025/06/03/edgerock_development_llc_v._c.h._garmong__son_inc.pdf",
+  "excerptNote": "documentText is verbatim from Facts and Procedural History Parts I-IV, ending with the mid-trial summary-judgment rulings and the interpleader of the RIF Funds. Removed: the opening summary (which states the bench-trial result), the two sentences introducing photographs, section headings, page headers, the paragraph listing the trial court's rulings and amounts, the Court of Appeals' decision, and all of the Supreme Court's analysis. Note: the opinion does not describe EdgeRock's reasons for non-payment, so the owner's side is thin. Whitespace normalized only."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

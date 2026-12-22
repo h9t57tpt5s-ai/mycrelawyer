@@ -1,0 +1,197 @@
+{
+ "id": "cajun-contractors-v-laguerre-2021",
+ "ranAt": "2026-12-22T17:07:43+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   15000,
+   1000000
+  ],
+  "bestGuessValue": 675000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Laguerre is more likely than not to win a compensatory verdict against Cajun on direct and vicarious negligence because Cajun controlled the work and had no safety plan, barriers or warnings. The amount is poorly anchored: the only figures in the record are settlement positions from $25,000 to the hotel's $1,000,000, and apportionment to the settled hotel and causation of the pipe's origin are the main risks. Punitive damages are unlikely.",
+  "issues": [
+   {
+    "label": "Negligence against Cajun (direct and vicarious): compensatory damages",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     25000,
+     1000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1000000,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Cajun's lower settlement offer",
+      "value": 25000,
+      "disputed": true,
+      "quote": "two offers of settlement, one for $25,000",
+      "computed": null
+     },
+     {
+      "label": "Cajun's higher settlement offer",
+      "value": 50000,
+      "disputed": true,
+      "quote": "the other for $50,000",
+      "computed": null
+     },
+     {
+      "label": "Laguerre's January 2018 global offer to the hotel defendants and Cajun",
+      "value": 250000,
+      "disputed": true,
+      "quote": "a global offer to settle the case for $250,000",
+      "computed": null
+     },
+     {
+      "label": "Hotel Defendants' pretrial settlement payment",
+      "value": 1000000,
+      "disputed": true,
+      "quote": "agreed to pay him $1,000,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-07-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive damages against Cajun",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "premises_punitive_damages",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-07-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: alternative source and apportionment to the settled hotel defendants",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Offer-of-settlement fee shifting",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 5250000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-06-30",
+  "description": "The jury found Cajun vicariously liable for its subcontractor, apportioned 100% of fault to Cajun, and awarded $5,000,000 compensatory and $500,336 punitive damages; the trial court entered judgment of $5,250,000 (punitive capped at $250,000) and awarded Laguerre $1,050,000 in attorney fees plus $45,196.47 in expenses under OCGA 9-11-68 based on the rejected $75,000 offer. The Court of Appeals affirmed the judgment and fee award on June 30, 2021 (A21A1120) and reversed the hotel defendants' indemnity judgment against Cajun (A21A0311). Laguerre separately received $1,000,000 from the hotel defendants' pre-trial settlement, which is not part of this amount.",
+  "attorneysFeesAtTrial": 1050000,
+  "attorneysFeesOnAppeal": "affirmed",
+  "appellateChange": "affirmed",
+  "finalAmount": 5250000,
+  "finalNote": "Affirmed as to Laguerre's judgment and fees."
+ },
+ "source": {
+  "caseName": "Cajun Contractors, Inc. v. Max Laguerre et al. (companion: Cajun Contractors, Inc. v. Peachtree Property Sub, LLC, d/b/a Crowne Plaza Hotel Atlanta-Midtown)",
+  "court": "Court of Appeals of Georgia, First Division",
+  "docket": "A21A1120, A21A0311",
+  "decided": "2021-06-30",
+  "url": "https://storage.courtlistener.com/pdf/2021/06/30/cajun_contractors_inc._v._peachtree_property_sub_llc_dba_crowne_plaza.pdf",
+  "excerptNote": "Verbatim from the Case No. A21A1120 statement of facts (the trade contract, the rooftop pool-deck demolition, safety measures, the falling pipe and injuries, footnote 3 on conflicting testimony, the complaint, and the pre-trial hotel settlement), with the clause 'So viewed, the evidence shows that' cut from the first sentence; from Division 2, the offer history (the $75,000 April 2018 offer, Cajun's $25,000 and $50,000 counteroffers, and the first sentence of footnote 11 on the $250,000 global offer); and from Case No. A21A0311, the hotel defendants' indemnity tender and the $1,000,000 settlement. Removed: the opening paragraphs (state the verdict, fee award and holdings), footnotes 1, 2, 4, 5 and markers, the verdict, punitive phase and judgment, the post-trial motions and fee award, the rest of footnote 11, and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,164 @@
+{
+ "id": "tank-car-v-springfield-township-2023",
+ "ranAt": "2026-12-22T17:08:16+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   225000,
+   2100000
+  ],
+  "bestGuessValue": 735000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The trial court is likely to award compensation above the Township's contamination-adjusted figure but well below Barth's $2,100,000, probably in the neighborhood of the Board's $1,000,000, less the $150,000 already paid. The owner's best path to a higher number is attacking Lukens's stacked environmental deductions; its biggest risk is Barth's failure to account for the Superfund cap and the weak evidence that the lease was in effect.",
+  "issues": [
+   {
+    "label": "Just compensation for the full taking",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     750000,
+     2100000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 2100000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "owner's appraisal, as-was market value",
+      "value": 2100000,
+      "disputed": true,
+      "quote": "market value of the Property was $2,100,000",
+      "computed": null
+     },
+     {
+      "label": "Board of View award",
+      "value": 1000000,
+      "disputed": true,
+      "quote": "awarded Tank Car damages in the amount of $1,000,000",
+      "computed": null
+     },
+     {
+      "label": "Township appraiser's value before deductions",
+      "value": 750000,
+      "disputed": true,
+      "quote": "as hypothetically clean and before deductions, was $750,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2015-10-30",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Lease in effect at the taking (income approach)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Township's environmental deductions (Act 2, stigma, demolition)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 667000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2023-10-19",
+  "description": "After a three-day February 2021 non-jury trial the Montgomery County court found the property's fair market value at the taking was $667,000: $1,100,000 less $175,000 for demolition and $258,200 for Act 2 remediation, with no environmental-stigma deduction and no Lease in effect. Judgment of December 16, 2021 awarded $517,000 in just compensation plus $4,000 fee reimbursement ($521,000). The Board of View had awarded $1,000,000; the owner's appraiser said $2,100,000 and the Township's about $425,000 after deductions. The Commonwealth Court affirmed on October 19, 2023. Amount used is the fair market value found (total compensation, of which the $150,000 estimated just compensation was already paid).",
+  "attorneysFeesAtTrial": 4000,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 667000,
+  "finalNote": "Affirmed. The $517,000 judgment equals the $667,000 value less the $150,000 paid in January 2017; the opinion does not say so expressly, but the arithmetic matches and it follows the Board of View's 'less the $150,000 already paid' format. The $4,000 is a statutory fee reimbursement."
+ },
+ "source": {
+  "caseName": "Tank Car Corporation of America v. Springfield Township (consolidated cross-appeals)",
+  "court": "Commonwealth Court of Pennsylvania, on appeal from the Montgomery County Court of Common Pleas (non-jury trial on appeal from the Board of View)",
+  "docket": "Nos. 1043 C.D. 2021 and 1096 C.D. 2021",
+  "decided": "2023-10-19",
+  "url": "https://storage.courtlistener.com/pdf/2023/10/19/tank_car_corp._of_america_v._springfield_twp..pdf",
+  "excerptNote": "Verbatim from Part I, Factual and Procedural History: the property and its contamination, the EPA cleanup and cap, the school-bus Lease and the Township's injunction action, the declaration of taking, the $150,000 estimated just compensation and the Board of View's $1,000,000 award (an interim figure), footnote 2 (Act 2), and Part I.D-E: each appraiser's methods, figures and deductions (owner's Barth: $2,100,000 reconciled; Township's Lukens: $750,000 before deductions, $175,000 demolition, Penn E&R's $258,200 Act 2 estimate plus 10% contingency, 20% stigma) and the parties' evidence on whether the Lease was in effect. Record citations ('Id. at ...a') are kept as they appear. Removed: the opening paragraph (judgment amount and affirmance), footnotes 1 and 3-5 and markers, Barth's six numbered comparable sales and the Swedeland Road comparable, Part I.F (the trial court's findings: value $1,100,000 less demolition and Act 2 costs, no stigma deduction, no Lease) and everything after it."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}
