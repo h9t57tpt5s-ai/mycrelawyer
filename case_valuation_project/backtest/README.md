@@ -115,3 +115,19 @@ Scoring: from v4.4 on, a run's value is scored against the award minus the court
 ## Version 4.4.2 (2026-12-05): unopposed summary-judgment claims at 100%
 
 Jeff's rule: "an unopposed msj should get scored at 100% for any unopposed claims." The model reports whether a summary-judgment motion went unopposed, with a verbatim quote (`unopposedMotion`). Code accepts it only when the quote is found word for word, names the motion, and says it was not opposed or not responded to. Claims in that motion (`liabilityStatus: "unopposed"`) are then carried at 100%. A claim marked unopposed without a verified quote falls back to the 95% defaulted floor, as before. A free replay of the saved v4.4.1 GSL run: the fees-excluded best guess becomes $107,711.80, the court's principal award to the dollar (previously -15.5%). Only GSL among the backtest cases has an unopposed motion in its input.
+
+## Running with no API charges (2026-12-22)
+
+`scripts/run_local_calculator_bridge.sh` runs the function on this Mac with every
+model call answered from `scripts/local_model_bridge.ts` instead of the Anthropic
+API. Each call becomes a job file under `.task-tmp/bridge/jobs/` (git-ignored: it
+holds the private case-law list); a Claude Code session on the subscription reads
+the job and writes the answer, and re-posting the case picks it up. Three rounds
+per case (classify, extract facts, analyze), then the normal
+`backtest_case_valuation.py --local --confirm --version <name>` records the run
+from the saved answers. `BRIDGE_RUN=run2` gives an independent second run.
+
+The instructions, answer schema, quote checks and arithmetic are the function's
+own. The reader is not the live API model, so these runs get their own results
+folder and label (`results-v4.4.2-sub`, published as "v4.4.2 (no-API run)") and
+are never reported as the live tool's own result.
