@@ -3547,6 +3547,25 @@
       },
       "checkAfter": "2026-12-29",
       "status": "watching"
+    },
+    {
+      "id": "imp-151",
+      "date": "2026-12-22",
+      "track": "audit",
+      "title": "Fixed site_audit.py longTitle false positive caused by SVG chart tooltip <title> elements",
+      "why": "Step 2: no entries had a checkAfter on or before 2026-12-22 (earliest open is imp-125/imp-141 on 2026-12-24), so nothing to judge this run. Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news] (calculator gap 0.596, conversion gap 0.332); but every one of the 5 goals already carries an open watching entry on its own behind metric (traffic: imp-142/145/146; conversion: imp-141/144/150; calculator: imp-143/149; news: imp-131/140; subscription: imp-125/133/148), so per the playbook's standing one-open-experiment-per-goal gridlock rule this run worked the audit/backlog instead of stacking a confounding 4th+ experiment on an already-crowded metric. site_audit.py --print showed longTitle=5, all 5 being cre-distress-index*.html pages. Traced the cause: Page.handle_starttag set self._in_title = True on every <title> tag with no guard, and handle_data appended to self.title whenever _in_title was true -- these 5 pages' SVG bar-chart tooltips (scripts/build_distress_index.ts's chart() helper) use inline <title> elements for hover text, so each tooltip's text (e.g. \"September 2026: 59\") was being concatenated onto the real page title the audit measured. Verified directly against the raw HTML (grep for <title>) that the live pages' actual head <title> tags are short and clean (e.g. \"CRE Distress Index: September 2026 \u2014 CREdocket\", 48 chars) -- this was purely a measurement bug in the audit script, not real site breakage. Fixed by adding a _title_done flag so capture stops after the first </title> close, ignoring any later <title> the SVG tooltips open. Re-ran site_audit.py --print: longTitle 5 -> 1, every other count unchanged (brokenLinks/orphanPages/missingTitle/missingFromSitemap/duplicateTitles all still 0). The 1 remaining longTitle hit (cre-distress-index.html, 87 chars) is a genuine pre-existing overlong title, unrelated to this bug -- logged as a new backlog item for a future run rather than mixed into this fix. Also ran scripts/check_case_fields.py (OK, 440 matters) and discarded the incidental ops/metrics/goals.json rewrite goal_scoreboard.py produces locally (that file is written by the metrics-snapshot workflow, not this routine, per CLAUDE.md's \"ops/ data files written by other jobs\" boundary) before staging only scripts/site_audit.py.",
+      "files": [
+        "scripts/site_audit.py"
+      ],
+      "commit": "490209eaa5516bcfd385a05e806c91ad67e70ffc",
+      "metric": "none (an audit-measurement fix, not a goal metric); judged by whether longTitle correctly stays near 0 and does not regress to counting SVG-tooltip text again",
+      "window": "n/a",
+      "baseline": {
+        "note": "longTitle was 5 before this fix (all 5 cre-distress-index*.html pages, all false positives from SVG tooltip <title> leakage); 1 after (cre-distress-index.html's own genuinely long 87-char title, pre-existing and unrelated)",
+        "date": "2026-12-22"
+      },
+      "checkAfter": "2026-12-23",
+      "status": "watching"
     }
   ]
 }
