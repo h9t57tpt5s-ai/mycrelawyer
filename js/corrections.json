@@ -3,6 +3,16 @@
  "startedOn": "2026-09-12",
  "entries": [
   {
+   "date": "2026-12-22",
+   "scope": "tool",
+   "caseId": null,
+   "subject": "Sample result on the Case Value Calculator page",
+   "kind": "Corrected: displayed figures",
+   "was": "The made-up sample showed a range of $580,000 to $740,000 and a best guess of $655,000, with claim values that did not add up to that range and likelihoods (90-97%, 65-90%) the calculator does not use.",
+   "now": "The sample shows $400,000 to $797,000 and a best guess of $554,600, computed from its two claims the way the live calculator computes them, with the arithmetic stated. Its likelihoods are two of the calculator's fixed bands (80-90%, 60-75%).",
+   "basis": "The range and best-guess rules in supabase/functions/case-valuation-analyze/index.ts and the fixed bands in valuation-math.ts"
+  },
+  {
    "date": "2026-12-19",
    "scope": "site",
    "caseId": null,

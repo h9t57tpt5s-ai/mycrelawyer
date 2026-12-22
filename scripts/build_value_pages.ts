@@ -86,7 +86,8 @@ const PAGES = [
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 const plain = (s: unknown) => String(s ?? "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-const money = (n?: number) => n == null ? "" : n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e8 ? 0 : 2).replace(/\.?0+$/, "")}M` : n >= 1e3 ? `$${Math.round(n / 1e3).toLocaleString("en-US")}K` : `$${Math.round(n).toLocaleString("en-US")}`;
+// A negative amount is written -$812K, never $-812,000.
+const money = (n?: number): string => n == null ? "" : n < 0 ? `-${money(-n)}` : n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e8 ? 0 : 2).replace(/\.?0+$/, "")}M` : n >= 1e3 ? `$${Math.round(n / 1e3).toLocaleString("en-US")}K` : `$${Math.round(n).toLocaleString("en-US")}`;
 const fmtDate = (iso?: string) => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
 const SMALL = new Set(["a", "an", "and", "or", "of", "on", "the", "to", "for", "in", "against"]);
 const titleCase = (s: string) => s.split(" ").map((w, i) => (i > 0 && SMALL.has(w)) || /[A-Z]/.test(w) ? w
@@ -136,7 +137,8 @@ function caseItem(c: BtCase): string {
           <span>Calculator range: <strong>${money(lo)} – ${money(hi)}</strong></span>
           <span>Final outcome: <strong>${money(f.actual)}</strong></span>
           <span class="${f.hit ? "vp-hit" : "vp-miss"}">${f.hit ? "Within the range" : "Outside the range"}</span>
-        </div>
+        </div>${lo < 0 ? `
+        <p class="text-muted" style="font-size:12.5px; margin:8px 0 0;">The range starts below zero because the other side also had claims against this party: at the low end, what it would owe is more than what it would recover.</p>` : ""}
         ${c.sourceUrl ? `<p style="font-size:13px; margin:8px 0 0;"><a href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">Read the decision ↗</a></p>` : ""}
       </li>`;
 }
@@ -264,7 +266,7 @@ for (const p of PAGES) {
       </div>
     </div>
     ${CSS}
-    <p class="body-text" style="max-width:760px;">We ran the live calculator on real commercial real estate cases from published appellate opinions, giving it only the opinion's facts and each side's contentions with every statement of the award or holding removed, then compared its range with the final result after any appeal. Its range contained the final outcome in ${overall.finalHits} of ${overall.finalScorable} scored cases (${VERSION}${liveNote}). Three recent examples:</p>
+    <p class="body-text" style="max-width:760px;">We ran the calculator on real commercial real estate cases from published appellate opinions, giving it only the opinion's facts and each side's contentions with every statement of the award or holding removed, then compared its range with the final result after any appeal. Its range contained the final outcome in ${overall.finalHits} of the ${overall.finalScorable} cases that ended in a dollar result to compare (${VERSION}${liveNote}). Three recent examples:</p>
     ${UNREVIEWED}
     <ul class="vp-cases" style="max-width:860px;">${picks.map(caseItem).join("")}
     </ul>
@@ -314,7 +316,7 @@ for (const p of PAGES) {
       </div>
       <div class="card" style="padding:20px;">
         <div style="font-family:var(--font-display); font-size:2rem; color:var(--accent);">${fav !== null ? `${fav}%` : "Measured"}</div>
-        <p class="text-secondary" style="font-size:14px; line-height:1.6; margin-top:8px;">${fav !== null ? `of claims this calculator rated "favorable" (60–75% likely) were won on liability${weak !== null ? `; claims it rated "weak" won ${weak}%` : ""}${strong !== null ? ` and "strong" ${strong}%` : ""}.` : "Every rating is checked against how the court actually ruled."} Measured on ${issues} claims in ${coding.cases.length} resolved cases (version ${VERSION}${LIVE !== VERSION ? `; the live tool is now ${LIVE}` : ""}), each checked against the court's opinion.</p>
+        <p class="text-secondary" style="font-size:14px; line-height:1.6; margin-top:8px;">${fav !== null ? `of claims this calculator rated "favorable" (60–75% likely) were won on liability${weak !== null ? `; claims it rated "weak" won ${weak}%` : ""}${strong !== null ? ` and "strong" ${strong}%` : ""}.` : "Every rating is checked against how the court actually ruled."} Measured on ${issues} claims in the ${coding.cases.length} test cases where the opinion says who won each claim (version ${VERSION}${LIVE !== VERSION ? `; the live tool is now ${LIVE}` : ""}), each checked against the court's opinion.</p>
         <p class="text-muted" style="font-size:12px; margin-top:8px;"><a href="/case-valuation-calibration.html">Every case, hits and misses →</a></p>
       </div>
     </div>
