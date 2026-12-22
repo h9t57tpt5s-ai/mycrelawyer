@@ -17830,6 +17830,83 @@ const RELAW_DATA = {
         { when: "October 20, 2026", label: "Common Council denies both applications" },
         { when: "November 19, 2026", label: "DC Rapids LLC files an amended complaint and petition seeking reversal of the denials, litigation costs and attorney fees", current: true }
       ]
+    },
+    {
+      id: "live-527",
+      seoTitle: "Marana, Arizona: TMR Investors $350 Million Data Center Claim Deal",
+      seoDescription: "Marana's Town Council approved an agreement aimed at resolving TMR Investors LLC's $350 million Proposition 207 claim over the town's data center regulations.",
+      addedDate: "2026-12-22",
+      title: "Marana, Ariz., Council Approves Agreement Aimed at Resolving TMR Investors' $350 Million Claim Over Data Center Regulations",
+      brief: "Marana's Town Council approved an agreement on Dec. 15 aimed at resolving TMR Investors LLC's $350 million compensation claim over the town's data center regulations; it does not approve construction of a data center.",
+      category: "zoning-land-use",
+      status: "settled",
+      date: "2026-12-15",
+      jurisdiction: "Town of Marana, Arizona (Proposition 207 compensation claim; no court case reported)",
+      state: "AZ",
+      amount: "$350 million compensation claim",
+      source: "live",
+      sourceUrl: "https://www.kold.com/2026/12/16/marana-town-council-approves-data-center-agreement-amid-350-million-compensation-claim/",
+      propertyType: "Data Center",
+      summary: "KOLD 13 News reported that the Marana Town Council approved an agreement on Dec. 15, 2026 aimed at resolving a $350 million compensation claim against the town while setting conditions for a potential data center development. TMR Investors LLC filed the claim in July under Arizona's Proposition 207, arguing that Marana's data center regulations negatively impacted the value of its property, the station said. Under the agreement, the town would waive certain development regulations and TMR Investors would withdraw its claim. The station reported that the decision does not approve the construction of a data center.",
+      significance: "According to KOLD, the town attorney said the agreement includes protections against future compensation claims tied to changes in the town's data center regulations, and that TMR Investors can now submit a development plan to the town. The station reported that many residents who spoke during public comment opposed the potential development, and that TMR Investors LLC had not yet responded to its request for comment.",
+      body: [
+        "The Marana Town Council approved an agreement on Tuesday, Dec. 15, 2026, aimed at resolving a $350 million compensation claim against the town while establishing conditions for a potential data center development, KOLD 13 News reported. The agreement follows a claim that TMR Investors filed against the town in July, arguing that Marana's data center regulations negatively impacted the value of its property. The claim was filed under Arizona's Proposition 207, which the station said allows property owners to seek compensation when certain government regulations reduce the value of their property.",
+        "The town attorney told the station that the claim states that the data center regulations the town approved in December of 2024 took away the owner's right to build a data center on its property and reduced the property's value. Under the agreement approved by the council, the town would waive certain development regulations and TMR Investors would withdraw its compensation claim, KOLD reported. The station said several additional conditions were negotiated after residents and council members raised concerns two weeks earlier, and that the mayor said the town was able to negotiate with the property owner on water use.",
+        "The town attorney said the agreement also bars TMR from filing additional Proposition 207 claims if the town makes further changes to its data center ordinance, according to KOLD. The decision allows TMR Investors LLC to move forward with submitting development plans but does not approve the construction of a data center, the station reported. Many residents who spoke during the public comment period expressed opposition, and KOLD said it reached out to TMR Investors LLC for comment and had not yet received a response."
+      ],
+      tags: ["data center", "proposition 207", "arizona", "compensation claim", "zoning"],
+      parties: [
+        { name: "TMR Investors LLC", role: "Claimant" },
+        { name: "Marana Town Council", role: "Town body that approved the agreement" }
+      ],
+      judge: null,
+      amountUsd: 350000000,
+      amountBasis: "claim",
+      timeline: [
+        { when: "July 2026", label: "TMR Investors files a $350 million compensation claim against the town under Proposition 207, per KOLD" },
+        { when: "December 15, 2026", label: "Marana Town Council approves an agreement under which the town would waive certain development regulations and TMR Investors would withdraw its claim", current: true }
+      ]
+    },
+    {
+      id: "live-528",
+      seoTitle: "STACK Infrastructure v. Loudoun County: Deimos Substation Petition",
+      seoDescription: "STACK Infrastructure asked the Loudoun County Circuit Court to compel approval of the Deimos substation site plan; supervisors later upheld the permit denial.",
+      property: {"name": "Deimos substation site", "address": "Arcola Mills Drive and Belmont Ridge Road", "city": null, "state": "VA"},
+      addedDate: "2026-12-22",
+      title: "STACK Infrastructure Asks Loudoun County Circuit Court to Compel Approval of Deimos Substation Site Plan",
+      brief: "STACK Infrastructure asked the Loudoun County Circuit Court on Dec. 11 to compel the county to approve the site plan for a substation planned to power its approved data center, Loudoun Now reported.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-11",
+      jurisdiction: "Loudoun County Circuit Court, Virginia",
+      state: "VA",
+      amount: "Order compelling site plan approval",
+      source: "live",
+      sourceUrl: "https://www.loudounnow.com/news/stack-requests-injunction-in-substation-controversy-ahead-of-appeal-hearing/article_770f260c-a0d0-4978-a7b3-2d931d50b4d6.html",
+      propertyType: "Data Center",
+      summary: "Loudoun Now reported that in a filing submitted to the Loudoun County Circuit Court on Dec. 11, 2026, STACK Infrastructure argues that a commission permit for the Deimos substation was approved earlier this year and asks the court to compel the county to approve its site plan. The substation is proposed by Northern Virginia Electric Cooperative and is planned to power an already approved STACK Infrastructure data center, the outlet said. Loudoun Now first reported the filing on Dec. 14. It separately reported that the Board of Supervisors on Dec. 15 upheld the Planning Commission's denial of the cooperative's substation application.",
+      significance: "According to Loudoun Now, STACK's filing says the Planning Commission approved the substation commission permit on March 24, that the Board of Supervisors did not overrule that decision and instead remanded it, and that the approval became final by operation of law on May 23, 2026. The filing says the data center campus cannot be powered without the substation. The outlet reported that zoning protections for the site plan were set to expire, with a last effective day of Dec. 14.",
+      body: [
+        "In a filing submitted to the Loudoun County Circuit Court on Dec. 11, 2026, STACK Infrastructure argues that the commission permit for the Deimos substation was approved earlier this year and asks the court to compel the county to approve its site plan, Loudoun Now reported on Dec. 14. The substation is proposed by Northern Virginia Electric Cooperative at a site along Arcola Mills Drive and Belmont Ridge Road and is planned to power an already approved data center by STACK Infrastructure, according to the outlet, which describes the site as a 26-acre parcel.",
+        "Loudoun Now reported that the Planning Commission approved the commission permit in March 2026, that the Board of Supervisors voted in May to send the proposal back to the commission, and that the commission voted to deny the permit in November. STACK's filing notes the March 24 approval and argues that the board did not overrule the commission's decision and instead deferred action and remanded it, a step the filing says the ordinance does not outline. \"The approval therefore became final by operation of law on May 23, 2026,\" the filing says, according to the outlet. STACK also said the county has not approved its substation plan, which depends on the commission permit.",
+        "The outlet reported that grandfathering protections put in place when the board adopted its new Zoning Ordinance in December 2023 were running out, with a last effective day of Dec. 14, and that under the 2023 ordinance substations require special exception approval from the Board of Supervisors. County staff recommended that the board approve the cooperative's appeal and overrule the commission's denial, Loudoun Now reported.",
+        "In a separate article, Loudoun Now reported that the Board of Supervisors on Dec. 15 upheld the Planning Commission's decision to deny the cooperative's application. A majority of supervisors agreed that the location was not appropriate for a substation, the outlet said. Neither article reports a county response to STACK's court filing."
+      ],
+      tags: ["data center", "substation", "loudoun county", "site plan", "zoning"],
+      parties: [
+        { name: "STACK Infrastructure", role: "Petitioner" },
+        { name: "Loudoun County", role: "County whose site plan approval is sought" },
+        { name: "Northern Virginia Electric Cooperative", role: "Substation applicant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "March 24, 2026", label: "Planning Commission approves the substation commission permit, according to STACK's filing as reported by Loudoun Now" },
+        { when: "May 2026", label: "Board of Supervisors votes to send the proposal back to the Planning Commission" },
+        { when: "November 2026", label: "Planning Commission votes to deny the permit; Northern Virginia Electric Cooperative appeals to the Board of Supervisors" },
+        { when: "December 11, 2026", label: "STACK Infrastructure submits a filing to the Loudoun County Circuit Court asking it to compel the county to approve its site plan" },
+        { when: "December 15, 2026", label: "Board of Supervisors upholds the Planning Commission's denial of the substation application", current: true }
+      ]
     }
   ],
 

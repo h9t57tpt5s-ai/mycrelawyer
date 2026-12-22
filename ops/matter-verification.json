@@ -1964,6 +1964,40 @@
      "https://www.wjfw.com/news/local/wisconsin-rapids-sued-over-data-center-permit-denials/article_d2213019-0a95-4957-8056-85f8e3c8a05d.html"
     ]
    }
+  },
+  "live-527": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://www.kold.com/2026/12/16/marana-town-council-approves-data-center-agreement-amid-350-million-compensation-claim/",
+   "urls": [
+    "https://www.kold.com/2026/12/16/marana-town-council-approves-data-center-agreement-amid-350-million-compensation-claim/"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.kold.com/2026/12/16/marana-town-council-approves-data-center-agreement-amid-350-million-compensation-claim/"
+    ]
+   }
+  },
+  "live-528": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://www.loudounnow.com/news/stack-requests-injunction-in-substation-controversy-ahead-of-appeal-hearing/article_770f260c-a0d0-4978-a7b3-2d931d50b4d6.html",
+   "urls": [
+    "https://www.loudounnow.com/news/loudoun-supervisors-uphold-deimos-substation-denial/article_fd0365c3-42a5-40ec-afac-1191602d1bac.html",
+    "https://www.loudounnow.com/news/stack-requests-injunction-in-substation-controversy-ahead-of-appeal-hearing/article_770f260c-a0d0-4978-a7b3-2d931d50b4d6.html"
+   ],
+   "quotes": 18,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.loudounnow.com/news/stack-requests-injunction-in-substation-controversy-ahead-of-appeal-hearing/article_770f260c-a0d0-4978-a7b3-2d931d50b4d6.html",
+     "https://www.loudounnow.com/news/loudoun-supervisors-uphold-deimos-substation-denial/article_fd0365c3-42a5-40ec-afac-1191602d1bac.html"
+    ]
+   }
   }
  }
 }
