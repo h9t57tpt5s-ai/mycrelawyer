@@ -1296,6 +1296,92 @@ window.BACKTEST_RESULTS = {
      "finalHits": 0,
      "finalScorable": 1
     }
+   },
+   "byState": {
+    "Louisiana": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Indiana": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Delaware": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Texas": {
+     "cases": 5,
+     "exFeesHits": 2,
+     "exFeesScorable": 5,
+     "finalHits": 1,
+     "finalScorable": 4
+    },
+    "Ohio": {
+     "cases": 2,
+     "exFeesHits": 0,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Alabama": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Federal courts": {
+     "cases": 3,
+     "exFeesHits": 0,
+     "exFeesScorable": 3,
+     "finalHits": 0,
+     "finalScorable": 3
+    },
+    "Minnesota": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Arkansas": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Virginia": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Utah": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "California": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    }
    }
   },
   "v2": {
@@ -2577,6 +2663,85 @@ window.BACKTEST_RESULTS = {
      "finalHits": 0,
      "finalScorable": 1
     }
+   },
+   "byState": {
+    "Louisiana": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Indiana": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Ohio": {
+     "cases": 3,
+     "exFeesHits": 2,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 2
+    },
+    "Delaware": {
+     "cases": 3,
+     "exFeesHits": 3,
+     "exFeesScorable": 3,
+     "finalHits": 3,
+     "finalScorable": 3
+    },
+    "Texas": {
+     "cases": 4,
+     "exFeesHits": 3,
+     "exFeesScorable": 4,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Virginia": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Alabama": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Federal courts": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Minnesota": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Arkansas": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "California": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    }
    }
   },
   "v3": {
@@ -3851,6 +4016,85 @@ window.BACKTEST_RESULTS = {
     "lending-foreclosure": {
      "cases": 1,
      "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    }
+   },
+   "byState": {
+    "Louisiana": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Indiana": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Delaware": {
+     "cases": 3,
+     "exFeesHits": 3,
+     "exFeesScorable": 3,
+     "finalHits": 3,
+     "finalScorable": 3
+    },
+    "Texas": {
+     "cases": 4,
+     "exFeesHits": 3,
+     "exFeesScorable": 4,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Ohio": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Virginia": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Alabama": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Federal courts": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Minnesota": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Arkansas": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "California": {
+     "cases": 1,
+     "exFeesHits": 1,
      "exFeesScorable": 1,
      "finalHits": 0,
      "finalScorable": 1
@@ -5691,6 +5935,85 @@ window.BACKTEST_RESULTS = {
      "finalScorable": 0
     },
     "lending-foreclosure": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    }
+   },
+   "byState": {
+    "Louisiana": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Indiana": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Delaware": {
+     "cases": 3,
+     "exFeesHits": 3,
+     "exFeesScorable": 3,
+     "finalHits": 3,
+     "finalScorable": 3
+    },
+    "Texas": {
+     "cases": 4,
+     "exFeesHits": 4,
+     "exFeesScorable": 4,
+     "finalHits": 2,
+     "finalScorable": 3
+    },
+    "Ohio": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Virginia": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Alabama": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Federal courts": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Minnesota": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Arkansas": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "California": {
      "cases": 1,
      "exFeesHits": 0,
      "exFeesScorable": 1,
@@ -8625,6 +8948,162 @@ window.BACKTEST_RESULTS = {
      "exFeesHits": 0,
      "exFeesScorable": 1,
      "finalHits": 0,
+     "finalScorable": 1
+    }
+   },
+   "byState": {
+    "Ohio": {
+     "cases": 4,
+     "exFeesHits": 2,
+     "exFeesScorable": 4,
+     "finalHits": 2,
+     "finalScorable": 4
+    },
+    "Pennsylvania": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Iowa": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Michigan": {
+     "cases": 4,
+     "exFeesHits": 2,
+     "exFeesScorable": 4,
+     "finalHits": 2,
+     "finalScorable": 4
+    },
+    "Federal courts": {
+     "cases": 4,
+     "exFeesHits": 2,
+     "exFeesScorable": 4,
+     "finalHits": 1,
+     "finalScorable": 2
+    },
+    "Texas": {
+     "cases": 4,
+     "exFeesHits": 2,
+     "exFeesScorable": 4,
+     "finalHits": 3,
+     "finalScorable": 3
+    },
+    "Idaho": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Florida": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Georgia": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Maryland": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "New York": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "California": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Indiana": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Utah": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Alaska": {
+     "cases": 2,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Mississippi": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Louisiana": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Minnesota": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Missouri": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Oklahoma": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Tennessee": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 2,
+     "finalScorable": 2
+    },
+    "Illinois": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
      "finalScorable": 1
     }
    }
@@ -18295,6 +18774,239 @@ window.BACKTEST_RESULTS = {
      "finalScorable": 3
     },
     "reit-securities": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    }
+   },
+   "byState": {
+    "Ohio": {
+     "cases": 12,
+     "exFeesHits": 9,
+     "exFeesScorable": 12,
+     "finalHits": 8,
+     "finalScorable": 11
+    },
+    "Pennsylvania": {
+     "cases": 3,
+     "exFeesHits": 1,
+     "exFeesScorable": 3,
+     "finalHits": 1,
+     "finalScorable": 3
+    },
+    "Colorado": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 0,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "Iowa": {
+     "cases": 4,
+     "exFeesHits": 3,
+     "exFeesScorable": 4,
+     "finalHits": 3,
+     "finalScorable": 4
+    },
+    "California": {
+     "cases": 21,
+     "exFeesHits": 11,
+     "exFeesScorable": 18,
+     "finalHits": 11,
+     "finalScorable": 17
+    },
+    "Louisiana": {
+     "cases": 3,
+     "exFeesHits": 2,
+     "exFeesScorable": 3,
+     "finalHits": 2,
+     "finalScorable": 3
+    },
+    "Michigan": {
+     "cases": 5,
+     "exFeesHits": 5,
+     "exFeesScorable": 5,
+     "finalHits": 5,
+     "finalScorable": 5
+    },
+    "Federal courts": {
+     "cases": 18,
+     "exFeesHits": 7,
+     "exFeesScorable": 17,
+     "finalHits": 7,
+     "finalScorable": 15
+    },
+    "Illinois": {
+     "cases": 6,
+     "exFeesHits": 3,
+     "exFeesScorable": 6,
+     "finalHits": 3,
+     "finalScorable": 6
+    },
+    "Texas": {
+     "cases": 14,
+     "exFeesHits": 8,
+     "exFeesScorable": 13,
+     "finalHits": 8,
+     "finalScorable": 11
+    },
+    "Idaho": {
+     "cases": 2,
+     "exFeesHits": 0,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Florida": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 2,
+     "finalScorable": 2
+    },
+    "Georgia": {
+     "cases": 4,
+     "exFeesHits": 2,
+     "exFeesScorable": 4,
+     "finalHits": 2,
+     "finalScorable": 4
+    },
+    "Indiana": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Minnesota": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Maryland": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Delaware": {
+     "cases": 3,
+     "exFeesHits": 3,
+     "exFeesScorable": 3,
+     "finalHits": 3,
+     "finalScorable": 3
+    },
+    "New York": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 2,
+     "finalScorable": 2
+    },
+    "Massachusetts": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Utah": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Arizona": {
+     "cases": 2,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Alaska": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 2,
+     "finalScorable": 2
+    },
+    "Mississippi": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 1,
+     "finalHits": 0,
+     "finalScorable": 1
+    },
+    "Alabama": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Missouri": {
+     "cases": 3,
+     "exFeesHits": 2,
+     "exFeesScorable": 3,
+     "finalHits": 2,
+     "finalScorable": 3
+    },
+    "South Dakota": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Wisconsin": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Arkansas": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Tennessee": {
+     "cases": 3,
+     "exFeesHits": 2,
+     "exFeesScorable": 3,
+     "finalHits": 2,
+     "finalScorable": 3
+    },
+    "Oklahoma": {
+     "cases": 2,
+     "exFeesHits": 2,
+     "exFeesScorable": 2,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Virginia": {
+     "cases": 1,
+     "exFeesHits": 1,
+     "exFeesScorable": 1,
+     "finalHits": 1,
+     "finalScorable": 1
+    },
+    "Washington": {
+     "cases": 1,
+     "exFeesHits": 0,
+     "exFeesScorable": 0,
+     "finalHits": 0,
+     "finalScorable": 0
+    },
+    "West Virginia": {
      "cases": 1,
      "exFeesHits": 1,
      "exFeesScorable": 1,

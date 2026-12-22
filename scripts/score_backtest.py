@@ -323,13 +323,47 @@ def by_category(rows):
     return out
 
 
+US_STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "District of Columbia", "Florida", "Georgia", "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Massachusetts", "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"]
+
+
+def state_of(court):
+    """State whose courts decided the case, read from the court's name.
+    Federal courts are grouped together; the name is matched longest first
+    so West Virginia is not read as Virginia."""
+    c = court or ""
+    if re.search(r"United States|U\.S\.|\bFederal\b|Bankruptcy", c):
+        return "Federal courts"
+    for name in sorted(US_STATES, key=len, reverse=True):
+        if name in c:
+            return name
+    return "Other"
+
+
+def by_state(rows):
+    out = {}
+    for r in rows:
+        if r["declined"] or r["error"]:
+            continue
+        meta = CASE_META.get(r["id"]) or {}
+        st = state_of((meta.get("source") or {}).get("court"))
+        b = out.setdefault(st, {"cases": 0, "exFeesHits": 0, "exFeesScorable": 0, "finalHits": 0, "finalScorable": 0})
+        b["cases"] += 1
+        if r["exFees"]["hit"] is not None:
+            b["exFeesScorable"] += 1
+            b["exFeesHits"] += int(bool(r["exFees"]["hit"]))
+        if r["final"]["hit"] is not None:
+            b["finalScorable"] += 1
+            b["finalHits"] += int(bool(r["final"]["hit"]))
+    return out
+
+
 def main():
     load_case_meta()
     versions = {}
     for v, d in RESULT_DIRS.items():
         rows = [score(json.load(open(f))) for f in sorted(glob.glob(d + "/*.json"))]
         if rows:
-            versions[v] = {"summary": summarize(rows), "cases": rows, "byCategory": by_category(rows)}
+            versions[v] = {"summary": summarize(rows), "cases": rows, "byCategory": by_category(rows), "byState": by_state(rows)}
             if v in REPEAT_DIRS:
                 c = consistency(rows, REPEAT_DIRS[v])
                 if c:
