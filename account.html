@@ -336,6 +336,16 @@
       <p class="text-secondary" style="font-size:13.5px; line-height:1.6; margin-bottom:12px;">You get one email when an order, judgment, dismissal or closing appears on the federal docket of a case you follow. Follow a case from its page: any matter with a federal docket, or any petition on <a href="bankruptcy-watch.html">Chapter 11 Watch</a>.</p>
       <div id="follows-list"></div>
 
+      <div class="section-head reveal" id="saved-runs" style="margin-top:40px; scroll-margin-top:96px;">
+        <div>
+          <div class="eyebrow">Case Value Calculator</div>
+          <h3 style="font-size:1.05rem;"><span id="saved-runs-count">0</span> saved calculator runs</h3>
+        </div>
+      </div>
+      <p class="text-secondary" style="font-size:13.5px; line-height:1.6; margin-bottom:12px;">Each estimate you run on the <a href="case-valuation.html">Case Value Calculator</a> is saved here with the text you gave it and its result, encrypted. Deleting a run removes it from our database for good. <a href="data-security.html">How your documents are handled</a>.</p>
+      <div id="saved-runs-list"></div>
+      <div id="saved-runs-status" class="auth-modal-status"></div>
+
       <div class="section-head reveal" id="digest-prefs-anchor" style="margin-top:40px;">
         <div>
           <div class="eyebrow">Notifications</div>
@@ -502,6 +512,7 @@
 <script src="js/watchlists.js"></script>
 <script src="js/alert-setup.js?v=20261208"></script>
 <script src="js/follows.js"></script>
+<script src="js/saved-runs.js"></script>
 <script src="js/portfolio-entities.js"></script>
 <script src="js/filing-matches.js"></script>
 <script src="js/alert-slack.js"></script>

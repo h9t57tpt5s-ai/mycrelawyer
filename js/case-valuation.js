@@ -11,8 +11,11 @@
 
    Document text extraction happens entirely client-side (PDF via
    pdf.js, .docx via mammoth.js, .txt via FileReader) -- the raw file
-   is never uploaded or stored anywhere; only the extracted text is
-   sent to the case-valuation-analyze Edge Function, which already
+   is never uploaded; only the extracted text is sent to the
+   case-valuation-analyze Edge Function. Since 2026-12-22 that function
+   saves each completed run (description, document text, form answers
+   and result, encrypted) to the user's account; the user deletes saved
+   runs on the account page (js/saved-runs.js). The function also
    enforces the credit balance and rate limit server-side. Until an
    ANTHROPIC_API_KEY secret is set on that function, a real submission
    comes back as HTTP 501 "not_configured" -- that's the correct, safe
@@ -501,7 +504,7 @@
         <div class="cv-ai-balance">
           <span class="badge badge-live">${bal.freeMode ? "Free during launch — no credits needed" : `${bal.remaining} of ${bal.total} analysis credits remaining`}</span>
         </div>
-        <p class="text-secondary" style="font-size:13px; line-height:1.6; margin:10px 0 14px;">Tell us what happened, upload the original petition, an answer, a counterclaim — or both. The more detail you give, the better the estimate. Nothing you upload is stored — only the extracted text is sent for analysis.</p>
+        <p class="text-secondary" style="font-size:13px; line-height:1.6; margin:10px 0 14px;">Tell us what happened, upload the original petition, an answer, a counterclaim — or both. The more detail you give, the better the estimate. Your file stays on your device; only its text is sent. That text, your description and the result are saved to your account, encrypted, so the estimate can be reproduced and reviewed. You can delete any saved run on your <a href="account.html#saved-runs">account page</a>. <a href="data-security.html">How your documents are handled</a>.</p>
 
         <div class="cv-field">
           <label for="cv-description">Describe your case</label>
@@ -848,7 +851,10 @@
         ${baselineClaimsHtml}
       </div>
       ${unreviewedLabelHtml("margin-top:16px; margin-bottom:8px;")}
-      <p class="text-muted" style="font-size:12px;">This is a probability-weighted prediction generated from the documents you provided, not a legal opinion, adjudication, or substitute for counsel.</p>`;
+      <p class="text-muted" style="font-size:12px;">This is a probability-weighted prediction generated from the documents you provided, not a legal opinion, adjudication, or substitute for counsel.</p>
+      <p class="text-muted" style="font-size:12px; margin-top:6px;">${json.savedRunId
+        ? `This run is saved to your account, encrypted. Delete it any time on your <a href="account.html#saved-runs">account page</a>.`
+        : `This run was not saved to your account.`}</p>`;
 
     lastFreshFragmentHtml = freshFragmentHtml;
     resultsHost.innerHTML = historyHtml() + freshFragmentHtml + followupFormHtml();

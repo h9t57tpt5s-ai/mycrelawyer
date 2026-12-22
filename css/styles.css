@@ -1952,3 +1952,7 @@ h3, .h3 {
   line-height: 1.5;
   text-align: left;
 }
+
+/* Lists inside the legal pages (data-security.html). */
+.legal-doc ul { margin: 0 0 14px 22px; padding: 0; list-style: disc; }
+.legal-doc li { font-size: 15px; line-height: 1.75; color: var(--text-secondary); margin-bottom: 6px; }

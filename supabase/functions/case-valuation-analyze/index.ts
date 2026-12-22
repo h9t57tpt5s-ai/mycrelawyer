@@ -86,6 +86,7 @@ import { dropLargeTotals, FIGURE_ROLES, type FigureRole, RENT_END_EVENTS, rentDu
 // =========================================================
 
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { saveRun } from "./run-store.ts";
 import Anthropic from "npm:@anthropic-ai/sdk@0.120";
 
 const ANTHROPIC_API_KEY = Deno.env.get("ANTHROPIC_API_KEY") ?? "";
@@ -1905,6 +1906,7 @@ async function classifyCategory(description: string, documentText: string): Prom
 }
 
 async function handle(req: Request): Promise<Response> {
+  const startedAt = Date.now();
   // The browser sends this before the real POST whenever the request has
   // custom headers (Authorization, apikey) -- must succeed with the CORS
   // headers below, or the browser blocks the actual request and never
@@ -2577,6 +2579,9 @@ async function handle(req: Request): Promise<Response> {
     // (client.messages.stream + finalMessage()) purely to avoid an SDK-
     // level timeout on the long-running call itself -- unrelated to, and
     // not a fix for, the Supabase-side ceiling.
+    // The exact instructions sent, kept so the saved run records a
+    // fingerprint of them (run-store.ts).
+    let analysisSystemText = "";
     const analysisStream = anthropic.messages.stream({
       model: NARRATIVE_MODEL,
       // Cut from 32000 -> 16000: still generous headroom over the
@@ -2601,7 +2606,7 @@ async function handle(req: Request): Promise<Response> {
       // list are identical from call to call, so both are cached blocks,
       // billed at a fraction of the input rate when reused within the
       // cache window. Only the case materials are new input each time.
-      system: [{ type: "text", cache_control: { type: "ephemeral" }, text:
+      system: [{ type: "text", cache_control: { type: "ephemeral" }, text: (analysisSystemText =
         "You are an experienced commercial real estate litigator producing a probability-weighted case assessment -- not a legal opinion, not an adjudication, and not legal advice. " +
         `Read the case materials provided -- the user's own description of their case and/or uploaded/pasted document(s) -- and do a comprehensive analysis for the "${catSpec.label}" category: identify every claim, defense, and issue actually present in the record -- not just what a fixed checklist would catch. Weigh evidentiary strength, procedural posture, and any defenses or counterclaims raised. If the only material provided is the user's own description with no supporting document, analyze it exactly as rigorously, and say so candidly where the lack of a document leaves a fact unverified. ` +
         "GROUNDING REQUIREMENT: you may cite ONLY cases from the reference list below, copied EXACTLY by name -- never invent, alter, or guess at a case name, citation, or outcome. If no listed case supports a point, make the point without a citation rather than fabricating one. " +
@@ -2621,7 +2626,7 @@ async function handle(req: Request): Promise<Response> {
         "REMINDER ON CITATIONS -- every one of the requirements above is about the analysis TEXT, not the structured citedCaseNames field on each issue, and satisfying them is not a substitute for filling that field in. If you name a case from the reference list in an issue's prose (per the GROUNDING REQUIREMENT), that same case name must also appear in that issue's citedCaseNames array -- do not let a case exist only in the prose. Before finalizing each issue, check it against the reference list a second time and list every supporting case by exact name." +
         (settlementBenchmark
           ? ` CONTRIBUTED SETTLEMENT DATA: below the case materials you'll also find real, reviewer-verified settlement amounts from ${settlementBenchmark.count} other matters in this same category and state -- actual money that actually changed hands, not a modeled or reported-opinion figure. Treat this as a distinct, valuable calibration anchor alongside the case-law citations, not a replacement for them: case law tells you how a court reasons about liability, this tells you what similar disputes actually settled for once collectibility, litigation cost, and every other real-world discount got baked in. Weigh your damagesRange and bestGuessValue against it -- if your own estimate lands far outside this real range, say so explicitly in the analysis and explain what makes this case different (different property scale, different facts, more/less exposure), rather than silently ignoring a real, on-point data point. Never cite it in citedCaseNames (that field is reserved for actual case law from the reference list) -- reference it in the analysis prose instead, e.g. 'contributed settlement data for comparable disputes in this state.'`
-          : ""),
+          : "")),
       }],
       messages: [{
         role: "user",
@@ -2989,7 +2994,7 @@ async function handle(req: Request): Promise<Response> {
       if (logError) console.error("Failed to log completed analysis (credit not deducted):", logError);
     }
 
-    return jsonResponse({
+    const responseBody: Record<string, unknown> = {
       extractedFacts,
       analysis: {
         narrativeSections: Array.isArray(analysisParsed.narrativeSections)
@@ -3066,7 +3071,43 @@ async function handle(req: Request): Promise<Response> {
         ...(isBacktest ? { cost: { totalUsd: Number(totalEstCost.toFixed(4)), analysisUsd: Number(analysisCost.toFixed(4)), analysisUsage: analysis.usage } } : {}),
       },
       costData,
-    }, 200);
+    };
+
+    // Save the run (2026-12-22, Jeff approved): model, calculator version,
+    // a fingerprint of the instructions, and the inputs and output, the
+    // last two encrypted before they are written (run-store.ts). The user
+    // can delete it from the account page. Backtest calls are not saved
+    // here: their inputs are published opinions and their results are
+    // written to the repo by the runner. A save that fails never costs the
+    // user a finished result; the response says whether it was saved.
+    const savedRunId = isBacktest ? null : await saveRun(supabaseAdmin, {
+      userId,
+      category,
+      state: str(extractedFacts, "state") ?? null,
+      model: NARRATIVE_MODEL,
+      extractionModel: EXTRACTION_MODEL,
+      analysisVersion: ANALYSIS_VERSION,
+      systemPrompt: analysisSystemText,
+      inputs: {
+        description,
+        documentText,
+        userSide: requestBody.userSide ?? null,
+        expectToTrial: requestBody.expectToTrial === true,
+        settlementOnTable: requestBody.settlementOnTable ?? null,
+        customCostLow: requestBody.customCostLow ?? null,
+        customCostHigh: requestBody.customCostHigh ?? null,
+        mitigationReleaseMonths: requestBody.mitigationReleaseMonths ?? null,
+        mitigationNewMonthlyRent: requestBody.mitigationNewMonthlyRent ?? null,
+        mitigationPropertyType: requestBody.mitigationPropertyType ?? null,
+        valuationDate: asOf,
+      },
+      output: responseBody,
+      descriptionChars: description.length,
+      docChars: documentText.length,
+      durationMs: Date.now() - startedAt,
+    });
+
+    return jsonResponse({ ...responseBody, savedRunId }, 200);
   } catch (err) {
     // TEMPORARY: surfacing the real upstream error text/status in the
     // response body (not just server logs) while tracking down a 502

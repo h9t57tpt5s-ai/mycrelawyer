@@ -1,6 +1,7 @@
 # Case Value Calculator: how a run works
 
-Written 2026-12-20 from the code, for the build brief. Update it when any of
+Written 2026-12-20 from the code, for the build brief; storage section
+rewritten 2026-12-22. Update it when any of
 this changes. Line references are to the files as of that date.
 
 ## Where a run starts
@@ -48,15 +49,34 @@ visitor actually hits.
 
 ## What is stored
 
-- `case_valuation_analyses`: one row per run with the user id, category, tool
-  and credit source. Nothing else.
-- Not stored anywhere: the description, the document text, the uploaded
-  files, the model's output, the model name, the version. The result lives in
-  the open page; the PDF is built in the browser by
-  `js/case-valuation-report.js`.
-- So a past result cannot be reproduced or compared today, and
-  `data-security.html` tells visitors their documents are not kept. Saving
-  runs changes that promise and the page has to change with it.
+- `case_valuation_analyses`: one usage row per run with the user id,
+  category, tool and credit source.
+- `case_valuation_runs` (since 2026-12-22, Jeff approved): one row per
+  completed run by a signed-in user, written by `saveRun()` in
+  `supabase/functions/case-valuation-analyze/run-store.ts`. Plain columns:
+  model, extraction model, calculator version, `prompt_version` (the first
+  12 hex characters of the SHA-256 of the instructions sent), category,
+  state, text lengths, run time, `review_status` (always `unreviewed`; no
+  code changes it). Encrypted columns: `inputs_enc` (description, document
+  text, form answers, valuation date) and `output_enc` (the full response).
+- Encryption: AES-256-GCM in the function, before the insert. The key is
+  the function secret `RUN_ENCRYPTION_KEY` (32 bytes, base64); `key_id`
+  (`k1`) names it. A backup of the key is in the login keychain of Jeff's
+  Mac under the service name `credocket-run-encryption-key-k1`. Without the
+  key the saved text cannot be read, so keep the backup. If the secret is
+  missing the run is not saved; nothing is written unencrypted.
+- Access (`supabase/migrations/20261222_case_valuation_runs.sql`): the
+  browser can read only the plain columns of its own rows and delete its own
+  rows; it cannot read the encrypted columns, insert or update. The account
+  page lists and deletes runs (`js/saved-runs.js`).
+- The response carries `savedRunId` (null when the run was not saved).
+- Not saved: backtest calls (their inputs are published opinions and the
+  runner writes results to the repo), failed runs, the uploaded file itself
+  (it never leaves the browser), and every run made before 2026-12-22.
+- No code reads a saved run back yet. Reopening a past result, re-running it
+  on a newer version and reviewer access all need a server-side read path.
+- `data-security.html`, `privacy.html` and `procurement.html` describe this
+  to visitors and must change with it.
 
 ## The unreviewed label
 
