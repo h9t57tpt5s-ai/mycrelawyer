@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generatedAt": "2026-12-21T22:12:38+00:00",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T20:31:26+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,10 +13,10 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "visits7": 1264,
-    "googleLandings7": 205,
-    "visits28": 3201,
-    "visits7Adjusted": 1338
+    "visits7": 1855,
+    "googleLandings7": 213,
+    "visits28": 3857,
+    "visits7Adjusted": 1579
    },
    "targets": {
     "visits7": 350,
@@ -29,15 +29,17 @@
     "follows7",
     "multiPageRate7"
    ],
-   "gap": 0.332,
+   "gap": 0.385,
    "metrics": {
-    "signUps7": 8,
+    "signUps7": 7,
     "follows7": 0,
     "newsletterSignups7": 3,
-    "multiPageRate7": 0.0538,
+    "multiPageRate7": 0.0367,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0546,
-    "botFlaggedDays7": []
+    "multiPageRate7Adjusted": 0.0462,
+    "botFlaggedDays7": [
+     "2026-12-22"
+    ]
    },
    "targets": {
     "signUps7": 5,
@@ -51,12 +53,12 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 30,
-    "freshSourcedMatters7": 27,
-    "medianDaysEventToAdded": 2.5,
-    "leadsReviewedTotal": 1268,
+    "sourcedMatters7": 35,
+    "freshSourcedMatters7": 30,
+    "medianDaysEventToAdded": 3,
+    "leadsReviewedTotal": 1296,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 138,
+    "leadsReviewedWindow7": 163,
     "leadsToMattersWindow7": 0,
     "leadsToMattersRatio7": 0.0
    },
@@ -72,14 +74,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.596,
+   "gap": 0.483,
    "metrics": {
-    "version": "v4.3",
-    "finalRangeHitRate": 0.531,
-    "casesScored": 39,
-    "medianBestGuessError": -0.008,
-    "resultsGeneratedAt": "2026-09-26T05:11:43+00:00",
-    "calculatorViews7": 5
+    "version": "v4.4.2 (no-API run)",
+    "finalRangeHitRate": 0.67,
+    "casesScored": 127,
+    "medianBestGuessError": -0.214,
+    "resultsGeneratedAt": "2026-12-22T17:39:19+00:00",
+    "calculatorViews7": 7
    },
    "targets": {
     "finalRangeHitRate": 0.75,
