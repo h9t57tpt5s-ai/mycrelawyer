@@ -41,7 +41,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links, self.title, self.desc, self.canonical, self.robots = [], None, None, None, ""
-        self.imgs_no_alt, self._in_title = 0, False
+        self.imgs_no_alt, self._in_title, self._title_done = 0, False, False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -58,12 +58,13 @@ class Page(HTMLParser):
             self.desc = a.get("content", "")
         if tag == "meta" and a.get("name") == "robots":
             self.robots = a.get("content", "")
-        if tag == "title":
+        if tag == "title" and not self._title_done:
             self._in_title = True
 
     def handle_endtag(self, tag):
-        if tag == "title":
+        if tag == "title" and self._in_title:
             self._in_title = False
+            self._title_done = True
 
     def handle_data(self, data):
         if self._in_title:
