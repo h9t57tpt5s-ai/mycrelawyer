@@ -1,5 +1,28 @@
 [
  {
+  "at": "2026-12-22T03:27:59+00:00",
+  "window": [
+   "2026-12-19",
+   "2026-12-22"
+  ],
+  "sources": {
+   "courtlistener": 21,
+   "sec_edgar": 0,
+   "Hillsborough FL": 0,
+   "Harris County TX justice courts": 1
+  },
+  "stored": 22,
+  "newMatches": 0,
+  "emailsSent": 0,
+  "emailsFailed": 0,
+  "slackSent": 0,
+  "slackFailed": 0,
+  "errors": [
+   "SEC pull failed: HTTP Error 500: Internal Server Error"
+  ],
+  "ok": false
+ },
+ {
   "at": "2026-12-21T20:24:38+00:00",
   "window": [
    "2026-12-18",
@@ -1877,27 +1900,6 @@
    "Harris County TX justice courts": 2
   },
   "stored": 64,
-  "newMatches": 0,
-  "emailsSent": 0,
-  "emailsFailed": 0,
-  "slackSent": 0,
-  "slackFailed": 0,
-  "errors": [],
-  "ok": true
- },
- {
-  "at": "2026-11-07T16:58:50+00:00",
-  "window": [
-   "2026-11-04",
-   "2026-11-07"
-  ],
-  "sources": {
-   "courtlistener": 77,
-   "sec_edgar": 14,
-   "Hillsborough FL": 5,
-   "Harris County TX justice courts": 2
-  },
-  "stored": 98,
   "newMatches": 0,
   "emailsSent": 0,
   "emailsFailed": 0,

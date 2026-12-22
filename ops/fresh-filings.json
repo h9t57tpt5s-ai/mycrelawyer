@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:27:50+00:00",
+ "updatedAt": "2026-12-22T03:33:08+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -11,6 +11,17 @@
    "docketUrl": "https://www.courtlistener.com/docket/75553307/rochester-development-group-llc/",
    "docketId": 75553307,
    "slug": "rochester-development-group-llc-nywb-2-26-21052",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "2312 WASHINGTON LLC",
+   "court": "United States Bankruptcy Court, D. Arizona",
+   "courtId": "arb",
+   "docketNumber": "2:26-bk-13055",
+   "dateFiled": "2026-12-21",
+   "docketUrl": "https://www.courtlistener.com/docket/75555622/2312-washington-llc/",
+   "docketId": 75555622,
+   "slug": "2312-washington-llc-arb-2-26-bk-13055",
    "type": "Chapter 11 petition"
   },
   {
@@ -33,28 +44,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75541871/175-ave-llc/",
    "docketId": 75541871,
    "slug": "175-ave-llc-nyeb-1-26-45799",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Ceravolo CP Property, LLC",
-   "court": "United States Bankruptcy Court, M.D. Florida",
-   "courtId": "flmb",
-   "docketNumber": "2:26-bk-03245",
-   "dateFiled": "2026-12-17",
-   "docketUrl": "https://www.courtlistener.com/docket/75541423/ceravolo-cp-property-llc/",
-   "docketId": 75541423,
-   "slug": "ceravolo-cp-property-llc-flmb-2-26-bk-03245",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "2144 Atlantic LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "1-26-45792",
-   "dateFiled": "2026-12-17",
-   "docketUrl": "https://www.courtlistener.com/docket/75536452/2144-atlantic-llc/",
-   "docketId": 75536452,
-   "slug": "2144-atlantic-llc-nyeb-1-26-45792",
    "type": "Chapter 11 petition"
   }
  ]
