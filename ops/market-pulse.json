@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:27:11Z",
+  "generated": "2026-12-22T18:00:33Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -31,8 +31,7 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFACBS",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFACBS"
     },
     {
       "id": "fred-drcrelexft100s",
@@ -63,8 +62,7 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFT100S",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFT100S"
     },
     {
       "id": "fred-drcrelexfobs",
@@ -95,8 +93,7 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFOBS",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/DRCRELEXFOBS"
     },
     {
       "id": "fred-corcrexfacbs",
@@ -127,128 +124,123 @@
         }
       ],
       "source": "Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CORCREXFACBS",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/CORCREXFACBS"
     },
     {
       "id": "fred-creacbw027sbog",
       "seriesId": "CREACBW027SBOG",
       "label": "Commercial real estate loans held by U.S. commercial banks",
-      "value": 3175.1244,
+      "value": 3175.5452,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-09",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-11-25",
-          "value": 3171.4582,
-          "change": 3.6662,
+          "date": "2026-12-02",
+          "value": 3177.157,
+          "change": -1.6118,
           "changeUnit": "billions of USD",
-          "changePct": 0.12
+          "changePct": -0.05
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-03",
-          "value": 3055.2634,
-          "change": 119.861,
+          "date": "2025-12-10",
+          "value": 3062.0447,
+          "change": 113.5005,
           "changeUnit": "billions of USD",
-          "changePct": 3.92
+          "changePct": 3.71
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CREACBW027SBOG",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/CREACBW027SBOG"
     },
     {
       "id": "fred-cldacbw027sbog",
       "seriesId": "CLDACBW027SBOG",
       "label": "Construction and land development loans held by U.S. commercial banks",
-      "value": 466.7771,
+      "value": 466.2302,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-09",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-11-25",
-          "value": 465.7215,
-          "change": 1.0556,
+          "date": "2026-12-02",
+          "value": 466.6115,
+          "change": -0.3813,
           "changeUnit": "billions of USD",
-          "changePct": 0.23
+          "changePct": -0.08
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-03",
-          "value": 455.4973,
-          "change": 11.2798,
+          "date": "2025-12-10",
+          "value": 453.757,
+          "change": 12.4732,
           "changeUnit": "billions of USD",
-          "changePct": 2.48
+          "changePct": 2.75
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/CLDACBW027SBOG",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/CLDACBW027SBOG"
     },
     {
       "id": "fred-smpacbw027sbog",
       "seriesId": "SMPACBW027SBOG",
       "label": "Loans secured by multifamily properties held by U.S. commercial banks",
-      "value": 649.1548,
+      "value": 647.9751,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-09",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-11-25",
-          "value": 647.213,
-          "change": 1.9418,
+          "date": "2026-12-02",
+          "value": 647.481,
+          "change": 0.4941,
           "changeUnit": "billions of USD",
-          "changePct": 0.3
+          "changePct": 0.08
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-03",
-          "value": 624.1324,
-          "change": 25.0224,
+          "date": "2025-12-10",
+          "value": 625.5239,
+          "change": 22.4512,
           "changeUnit": "billions of USD",
-          "changePct": 4.01
+          "changePct": 3.59
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SMPACBW027SBOG",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/SMPACBW027SBOG"
     },
     {
       "id": "fred-snfacbw027sbog",
       "seriesId": "SNFACBW027SBOG",
       "label": "Loans secured by nonfarm nonresidential properties held by U.S. commercial banks",
-      "value": 1934.2931,
+      "value": 1935.3625,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-09",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-11-25",
-          "value": 1934.0279,
-          "change": 0.2652,
+          "date": "2026-12-02",
+          "value": 1937.1045,
+          "change": -1.742,
           "changeUnit": "billions of USD",
-          "changePct": 0.01
+          "changePct": -0.09
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-03",
-          "value": 1856.2918,
-          "change": 78.0013,
+          "date": "2025-12-10",
+          "value": 1862.5876,
+          "change": 72.7749,
           "changeUnit": "billions of USD",
-          "changePct": 4.2
+          "changePct": 3.91
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SNFACBW027SBOG",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/SNFACBW027SBOG"
     },
     {
       "id": "fred-sublpdrcsn",
@@ -279,8 +271,7 @@
         }
       ],
       "source": "Federal Reserve Board, Senior Loan Officer Opinion Survey on Bank Lending Practices, via FRED (Federal Reserve Bank of St. Louis)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSN",
-      "stale": true
+      "sourceUrl": "https://fred.stlouisfed.org/series/SUBLPDRCSN"
     },
     {
       "id": "fred-sublpdrcsm",
@@ -348,30 +339,30 @@
       "id": "fred-dgs10",
       "seriesId": "DGS10",
       "label": "10-year U.S. Treasury yield (constant maturity)",
-      "value": 4.99,
+      "value": 4.98,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-12-16",
-          "value": 4.9,
-          "change": 0.09,
+          "date": "2026-12-17",
+          "value": 4.99,
+          "change": -0.01,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-12-10",
-          "value": 4.93,
-          "change": 0.06,
+          "date": "2026-12-11",
+          "value": 4.88,
+          "change": 0.1,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-17",
-          "value": 4.16,
-          "change": 0.83,
+          "date": "2025-12-18",
+          "value": 4.12,
+          "change": 0.86,
           "changeUnit": "percentage points"
         }
       ],
@@ -1398,15 +1389,5 @@
       }
     ]
   },
-  "errors": [
-    "FRED DRCRELEXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFACBS&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED DRCRELEXFT100S: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFT100S&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED DRCRELEXFOBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCRELEXFOBS&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED CORCREXFACBS: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORCREXFACBS&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED CREACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CREACBW027SBOG&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED CLDACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLDACBW027SBOG&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED SMPACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SMPACBW027SBOG&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED SNFACBW027SBOG: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SNFACBW027SBOG&cosd=2024-10-12: curl: (22) The requested URL returned error: 403",
-    "FRED SUBLPDRCSN: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SUBLPDRCSN&cosd=2024-10-12: curl: (22) The requested URL returned error: 403"
-  ]
+  "errors": []
 }
