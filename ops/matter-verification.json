@@ -1998,6 +1998,22 @@
      "https://www.loudounnow.com/news/loudoun-supervisors-uphold-deimos-substation-denial/article_fd0365c3-42a5-40ec-afac-1191602d1bac.html"
     ]
    }
+  },
+  "live-529": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/21/3455_n._elston_llc_v._innvantage_group_inc..pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/21/3455_n._elston_llc_v._innvantage_group_inc..pdf"
+   ],
+   "quotes": 32,
+   "confirmedByChecker": 32,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/21/3455_n._elston_llc_v._innvantage_group_inc..pdf"
+    ]
+   }
   }
  }
 }

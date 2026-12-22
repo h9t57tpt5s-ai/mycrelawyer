@@ -17907,6 +17907,48 @@ const RELAW_DATA = {
         { when: "December 11, 2026", label: "STACK Infrastructure submits a filing to the Loudoun County Circuit Court asking it to compel the county to approve its site plan" },
         { when: "December 15, 2026", label: "Board of Supervisors upholds the Planning Commission's denial of the substation application", current: true }
       ]
+    },
+    {
+      id: "live-529",
+      seoTitle: "3455 North Elston Chicago: Warehouse Lease Judgment Affirmed",
+      seoDescription: "Illinois appeals court affirms $209,541.50 judgment for 3455 N. Elston, LLC against InnVantage Group, Inc. on a Chicago warehouse lease; no late fees.",
+      property: {"name": null, "address": "3455 North Elston Avenue", "city": "Chicago", "state": "IL"},
+      addedDate: "2026-12-22",
+      title: "3455 N. Elston, LLC v. InnVantage Group, Inc.: Illinois Appeals Court Affirms Warehouse Lease Judgment and Denial of Late Fees",
+      brief: "An Illinois appeals court affirmed a $209,541.50 judgment for the landlord of a Chicago warehouse against tenant InnVantage Group, Inc. and upheld the trial court's refusal to award $48,100 in late charges as a penalty.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-21",
+      jurisdiction: "Appellate Court of Illinois, First District (appeal from the Circuit Court of Cook County)",
+      state: "IL",
+      amount: "$209,541.50 judgment affirmed; $48,100 in late charges denied",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/21/3455_n._elston_llc_v._innvantage_group_inc..pdf",
+      propertyType: "Industrial",
+      summary: "The Illinois Appellate Court, First District, affirmed a Cook County bench-trial judgment for landlord 3455 N. Elston, LLC on a six-month warehouse lease with InnVantage Group, Inc. The appeals court agreed that the defendants failed to meet their burden on a fraudulent-inducement defense and upheld the trial court's finding that the landlord took reasonable measures to mitigate damages. On the landlord's cross-appeal, it held that the lease's late-charge provision failed as a penalty.",
+      significance: "For these parties, the ruling leaves in place the landlord's $209,541.50 award, with no late charges. The appeals court held that the late-fee provision failed on one factor alone, whether actual damages would be uncertain and difficult to prove, and said the landlord had been made whole. The order was filed under Illinois Supreme Court Rule 23(b) and states that it is not precedential except in limited circumstances.",
+      body: [
+        "On December 21, 2026, the Illinois Appellate Court, First District, affirmed a Cook County judgment for 3455 N. Elston, LLC, the landlord of property at 3455 North Elston Avenue in Chicago, against tenant InnVantage Group, Inc. and two individual guarantors. Justice Cobbs delivered the judgment of the court. The order was filed under Illinois Supreme Court Rule 23(b) and says it is not precedential except in the limited circumstances that rule allows.",
+        "According to the order, the lease ran six months, from February 1, 2024 to July 31, 2024, with total base rent of $135,000, and the defendants tendered $30,000 at the start of the lease. The landlord filed its complaint on April 17, 2024. The defendants filed two affirmative defenses, fraud in the inducement and failure to mitigate damages, and referred to their need to reach the premises by semi-trailer. After a bench trial on June 26, 2025, the trial court, with Judge Maureen O. Hannon presiding, ruled for the landlord on each of its claims except late charges. It calculated $105,000 in base rent still owed and $14,597 in utilities, and later awarded $89,944.47 in fees and costs; the total awarded was $209,541.50. Finding the lease's charge of $100 a day to be a penalty, it declined to award an additional $48,100.",
+        "On appeal, the appeals court agreed that the defendants failed to satisfy their burden of proof on the fraudulent inducement defense and said there was no basis to find justifiable reliance. On mitigation, the defendants pointed to the premises being listed at $12.95 per square foot, above the $9.00 per square foot they paid. The appeals court held that the trial court's finding that the landlord took reasonable measures to mitigate damages was not against the manifest weight of the evidence.",
+        "On the landlord's cross-appeal, the appeals court agreed that the late-charge provision is not a per se penalty, but held that it fails on the question of whether actual damages would be uncertain and difficult to prove. The court said the landlord \"was made whole\" and that anything more would result in a windfall. It affirmed the judgment of the circuit court."
+      ],
+      tags: ["warehouse lease", "late fees", "liquidated damages", "mitigation of damages", "fraudulent inducement"],
+      parties: [
+        { name: "3455 N. Elston, LLC", role: "Landlord / Plaintiff-Appellee / Cross-Appellant" },
+        { name: "InnVantage Group, Inc.", role: "Tenant / Defendant-Appellant / Cross-Appellee" }
+      ],
+      judge: null,
+      amountUsd: 209541.5,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "January 26, 2024", label: "Commercial lease dated between 3455 N. Elston LLC as lessor and InnVantage Group, Inc. as lessee" },
+        { when: "April 17, 2024", label: "Landlord files complaint in the Circuit Court of Cook County" },
+        { when: "June 26, 2025", label: "Bench trial" },
+        { when: "August 28, 2025", label: "Trial court rules for the landlord on each claim except late charges" },
+        { when: "October 27, 2025", label: "Trial court grants the landlord's petition for attorneys' fees and costs" },
+        { when: "December 21, 2026", label: "Appellate Court affirms in an order filed under Rule 23(b)", current: true }
+      ]
     }
   ],
 
