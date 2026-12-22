@@ -76,6 +76,27 @@ Deno.test("state-court match is labeled as state, explains the business-only rul
   assert(!text.includes("Federal civil suit") && !text.includes("Harris County"), text);
 });
 
+Deno.test("a Supreme Court docket is labeled as one, never as a new federal suit, and is claimed only when live", () => {
+  const f = filing(30, { source: "courtlistener_scotus", filing_type: "civil", court_name: "Supreme Court of the United States",
+    docket_number: "26-662", case_name: "NexPoint Real Estate Partners, L.L.C., fka HCRE Partners, L.L.C. v. Highland Capital Management, L.P.",
+    date_filed: "2026-11-20", parties: ["NexPoint Real Estate Partners, L.L.C.", "HCRE Partners, L.L.C.", "Highland Capital Management, L.P."],
+    docket_url: "https://www.courtlistener.com/docket/75152193/x/" });
+  const m = findMatches([entity(1, "Highland Capital Management")], [f]);
+  assert(m.length === 1 && m[0].confidence === "exact" && m[0].matchedParty === "Highland Capital Management, L.P.", JSON.stringify(m));
+  const { text } = buildAlertEmail(m, new Set(["courtlistener", "courtlistener_scotus"]));
+  for (const want of ["-- Supreme Court case", "Supreme Court of the United States, No. 26-662 -- docketed 2026-11-20", "This is not a new lawsuit",
+    "began in a lower court", "Docket: https://www.courtlistener.com/docket/75152193/x/", "Supreme Court dockets between businesses or governments"]) {
+    assert(text.includes(want), `missing: ${want}\n${text}`);
+  }
+  assert(!text.includes("Federal civil suit") && !text.includes("-- filed") && !text.includes("lease-rejection"), text);
+  const app = buildAlertEmail(findMatches([entity(1, "Highland Capital Management")], [{ ...f, docket_number: "26A756" }]), new Set(["courtlistener_scotus"])).text;
+  assert(app.includes("-- Supreme Court application") && !app.includes("-- Supreme Court case"), app);
+  // A federal civil suit keeps its own label and date word, and the Supreme
+  // Court is not claimed as covered until a row from it exists.
+  const civil = buildAlertEmail(findMatches([entity(1, "Highland Capital Management")], [{ ...f, source: "courtlistener", court_name: "District Court, N.D. Texas" }]), new Set(["courtlistener"])).text;
+  assert(civil.includes("Federal civil suit") && civil.includes("-- filed 2026-11-20") && !civil.includes("Supreme Court"), civil);
+});
+
 Deno.test("coverage line never claims a source with no stored rows", () => {
   const none = coverageLine(new Set(["courtlistener"]));
   assert(none.includes("State-court filings are not yet covered") && !none.includes("SEC") && !none.includes("County"), none);

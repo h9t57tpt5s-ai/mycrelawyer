@@ -3,6 +3,7 @@
 //
 //   Chapter 11 petitions   ops/ch11-petitions.json -> chapter-11/<slug>.html, bankruptcy-watch.html
 //   Federal civil lawsuits ops/federal-suits.json  -> federal-cases/<slug>.html, lawsuit-watch.html
+//   Supreme Court dockets  ops/scotus-cases.json   -> their own short list on lawsuit-watch.html (no pages)
 //
 // Search visitors arrive looking for a specific business. Each page carries
 // only what the federal court record shows (parties as captioned, court,
@@ -396,4 +397,43 @@ for (const k of Object.keys(KINDS) as Kind[]) {
     .replace(new RegExp(`<span id="${cfg.marker}-range">[^<]*</span>`), `<span id="${cfg.marker}-range">${earliest ? "since " + esc(fmtDate(earliest)) : ""}</span>`);
   await Deno.writeTextFile(cfg.listPage, updated);
   console.log(`${cfg.dir}: ${keep.size} pages written, ${removed} removed; ${cfg.listPage} lists ${data[k].length}`);
+}
+
+// Supreme Court dockets (2026-12-22). A docket there is a petition or
+// application in a case that began in a lower court, never a new lawsuit, so
+// these rows are kept out of the lawsuit list, its count and the
+// federal-cases/ pages: they get a short list of their own on Federal Lawsuit
+// Watch that says what they are. dateFiled is the day the Court docketed the
+// matter. scripts/ingest_court_filings.py (is_cre_scotus_case) decides which
+// dockets are listed; with none, the block is left out entirely.
+{
+  type ScotusRec = { caseName: string; docketNumber: string; dateFiled: string; docketUrl: string; type: string };
+  const SCOTUS_TYPES = new Set(["Supreme Court case", "Supreme Court application"]);
+  const rows = (await readJson<{ filings: ScotusRec[] }>("ops/scotus-cases.json", { filings: [] })).filings
+    .filter((r) => r.caseName && SCOTUS_TYPES.has(r.type) && /^\d{4}-\d{2}-\d{2}$/.test(r.dateFiled || "") &&
+      /^https:\/\/www\.courtlistener\.com\/docket\/\d+\//.test(r.docketUrl || ""))
+    .sort((a, b) => (b.dateFiled > a.dateFiled ? 1 : b.dateFiled < a.dateFiled ? -1 : a.caseName.localeCompare(b.caseName)));
+  const earliest = rows.map((r) => r.dateFiled).sort()[0];
+  const block = rows.length ? `    <div class="section-head">
+      <div>
+        <div class="eyebrow">At the Supreme Court</div>
+        <h2 style="font-size:clamp(1.3rem,2.1vw,1.7rem);">${rows.length} commercial real estate ${rows.length === 1 ? "matter" : "matters"} docketed at the Supreme Court since ${esc(fmtDate(earliest))}</h2>
+      </div>
+      <p class="text-muted" style="max-width:420px; font-size:13.5px;">These are not new lawsuits. Each is a petition or application asking the Supreme Court of the United States to act in a case that began in a lower court, listed when both sides are businesses or governments. The date is the day the Court docketed it; the docket shows where it stands.</p>
+    </div>
+    <div class="card" style="padding:8px 0; margin-bottom:48px;">
+${rows.map((r) => `<div class="ch11-row" data-ch11-row data-search="${esc((r.caseName + " supreme court of the united states " + r.docketNumber).toLowerCase())}">
+  <div style="min-width:0;">
+    <a class="ch11-name" href="${esc(r.docketUrl)}" target="_blank" rel="noopener noreferrer">${esc(r.caseName)}</a>
+    <div class="ch11-court">${esc(r.type)} · No. ${esc(r.docketNumber)} · docketed ${esc(shortDate(r.dateFiled))}</div>
+  </div>
+  <a href="${esc(r.docketUrl)}" target="_blank" rel="noopener noreferrer" class="ch11-docket">Docket</a>
+</div>`).join("\n")}
+    </div>\n` : "";
+  const listPage = KINDS.suit.listPage;
+  const page = await Deno.readTextFile(listPage);
+  const start = "<!-- scotus:list:start -->", end = "<!-- scotus:list:end -->";
+  if (!page.includes(start) || !page.includes(end)) throw new Error(`${listPage} is missing the scotus:list markers`);
+  await Deno.writeTextFile(listPage, page.replace(new RegExp(`${start}[\\s\\S]*?${end}`), () => `${start}\n${block}${end}`));
+  console.log(`${listPage}: ${rows.length} Supreme Court docket(s) listed`);
 }

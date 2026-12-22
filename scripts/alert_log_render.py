@@ -12,12 +12,14 @@ import re
 
 SOURCE_LABELS = {
     "courtlistener": "Federal courts (every Chapter 11 petition; civil suits naming a saved entity)",
+    "courtlistener_scotus": "Supreme Court of the United States (dockets between businesses or governments naming a saved entity)",
     "sec_edgar": "SEC Form 8-K, Items 1.03, 2.04 and 3.01",
     "hillsborough_fl": "Hillsborough County, Florida (commercial case types)",
     "harris_jp_tx": "Harris County, Texas justice courts (commercial evictions)",
 }
 RUN_SOURCE_LABELS = {
     "courtlistener": "Federal",
+    "courtlistener_scotus": "Supreme Court",
     "sec_edgar": "SEC",
     "Hillsborough FL": "Hillsborough",
     "Harris County TX justice courts": "Harris JP",

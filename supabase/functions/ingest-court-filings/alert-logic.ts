@@ -23,6 +23,12 @@ export const STATE_SOURCE_NAMES: Record<string, string> = {
   hillsborough_fl: "Hillsborough County, Florida civil courts",
   harris_jp_tx: "Harris County, Texas justice courts",
 };
+// Supreme Court dockets arrive under their own source (set in
+// scripts/ingest_court_filings.py), so one can never be labeled a new federal
+// lawsuit: each is a petition or application in a case that began in a lower
+// court, and its date is the day the Court docketed it. The stored parties
+// are the two captioned sides only, both businesses or governments.
+export const SCOTUS_SOURCE = "courtlistener_scotus";
 export type Entity = { id: number; user_id: string; entity_name: string; entity_type: string };
 export type NewMatch = { entity: Entity; filing: StoredFiling; confidence: MatchConfidence; matchedParty: string };
 
@@ -49,6 +55,8 @@ const KIND_LABEL: Record<string, string> = {
 };
 
 function kindLabel(f: StoredFiling): string {
+  // "26A756" is an application (more time to file, a stay); "26-662" is a case on the Court's docket.
+  if (f.source === SCOTUS_SOURCE) return /^\d{2}A\d+$/.test(f.docket_number ?? "") ? "Supreme Court application" : "Supreme Court case";
   if (f.filing_type === "civil" && Object.hasOwn(STATE_SOURCE_NAMES, f.source)) return "State court civil filing";
   return KIND_LABEL[f.filing_type] ?? "Filing";
 }
@@ -56,6 +64,7 @@ function kindLabel(f: StoredFiling): string {
 function describeFiling(m: NewMatch): string[] {
   const isSec = m.filing.filing_type === "sec_8k";
   const isState = Object.hasOwn(STATE_SOURCE_NAMES, m.filing.source);
+  const isScotus = m.filing.source === SCOTUS_SOURCE;
   const confidence = m.confidence === "exact"
     ? `Match confidence: High -- the name "${m.matchedParty}" matches your saved name once corporate suffixes are ignored.`
     : `Match confidence: Possible -- your saved name is the leading part of "${m.matchedParty}". Confirm this is the same entity before relying on it.`;
@@ -64,7 +73,8 @@ function describeFiling(m: NewMatch): string[] {
     `${m.filing.case_name}`,
     isSec
       ? `${m.filing.docket_number ?? ""} -- filed ${m.filing.date_filed}`
-      : `${m.filing.court_name ?? ""}${m.filing.docket_number ? `, No. ${m.filing.docket_number}` : ""} -- filed ${m.filing.date_filed}`,
+      : `${m.filing.court_name ?? ""}${m.filing.docket_number ? `, No. ${m.filing.docket_number}` : ""} -- ${isScotus ? "docketed" : "filed"} ${m.filing.date_filed}`,
+    isScotus ? "This is not a new lawsuit. It is a petition or application at the Supreme Court of the United States in a case that began in a lower court, and the date is the day the Court docketed it. Only the first-named party on each side is checked, and only when both sides are businesses or governments." : null,
     isSec ? "An 8-K item names the type of event, not its cause. Item 2.04 also covers a company redeeming its own notes early, and Item 3.01 also covers a voluntary transfer between exchanges. Read the filing before drawing a conclusion." : null,
     confidence,
     isState ? "Only business parties are recorded from state-court files, so an individual co-party will not appear here. The clerk's site has no direct link to a case; search it by the case number above." : null,
@@ -77,6 +87,7 @@ function describeFiling(m: NewMatch): string[] {
 // line must never claim a source that is not actually producing data.
 export function coverageLine(liveSources: Set<string>): string {
   const parts = ["all new Chapter 11 petitions nationwide", "federal civil suits naming your saved entities"];
+  if (liveSources.has(SCOTUS_SOURCE)) parts.push("Supreme Court dockets between businesses or governments where a saved entity is the first-named party on either side");
   if (liveSources.has("sec_edgar")) parts.push("SEC Form 8-K filings under Items 1.03, 2.04 and 3.01");
   const states = Object.keys(STATE_SOURCE_NAMES).filter((s) => liveSources.has(s)).map((s) => STATE_SOURCE_NAMES[s]);
   const list = parts.length === 2 ? parts.join(" and ") : `${parts.slice(0, -1).join(", ")}, and ${parts[parts.length - 1]}`;

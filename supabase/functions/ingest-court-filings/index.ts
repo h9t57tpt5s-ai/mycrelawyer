@@ -30,6 +30,9 @@ const OPS_ALERT_EMAIL = Deno.env.get("OPS_ALERT_EMAIL") || "jeffnovel@icloud.com
 // 11 petitions and SEC Item 1.03 rows).
 const SOURCES: Record<string, { types: string[]; urlPrefix: string }> = {
   courtlistener: { types: ["bankruptcy_ch11", "civil"], urlPrefix: "https://www.courtlistener.com/docket/" },
+  // Supreme Court dockets (alert-logic.ts SCOTUS_SOURCE): stored as "civil"
+  // like the state sources, labeled by source, never publicly readable.
+  courtlistener_scotus: { types: ["civil"], urlPrefix: "https://www.courtlistener.com/docket/" },
   sec_edgar: { types: ["sec_8k"], urlPrefix: "https://www.sec.gov/Archives/edgar/data/" },
   hillsborough_fl: { types: ["civil"], urlPrefix: "https://hover.hillsclerk.com/" },
   harris_jp_tx: { types: ["civil"], urlPrefix: "https://jpwebsite.harriscountytx.gov/" },

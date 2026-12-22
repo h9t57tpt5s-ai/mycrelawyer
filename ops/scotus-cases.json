@@ -1,0 +1,37 @@
+{
+ "updatedAt": "2026-12-22T16:21:01+00:00",
+ "about": "Cases and applications docketed at the Supreme Court of the United States in the last year where both captioned sides are businesses or governments and a party's name indicates a commercial real estate business, from the Court's docket via CourtListener; is_cre_scotus_case in scripts/ingest_court_filings.py decides which. dateFiled is the day the Court docketed the matter. None is a new lawsuit: each is a petition or application in a case that began in a lower court. Kept apart from ops/federal-suits.json on purpose. Builds the Supreme Court list on lawsuit-watch.html (scripts/build_record_pages.ts).",
+ "lastPull": null,
+ "filings": [
+  {
+   "caseName": "NexPoint Real Estate Partners, L.L.C., fka HCRE Partners, L.L.C. v. Highland Capital Management, L.P.",
+   "court": "Supreme Court of the United States",
+   "courtId": "scotus",
+   "docketNumber": "26-662",
+   "dateFiled": "2026-11-20",
+   "docketUrl": "https://www.courtlistener.com/docket/75152193/nexpoint-real-estate-partners-llc-fka-hcre-partners-llc-v/",
+   "docketId": 75152193,
+   "type": "Supreme Court case"
+  },
+  {
+   "caseName": "Rubicon Real Estate Holdings, LLC, et al., Petitioners v. City of Pontiac, Michigan, et al.",
+   "court": "Supreme Court of the United States",
+   "courtId": "scotus",
+   "docketNumber": "26-359",
+   "dateFiled": "2026-09-16",
+   "docketUrl": "https://www.courtlistener.com/docket/75104335/rubicon-real-estate-holdings-llc-et-al-petitioners-v-city-of-pontiac/",
+   "docketId": 75104335,
+   "type": "Supreme Court case"
+  },
+  {
+   "caseName": "Indian Harbor Insurance Company, et al., Petitioners v. One Lakeside Plaza, L.L.C.",
+   "court": "Supreme Court of the United States",
+   "courtId": "scotus",
+   "docketNumber": "26-53",
+   "dateFiled": "2026-07-13",
+   "docketUrl": "https://www.courtlistener.com/docket/75102706/indian-harbor-insurance-company-et-al-petitioners-v-one-lakeside-plaza/",
+   "docketId": 75102706,
+   "type": "Supreme Court case"
+  }
+ ]
+}

@@ -55,6 +55,7 @@ RUNS = pathlib.Path("ops/alert-runs.json")
 FRESH = pathlib.Path("ops/fresh-filings.json")
 PETITIONS = pathlib.Path("ops/ch11-petitions.json")
 SUITS = pathlib.Path("ops/federal-suits.json")
+SCOTUS_CASES = pathlib.Path("ops/scotus-cases.json")
 MAX_SUIT_PAGES = 12
 PETITION_DAYS_KEPT = 365
 # Which Chapter 11 debtors are shown PUBLICLY (Chapter 11 Watch, the
@@ -241,16 +242,19 @@ def pull_chapter_11(cl, date_from, date_to, max_pages=MAX_CH11_PAGES):
     return filings, expected
 
 
+# Caption words the Federal Lawsuit Watch and Supreme Court searches ask for.
+# Narrower than the full name test (no bare "property", "land" or
+# "development", which mostly match insurers and agencies) so a day's results
+# stay at a few pages; is_cre_suit and is_cre_scotus_case still decide.
+SUIT_NAME_WORDS = ("realty OR properties OR \"real estate\" OR reit OR apartments OR hotel OR hotels OR motel "
+                   "OR plaza OR tower OR towers OR developers OR lodging OR mall OR \"shopping center\" "
+                   "OR \"office park\" OR \"business park\" OR \"industrial park\" OR \"self storage\" OR \"executive center\"")
+
+
 def pull_property_suits(cl, date_from, date_to, max_pages=MAX_SUIT_PAGES):
     """New federal civil cases naming a real estate business, or filed as a
     real property case. Only cases that pass is_cre_suit are kept."""
-    # Narrower than the full name test (no bare "property", "land" or
-    # "development", which mostly match insurers and agencies) so a day's
-    # results stay at a few pages; is_cre_suit still decides.
-    words = ("realty OR properties OR \"real estate\" OR reit OR apartments OR hotel OR hotels OR motel "
-             "OR plaza OR tower OR towers OR developers OR lodging OR mall OR \"shopping center\" "
-             "OR \"office park\" OR \"business park\" OR \"industrial park\" OR \"self storage\" OR \"executive center\"")
-    query = (f"(caseName:({words}) OR suitNature:\"Real Property\" OR suitNature:\"Rent Lease\" OR suitNature:\"Torts to Land\") "
+    query = (f"(caseName:({SUIT_NAME_WORDS}) OR suitNature:\"Real Property\" OR suitNature:\"Rent Lease\" OR suitNature:\"Torts to Land\") "
              f"AND dateFiled:[{date_from} TO {date_to}] AND NOT chapter:*")
     rows, seen, page = [], 0, cl.search(query)
     for _ in range(max_pages):
@@ -292,8 +296,11 @@ def pull_entity(cl, entity_name, date_from, date_to):
     page = cl.search(f'party:"{phrase}" AND dateFiled:[{date_from} TO {date_to}]')
     out = []
     for r in page.get("results", []):
-        kind = "bankruptcy_ch11" if str(r.get("chapter")) == "11" else "civil"
-        f = to_filing(r, kind, date_from, date_to)
+        if r.get("court_id") == SCOTUS:
+            f = to_scotus_filing(r, date_from, date_to)
+        else:
+            kind = "bankruptcy_ch11" if str(r.get("chapter")) == "11" else "civil"
+            f = to_filing(r, kind, date_from, date_to)
         if f:
             out.append(f)
     return out
@@ -457,7 +464,12 @@ def is_cre_suit(case_name, suit_nature="", court_id=""):
         return False
     if NOT_CRE_NOS.search(suit_nature or "") or re.match(r"\s*in (re|the matter)\b", case_name, re.I):
         return False
-    sides = caption_sides(case_name)
+    return is_cre_caption(caption_sides(case_name), suit_nature)
+
+
+def is_cre_caption(sides, suit_nature=""):
+    """The commercial real estate test on a caption's two sides, shared by
+    Federal Lawsuit Watch and the Supreme Court list."""
     if not sides or not all(is_org(x) for x in sides) or any(NOT_CRE_PARTY.search(x) for x in sides):
         return False
     if any(re.fullmatch(r"(?:[A-Z]\.){2,4}", x.replace(" ", "")) for x in sides):  # initials stand for a person
@@ -467,6 +479,154 @@ def is_cre_suit(case_name, suit_nature="", court_id=""):
     if any(is_cre_side(x) for x in sides):
         return True
     return bool(REAL_PROPERTY_NOS.search(suit_nature or "")) and all(is_business_name(x) for x in sides)
+
+
+# --- Supreme Court of the United States --------------------------------------
+# CourtListener's search returns Supreme Court dockets from 2026-12-23. They
+# are added here on purpose, with their own handling; FEDERAL_COURT above
+# still drops them from everything labeled a new federal lawsuit.
+#
+# Checked against real records on 2026-12-22 (CourtListener's public search,
+# and No. 26-662, 26-359 and 26-53 on supremecourt.gov):
+#  - dateFiled is the day the Court DOCKETED the matter, not the day a lawsuit
+#    began. Every docket is a petition or application in a case that started
+#    in a lower court, so nothing here is ever called a new lawsuit.
+#  - "26-662" is a case on the Court's docket (a petition for certiorari, an
+#    appeal); "26A756" is an application (more time to file, a stay). The same
+#    dispute can have one of each. Other docket types are left out.
+#  - Captions carry role words ("X, et al., Petitioners v. Y").
+#  - The party list includes friend-of-the-court filers and individuals, so it
+#    is never read. Only the two captioned sides are used, and only when both
+#    are businesses or governments: individuals' names are never stored.
+#  - Filings carry a null id (a "uid" instead); only docket fields are read.
+SCOTUS = "scotus"
+SCOTUS_SOURCE = "courtlistener_scotus"  # must match SOURCES in the ingest-court-filings function
+SCOTUS_COURT_NAME = "Supreme Court of the United States"  # js/filing-matches.js labels by this name
+SCOTUS_NUMBER = re.compile(r"\d{2}-\d{1,5}|\d{2}A\d{1,5}")
+# About three such dockets a month match the caption words, so one request
+# covers four months: a skipped run or a docket indexed late is still caught.
+SCOTUS_LOOKBACK_DAYS = 120
+MAX_SCOTUS_PAGES = 2
+SCOTUS_ROLE = re.compile(r",?\s*\b(petitioners?|respondents?|applicants?|appellants?|appellees?|movants?|plaintiffs?|"
+                         r"defendants?)\s*$", re.I)
+SCOTUS_ALIAS = re.compile(r",?\s+(?:f/?k/?a|n/?k/?a|d/?b/?a|a/?k/?a|formerly known as|now known as|doing business as)\s+", re.I)
+# A side that names an office holder ("Jane Roe, Commissioner, Department of
+# Real Estate") passes the government test on the agency's name but is a
+# person, so any such title takes the docket out.
+SCOTUS_OFFICIAL = re.compile(r"\b(commissioner|secretary|director|attorney general|governor|mayor|warden|superintendent|"
+                             r"administrator|judge|justice|clerk|sheriff|treasurer|comptroller|assessor|"
+                             r"(official|individual) capacity)\b", re.I)
+SCOTUS_RESIDENTIAL = re.compile(r"homeowners?|owners'? association|condominiums?|residential|tenants'? (association|union)|"
+                                r"mobile home|manufactured home", re.I)
+
+
+def scotus_kind(docket_number):
+    return "Supreme Court application" if "A" in docket_number else "Supreme Court case"
+
+
+def scotus_sides(case_name):
+    """The two sides of a Supreme Court caption without role words or "et al."."""
+    parts = re.split(r"\s+v(?:s)?\.?\s+", case_name or "", maxsplit=1, flags=re.I)
+    if len(parts) != 2:
+        return None
+    sides = []
+    for part in parts:
+        side = SCOTUS_ROLE.sub("", part.strip(" ,;"))
+        side = re.sub(r",?\s+et\.?\s*(al|ux|vir)\.?$", "", side.strip(" ,;"), flags=re.I)
+        sides.append(side.strip(" ,;"))
+    return tuple(sides)
+
+
+def scotus_business_sides(case_name):
+    """Both sides when each is a business or a government and neither names a
+    person, an office holder or a residential body; otherwise None."""
+    sides = scotus_sides(case_name)
+    if not sides or not all(is_org(x) for x in sides):
+        return None
+    if any(SCOTUS_OFFICIAL.search(x) or SCOTUS_RESIDENTIAL.search(x) or NOT_A_BUSINESS.search(x) for x in sides):
+        return None
+    if any(re.fullmatch(r"(?:[A-Z]\.){2,4}", x.replace(" ", "")) for x in sides):  # initials stand for a person
+        return None
+    return sides
+
+
+def is_cre_scotus_case(case_name):
+    """Supreme Court docket shown publicly: the Federal Lawsuit Watch caption
+    test (the Court's dockets carry no nature of suit)."""
+    sides = scotus_business_sides(case_name)
+    return bool(sides) and is_cre_caption(sides)
+
+
+def scotus_record(result, date_from, date_to):
+    """The docket fields of one Supreme Court search result, or None when it
+    is not a well-formed Supreme Court case or application docket."""
+    name = re.sub(r"\s+", " ", (result.get("caseName") or "")).strip()
+    date_filed, path = result.get("dateFiled") or "", result.get("docket_absolute_url") or ""
+    number, docket_id = (result.get("docketNumber") or "").strip(), result.get("docket_id")
+    if result.get("court_id") != SCOTUS or not isinstance(docket_id, int) or isinstance(docket_id, bool):
+        return None
+    if not (date_from <= date_filed <= date_to) or not path.startswith("/docket/") or not name:
+        return None
+    if not SCOTUS_NUMBER.fullmatch(number):
+        return None
+    return {"caseName": name, "court": SCOTUS_COURT_NAME, "courtId": SCOTUS, "docketNumber": number,
+            "dateFiled": date_filed, "docketUrl": CL_SITE + path, "docketId": docket_id, "type": scotus_kind(number)}
+
+
+def to_scotus_filing(result, date_from, date_to):
+    """A Supreme Court docket for private saved-party matching, or None. Kept
+    only when both captioned sides are businesses or governments; the stored
+    parties are those two sides (and a stated former or trade name), never
+    the docket's party list."""
+    rec = scotus_record(result, date_from, date_to)
+    sides = scotus_business_sides(rec["caseName"]) if rec else None
+    if not sides:
+        return None
+    parties = []
+    for side in sides:
+        for name in SCOTUS_ALIAS.split(side):
+            name = name.strip(" ,;")
+            if name and name not in parties and is_org(name):
+                parties.append(name)
+    return {
+        "source": SCOTUS_SOURCE,
+        "source_docket_id": rec["docketId"],
+        "filing_type": "civil",  # the table's types are fixed; the source is what labels it
+        "court_id": SCOTUS,
+        "court_name": SCOTUS_COURT_NAME,
+        "docket_number": rec["docketNumber"],
+        "case_name": rec["caseName"],
+        "date_filed": rec["dateFiled"],  # the day the Court docketed it
+        "parties": parties,
+        "docket_url": rec["docketUrl"],
+    }
+
+
+def pull_scotus_cases(cl, today, max_pages=MAX_SCOTUS_PAGES):
+    """Commercial real estate dockets at the Supreme Court (public list on
+    Federal Lawsuit Watch, under its own heading). Returns the rows and a
+    count of what the search sent back, so a change in CourtListener's
+    record format shows up as "returned many, well formed none"."""
+    date_from, date_to = (today - dt.timedelta(days=SCOTUS_LOOKBACK_DAYS)).isoformat(), today.isoformat()
+    query = f"court_id:{SCOTUS} AND caseName:({SUIT_NAME_WORDS}) AND dateFiled:[{date_from} TO {date_to}]"
+    rows, pull = [], {"window": [date_from, date_to], "returned": 0, "wellFormed": 0, "kept": 0}
+    page = cl.search(query)
+    for _ in range(max_pages):
+        for r in page.get("results", []):
+            pull["returned"] += 1
+            rec = scotus_record(r, date_from, date_to)
+            if not rec:
+                continue
+            pull["wellFormed"] += 1
+            if is_cre_scotus_case(rec["caseName"]):
+                rows.append(rec)
+        if not page.get("next"):
+            break
+        page = cl.get(page["next"])
+    else:
+        print(f"Supreme Court: stopped at {max_pages} pages; window may be incomplete.", file=sys.stderr)
+    pull["kept"] = len(rows)
+    return rows, pull
 
 
 def slugify(text):
@@ -691,6 +851,21 @@ def main():
     except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as err:
         run["errors"].append(f"Federal suits pull failed: {type(err).__name__}: {err}")
         print(f"::warning::Federal suits pull failed: {err}")
+    # Supreme Court dockets in commercial real estate cases (public list; the
+    # saved-party search above already handles them for private alerts).
+    try:
+        scotus, pull = pull_scotus_cases(cl, today)
+        SCOTUS_ROWS.extend(scotus)
+        SCOTUS_PULL.update(pull)
+        print(f"Supreme Court: kept {pull['kept']} of {pull['wellFormed']} well-formed dockets ({pull['returned']} returned)")
+        if pull["returned"] and not pull["wellFormed"]:
+            run["errors"].append("Supreme Court pull returned dockets but none in the expected format")
+            print("::warning::Supreme Court dockets came back but none in the expected format; check scotus_record.")
+    except BudgetExhausted:
+        print("Request budget used up before the Supreme Court pull; it runs again next time.")
+    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as err:
+        run["errors"].append(f"Supreme Court pull failed: {type(err).__name__}: {err}")
+        print(f"::warning::Supreme Court pull failed: {err}")
     # Fresh court events for the research routine (Jeff, 2026-09-26: "the
     # content needs to be fresh with information from daily events being
     # added daily"). The routine cannot reach court sites from its cloud
@@ -783,6 +958,8 @@ def main():
 
 FRESH_ROWS = []
 SUIT_ROWS = []
+SCOTUS_ROWS = []
+SCOTUS_PULL = {}
 
 
 def write_fresh():
@@ -816,6 +993,24 @@ def write_fresh():
     rows = sorted(merged.values(), key=lambda r: (r["dateFiled"], r["caseName"]), reverse=True)
     SUITS.write_text(json.dumps({"updatedAt": stamp, "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).", "filings": rows}, indent=1) + "\n")
     print(f"{SUITS}: {len(rows)} case(s) since {cutoff}")
+    # Supreme Court dockets: their own file, so nothing that counts or lists
+    # "new federal lawsuits" from ops/federal-suits.json ever includes them.
+    # The current test is re-applied, so tightening it removes rows too.
+    old = json.loads(SCOTUS_CASES.read_text()) if SCOTUS_CASES.exists() else {}
+    merged = {r["docketUrl"]: r for r in old.get("filings", []) + SCOTUS_ROWS
+              if r.get("dateFiled", "") >= cutoff and is_cre_scotus_case(r.get("caseName", ""))}
+    rows = sorted(merged.values(), key=lambda r: (r["dateFiled"], r["caseName"]), reverse=True)
+    SCOTUS_CASES.write_text(json.dumps({"updatedAt": stamp, "about": SCOTUS_ABOUT, "lastPull": SCOTUS_PULL or old.get("lastPull"),
+                                        "filings": rows}, indent=1) + "\n")
+    print(f"{SCOTUS_CASES}: {len(rows)} docket(s) since {cutoff}")
+
+
+SCOTUS_ABOUT = ("Cases and applications docketed at the Supreme Court of the United States in the last year where both captioned "
+                "sides are businesses or governments and a party's name indicates a commercial real estate business, from the "
+                "Court's docket via CourtListener; is_cre_scotus_case in scripts/ingest_court_filings.py decides which. "
+                "dateFiled is the day the Court docketed the matter. None is a new lawsuit: each is a petition or application "
+                "in a case that began in a lower court. Kept apart from ops/federal-suits.json on purpose. Builds the Supreme "
+                "Court list on lawsuit-watch.html (scripts/build_record_pages.ts).")
 
 
 def write_audit(function_url, anon_key, secret):
