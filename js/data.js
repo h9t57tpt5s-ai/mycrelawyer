@@ -17949,6 +17949,48 @@ const RELAW_DATA = {
         { when: "October 27, 2025", label: "Trial court grants the landlord's petition for attorneys' fees and costs" },
         { when: "December 21, 2026", label: "Appellate Court affirms in an order filed under Rule 23(b)", current: true }
       ]
+    },
+    {
+      id: "live-530",
+      seoTitle: "Port of New Orleans Wharf Lease: Coastal Cargo Appeal Ruling",
+      seoDescription: "Louisiana appeals court upholds Coastal Cargo's $3,249,421.00 lost-profits award and raises the Port's Harmony Street Wharf award to $3,685,000.00.",
+      property: {"name": "Harmony Street Wharf", "address": null, "city": "New Orleans", "state": "LA"},
+      addedDate: "2026-12-22",
+      title: "Coastal Cargo Company, LLC v. Board of Commissioners of the Port of New Orleans: Appeals Court Affirms Lessee's Damages Award, Holds Lessee Fully at Fault for Wharf Collapse",
+      brief: "Appeals court affirmed Coastal Cargo's $3,249,421.00 award for the Port's breach of a most favored nations lease clause, but held Coastal 100% at fault for the Harmony Street Wharf collapse and raised the Port's award to $3,685,000.00.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-21",
+      jurisdiction: "Louisiana Court of Appeal, Fourth Circuit",
+      state: "LA",
+      amount: "$3,685,000.00 award to the Port; $3,249,421.00 award to Coastal",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/21/coastal_cargo_company_l.l.c._v._board_of_commissioner_of_the_port_of_new.pdf",
+      propertyType: "Industrial",
+      summary: "The Louisiana Fourth Circuit ruled on cross-appeals from a November 4, 2025 trial judgment in a wharf-lease dispute between Coastal Cargo Company, LLC and the Board of Commissioners of the Port of New Orleans. It affirmed the trial court's rejection of Coastal's lease-extension claim and the $3,249,421.00 damages award to Coastal for the Port's breach of the MFN clause. It rejected Coastal's challenges to the Port's collapse damages. It also found the trial court's assignment of 50% fault to the Port manifestly erroneous, held Coastal 100% at fault, and amended the Port's award to $3,685,000.00.",
+      significance: "For these parties, the ruling keeps Coastal's award for the Port's failure to match the minimum annual rent guarantee reduction given to Ports America, and it increases the Port's recovery for the wharf collapse. The court read this lease's MFN clause as applying to financial terms, not to the duration of the lease period. It also held that the lease's 20% penalty was properly assessed against Coastal.",
+      body: [
+        "The Louisiana Court of Appeal, Fourth Circuit, decided the appeal on December 21, 2026. The case is a lease dispute between Coastal Cargo Company, LLC, the lessee, and the Board of Commissioners of the Port of New Orleans, the lessor, over Coastal's lease of the Seventh Street Wharf, the Louisiana Avenue Wharf and the Harmony Street Wharf along the Mississippi River. The 2017 Lease was set to expire on March 31, 2022, and after it expired Coastal remained as lessee on a month-to-month basis. Coastal filed a petition against the Port, arguing that under the lease's most favored nations (MFN) clause it is entitled to the same lease extension to 2031 and the same minimum annual rent guarantee (MARG) adjustment granted to another lessee, Ports America Louisiana, LLC. The Port filed a reconventional demand for damages from the partial collapse of the Harmony Street Wharf on May 13, 2022. It alleges that the collapse resulted from Coastal negligently overloading the deck with lead ingots beyond the stated load limit.",
+        "The Civil District Court for Orleans Parish rendered judgment on November 4, 2025. The trial court denied Coastal's claim over the lease extension and awarded Coastal $3,249,421.00 on its MARG claim. After assessing the Port with 50% fault for the collapse, it awarded the Port $1,842,000.00. Both sides appealed.",
+        "On Coastal's appeal, the appeals court affirmed the denial of the extension claim, stating that the MFN clause applies to financial terms, not to the duration of the lease period. It held that the lease's 20% penalty was properly assessed against Coastal. It found no abuse of the trial court's discretion in determining the award of property damages. It also found no merit in Coastal's argument that a remaining letters-of-credit balance of $584,240.75 should be applied to the Port's net award, noting the trial court's explanation that the balance was considered and incorporated into the judgment.",
+        "On the Port's appeal, the court left Coastal's $3,249,421.00 award in place, stating that it could not conclude the trial court's finding was manifestly erroneous. It held that the trial court's assessment of 50% fault to the Port was manifestly erroneous and that 100% of the fault must rest with Coastal. It vacated the portion of the judgment awarding the Port half of the collapse damages and amended the judgment to award the Port 100% of those damages, a total of $3,685,000.00. As amended, it affirmed. Judge Karen K. Herman wrote the opinion."
+      ],
+      tags: ["wharf lease", "most favored nations clause", "comparative fault", "port of new orleans", "louisiana"],
+      parties: [
+        { name: "Coastal Cargo Company, LLC", role: "Lessee / Plaintiff; Appellant" },
+        { name: "Board of Commissioners of the Port of New Orleans", role: "Lessor / Defendant; Appellant" },
+        { name: "Ports America Louisiana, LLC", role: "Another Port lessee (not a party)" }
+      ],
+      judge: "Karen K. Herman",
+      amountUsd: 3685000,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "May 13, 2022", label: "Partial collapse of the Harmony Street Wharf" },
+        { when: "March 22, 2023", label: "Coastal files its petition against the Port" },
+        { when: "November 4, 2025", label: "Trial court judgment: $3,249,421.00 to Coastal; $1,842,000.00 to the Port after assessing the Port with 50% fault" },
+        { when: "December 29, 2025", label: "Trial court grants Coastal's motion for partial new trial to award legal interest" },
+        { when: "December 21, 2026", label: "Fourth Circuit affirms in part, vacates in part and amends the Port's award to $3,685,000.00", current: true }
+      ]
     }
   ],
 

@@ -2014,6 +2014,22 @@
      "https://storage.courtlistener.com/pdf/2026/12/21/3455_n._elston_llc_v._innvantage_group_inc..pdf"
     ]
    }
+  },
+  "live-530": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/21/coastal_cargo_company_l.l.c._v._board_of_commissioner_of_the_port_of_new.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/21/coastal_cargo_company_l.l.c._v._board_of_commissioner_of_the_port_of_new.pdf"
+   ],
+   "quotes": 28,
+   "confirmedByChecker": 28,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/21/coastal_cargo_company_l.l.c._v._board_of_commissioner_of_the_port_of_new.pdf"
+    ]
+   }
   }
  }
 }
