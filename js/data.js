@@ -17991,6 +17991,47 @@ const RELAW_DATA = {
         { when: "December 29, 2025", label: "Trial court grants Coastal's motion for partial new trial to award legal interest" },
         { when: "December 21, 2026", label: "Fourth Circuit affirms in part, vacates in part and amends the Port's award to $3,685,000.00", current: true }
       ]
+    },
+    {
+      id: "live-531",
+      seoTitle: "Cardone Capital Class Action: Summary Judgment for Grant Cardone",
+      seoDescription: "A federal judge granted Grant Cardone, Cardone Capital and two multifamily funds summary judgment in an investor class action over a 15% IRR target.",
+      addedDate: "2026-12-22",
+      title: "Cardone Capital Securities Class Action: Court Grants Summary Judgment to Grant Cardone, Cardone Capital and Two Funds",
+      brief: "A federal judge granted summary judgment to Grant Cardone, Cardone Capital and two of its funds. The court found the investor class had not shown a loss and that the 15% IRR target was not materially false or misleading.",
+      category: "reit-securities",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "U.S. District Court, Central District of California",
+      state: "CA",
+      amount: "Rescission of fund investments (no class-wide dollar figure stated)",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/recap/gov.uscourts.cacd.795161/gov.uscourts.cacd.795161.332.0.pdf",
+      docketUrl: "https://www.courtlistener.com/docket/18446228/cardone-capital-securities-class-action/",
+      docketLabel: "CourtListener docket",
+      propertyType: "Multifamily",
+      summary: "On December 18, 2026, Judge John F. Walter of the U.S. District Court for the Central District of California granted the defendants' motion for summary judgment and denied the lead plaintiff's own motion. The class is made up of investors in Cardone Equity Fund V and Fund VI. The court held that the plaintiff had not shown that she or other class members suffered a loss, since it was undisputed that the funds' assets are worth more than the amounts invested. The parties must lodge a joint proposed judgment on or before December 30, 2026.",
+      significance: "For investors in Cardone Capital's Fund V and Fund VI, the order grants the defendants summary judgment on all of the plaintiff's claims, though the parties still have to submit a proposed judgment. The court said the class seeks rescission, which would require tendering investments whose current value exceeds the amounts invested, and it called the plaintiff's argument about possible future losses speculation.",
+      body: [
+        "Judge John F. Walter of the U.S. District Court for the Central District of California on December 18, 2026 granted summary judgment to Cardone Capital, LLC, its founder Grant Cardone, Cardone Equity Fund V, LLC and Cardone Equity Fund VI, LLC. He denied the lead plaintiff's own motion for summary judgment. Both funds made offerings under Regulation A of the Securities Act. According to the order, Fund V raised approximately $50 million from over 2,200 investors, and Fund VI raised approximately $29 million from over 1,300 investors. More than 850 investors, representing 45.6 percent of the capital invested in the funds, opted out of the class.",
+        "The plaintiff argued that the defendants' target of a fifteen percent internal rate of return for the funds was materially false or misleading. Her primary support was the SEC's July 30, 2018 comment letter asking that the target be removed from Fund V's offering circular. She also argued that an Instagram post about who is responsible for the funds' debt was false because Cardone does not personally pay the funds' debt. On loss, she argued that the funds' performance to date is irrelevant and that class members \"may\" someday suffer a loss. The defendants argued that she could not establish that any class member suffered a loss.",
+        "The court concluded that the defendants are entitled to summary judgment on all of the plaintiff's claims based on her failure to demonstrate a loss. It said it was undisputed that the current value of the funds' assets exceeds the amounts invested, and that Fund V and Fund VI have paid annual cash distributions averaging 5.9% and 4.6%, respectively. It also concluded that the plaintiff had failed to demonstrate Article III standing. Separately, the court said there is no evidence that a fifteen percent IRR was not the defendants' actual target, that competing calculations do not support a finding of falsity, and that the plaintiff had not presented evidence from which a reasonable jury could find that omitting the SEC letter made the challenged communications materially misleading. On the Instagram post, the court said no reasonable investor would have interpreted it in the manner the plaintiff suggested.",
+        "The court said its rulings are based not on a reconsideration of the sufficiency of the pleadings but on the absence of evidence sufficient to establish a genuine issue of material fact requiring a trial. It ordered the parties to lodge a joint proposed judgment on or before December 30, 2026."
+      ],
+      tags: ["securities class action", "summary judgment", "multifamily", "regulation a", "cardone capital"],
+      parties: [
+        { name: "Cardone Capital, LLC", role: "Defendant" },
+        { name: "Cardone Equity Fund V, LLC", role: "Defendant" },
+        { name: "Cardone Equity Fund VI, LLC", role: "Defendant" }
+      ],
+      judge: "John F. Walter",
+      amountUsd: null,
+      timeline: [
+        { when: "July 14, 2026", label: "Class opt-out period ends; more than 850 investors opt out" },
+        { when: "October 19, 2026", label: "Defendants move for summary judgment" },
+        { when: "October 20, 2026", label: "Lead plaintiff moves for summary judgment" },
+        { when: "December 18, 2026", label: "Court grants the defendants' motion and denies the plaintiff's motion; joint proposed judgment due on or before December 30, 2026", current: true }
+      ]
     }
   ],
 
