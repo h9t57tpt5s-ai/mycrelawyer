@@ -1946,6 +1946,24 @@
      "https://www.mpamag.com/us/news/general/shareholder-sues-arbor-realty-over-alleged-billion-dollar-loan-crisis/601643"
     ]
    }
+  },
+  "live-526": {
+   "verifiedOn": "2026-12-22",
+   "sourceUrl": "https://dailyreporter.com/2026/12/18/lawsuit-challenges-denial-of-data-center-permits-in-wisconsin-rapids/",
+   "urls": [
+    "https://dailyreporter.com/2026/12/18/lawsuit-challenges-denial-of-data-center-permits-in-wisconsin-rapids/",
+    "https://www.wjfw.com/news/local/wisconsin-rapids-sued-over-data-center-permit-denials/article_d2213019-0a95-4957-8056-85f8e3c8a05d.html"
+   ],
+   "quotes": 15,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://dailyreporter.com/2026/12/18/lawsuit-challenges-denial-of-data-center-permits-in-wisconsin-rapids/",
+     "https://www.wjfw.com/news/local/wisconsin-rapids-sued-over-data-center-permit-denials/article_d2213019-0a95-4957-8056-85f8e3c8a05d.html"
+    ]
+   }
   }
  }
 }

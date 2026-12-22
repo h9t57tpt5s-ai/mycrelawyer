@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-21",
+  lastUpdatedDate: "2026-12-22",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -17786,6 +17786,49 @@ const RELAW_DATA = {
       amountUsd: null,
       timeline: [
         { when: "December 16, 2026", label: "Shareholder suit filed in the U.S. District Court for the District of Maryland naming Arbor Realty Trust and 11 of its current officers and directors, per Mortgage Professional America", current: true }
+      ]
+    },
+    {
+      id: "live-526",
+      seoTitle: "Wisconsin Rapids Data Center: DC Rapids LLC Sues Over Permit Denial",
+      seoDescription: "DC Rapids LLC, an affiliate of PNK Holdings, asks a court to reverse Wisconsin Rapids' denial of data center permits for former paper mill property.",
+      property: {"name": "Former paper mill property", "address": null, "city": "Wisconsin Rapids", "state": "WI"},
+      addedDate: "2026-12-22",
+      title: "DC Rapids LLC Takes Wisconsin Rapids, Wis., to Court Over Denial of Data Center Permits for Former Paper Mill Property",
+      brief: "DC Rapids LLC, an affiliate of PNK Holdings, is asking a court to reverse Wisconsin Rapids' denial of a conditional use permit and site plan for a data center campus on former paper mill property. The suit was first reported in mid-December.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-11-19",
+      jurisdiction: "Wisconsin state court (court not named in the reports)",
+      state: "WI",
+      amount: "Reversal of permit denials, litigation costs and attorney fees",
+      source: "live",
+      sourceUrl: "https://dailyreporter.com/2026/12/18/lawsuit-challenges-denial-of-data-center-permits-in-wisconsin-rapids/",
+      propertyType: "Data Center",
+      summary: "DC Rapids LLC, an affiliate of PNK Holdings, is taking the City of Wisconsin Rapids and its Planning Commission to court over the denial of its data center applications, the Wisconsin Rapids Daily Tribune reported in a story published by The Daily Reporter on Dec. 18, 2026. DC Rapids first filed a petition for writ of certiorari on Oct. 16 and filed an amended complaint and petition on Nov. 19. WJFW reported the suit on Dec. 17 and said the city was served Dec. 2. This entry is dated to the Nov. 19 amended filing; neither report names the court.",
+      significance: "According to the Daily Tribune, DC Rapids claims the Planning Commission exceeded its jurisdiction and that the denials rested on a staff report that left out materials the company submitted after an Aug. 26 deadline. The filing asks the court to reverse the decisions, direct approval of both applications and award litigation costs and attorney fees. WJFW reported that no court dates have been set.",
+      body: [
+        "The Wisconsin Rapids Daily Tribune, in a story published by The Daily Reporter on Dec. 18, 2026, reported that a data center developer is taking the City of Wisconsin Rapids and the city's Planning Commission to court. In an updated petition filed Nov. 19, DC Rapids LLC, an affiliate of PNK Holdings, asks the court to determine that the city and its Planning Commission were wrong in denying its site plan review application and conditional use permit. The filing also asks that the city pay all litigation costs and attorney fees.",
+        "According to the Daily Tribune, DC Rapids' partner, PCH WI Holdings, submitted a conditional use permit application on April 24, 2026, with plans to redevelop former paper mill property into a data center campus, reusing an existing warehouse and building three new data center buildings. The Planning Commission recommended denying both applications at its Sept. 16 meeting, and the Common Council denied both at its Oct. 20 meeting. DC Rapids first filed a petition for writ of certiorari on Oct. 16, four days before the council vote; that filing claims the Planning Commission overstepped its authority.",
+        "The Daily Tribune reported that city staff reviewed the information received through an Aug. 26 deadline and stated DC Rapids failed to satisfy all required standards and conditions in the city's zoning code. DC Rapids argues in the Nov. 19 filing that the staff report should have included information it submitted after that deadline, and claims the Planning Commission exceeded its jurisdiction and that the decisions were \"arbitrary, oppressive or unreasonable.\"",
+        "WJFW reported on Dec. 17 that court documents indicate DC Rapids LLC filed the lawsuit in October and November and that the mayor said the city was served Dec. 2. The mayor told WJFW that to deny a conditional use permit, \"You have to have grounded, valid reasons for doing it based on the ordinance and we had that.\" WJFW said court dates have not been set and the city expects to respond to the filing."
+      ],
+      tags: ["data center", "zoning", "wisconsin", "conditional use permit", "certiorari"],
+      parties: [
+        { name: "DC Rapids LLC", role: "Petitioner" },
+        { name: "City of Wisconsin Rapids", role: "Respondent" },
+        { name: "Wisconsin Rapids Planning Commission", role: "Respondent" },
+        { name: "PNK Holdings", role: "Affiliate of petitioner, per the Daily Tribune" },
+        { name: "PCH WI Holdings", role: "Partner of petitioner, per the Daily Tribune" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "April 24, 2026", label: "PCH WI Holdings submits a conditional use permit application for a data center campus on former paper mill property, per the Daily Tribune" },
+        { when: "September 16, 2026", label: "Planning Commission recommends denying both applications" },
+        { when: "October 16, 2026", label: "DC Rapids files a petition for writ of certiorari" },
+        { when: "October 20, 2026", label: "Common Council denies both applications" },
+        { when: "November 19, 2026", label: "DC Rapids LLC files an amended complaint and petition seeking reversal of the denials, litigation costs and attorney fees", current: true }
       ]
     }
   ],
