@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-528.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>STACK Infrastructure Asks Loudoun County Circuit Court to Compel Approval of Deimos Substation Site Plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-527.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>Marana, Ariz., Council Approves Agreement Aimed at Resolving TMR Investors' $350 Million Claim Over Data Center Regulations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-526.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
