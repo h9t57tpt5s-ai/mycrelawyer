@@ -1,8 +1,12 @@
 {
- "updatedAt": "2026-12-21T19:16:58+00:00",
+ "updatedAt": "2026-12-22T17:15:40+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 22,
- "errors": [],
+ "requestsUsed": 13,
+ "errors": [
+  "dockets 14669317..69929611: The read operation timed out",
+  "dockets 73457710..74860941: The read operation timed out",
+  "dockets 74914151..75308949: The read operation timed out"
+ ],
  "dockets": {
   "14669317": {
    "entries": [
@@ -760,7 +764,7 @@
    ],
    "court": "6th Cir.",
    "docketNumber": "25-1394",
-   "dateTerminated": null,
+   "dateTerminated": "2026-11-09",
    "url": "https://www.courtlistener.com/docket/70439189/gsl-holdings-llc-v-charter-twp-of-lyon-twp-mi/",
    "lastEntryDate": null
   },
@@ -2938,19 +2942,6 @@
    "text": "Order on Motion to Dismiss AND Order on Motion to Dismiss AND Order on Motion to Set a Briefing Schedule",
    "entry": 71,
    "url": "https://www.courtlistener.com/docket/73480976/71/fitfactaridc-llc-v-costar-group-inc/",
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "key": "72081019:56:2026-09-22:order on motion to dismiss case and order on motion to stay and order on motion to stay",
-   "docketId": "72081019",
-   "caseIds": [
-    "live-093"
-   ],
-   "date": "2026-09-22",
-   "kind": "ruling",
-   "text": "Order on Motion to Dismiss Case AND Order on Motion to Stay AND Order on Motion to Stay",
-   "entry": 56,
-   "url": "https://www.courtlistener.com/docket/72081019/56/solera-multifamily-llc-v-tegethoff/",
    "firstSeen": "2026-09-29"
   }
  ]
