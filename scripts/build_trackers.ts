@@ -110,6 +110,7 @@ function page(file: string, title: string, desc: string, crumb: string, body: st
     .replace(/(<link rel="canonical" href=")[^"]*"/, (_, p1) => `${p1}${url}"`)
     .replace("</head>", `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": ld }).replace(/</g, "\\u003c")}</script>\n  </head>`);
   return h + `<main id="main-content" tabindex="-1">
+<div id="returning-visitor-banner" class="returning-banner" hidden></div>
 
 <header class="page-header matter-header">
   <div class="container" style="max-width:1040px;">
