@@ -6,6 +6,16 @@
    "date": "2026-12-22",
    "scope": "tool",
    "caseId": null,
+   "subject": "Note at the top of the calculator's calibration scorecard",
+   "kind": "Corrected: displayed label",
+   "was": "The newest version scored below is version 4.3 (run 2026-09-26); versions 4.4 through 4.4.2 have not been given their own backtest run.",
+   "now": "Version 4.4.2 is scored on the page, on all 173 test cases, in a run that did not use the paid API. Version 4.3 is the newest version with a paid run on the live tool itself.",
+   "basis": "The version 4.4.2 results published on the page on 2026-12-22 (js/backtest-results-data.js)"
+  },
+  {
+   "date": "2026-12-22",
+   "scope": "tool",
+   "caseId": null,
    "subject": "Case count on the calculator's calibration scorecard",
    "kind": "Corrected: displayed count",
    "was": "5 versions of the tool scored on the same 47 cases. Target set: 25.",
