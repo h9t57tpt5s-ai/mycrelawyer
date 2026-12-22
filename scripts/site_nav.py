@@ -72,7 +72,7 @@ MENU = [
         ("Calculators &amp; Reference", [
             ("Settlement &amp; Verdict Benchmarks", "settlement-benchmarks.html"),
             ("Court Outcomes by State", "outcomes.html"),
-            ("Contribute a Settlement (Earn Credits)", "contribute-settlement.html"),
+            ("Contribute a Settlement", "contribute-settlement.html"),
             ("Mechanic's Lien Deadline Calculator", "lien-deadline-calculator.html"),
             ("Lease Rejection Claim Calculator", "lease-rejection-claim-calculator.html"),
             ("ADA Title III Risk Flagging", "ada-risk-flagging.html"),

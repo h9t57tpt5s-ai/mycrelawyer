@@ -164,11 +164,11 @@
       return;
     }
     if (!FREE_MODE) {
-      uploadHost.innerHTML = `<div class="gate-card is-loading">Checking your credit balance…</div>`;
+      uploadHost.innerHTML = `<div class="gate-card is-loading">Checking your account…</div>`;
     }
     const bal = FREE_MODE ? { total: Infinity, used: 0, remaining: Infinity, freeMode: true } : await getCreditBalance();
     if (!bal) {
-      uploadHost.innerHTML = `<div class="gate-card"><p class="text-secondary" style="font-size:13.5px;">Couldn't check your credit balance — refresh and try again.</p></div>`;
+      uploadHost.innerHTML = `<div class="gate-card"><p class="text-secondary" style="font-size:13.5px;">Couldn't check your account — refresh and try again.</p></div>`;
       return;
     }
     if (bal.remaining <= 0) {
@@ -177,7 +177,7 @@
     }
     uploadHost.innerHTML = `
       <div class="card" style="padding:20px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
-        <span class="badge badge-live">${bal.freeMode ? "Free during launch — no credits needed" : `${bal.remaining} of ${bal.total} analysis credits remaining`}</span>
+        <span class="badge badge-live">${bal.freeMode ? "Free" : `${bal.remaining} of ${bal.total} analysis credits remaining`}</span>
         <button type="button" class="btn btn-primary" id="lr-analyze-btn">Analyze Clause</button>
       </div>
       <div id="lr-status" class="cv-ai-status"></div>`;

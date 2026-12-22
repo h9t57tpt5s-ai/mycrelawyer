@@ -37,7 +37,7 @@
     if (FREE_MODE) {
       nameEl.textContent = "Free";
       // Every full write-up is free with an account (2026-10-06).
-      detailEl.innerHTML = `Everything on CREdocket is free with your account right now while we build out the product: every full write-up, watchlists and alerts, plus the Case Value Calculator and Lease Clause Redline Checker with no credits needed.`;
+      detailEl.innerHTML = `Everything on CREdocket is free with your account right now while we build out the product: every full write-up, watchlists and alerts, plus the Case Value Calculator and Lease Clause Redline Checker.`;
       return;
     }
 

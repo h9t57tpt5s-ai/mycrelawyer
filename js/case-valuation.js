@@ -486,7 +486,6 @@
           Update Analysis With New Information
           <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
-        <p class="text-muted" style="font-size:11.5px; margin-top:8px;">Uses 1 analysis credit, same as a new analysis.</p>
         <div id="cv-followup-status" class="cv-ai-status"></div>
       </div>`;
   }
@@ -502,7 +501,7 @@
     return `
       <div class="card cv-upload-card" style="padding:20px; margin-bottom:20px;">
         <div class="cv-ai-balance">
-          <span class="badge badge-live">${bal.freeMode ? "Free during launch — no credits needed" : `${bal.remaining} of ${bal.total} analysis credits remaining`}</span>
+          <span class="badge badge-live">${bal.freeMode ? "Free" : `${bal.remaining} of ${bal.total} analysis credits remaining`}</span>
         </div>
         <p class="text-secondary" style="font-size:13px; line-height:1.6; margin:10px 0 14px;">Tell us what happened, upload the original petition, an answer, a counterclaim — or both. The more detail you give, the better the estimate. Your file stays on your device; only its text is sent. That text, your description and the result are saved to your account, encrypted, so the estimate can be reproduced and reviewed. You can delete any saved run on your <a href="account.html#saved-runs">account page</a>. <a href="data-security.html">How your documents are handled</a>.</p>
 
@@ -1370,10 +1369,10 @@
       wireUploadZone(bal);
       return;
     }
-    uploadHost.innerHTML = `<div class="gate-card is-loading">Checking your credit balance…</div>`;
+    uploadHost.innerHTML = `<div class="gate-card is-loading">Checking your account…</div>`;
     const bal = await getCreditBalance();
     if (!bal) {
-      uploadHost.innerHTML = `<div class="gate-card"><p class="text-secondary" style="font-size:13.5px;">Couldn't check your credit balance — refresh and try again.</p></div>`;
+      uploadHost.innerHTML = `<div class="gate-card"><p class="text-secondary" style="font-size:13.5px;">Couldn't check your account — refresh and try again.</p></div>`;
       return;
     }
     if (bal.remaining <= 0) {

@@ -42,7 +42,7 @@
     { title: "Judges & Courts", href: "judges.html", description: "Directory of judges and courts presiding over tracked matters." },
     { title: "Companies & Parties", href: "companies.html", description: "Directory of companies and parties named across tracked matters." },
     { title: "Compare Companies", href: "compare-companies.html", description: "Side-by-side litigation exposure comparison across companies." },
-    { title: "Contribute a Settlement", href: "contribute-settlement.html", description: "Submit a real settlement, earn free analysis credits." },
+    { title: "Contribute a Settlement", href: "contribute-settlement.html", description: "Share a non-confidential settlement to help build the outcomes database." },
     { title: "Litigation Tracker", href: "litigation.html", description: "The full searchable, filterable litigation database." },
     { title: "Litigation Calendar", href: "calendar.html", description: "Upcoming hearings, filing deadlines, and procedural dates." },
     { title: "Regulatory Issues", href: "regulatory.html", description: "Regulatory and zoning actions affecting commercial real estate." },

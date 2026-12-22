@@ -57,7 +57,7 @@
       <div class="gate-card">
         <div class="eyebrow" style="margin-bottom:8px;">Free account required</div>
         <h3 style="margin-bottom:8px;">Sign in to contribute</h3>
-        <p class="text-secondary" style="font-size:13.5px; line-height:1.6; margin-bottom:16px;">Contributing is free and credits are tied to your account, so you'll need to sign in first.</p>
+        <p class="text-secondary" style="font-size:13.5px; line-height:1.6; margin-bottom:16px;">Contributing is free. Submissions are tied to your account, so you'll need to sign in first.</p>
         <button type="button" class="btn btn-primary btn-sm" id="cs-signin-btn">Sign in to continue</button>
       </div>`;
   }
@@ -199,12 +199,12 @@
           ["Key drivers", ex.keyFactualDrivers],
         ].filter(([, v]) => v);
         const flaggedNote = json.confidentialityFlagged
-          ? `<p class="text-secondary" style="font-size:12.5px; margin-top:10px;"><strong>Flagged for extra review:</strong> our automated scan found language in the settlement text that may indicate a confidentiality provision. A reviewer will look closely before any credit is granted — if this is a false positive (e.g. "confidential business information" used in an unrelated clause), it'll still be approved once confirmed.</p>`
+          ? `<p class="text-secondary" style="font-size:12.5px; margin-top:10px;"><strong>Flagged for extra review:</strong> our automated scan found language in the settlement text that may indicate a confidentiality provision. A reviewer will look closely before it is used — if this is a false positive (e.g. "confidential business information" used in an unrelated clause), it'll still be approved once confirmed.</p>`
           : "";
         resultEl.innerHTML = `
           <div class="gate-card" style="margin-top:14px; text-align:left;">
             <div class="eyebrow" style="margin-bottom:8px;">Submitted — Status: ${json.status === "flagged" ? "Flagged for Review" : "Pending Review"}</div>
-            <p class="text-secondary" style="font-size:13px; margin-bottom:10px;">Here's what we extracted. A reviewer will confirm it before any credit is granted.</p>
+            <p class="text-secondary" style="font-size:13px; margin-bottom:10px;">Here's what we extracted. A reviewer will confirm it before it is used.</p>
             <div style="display:flex; flex-wrap:wrap; gap:8px;">
               ${rows.map(([k, v]) => `<span class="detail-tag">${k}: ${v}</span>`).join("")}
             </div>
@@ -237,7 +237,7 @@
     }
     const { data, error } = await sb
       .from("settlement_contributions")
-      .select("id, category, jurisdiction, status, credits_awarded, created_at")
+      .select("id, category, jurisdiction, status, created_at")
       .order("created_at", { ascending: false })
       .limit(25);
     if (error) {
@@ -246,7 +246,7 @@
     }
     if (!data || !data.length) {
       submissionsHost.innerHTML = window.RELAW_UTILS.emptyStateHtml({
-        message: "No submissions yet — contribute your first pair of documents to start earning credits.",
+        message: "No submissions yet — contribute your first pair of documents to help build the outcomes database.",
         actionLabel: "Contribute a settlement",
         actionId: "cs-empty-cta",
       });
@@ -257,7 +257,7 @@
     submissionsHost.innerHTML = `
       <div style="overflow-x:auto;">
         <table class="cs-submissions-table">
-          <thead><tr><th>Submitted</th><th>Category</th><th>Jurisdiction</th><th>Status</th><th>Credits</th></tr></thead>
+          <thead><tr><th>Submitted</th><th>Category</th><th>Jurisdiction</th><th>Status</th></tr></thead>
           <tbody>
             ${data.map((r) => `
               <tr>
@@ -265,7 +265,6 @@
                 <td>${r.category || "—"}</td>
                 <td>${r.jurisdiction || "—"}</td>
                 <td>${statusPillHtml(r.status)}</td>
-                <td>${r.credits_awarded != null ? r.credits_awarded : "—"}</td>
               </tr>`).join("")}
           </tbody>
         </table>
