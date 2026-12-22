@@ -15,7 +15,7 @@ RESULT_DIRS = {"v1": "case_valuation_project/backtest/results", "v2": "case_valu
                "v3": "case_valuation_project/backtest/results-v3",
                "v4": "case_valuation_project/backtest/results-v4",
                "v4.3": "case_valuation_project/backtest/results-v4.3",
-               # The live version on all 98 cases, 2026-12-22, run with no API
+               # The live version on all 173 cases (98, then 75 added), 2026-12-22, run with no API
                # charges: the function ran locally with its own instructions,
                # quote checks and arithmetic, and the reading was done by Claude
                # models in a subscription session (scripts/local_model_bridge.ts).

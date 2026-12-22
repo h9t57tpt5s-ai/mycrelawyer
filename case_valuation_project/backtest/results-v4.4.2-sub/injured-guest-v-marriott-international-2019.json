@@ -1,0 +1,115 @@
+{
+ "id": "injured-guest-v-marriott-international-2019",
+ "ranAt": "2026-12-22T17:38:16+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The total past medical bills for the ankle treatment and surgeries, a physician's estimate of the cost of future care, the plaintiff's pre-injury salary and the time she missed from work, any physician or vocational opinion quantifying her lost earning capacity or impairment, and any demand or prayer amount stated in the petition or a demand letter.",
+  "likelyOutcome": "The plaintiff has the better of the liability case at trial because the hotel's own witnesses cannot agree on who salted between 6:00 and 8:00 a.m. and its logs are impeachable, though the salting testimony is genuinely disputed and comparative fault is a risk. No dollar value can be given because the materials state no damages figure.",
+  "issues": [
+   {
+    "label": "Negligent failure to salt and remove ice",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2010-01-21",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Comparative fault and open-and-obvious defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 4916439,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-11-27",
+  "description": "At the March 2018 retrial a jury awarded the injured guest $4,916,439 in total compensatory damages, including $3.5 million for pain and suffering and loss of function of the body.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 4916439,
+  "finalNote": "The Court of Appeals of Iowa affirmed the verdict, finding the award not flagrantly excessive or the product of passion or prejudice and the expert-testimony errors harmless.",
+  "interest": null
+ },
+ "source": {
+  "caseName": "Brenda J. Alcala v. Marriott International, Inc. and Courtyard Management Corporation d/b/a Quad Cities Courtyard Management Corporation",
+  "court": "Court of Appeals of Iowa (from the Iowa District Court for Scott County)",
+  "docket": "18-1453",
+  "decided": "2019-11-27",
+  "url": "https://www.iowacourts.gov/courtcases/7510/embed/CourtAppealsOpinion",
+  "excerptNote": "Copied the facts paragraphs of Part I describing the fall, the conditions and the expert retained. Removed the opinion's opening paragraphs, the sentences giving the verdict and new-trial ruling, all footnotes, and all of Part II (analysis)."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

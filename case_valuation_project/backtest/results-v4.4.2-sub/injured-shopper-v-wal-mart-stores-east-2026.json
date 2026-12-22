@@ -1,0 +1,120 @@
+{
+ "id": "injured-shopper-v-wal-mart-stores-east-2026",
+ "ranAt": "2026-12-22T17:37:15+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The amount the plaintiff is demanding or praying for in pain and suffering (or any verdict, offer or demand figure), plus the nature of recovery and any lasting impairment, so that a non-economic damages range can be tied to a stated number. No dollar figure of any kind appears in the materials, and medical expenses are not being claimed.",
+  "likelyOutcome": "Liability is a close call: the earlier employee fall is strong notice evidence, but the area was treated forty minutes earlier and the video shows many people crossing safely. No dollar estimate is possible because the record states no damages figure, prayer amount or demand.",
+  "issues": [
+   {
+    "label": "Negligence: black ice in parking lot (notice and reasonable care)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2019-02-27",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Open-and-obvious defense / no duty to warn",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 807500,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-09-21",
+  "description": "Jury found the store 95% and the injured shopper 5% negligent; trial court entered judgment for the shopper of $807,500 for pain and suffering, plus prejudgment interest stated separately.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Court of Civil Appeals affirmed, but the Oklahoma Supreme Court vacated that opinion and reversed with directions, holding the store was entitled to a directed verdict.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 23447.02,
+   "inAmount": false,
+   "quote": "Accordingly, the trial court entered a final judgment amount of $807,500 for pain and suffering plus $23,447.02 for prejudgment interest."
+  }
+ },
+ "source": {
+  "caseName": "Ramirez v. Wal-Mart Stores East, LP",
+  "court": "Supreme Court of Oklahoma, on certiorari to the Court of Civil Appeals, Division II, from the district court",
+  "docket": "119184",
+  "decided": "2026-09-21",
+  "url": "https://www.oscn.net/applications/oscn/deliverdocument.asp?citeid=553692",
+  "excerptNote": "Copied whole sentences from paragraphs 3 through 10 of the Background and Procedural History section, in order. Removed the court's statements about what evidence was or was not shown, the evidentiary and directed-verdict rulings, the jury verdict, the judgment, the Court of Civil Appeals' holding, transcript and video citations, and all of the analysis and conclusion."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

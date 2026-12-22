@@ -1,0 +1,329 @@
+{
+ "id": "joga-holdings-v-tt419-2026",
+ "ranAt": "2026-12-22T17:36:57+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   53287.5
+  ],
+  "bestGuessValue": 35969.0625,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "JOGA is likely to recover most or all of the $53,287.50 in rent it seeks, jointly from the tenant and Naimy. The main risk is a mitigation finding that discounts the amount. Rent after 2022 is not being pursued and adds no value.",
+  "issues": [
+   {
+    "label": "Unpaid rent April 2021 - December 2022 (tenant and guarantor)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     53287.5
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 53287.5,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "rent April 1, 2021 through December 31, 2022 (21 months)",
+      "value": 53287.5,
+      "disputed": true,
+      "quote": "which is a period of 21 months, representing a total of $53,287.50",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2021-04-01",
+     "throughDate": "2022-12-31",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Rent after December 2022 through lease end",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   },
+   {
+    "label": "Failure-to-mitigate defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's affirmative claims (fraud, unjust enrichment, estoppel, etc.)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "JOGA's fraudulent misrepresentation counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    46157.86050284114,
+    76708.49983080995
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      53287.5,
+      53287.5
+     ],
+     "expectedValueRange": [
+      29308.125000000004,
+      39965.625
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "accelerated_rent",
+     "label": "Accelerated / Future Rent",
+     "probability": [
+      0.15,
+      0.3
+     ],
+     "damagesRange": [
+      112331.5700189409,
+      122476.24943603315
+     ],
+     "expectedValueRange": [
+      16849.735502841133,
+      36742.874830809946
+     ],
+     "note": "Discounted to present value using a 5%-9% annual rate range (industry/court practice, not a flat percentage haircut). Net of actual/anticipated replacement-tenant rent.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Cummings Properties, LLC v. Hines",
+       "citation": "492 Mass. 867, 217 N.E.3d 604 (2023) (SJC-13406)",
+       "year": 2023,
+       "outcome": "Trial court awarded Cummings $68,650.24, the balance of accelerated rent owed after crediting payments already made and rent from the replacement tenant. The Supreme Judicial Court affirmed, holding the guarantor (a sophisticated businessperson) failed to prove the liquidated-damages clause was an unreasonable forecast of damages at lease signing, applying the 'single look' approach to assess reasonableness at contract formation rather than in hindsight.",
+       "dollarAmount": 68650,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ma-supreme-judicial-court/115141290.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CSRA Columbus OH Fitness Master Lessee, L.L.C. v. Fitness & Sports Clubs, L.L.C.",
+       "citation": "2025-Ohio-2645 (5th Dist. Ct. App., Delaware County, July 24, 2025) (Case No. 24 CAE 08 0052)",
+       "year": 2025,
+       "outcome": "Trial court granted summary judgment to the landlord and, after a damages hearing, awarded $6,616,025.53 total, including $4,603,463.36 in accelerated rent for the remaining ~3.5 years of the lease term. The Court of Appeals affirmed, holding that two sophisticated commercial parties may contractually waive the landlord's common-law duty to mitigate, and the express no-mitigation/acceleration language was clear, unambiguous, and enforceable (not a void penalty), even though the landlord in fact tried but failed to re-let the space for 21 months.",
+       "dollarAmount": 6616025,
+       "sourceUrl": "https://www.supremecourt.ohio.gov/rod/docs/pdf/5/2025/2025-Ohio-2645.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Bistro Manila, LLC v. Alvah I, LLC",
+       "citation": "83 Va. App. 300 (2025) (Record No. 0463-23-4)",
+       "year": 2025,
+       "outcome": "The circuit court entered judgment for the landlord of $410,391.77 in damages plus $18,000 in attorney fees; the Court of Appeals of Virginia affirmed, holding the accelerated-rent liquidated-damages clause enforceable (since it included mechanisms preventing over-recovery) and that the landlord had no duty to mitigate under the lease's terms.",
+       "dollarAmount": 410391,
+       "sourceUrl": "https://law.justia.com/cases/virginia/court-of-appeals-published/2025/0463-23-4.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.",
+       "citation": "948 S.W.2d 293 (Tex. 1997); jury verdict from underlying case at 938 S.W.2d 469 (Tex. App.-Austin 1995)",
+       "year": 1997,
+       "outcome": "Jury awarded Palisades $29,716 in damages plus $16,500 in attorney's fees; trial court entered judgment on the verdict, and the court of appeals affirmed. The Texas Supreme Court then held, as a matter of first impression for the state, that a commercial landlord has a duty to use reasonable efforts to mitigate damages when a tenant breaches and abandons the lease, unless the lease itself provides otherwise -- rejecting the trial judge's instruction that landlords have no such duty.",
+       "dollarAmount": 29716,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-supreme-court/1013257.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "OH",
+   "ratePct": 7,
+   "formula": true,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Ohio Rev. Code 1343.03(A); 5703.47",
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-1343.03",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    0,
+    18097
+   ],
+   "best": 12215,
+   "issues": [
+    {
+     "label": "Unpaid rent April 2021 - December 2022 (tenant and guarantor)",
+     "claimant": "represented",
+     "from": "2022-02-14",
+     "years": 4.85,
+     "interestBest": 12215
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 53287.5,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 68314.68,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-05-21",
+  "description": "Summary judgment for the landlord on its breach-of-lease counterclaim, then after a damages hearing an award of $68,314.68 against the tenant and its guarantor, with the court finding the landlord's re-letting efforts reasonable.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 68314.68,
+  "finalNote": "The Ohio Court of Appeals affirmed, holding the tenant failed to show the landlord did not reasonably mitigate by re-letting."
+ },
+ "source": {
+  "caseName": "TT419, Inc. v. JOGA Holdings Corp.",
+  "court": "Ohio Court of Appeals, Sixth Appellate District (from Lucas County Court of Common Pleas, No. CI0202102934)",
+  "docket": "L-25-00135",
+  "decided": "2026-03-24",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1022.pdf",
+  "excerptNote": "Copied sentences from the Statement of the Case and Statement of the Facts. Omitted the opening summary, the trial court's dismissal, summary judgment, damages hearing and judgment entry, sentences that cross a page break, sentences stating that the tenant breached, and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

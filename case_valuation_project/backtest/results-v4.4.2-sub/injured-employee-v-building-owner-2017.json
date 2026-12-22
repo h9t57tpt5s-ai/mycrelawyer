@@ -1,0 +1,151 @@
+{
+ "id": "injured-employee-v-building-owner-2017",
+ "ranAt": "2026-12-22T17:37:55+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Smith's medical expenses for the mold-related treatment (including the June 2008 ER visit), her lost wages or time missed from work, any physician opinion on how much of her condition was aggravated by the building and whether it is permanent, any pain-and-suffering demand, and any amount a prior verdict or demand stated.",
+  "likelyOutcome": "Smith has a more-likely-than-not path on duty and breach against the owner because he controlled the build-out and was on notice of water and mold, but causation for an asthmatic with a documented pre-existing condition is a genuine fight. No dollar value can be assigned because the record states no damages figure.",
+  "issues": [
+   {
+    "label": "Negligent build-out and maintenance causing water intrusion and mold",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "negligent_maintenance_structural_failure",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to warn of mold and dangerous condition",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Causation and pre-existing asthma defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's no-duty defense on build-out and lease allocation of maintenance",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 75000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2017-06-27",
+  "description": "After a first jury verdict was remitted and the injured employee demanded a damages-only retrial, the second jury's award produced a judgment of $75,000 against the building owner.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 75000,
+  "finalNote": "The Third Circuit affirmed the denial of judgment as a matter of law, the earlier remittitur, and the judgment after the damages-only retrial."
+ },
+ "source": {
+  "caseName": "Lorraine Smith v. Sidney Katz; Alfred Marshall",
+  "court": "United States Court of Appeals for the Third Circuit (on appeal from the District Court of the Virgin Islands)",
+  "docket": "15-1086, 15-1127",
+  "decided": "2017-06-27",
+  "url": "https://www2.ca3.uscourts.gov/opinarch/151086np.pdf",
+  "excerptNote": "Copied whole sentences from Part I (facts and procedural background) in original order, leaving out footnote-marked sentences, standalone record citations, the opening summary, the verdicts, remittitur, retrial award and judgment, and all of Parts II-V (analysis and holdings)."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

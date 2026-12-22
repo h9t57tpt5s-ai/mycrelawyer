@@ -1,0 +1,35 @@
+{
+ "id": "intershell-international-v-great-eastern-marine-service-2024",
+ "ranAt": "2026-12-22T17:36:00+00:00",
+ "status": 400,
+ "prediction": null,
+ "error": {
+  "error": "unrecognized-category",
+  "message": "We couldn't confidently tell what kind of commercial real estate dispute this is \u2014 try adding a bit more detail, like the type of dispute (e.g. lease, injury on the property, construction defect, foreclosure) and who the parties are."
+ },
+ "outcome": {
+  "amount": 95000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2023-04-06",
+  "description": "After a bench trial the judge found the contract unenforceable for an unmet permit condition and ordered the contractor to return $95,000 of the $100,000 deposit, crediting $5,000 for its preparation work.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 95000,
+  "finalNote": "The Appeals Court affirmed the judgment except for the refusal to award prejudgment interest, which it vacated and remanded for reconsideration.",
+  "interest": {
+   "status": "denied",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "The judge further ordered that \"[n]o party is entitled to recover interest (because no monetary judgment shall enter) or their costs.\""
+  }
+ },
+ "source": {
+  "caseName": "Intershell International Corp. v. Great Eastern Marine Service, Inc.",
+  "court": "Massachusetts Appeals Court, on appeal from the Superior Court",
+  "docket": "23-P-1117",
+  "decided": "2024-10-04",
+  "url": "https://128archive.com/Disposition/DownloadDisposition/20154?dispositionId=20168",
+  "excerptNote": "Copied sentences from the opening paragraph and the Background (the bid, the oral modifications, the permit delay, the parties' positions, the filing of claims). Removed the court's statement of the result, the judge's findings and orders, all sentences carrying footnote markers, the cross-appeal arguments and all discussion and disposition."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

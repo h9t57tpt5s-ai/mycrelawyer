@@ -1,0 +1,135 @@
+{
+ "id": "fremont-cutting-dies-v-trigo-quality-solutions-2025",
+ "ranAt": "2026-12-22T17:36:36+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   18000,
+   270000
+  ],
+  "bestGuessValue": 182250,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Fremont more likely than not recovers something for wall and foundation damage, but the amount turns on whether the court accepts whole-wall repair or Trigo's single-section theory. The record's repair figures run from $30,000 to $270,000-$300,000, so the case should be valued across that spread rather than at either end.",
+  "issues": [
+   {
+    "label": "Property damage: walls and foundation (breach of surrender and care covenants)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     30000,
+     270000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 270000,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "One-section repair quote",
+      "value": 30000,
+      "disputed": false,
+      "quote": "He produced a quote of $30,000 to fix one approximately 20-foot section of the wall",
+      "computed": null
+     },
+     {
+      "label": "Whole-project quote, low end",
+      "value": 270000,
+      "disputed": true,
+      "quote": "which he said was somewhere between $270,000 to $300,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2022-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Trigo's defense: damage pre-existing or ordinary wear and tear",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 116650,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-12-19",
+  "description": "After a bench trial the Landlord won $116,650.00 in damages for the cost to repair the warehouse exterior walls and foundation.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 116650,
+  "finalNote": "The Ohio Court of Appeals affirmed the judgment, holding the reasonable cost of repair was the proper measure and the award was not against the manifest weight of the evidence."
+ },
+ "source": {
+  "caseName": "Fremont Cutting Dies, Inc. v. Trigo Quality Solutions US, Inc.",
+  "court": "Ohio Court of Appeals, Sixth Appellate District, on appeal from the Sandusky County Court of Common Pleas",
+  "docket": "S-25-002",
+  "decided": "2025-11-14",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2025/2025-Ohio-5167.pdf",
+  "excerptNote": "Copied paragraphs 2, the second sentence of 3, 4, 5, 9-13, 14 (without its last sentence on the estimated project cost), 15-20, 23, 24 and 25 of the factual background and procedural history. Removed the opening summary, the trial court's findings and judgment, the assignments of error and all appellate analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

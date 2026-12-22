@@ -1,0 +1,29 @@
+{
+ "id": "mike-mcgarry-sons-v-construction-resources-one-2018",
+ "ranAt": "2026-12-22T17:37:58+00:00",
+ "status": 400,
+ "prediction": null,
+ "error": {
+  "error": "unrecognized-category",
+  "message": "We couldn't confidently tell what kind of commercial real estate dispute this is \u2014 try adding a bit more detail, like the type of dispute (e.g. lease, injury on the property, construction defect, foreclosure) and who the parties are."
+ },
+ "outcome": {
+  "amount": 18834,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-12-29",
+  "description": "After a bench trial the court rejected the subcontractor's claim for extra costs above the contract price and ordered the general contractor to pay the subcontractor $18,834 (unbilled retainage plus delay compensation) against a $269,960 claim.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 18834,
+  "finalNote": "The court of appeals affirmed the ruling on the subcontractor's breach of contract claim and the invalidity of its lien, and reversed the owner's $63,570 counterclaim award, so the subcontractor's recovery stayed at $18,834."
+ },
+ "source": {
+  "caseName": "Mike McGarry & Sons, Inc. v. Construction Resources One, LLC, et al.",
+  "court": "Ohio Court of Appeals, Sixth Appellate District, Sandusky County (appeal from Sandusky County Court of Common Pleas, No. 14 CV 926)",
+  "docket": "S-17-005",
+  "decided": "2018-02-09",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2018/2018-Ohio-528.pdf",
+  "excerptNote": "Copied selected whole sentences from the introduction (paras. 1-4), the facts and procedural history (paras. 7-9, 10 in part, 13-20, 21-23, 24-26, 27-29, 31, 34-37, 38-40 in part) and the breach-of-contract allegation and change-order clause (paras. 89, 100). Removed the summary of the trial court's rulings, findings of fact, the sanctions discussion, sentences ending in footnote markers, the appellate analysis and every sentence stating or implying a ruling, payment order or amount awarded."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

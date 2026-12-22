@@ -1,0 +1,155 @@
+{
+ "id": "property-owner-v-iowa-department-of-transportation-2019",
+ "ranAt": "2026-12-22T17:38:07+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   157934.4,
+   1430500
+  ],
+  "bestGuessValue": 356792.5,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The owner most likely recovers a takings award between the DOT's agricultural figure of $263,224 and Reach's industrial figure of $323,600, with the access-damage claim, which is the large-dollar item, more likely dismissed than allowed. The revocable license reserving the right to relocate the connection and the retained frontage-road access make access recovery a long shot.",
+  "issues": [
+   {
+    "label": "Just compensation for the Parcel 184 and 187 takings",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     263224,
+     323600
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 323600,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "DOT appraisers' agricultural valuation, both parcels",
+      "value": 263224,
+      "disputed": false,
+      "quote": "for a total of $263,224",
+      "computed": null
+     },
+     {
+      "label": "Owner's appraiser Reach, industrial valuation, both parcels",
+      "value": 323600,
+      "disputed": true,
+      "quote": "for a total of $323,600",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Access damages from relocating the at-grade access point",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     1106900
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1106900,
+    "kind": "claim",
+    "claimType": "pre_condemnation_access_dispute",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Access damages, Parcel 184",
+      "value": 319700,
+      "disputed": true,
+      "quote": "Reach also calculated damages related to the change in access point, estimating $319,700 for Parcel 184 and $168,600 for Parcel 187",
+      "computed": null
+     },
+     {
+      "label": "Access damages, Parcel 187",
+      "value": 168600,
+      "disputed": true,
+      "quote": "Reach also calculated damages related to the change in access point, estimating $319,700 for Parcel 184 and $168,600 for Parcel 187",
+      "computed": null
+     },
+     {
+      "label": "Access damages, three tenants and two vacant lots in Parcel 184",
+      "value": 618600,
+      "disputed": true,
+      "quote": "Reach estimated an additional $618,600 in access damages for the three tenants and two vacant lots within Parcel 184 not otherwise subject to the taking",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 1696900,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 262954,
+  "amountIsTheRequestedAmount": false,
+  "date": "2018-05-08",
+  "description": "After a non-jury trial the district court found no compensable taking from relocating the access point and affirmed the compensation commission's $262,954 award for the two parcels ($45,000 for Parcel 184 and $217,954 for Parcel 187).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 262954,
+  "finalNote": "The Iowa Court of Appeals affirmed both the no-compensable-access ruling and the $262,954 damages award."
+ },
+ "source": {
+  "caseName": "Jon D. Luckstead v. Iowa Department of Transportation",
+  "court": "Court of Appeals of Iowa, on appeal from the Iowa District Court for Dubuque County",
+  "docket": "18-0984",
+  "decided": "2019-05-01",
+  "url": "https://www.iowacourts.gov/courtcases/5928/embed/CourtAppealsOpinion",
+  "excerptNote": "Copied sentences from the Background Facts & Proceedings section in order. Removed the opening summary, the compensation commission's valuation and award sentences, the district court's rulings on access and on the commission's award, and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

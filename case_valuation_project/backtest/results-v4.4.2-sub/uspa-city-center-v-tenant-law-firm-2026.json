@@ -1,0 +1,176 @@
+{
+ "id": "uspa-city-center-v-tenant-law-firm-2026",
+ "ranAt": "2026-12-22T17:37:12+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   102237.09999999999,
+   1563617.84
+  ],
+  "bestGuessValue": 1341989.3240000003,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord very likely obtains judgment on the stipulation for unpaid rent and for future rent through August 2029, because the tenant bears the burden of proving avoidable loss and offered no evidence at the hearing. The figures carried are the unpaid rent and about four years of rent at the beginning rate.",
+  "issues": [
+   {
+    "label": "Unpaid Rent Through Default",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     107618,
+     107618
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 107618,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "unpaid rent accumulated by June",
+      "value": 107618,
+      "disputed": false,
+      "quote": "Estavillo had accumulated unpaid rent of $107,618",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Future Rent Through End of Lease Term",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     0,
+     1455999.84
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1455999.84,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "future rent at the beginning monthly rate for about four years",
+      "value": 1455999.84,
+      "disputed": true,
+      "quote": "a beginning rent of $30,333.33 per month, escalating each March",
+      "computed": "30333.33 x 48"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Holdover, Late Fees, Attorney Fees and Costs",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's Mitigation Defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1569693.45,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-08-28",
+  "description": "Landlord won judgment on the stipulation: $350,677.82 in back rent, holdover and other damages plus $1,219,015.63 in future rent (three years, at present value), for a total of $1,569,693.45.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1569693.45,
+  "finalNote": "The Court of Appeal affirmed the judgment in full."
+ },
+ "source": {
+  "caseName": "USPA City Center, LLC v. Law Offices of Jason W. Estavillo, P.C.",
+  "court": "California Court of Appeal, First Appellate District, Division Two (from Alameda County Superior Court)",
+  "docket": "A174766",
+  "decided": "2026-09-21",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/A174766.PDF",
+  "excerptNote": "Copied sentences from the Background section (lease, default, settlement, stipulation, application and the hearing testimony). Removed the opening summary, the trial court's order and findings, the appeal arguments and all appellate analysis, and sentences carrying footnote markers."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,137 @@
+{
+ "id": "sabal-trail-transmission-v-sunderman-groves-2020",
+ "ranAt": "2026-12-22T17:38:19+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   53960,
+   360000
+  ],
+  "bestGuessValue": 349200,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict between $56,800 and $315,039 is most likely, with a meaningful chance of exceeding the owner's own appraiser up to the $360,000 requested. The three-lot subdivision theory and the stigma discount decide where in that range the verdict lands.",
+  "issues": [
+   {
+    "label": "Just compensation and severance damages",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     56800,
+     360000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 360000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "condemnor's appraiser's total compensation",
+      "value": 56800,
+      "disputed": false,
+      "quote": "the total compensation owed to Sunderman Groves for the condemnation was $56,800",
+      "computed": null
+     },
+     {
+      "label": "owner's appraiser's total compensation",
+      "value": 315039,
+      "disputed": true,
+      "quote": "the total compensation due for the condemnation was $315,039",
+      "computed": null
+     },
+     {
+      "label": "amount owner asked jury to award",
+      "value": 360000,
+      "disputed": true,
+      "quote": "Sunderman asked the jury to award $360,000 in total compensation.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Two-lot versus three-lot subdivision (highest and best use)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 360000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 309500,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-01-22",
+  "description": "Jury awarded the property owner $309,500 in compensation for the permanent and temporary pipeline easements and severance damages; the district court entered judgment for that amount.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 309500,
+  "finalNote": "The Eleventh Circuit affirmed the judgment and dismissed, for lack of jurisdiction, the condemnor's challenge to the owner's entitlement to attorney's fees because the fee amount had not yet been set."
+ },
+ "source": {
+  "caseName": "Sabal Trail Transmission, LLC v. 3.921 Acres of Land in Lake County Florida (Sunderman Groves, Inc.)",
+  "court": "U.S. Court of Appeals for the Eleventh Circuit, on appeal from the U.S. District Court for the Middle District of Florida",
+  "docket": "18-11836",
+  "decided": "2020-01-22",
+  "url": "https://media.ca11.uscourts.gov/opinions/pub/files/201811836.pdf",
+  "excerptNote": "Copied whole sentences from the opening background paragraphs and the Factual Background section, in order, including both appraisers' opinions and the owner's testimony and request. Removed the jury verdict and its breakdown, the judgment and fee provisions, the post-trial motions, the court's evidentiary rulings, footnotes, standalone citations, and all of the discussion and conclusion."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

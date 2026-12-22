@@ -1,0 +1,177 @@
+{
+ "id": "cummings-properties-v-innovation-pharmaceuticals-2025",
+ "ranAt": "2026-12-22T17:36:30+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The monthly base rent (and any scheduled increases) for the extended term running October 1, 2018 to September 30, 2023, the rent-acceleration clause's exact formula and any discount to present value, the use-and-occupancy rate in Section 22 of the 2008 lease, any reletting or mitigation evidence, and the specific dollar amount demanded in the counterclaim.",
+  "likelyOutcome": "The landlord is likely to establish that the lease automatically extended, because the tenant never served written notice by a method Section 21 allows and the clause says oral and electronic notice has no effect. The size of the recovery cannot be priced from this record, and acceleration of the full remaining rent is the part most open to attack as a penalty or for lack of mitigation credit.",
+  "issues": [
+   {
+    "label": "Automatic extension enforceable: tenant's notice insufficient",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Accelerated rent for the remainder of the extended term (liquidated damages)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2020-01-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Alternative use and occupancy for 15 months (Section 22)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "holdover_damages",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's declaratory judgment and breach of contract claims",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's implied covenant and c. 93A claims",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 810251.36,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-08-13",
+  "description": "After a bench trial, the landlord, Cummings Properties, LLC, was awarded $810,251.36 in liquidated damages under the lease's rent-acceleration clause, less the tenant's $77,600 security deposit.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 810251.36,
+  "finalNote": "The Appeals Court affirmed the judgment, including the liquidated damages award."
+ },
+ "source": {
+  "caseName": "Innovation Pharmaceuticals Inc. v. Cummings Properties, LLC.",
+  "court": "Massachusetts Appeals Court, on appeal from a bench trial in the Massachusetts trial court",
+  "docket": "24-P-638",
+  "decided": "2025-08-13",
+  "url": "https://128archive.com/Disposition/DownloadDisposition/20993?dispositionId=21017",
+  "excerptNote": "Copied whole sentences from the opening question and the Background section only, in order. Removed the opening summary of the result, every sentence reporting what the trial judge found, concluded or awarded, sentences naming individual employees, footnotes, and the whole Discussion."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,184 @@
+{
+ "id": "north-pacifica-llc-v-city-of-pacifica-2008",
+ "ranAt": "2026-12-22T17:37:40+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "zoning-land-use",
+  "roleLabel": "Property Owner / Developer",
+  "damagesRange": [
+   0,
+   0
+  ],
+  "bestGuessValue": 0,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The City is more likely to prevail because the problem condition was raised late, never took effect as written, and was formally disclaimed in 2004, and because the record shows ordinary processing of an application with repeated information requests. No dollar value can be computed because the record states no damages figure.",
+  "issues": [
+   {
+    "label": "Substantive due process: processing delay and condition 13(b)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "section_1983_zoning_claim",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Equal protection: differential treatment",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "section_1983_zoning_claim",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Ripeness, mootness and causation defenses",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 20,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "section_1983_zoning_claim",
+     "label": "Section 1983 Civil Rights Claim",
+     "probability": [
+      0.35,
+      0.55
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Ordinary administrative error is not enough -- only 2 of 8 sampled real cases produced a disclosed recovery. Mandatory fee-shifting under 42 U.S.C. Section 1988 stacks on top of a merits win.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "City of Monterey v. Del Monte Dunes at Monterey, Ltd.",
+       "citation": "526 U.S. 687 (1999)",
+       "year": 1999,
+       "outcome": "The case was tried to a jury, which found for the developer on the takings theory and awarded damages. The Ninth Circuit and, in a 5-4 decision, the Supreme Court affirmed both the jury's verdict and its authority to decide the takings-liability question -- a first for a regulatory-takings damages suit.",
+       "dollarAmount": 1450000,
+       "sourceUrl": "https://supreme.justia.com/cases/federal/us/526/687/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Town of Orangetown v. Magee",
+       "citation": "88 N.Y.2d 41, 665 N.E.2d 1061, 643 N.Y.S.2d 25 (1996)",
+       "year": 1996,
+       "outcome": "The Court of Appeals affirmed reinstatement of the building permit and a damages award to the developer for the Town's Section 1983 violation of the developer's vested property rights, plus costs and attorneys' fees.",
+       "dollarAmount": 5137126,
+       "sourceUrl": "https://www.law.cornell.edu/nyctap/I96_0091.htm",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Green Genie, Inc. v. City of Detroit",
+       "citation": "63 F.4th 521 (6th Cir. 2023)",
+       "year": 2023,
+       "outcome": "The Sixth Circuit affirmed summary judgment for the City, holding Green Genie failed to identify valid similarly-situated comparators and that the City had denied numerous other applicants for the same drug-free-zone reason. The plaintiff lost.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/ca6/22-1441/22-1441-2023-03-21.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Rubicon Real Estate Holdings, LLC v. City of Pontiac",
+       "citation": "No. 25-1631 (6th Cir. June 18, 2026)",
+       "year": 2026,
+       "outcome": "The district court granted summary judgment for the City; the Sixth Circuit affirmed, holding the developer lacked a constitutionally protected property interest in discretionary permits and that the bureaucratic delay, however frustrating, was not 'extraordinary' enough to constitute a taking or a due process violation.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-6th-circuit/139569.html",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 156741.19,
+  "amountIsTheRequestedAmount": false,
+  "date": "2008-05-13",
+  "description": "After a bench trial, the district court awarded North Pacifica LLC $156,741.19 in compensatory damages on its equal protection claim over permit condition 13(b), plus attorney's fees and costs.",
+  "attorneysFeesAtTrial": 453810.75,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Ninth Circuit affirmed dismissal of the due process claim, reversed the equal protection judgment, vacated the damages, fees and costs, and remanded for entry of judgment for the City."
+ },
+ "source": {
+  "caseName": "North Pacifica LLC v. City of Pacifica",
+  "court": "U.S. Court of Appeals for the Ninth Circuit, on appeal from the U.S. District Court for the Northern District of California",
+  "docket": "05-16069",
+  "decided": "2008-05-13",
+  "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2008/05/13/0516069.pdf",
+  "excerptNote": "Copied whole sentences from the Background section (Part I) only, in order. Removed sentences reporting what the district court dismissed, granted, found, concluded or awarded, the outcome of the separate Edgemar Road suit, the Coastal Commission's 2006 denial, the opinion's introduction, and all of Part II and III. Rejoined words split by line-break hyphens."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

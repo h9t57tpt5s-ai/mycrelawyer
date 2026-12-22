@@ -1,0 +1,204 @@
+{
+ "id": "696-north-robertson-v-injured-patron-2016",
+ "ranAt": "2026-12-22T17:37:49+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   2130000,
+   11207000
+  ],
+  "bestGuessValue": 3922449.9999999995,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Liability against the club is a toss-up turning on breach and causation from the unposted restroom guard; the individual assailant is in default but of uncertain collectibility. If the club is held liable, the figures counsel put to the jury drive the range, though a jury could land below counsel's suggestion.",
+  "issues": [
+   {
+    "label": "Negligence: failure to post restroom security (noneconomic damages)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     7100000,
+     11200000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 11200000,
+    "kind": "claim",
+    "claimType": "inadequate_security_third_party_crime",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "low end of counsel's suggested future noneconomic damages",
+      "value": 7100000,
+      "disputed": true,
+      "quote": "suggested $7.1 million to $11.2 million for future noneconomic damages",
+      "computed": null
+     },
+     {
+      "label": "high end of counsel's suggested future noneconomic damages",
+      "value": 11200000,
+      "disputed": true,
+      "quote": "suggested $7.1 million to $11.2 million for future noneconomic damages",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Future economic damages",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     7000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 7000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "future economic damages requested at closing",
+      "value": 7000,
+      "disputed": true,
+      "quote": "requested $7,000 in future economic damages",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Negligent hiring, supervision and retention",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unruh Civil Rights Act",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Sexual battery against Victor Cruz (default)",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 5420000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2014-03-21",
+  "description": "Jury trial: verdict for the injured patron against the club operator (negligence) and the busboy (battery) for $5.42 million total damages, with the club assigned 40 percent of responsibility; judgment entered against both jointly and severally for $5.42 million.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 5420000,
+  "finalNote": "The Court of Appeal affirmed the judgment on duty, breach, causation, the evidentiary rulings and the noneconomic damages award."
+ },
+ "source": {
+  "caseName": "Janice H. v. 696 North Robertson, LLC",
+  "court": "California Court of Appeal, Second Appellate District, Division Three (appeal from Los Angeles County Superior Court No. SC111853)",
+  "docket": "B256913",
+  "decided": "2016-07-08",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/B256913.PDF",
+  "excerptNote": "Copied sentences from the Facts and Procedural Background section only, in original order. Removed the introduction, the court's rulings on motions in limine, directed verdict and nonsuit, the abandoned claims, the jury verdict and its components and fault apportionment, the post-trial motions and judgment, and the entire Discussion and Disposition."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -146,6 +146,15 @@ How they were found and checked, at no API cost:
 The thin categories are still thin: few zoning, environmental and REIT
 securities opinions state a dollar result at trial and a final figure on appeal.
 
+### First result on the 173 (2026-12-22, no-API run)
+
+Version 4.4.2 on all 173 cases, run 1: 73 of 109 ultimate outcomes inside the
+range (first 98 cases 52 of 69; the 75 added cases 21 of 40). 10 cases could
+not be sorted into a category and 5 were stopped by the side check. The second
+run covers the first 98 cases only so far; the 75 added cases get theirs next.
+The runner re-runs old cases whose saved result was an error, so after any
+runner call restore those files with `git checkout --` before committing.
+
 ## Running with no API charges (2026-12-22)
 
 `scripts/run_local_calculator_bridge.sh` runs the function on this Mac with every

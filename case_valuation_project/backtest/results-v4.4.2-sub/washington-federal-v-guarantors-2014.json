@@ -1,0 +1,293 @@
+{
+ "id": "washington-federal-v-guarantors-2014",
+ "ranAt": "2026-12-22T17:37:31+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   16379.999999999998,
+   42997.49999999999
+  ],
+  "bestGuessValue": 29688.749999999996,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Summary judgment for the lender on the guaranties is likely, because the guarantors admitted the default and no appraisal in the record exceeds the $6 million bid. The deficiency should be roughly $6,133,225 (the $12,133,225 balance less the bid), plus fees, costs and interest, unless the guarantors produce competing fair-value evidence.",
+  "issues": [
+   {
+    "label": "Guaranty enforcement / deficiency after credit bid",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2009-09-18",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guarantors' fair-value defense (RCW 61.24.100(5))",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees and costs",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    16379.999999999998,
+    42997.49999999999
+   ],
+   "claims": [
+    {
+     "claimKey": "foreclosure_deficiency_judgment",
+     "label": "Foreclosure / Deficiency Judgment",
+     "probability": [
+      0.85,
+      0.97
+     ],
+     "damagesRange": [
+      0,
+      0
+     ],
+     "expectedValueRange": [
+      0,
+      0
+     ],
+     "note": "This is the legal deficiency the court would enter judgment for, not a prediction of what will actually be collected. Whether a judgment is ultimately collectable depends heavily on the borrower/guarantor's post-judgment asset picture and is outside the scope of this calculator -- treat this figure as case value, not a collection forecast. Washington's non-judicial route generally bars a deficiency claim against the borrower entity itself (RCW 61.24.100, .042) -- a claim against a personal guarantor may still be available; cross-reference the separate Guaranty Enforcement claim. A deficiency claim against the borrower/grantor entity itself is generally BARRED after Washington's dominant non-judicial trustee-sale route (narrow exception: waste, or wrongful retention of rents/insurance/condemnation proceeds, on a commercial loan). A claim against a personal GUARANTOR remains available if the guarantor received the required pre-sale notice (RCW 61.24.042) -- deficiency there = debt minus the greater of sale price or fair value. Because most CRE loans of size carry a personal guaranty, lenders routinely preserve real recovery through the guarantor route even though the borrower entity is shielded -- cross-reference this state's fact pattern against the separate Guaranty Enforcement claim.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "The Ardent Companies (Ardent Cos.) v. Baruch Broad Street LLC / Zamir Equities",
+       "citation": "Franklin County Court of Common Pleas, Ohio (case no. not independently verified)",
+       "year": 2026,
+       "outcome": "Ardent's complaint sought a money judgment of $9,320,807 against the borrower/guarantor in addition to foreclosure. After more than a year under receivership, the property was sold at a April 2026 foreclosure auction for $5.1M \u2014 less than half its 2022 purchase price of roughly $12M and well short of the ~$9.3M owed, leaving a substantial unrecovered deficiency.",
+       "dollarAmount": 9320807,
+       "sourceUrl": "https://www.aol.com/news/downtown-columbus-keybank-building-sold-194109422.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "AFF IV 200 Miami LLC v. SRCTD 44-200 LLC and FS Equity Investments II LLC",
+       "citation": "Miami-Dade County Circuit Court (Fla.), stipulated foreclosure judgment entered June 11, 2026",
+       "year": 2026,
+       "outcome": "Miami-Dade Circuit Judge Joseph Perkins granted a stipulated final foreclosure judgment in favor of the lender (through affiliate AFF IV 200 Miami LLC) for $65.7M \u2014 $41.1M principal plus accrued interest and fees \u2014 clearing the way for both buildings to be sold at online auction.",
+       "dollarAmount": 65700000,
+       "sourceUrl": "https://therealdeal.com/miami/2026/06/23/stonerock-capital-loses-downtown-miami-office-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Emerald Creek Capital 3 LLC v. BH3-affiliated ownership entities (Hillsboro Beach Resort)",
+       "citation": "Broward County Circuit Court (Fla.), final foreclosure judgment entered April 2026",
+       "year": 2026,
+       "outcome": "Broward County Circuit Judge Martin Bidwill entered a $40M final foreclosure judgment in April 2026. Emerald Creek Capital itself acquired the resort at the resulting July 16, 2026 foreclosure sale.",
+       "dollarAmount": 40000000,
+       "sourceUrl": "https://therealdeal.com/miami/2026/07/30/hillsboro-beach-resort-sold-to-lender-in-foreclosure-sale/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "LNR Partners (special servicer) v. Cohen Brothers Realty Corp. (750 Lexington Avenue)",
+       "citation": "Supreme Court of the State of New York, New York County (foreclosure judgment ~$155.9M, entered 2025)",
+       "year": 2026,
+       "outcome": "The property's appraised value had collapsed to roughly $41M (down 86% from a pre-pandemic value of about $300M). At the January 21, 2026 foreclosure auction, with an upset price of $161,854,848.66, no bidder appeared \u2014 the property reverted to lender U.S. Bank for a nominal $1,000, leaving the loan's full ~$155.9M-plus balance effectively unrecovered from the collateral.",
+       "dollarAmount": 155900000,
+       "sourceUrl": "https://www.crainsnewyork.com/real-estate/750-lexington-ave-fetches-nominal-sum-foreclosure-auction/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "First Bank v. Fischer & Frichtel, Inc.",
+       "citation": "364 S.W.3d 216 (Mo. 2012) (en banc)",
+       "year": 2012,
+       "outcome": "Missouri Supreme Court held a deficiency judgment after a commercial foreclosure sale must be measured by the actual foreclosure sale price ($466,000), not the property's fair market value (appraised ~$918,000), rejecting the borrower's fair-value theory and reversing a jury verdict that had used the higher figure.",
+       "dollarAmount": 466000,
+       "sourceUrl": "https://caselaw.findlaw.com/court/mo-supreme-court/1599098.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Roseleaf Corp. v. Chierighino",
+       "citation": "59 Cal. 2d 35, 378 P.2d 97 (Cal. 1963)",
+       "year": 1963,
+       "outcome": "Foundational, still-controlling California decision on the anti-deficiency rule and its limits after nonjudicial foreclosure: a creditor secured by a junior deed of trust rendered valueless by a senior lienholder's power-of-sale foreclosure may sue on the note directly for the full unpaid balance, an exception to California's general bar on deficiency judgments after nonjudicial foreclosure.",
+       "dollarAmount": null,
+       "sourceUrl": "https://scocal.stanford.edu/opinion/roseleaf-corp-v-chierighino-27196",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Black Sky Capital, LLC v. Cobb",
+       "citation": "7 Cal. 5th 156, 439 P.3d 1149 (Cal. 2019)",
+       "year": 2019,
+       "outcome": "California Supreme Court held a creditor holding both a senior and junior deed of trust on the same commercial property may nonjudicially foreclose the senior lien and still sue for a deficiency judgment on the junior note -- overturning roughly 30 years of contrary appellate precedent and substantially narrowing the state's anti-deficiency protection in this scenario. The lender bought the property at foreclosure for $7.5 million, then sued on a $1.5 million junior note.",
+       "dollarAmount": 1500000,
+       "sourceUrl": "https://www.eanetpc.com/news-insights/2020/september/california-supreme-court-expands-lenders-deficie/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "First Commerce Realty Investors v. K-F Land Co.",
+       "citation": "617 S.W.2d 806 (Tex. Civ. App.-Houston [14th Dist.] 1981)",
+       "year": 1981,
+       "outcome": "After a Houston commercial property securing a $1,561,000 loan was foreclosed, leaving a $572,761.85 deficiency, the court held Texas law (the parties' chosen law) rather than a stricter out-of-state anti-deficiency statute governed enforcement of the underlying debt/guaranty -- an early illustration of the state-law-choice problem in cross-border commercial deficiency suits.",
+       "dollarAmount": 572761.85,
+       "sourceUrl": "https://case-law.vlex.com/vid/first-commerce-realty-investors-887182330",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "attorney_fees",
+     "label": "Attorney's Fees",
+     "probability": [
+      0.819,
+      0.9554999999999999
+     ],
+     "damagesRange": [
+      20000,
+      45000
+     ],
+     "expectedValueRange": [
+      16379.999999999998,
+      42997.49999999999
+     ],
+     "note": "Posture-tiered flat-dollar estimate (actively contested, resolved on summary judgment) -- fees are driven by procedural effort, not claim size, for a typical matter in this range; a large or unusually complex matter can run higher.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Rohrmoos Venture v. UTSW DVA Healthcare, LLP",
+       "citation": "578 S.W.3d 469 (Tex. 2019)",
+       "year": 2019,
+       "outcome": "The Texas Supreme Court affirmed that UTSW was the prevailing party but reversed the attorney's-fee award for legally insufficient evidence, holding fee-shifting claimants must prove fees under the lodestar method (reasonable hours x reasonable rate, supported by contemporaneous billing records), not generalized testimony about a fee range; the case was remanded for a new fee determination.",
+       "dollarAmount": 800000,
+       "sourceUrl": "https://www.txcourts.gov/media/1443994/160006.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells & McElwee, P.C. v. Tiffany & Tomato, Inc. (companion appeals: Tiffany & Tomato, Inc. v. Wells & McElwee, P.C.)",
+       "citation": "358 Ga. App. 311, 855 S.E.2d 55 (Ga. Ct. App. 2021) (Case Nos. A20A2042 & A20A2043)",
+       "year": 2021,
+       "outcome": "The trial court granted the landlord's fee motion in part but denied the tenant's competing fee motion, rejecting the tenant's argument that it was the 'prevailing party' merely because the landlord had separately failed on a bad-faith fee claim under O.C.G.A. \u00a7 13-6-11; the Court of Appeals affirmed both rulings in companion appeals.",
+       "dollarAmount": 45667,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/2021/a20a2043.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "RadioShack Corp. v. Cascade Crossing II, LLC",
+       "citation": "282 Ga. 841, 653 S.E.2d 680 (Ga. 2007) (answering a certified question from the U.S. Court of Appeals for the Eleventh Circuit)",
+       "year": 2007,
+       "outcome": "The Georgia Supreme Court held that O.C.G.A. \u00a7 13-1-11 \u2014 a statute historically applied to promissory notes \u2014 also applies to commercial leases, capping recoverable attorney's fees at the statutory formula (15% of the first $500 collected plus 10% of the remainder) rather than the actual contractual fee amount, cutting the landlord's fee recovery to roughly $17,000\u2013$17,288 instead of the ~$280,000 sought.",
+       "dollarAmount": 280000,
+       "sourceUrl": "https://www.deflaw.com/insights/georgia-supreme-court-affirms-application-of-attorney-fees-cap-commercial-leases/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Oak Park Investment Co. v. Lundy's, Inc.",
+       "citation": "6 Kan. App. 2d 133, 626 P.2d 1236 (Kan. Ct. App. 1981)",
+       "year": 1981,
+       "outcome": "The Court of Appeals held that an agreement in a commercial lease for recovery of reasonable attorney's fees is valid and enforceable under Kansas law.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.poolehuffman.com/blog/commercial-leases-attorneys-fees-provisions-and-breach-of-lease-cases-in-georgia/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 6133225,
+  "amountIsTheRequestedAmount": false,
+  "date": "2014-05-19",
+  "description": "The lender won summary judgment against the guarantors for a principal deficiency of $6,133,225, plus separately stated prejudgment interest and attorney fees and costs.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 6133225,
+  "finalNote": "The Court of Appeals affirmed the summary judgment against the guarantors.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 1070820.07,
+   "inAmount": false,
+   "quote": "That Washington Federal is awarded a judgment against Defendants in the principal amount of $6,133,225.00, plus prejudgment interest in the amount of $1,070,820.07 through the date of judgment."
+  }
+ },
+ "source": {
+  "caseName": "Washington Federal Savings & Loan Association v. Mark A. McNaughton and Marna L. McNaughton",
+  "court": "Court of Appeals of Washington, Division One (on appeal from King County Superior Court)",
+  "docket": "68178-8-1",
+  "decided": "2014-05-19",
+  "url": "https://www.courts.wa.gov/opinions/pdf/681788.pdf",
+  "excerptNote": "Copied whole sentences from the FACTS section in original order, leaving out the opening summary, footnote-marked sentences, the sentence stating the lender's demand, the continuance ruling, the grant of summary judgment and judgment terms, and the entire ANALYSIS section."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

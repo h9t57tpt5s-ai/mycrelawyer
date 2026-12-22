@@ -1,0 +1,151 @@
+{
+ "id": "3-tier-campus-pointe-v-richard-and-richard-construction-2025",
+ "ranAt": "2026-12-22T17:36:24+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Owner / Developer",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The cost to repair or reinstall the loose stone veneers (past amounts spent and the estimate for future work), the expert investigation expenses incurred, and any lost rent or other measure of lost use of the shopping center, along with how the claimed amounts are split between the general contractor and the masonry subcontractor.",
+  "likelyOutcome": "The owner's case turns first on getting the property-holding subsidiary substituted as plaintiff and relating that back past the limitations period, which is a favorable but contested position, and then on proving negligent installation, which is a toss-up on this record. No dollar estimate is possible because the record states no figure for repair, lost use or expert costs.",
+  "issues": [
+   {
+    "label": "Negligent installation of stone veneers",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "No damages to named plaintiff / real party in interest",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Statute of limitations and relation back of substitution",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Cross-claim between general contractor and masonry subcontractor",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "indemnification_contribution_claim",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 487705.6,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-07-28",
+  "description": "Jury found the general contractor and masonry subcontractor negligent and found total damages of $487,705.60 for the owner, allocating 51% of the harm to the subcontractor and 49% to the general contractor.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 487705.6,
+  "finalNote": "The court of appeal affirmed the judgment, holding the mid-trial substitution of the property-owning subsidiary as plaintiff, relating back to the complaint, was within the trial court's discretion."
+ },
+ "source": {
+  "caseName": "3 Tier Campus Pointe, LLC v. Richard & Richard Construction Co., Inc. et al.",
+  "court": "California Court of Appeal, Fourth Appellate District, Division One, on appeal from the San Diego County Superior Court (No. 37-2019-00057433-CU-CD-CTL)",
+  "docket": "D084035",
+  "decided": "2025-07-28",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/D084035.PDF",
+  "excerptNote": "Whole sentences from the Introduction and Background sections, in original order. Removed the footnoted sentence, the trial court's rulings on substitution, relation back, nonsuit and new trial, the jury's special verdict and damages itemization, the post-trial motion paragraphs, and all discussion."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

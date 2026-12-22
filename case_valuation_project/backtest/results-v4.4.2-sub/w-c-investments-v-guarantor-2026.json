@@ -1,0 +1,404 @@
+{
+ "id": "w-c-investments-v-guarantor-2026",
+ "ranAt": "2026-12-22T17:37:03+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   137947.961,
+   145208.38
+  ],
+  "bestGuessValue": 140852.1286,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Default judgment on liability against the guarantor is very likely. The rent and commission figures are the most solid, and the modification costs, especially the $20,000 estimate, are the likeliest to be trimmed. Net recovery lands near the demand figure, capped at the roughly $146,742 requested.",
+  "issues": [
+   {
+    "label": "Unpaid rent under the guaranty",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     125208.38,
+     125208.38
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": 125208.38,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "rents owed before relet rent commencement",
+      "value": 125208.38,
+      "disputed": false,
+      "quote": "$125,208.38 in rents owed by Dizfruta",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Reletting commission",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Costs of unauthorized modifications",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     20000,
+     20000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": 20000,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "construction cost estimate",
+      "value": 20000,
+      "disputed": false,
+      "quote": "$20,000.00 (estimate)",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 2,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney's fees",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Credit for higher relet rent",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Credit for security deposits",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "security_deposit",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Sufficiency of damages proof on default",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "defaulted",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    140798.5262,
+    163968.50360000003
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.9,
+      0.97
+     ],
+     "damagesRange": [
+      125208.38,
+      125208.38
+     ],
+     "expectedValueRange": [
+      112687.542,
+      121452.1286
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "releasing_mitigation_costs",
+     "label": "Re-Leasing / Mitigation Costs",
+     "probability": [
+      0.6,
+      0.85
+     ],
+     "damagesRange": [
+      14044.226999999999,
+      16522.62
+     ],
+     "expectedValueRange": [
+      8426.536199999999,
+      14044.226999999999
+     ],
+     "note": "Landlord's work, tenant-improvement allowances, and leasing commissions incurred to re-lease the space -- usually actual, invoiced costs, so recovery tends to run close to the amount claimed.",
+     "isBenchmark": false,
+     "citations": []
+    },
+    {
+     "claimKey": "property_damage",
+     "label": "Property Damage / Repairs",
+     "probability": [
+      0.7,
+      0.9
+     ],
+     "damagesRange": [
+      28120.640000000003,
+      31635.720000000005
+     ],
+     "expectedValueRange": [
+      19684.448,
+      28472.148000000005
+     ],
+     "note": "Reduced for a typical 10-20% normal-wear-and-tear haircut.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Oxford Campus I, LLC v. Michael",
+       "citation": "2024-Ohio-5614, 259 N.E.3d 54 (Ohio Ct. App., 10th Dist., Franklin County, Nov. 27, 2024)",
+       "year": 2024,
+       "outcome": "Court of Appeals affirmed summary judgment for the landlord, awarding roughly $26,930 in repair costs (graffiti/wall damage, damaged gates and windows, removal of interior doors and a rooftop signage box) after applying a $1,000 security deposit offset (total judgment including a separate unpaid-rent component was $29,043.23). The court held a commercial landlord need not prove diminution in market value to recover the reasonable cost of repair.",
+       "dollarAmount": 26930,
+       "sourceUrl": "https://www.courtlistener.com/opinion/10285114/oxford-campus-i-llc-v-michael/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Valco Building and Maintenance Supplies Corp. v. Werwaiss & Co., Inc.",
+       "citation": "215 A.D.3d 890, 188 N.Y.S.3d 95 (N.Y. App. Div., 2d Dep't, Apr. 19, 2023)",
+       "year": 2023,
+       "outcome": "The Second Department affirmed the landlord's right to recover restoration costs after the tenant failed to replace offices and bathrooms it had removed during the tenancy, but reduced the award from $596,894 to $128,487.50 because several major cost-estimate line items (masonry, electrical, HVAC, contractor fees) lacked adequate evidentiary support.",
+       "dollarAmount": 128487.5,
+       "sourceUrl": "https://www.courtlistener.com/opinion/9392652/valco-bldg-maintenance-supplies-corp-v-werwaiss-co-inc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Lobell v. Rosenberg (sub nom. 2025 Canal Street, L.L.C. v. Lobell)",
+       "citation": "2014-0060 (La. App. 4 Cir. 1/27/16), 184 So. 3d 850",
+       "year": 2016,
+       "outcome": "Part of a long-running Louisiana commercial lease dispute over a Hurricane Katrina-damaged New Orleans building; the Fourth Circuit affirmed a trial court award against the tenant of $3,230,126.72 in restoration costs (the lower of two competing cost estimates) plus $193,749.69 in back rent and $166,484.73 in attorney fees, for failing to maintain required insurance and restore the property as the lease and a consent agreement required.",
+       "dollarAmount": 3230126.72,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7699749/lobell-v-denn/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Boatright v. S-R Plaza, LLC",
+       "citation": "2021 Ark. App. 47, 617 S.W.3d 726 (Ark. Ct. App., Feb. 3, 2021)",
+       "year": 2021,
+       "outcome": "The Arkansas Court of Appeals affirmed a jury verdict awarding the landlord $8,326 for a dental-office tenant's removal of millwork, cabinets, and fixtures at lease end, plus $78,439.72 in attorney fees to the landlord as prevailing party. The court held damages for breach of a commercial lease are measured as of lease termination, so a subsequent tenant's later repairs (or lack thereof) were properly excluded from evidence.",
+       "dollarAmount": 8326,
+       "sourceUrl": "https://caselaw.findlaw.com/court/crt-app-ark-div-iii/2109409.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Kimp v. Fire Lake Plaza II, LLC",
+       "citation": "484 P.3d 80 (Alaska 2021, decided Mar. 5, 2021)",
+       "year": 2021,
+       "outcome": "The Alaska Supreme Court affirmed summary judgment for the landlord against a brewpub tenant and its guarantor, including $2,525.98 specifically for property repairs and cleanup after the tenant defaulted and was locked out (that repair figure was part of a larger $221,980.24 total judgment that also included unpaid rent, late fees, a contractor settlement, and a broker's commission). The court held the landlord's detailed affidavit adequately supported each itemized amount, which the tenant did not specifically dispute.",
+       "dollarAmount": 2525.98,
+       "sourceUrl": "https://www.courtlistener.com/opinion/10635391/danyelle-d-kimp-v-fire-lake-plaza-ii-llc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Zeeman Manufacturing Co. v. L.R. Sams Co.",
+       "citation": "123 Ga. App. 99, 179 S.E.2d 552 (Ga. Ct. App. 1970)",
+       "year": 1970,
+       "outcome": "Landmark, still frequently-cited decision defining 'ordinary wear and tear' as normal depreciation from ordinary use, while damage from a tenant's willful, negligent, or accidental acts remains compensable. The court remanded for a new trial on damages because the landlord's evidence on roof-restoration costs failed to account for the roof's pre-existing depreciation at lease inception.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/georgia/court-of-appeals/1970/45748-0.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Pointe West Center, LLC v. It's Alive, Inc.",
+       "citation": "476 S.W.3d 141 (Tex. App. \u2014 Houston [1st Dist.] 2015, decided Sept. 10, 2015)",
+       "year": 2015,
+       "outcome": "Houston's First Court of Appeals reversed a $15,000 jury award to a landlord for a restaurant tenant's alleged property damage (mold, drywall holes, damaged bar and booths, exposed wiring), holding the landlord's sole damages witness could not segregate which repair costs were attributable specifically to the tenant's space versus other spaces in the shopping center. Remanded for a new trial on both liability and damages.",
+       "dollarAmount": 15000,
+       "sourceUrl": "https://www.courtlistener.com/opinion/2924262/pointe-west-center-llc-v-its-alive-inc-and-shamil-qureshi/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 146742.34,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 151018.14,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-06-26",
+  "description": "The trial court entered a no-answer default judgment for the landlord against the guarantor for $151,018.14 in actual damages, plus $7,980 in attorney's fees and interest.",
+  "attorneysFeesAtTrial": 7980,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 151018.14,
+  "finalNote": "On the guarantor's restricted appeal the court held the guaranty covered the lease amendment and the landlord's affidavits supported the damages and fees, and affirmed.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "awarding it $151,018.14 for actual damages, $7,980 for attorney\u2019s fees, and pre- and post-judgment interest"
+  }
+ },
+ "source": {
+  "caseName": "Jose A. Castilla v. W&C Investments, LLC",
+  "court": "Texas Court of Appeals, Third District (Austin), on restricted appeal from the 98th District Court, Travis County",
+  "docket": "03-25-00845-CV",
+  "decided": "2026-06-26",
+  "url": "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=308deb76-77b0-4559-a68d-9a38899cab40&coa=coa03&DT=Opinion&MediaID=61800c47-e112-4cd9-a4ec-51f4e967c0e2",
+  "excerptNote": "Copied whole sentences from the Background section and from the Analysis passages describing the lease rent formula, the landlord's itemized summary and the affidavit. Removed the opening summary, the default judgment award, the affidavit's total (it equals the award), the attorney's fee figure, the standards of review and all appellate analysis and holdings."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

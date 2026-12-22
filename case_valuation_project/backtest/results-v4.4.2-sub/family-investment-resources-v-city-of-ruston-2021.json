@@ -1,0 +1,163 @@
+{
+ "id": "family-investment-resources-v-city-of-ruston-2021",
+ "ranAt": "2026-12-22T17:36:15+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   71400,
+   213000
+  ],
+  "bestGuessValue": 143775,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "FIR will probably recover more than the $119,000 it has already withdrawn, most plausibly the deposit plus the $31,500 paving cost its adversary's own expert acknowledged, with the $213,000 top figure unlikely. The unity-of-use claim for adjacent properties belonging to non-parties is a long shot. The figures describe gross value of the lot, of which $119,000 has already been paid.",
+  "issues": [
+   {
+    "label": "Just compensation for the Lot including replacement paving",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     119000,
+     213000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 213000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "City's deposit and second expert's value of the Lot",
+      "value": 119000,
+      "disputed": false,
+      "quote": "testified just compensation for the Lot was $119,000",
+      "computed": null
+     },
+     {
+      "label": "FIR expert's low value of the Lot",
+      "value": 147000,
+      "disputed": true,
+      "quote": "opined the Lot was valued between $147,000 and $213,000",
+      "computed": null
+     },
+     {
+      "label": "FIR expert's high value of the Lot",
+      "value": 213000,
+      "disputed": true,
+      "quote": "opined the Lot was valued between $147,000 and $213,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2011-01-18",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Loss to adjacent properties (unity of use)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "City's position that the deposit is full compensation",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 144000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-07-22",
+  "description": "After a bench trial on compensation, the property owner was awarded $144,000 in just compensation for the expropriated lot, with additional severance and special damages denied.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 144000,
+  "finalNote": "The court of appeal affirmed both the expropriation and the $144,000 compensation, rejecting the owner's request for more and the City's request for less."
+ },
+ "source": {
+  "caseName": "City of Ruston, Louisiana v. Family Investment Resources, LLC",
+  "court": "Louisiana Court of Appeal, Second Circuit (on appeal from the Third Judicial District Court, Lincoln Parish)",
+  "docket": "54,163-CA",
+  "decided": "2021-11-17",
+  "url": "https://www.la2nd.org/wp-content/uploads/2022/09/54163ca.pdf",
+  "excerptNote": "Copied whole sentences from the Facts and Procedural History and from the expert-appraiser and evidence passages, in original order, leaving out the opening summary, the rulings on the motion to dismiss and expropriation, the trial court's written reasons and compensation figure, footnote-marked sentences, and all legal analysis and holdings."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

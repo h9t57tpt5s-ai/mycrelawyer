@@ -1,0 +1,34 @@
+{
+ "id": "sheffield-development-co-v-city-of-glenn-heights-2004",
+ "ranAt": "2026-12-22T17:38:49+00:00",
+ "status": 409,
+ "prediction": null,
+ "error": {
+  "error": "valued as 'Property Owner', but the client is the 'Property Owner / Developer'; fix userSide"
+ },
+ "outcome": {
+  "amount": 485000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2004-03-05",
+  "description": "After a bench trial on liability and a jury trial on damages, the district court rendered judgment for Sheffield for $485,000 on the downzoning takings claim only; no taking was found for the moratorium.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Texas Supreme Court held that neither the moratorium nor the rezoning was a compensable taking and rendered a take-nothing judgment on the takings claims, remanding only the question whether Sheffield's rights vested by its March 1997 plat.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "Following a bench trial on liability issues and a jury trial on damages, the district court rendered judgment for Sheffield for $485,000, plus pre- and post-judgment interest, on the downzoning takings claim only."
+  }
+ },
+ "source": {
+  "caseName": "Sheffield Development Co., Inc. v. City of Glenn Heights",
+  "court": "Texas Supreme Court, on review of a court of appeals decision from a Texas district court judgment",
+  "docket": "02-0033",
+  "decided": "2004-03-05",
+  "url": "https://www.search.txcourts.gov/SearchMedia.aspx?MediaVersionID=7c0797cd-63da-4934-bcc8-3465601c3265&coa=cossup&DT=OPINION&MediaID=8db4c68f-afa2-43f9-8087-cd364ae517b3",
+  "excerptNote": "Copied sentences from Part I.A (background) and the first two sentences of Part I.B describing the suit; left out footnote markers, the sentence saying what the trial court found about the first phase, the opening summary, the trial court's findings, the valuation testimony and verdict, and all analysis and holdings."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "south-grande-view-development-company-v-city-of-alabaster-2021",
+ "ranAt": "2026-12-22T17:38:31+00:00",
+ "status": 409,
+ "prediction": null,
+ "error": {
+  "error": "valued as 'Property Owner', but the client is the 'Property Owner / Developer'; fix userSide"
+ },
+ "outcome": {
+  "amount": 3505030.65,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-06-21",
+  "description": "A jury found a regulatory taking and the district court entered final judgment for the developer of $3,505,030.65, including 6% prejudgment interest.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 3505030.65,
+  "finalNote": "The Eleventh Circuit affirmed, finding the claim ripe and any error in admitting evidence of the City's motive harmless.",
+  "interest": {
+   "status": "included-not-separated",
+   "prejudgment": null,
+   "inAmount": true,
+   "quote": "The court added prejudgment interest of 6%, and entered a final judgment for SGV of $3,505,030.65."
+  }
+ },
+ "source": {
+  "caseName": "South Grande View Development Company, Inc. v. City of Alabaster, Alabama",
+  "court": "U.S. Court of Appeals for the Eleventh Circuit, on appeal from the U.S. District Court for the Northern District of Alabama",
+  "docket": "18-14044",
+  "decided": "2021-06-21",
+  "url": "https://media.ca11.uscourts.gov/opinions/pub/files/201814044.pdf",
+  "excerptNote": "Copied whole sentences from the Background section (property, rezoning, suit, and the trial testimony on zoning, lots and values). Removed the opening summary, the Master Plan sentence, the motions in limine and the court's rulings on them and on ripeness, testimony that crosses footnote text, the motive-evidence testimony, the jury's findings, the judgment, footnotes, and all of Parts II-IV."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

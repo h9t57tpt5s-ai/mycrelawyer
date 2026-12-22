@@ -1,0 +1,114 @@
+{
+ "id": "injured-customer-v-willimantic-partners-2026",
+ "ranAt": "2026-12-22T17:36:48+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical bills and projected future care costs for each plaintiff, Oliver's lost wages (her pay as a cashier and how long she would have worked), Hope's care costs between the fall and his death in 2019, any dollar demand or ad damnum stated in the complaint, and any evidence on the parties' proposed percentages of comparative fault.",
+  "likelyOutcome": "Liability is more likely than not on a constructive-notice theory, with a possible comparative-negligence reduction, most likely modest for Oliver. The record states no dollar figure, so no valuation is given until medical expenses, wage loss, and any demand are supplied.",
+  "issues": [
+   {
+    "label": "Premises negligence: pothole in parking lot (Oliver and Hope's estate)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2016-01-19",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Comparative negligence defense (as to each plaintiff)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1125900,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-01-13",
+  "description": "Jury found the property owner 100 percent negligent and awarded the injured customer's estate $1,125,900 (and his companion a separate $318,900) after reconsidering an initial 70/30 comparative-fault verdict.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1125900,
+  "finalNote": "The Connecticut Appellate Court affirmed the judgment for the plaintiffs in full."
+ },
+ "source": {
+  "caseName": "Hope v. Willimantic Partners, LLC",
+  "court": "Connecticut Appellate Court, on appeal from the Superior Court, judicial district of Hartford",
+  "docket": "AC46499",
+  "decided": "2026-01-13",
+  "url": "https://www.jud.ct.gov/external/supapp/Cases/AROap/AP237/AP237.91.pdf",
+  "excerptNote": "Copied the opinion's statement of the relevant facts and the procedural paragraph describing the action, pleadings and jury trial; removed the syllabus, the opening summary, the rulings on directed-verdict motions, the verdict and everything after it, and all footnotes and page headers."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

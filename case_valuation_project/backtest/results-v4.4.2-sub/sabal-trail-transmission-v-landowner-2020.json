@@ -1,0 +1,151 @@
+{
+ "id": "sabal-trail-transmission-v-landowner-2020",
+ "ranAt": "2026-12-22T17:38:22+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   19277.2,
+   24096.5
+  ],
+  "bestGuessValue": 20482.025,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The owner most likely recovers about what the condemnor's own appraisers placed on the easements and the timber, roughly $24,097.50 combined, with little or nothing for remainder damages. The subdivision-value theory is the only path to materially more, and the disclosure failures put it at serious risk.",
+  "issues": [
+   {
+    "label": "Just compensation for easements and timber",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     24096.5,
+     24096.5
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 24096.5,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Easement interests, condemnor's land appraiser",
+      "value": 19979,
+      "disputed": false,
+      "quote": "Schultz opined that just compensation for the easement interests was $19,979",
+      "computed": null
+     },
+     {
+      "label": "Merchantable timber removed, condemnor's timber appraiser",
+      "value": 4117.5,
+      "disputed": false,
+      "quote": "the value of merchantable timber removed from the easements totaled $4,117.50",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Remainder damages from subdivision development value",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Exclusion of owner's undisclosed opinion testimony",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 107916.5,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-08-05",
+  "description": "A jury awarded the property owner $107,916.50 in compensation ($103,385 for the easement interests and $4,531.50 for the timber).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 24096.5,
+  "finalNote": "The Eleventh Circuit held no evidence supported an award above the condemnor's expert figures, vacated the $107,916.50 judgment and directed entry of judgment for $24,096.50."
+ },
+ "source": {
+  "caseName": "Sabal Trail Transmission, LLC v. W. Lynn Lasseter",
+  "court": "Eleventh Circuit Court of Appeals, on appeal from the U.S. District Court for the Middle District of Georgia",
+  "docket": "18-13114",
+  "decided": "2020-08-05",
+  "url": "https://media.ca11.uscourts.gov/opinions/unpub/files/201813114.pdf",
+  "excerptNote": "Copied sentences from the Background section about the taking, the owner's appraisal, discovery and the condemnor's experts. Removed the opening summary, the rulings on the motion to dismiss and the evidentiary motions, the condemnor's requested award, the jury verdict, the post-trial rulings, and all of the discussion and conclusion."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

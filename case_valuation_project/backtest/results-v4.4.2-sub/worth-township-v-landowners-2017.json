@@ -1,0 +1,130 @@
+{
+ "id": "worth-township-v-landowners-2017",
+ "ranAt": "2026-12-22T17:37:52+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   222300,
+   360000
+  ],
+  "bestGuessValue": 349200,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The taking will proceed and the case turns solely on valuation. The owners are more likely than not to defeat the premature summary disposition motion and recover somewhere between their original $234,000 appraisal and their $360,000 counter-offer, depending on whether a corrected appraisal supports a residential highest and best use for three separate parcels. The net figures describe the owners' recovery.",
+  "issues": [
+   {
+    "label": "Just compensation for the three parcels",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     234000,
+     360000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 360000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Owners' original appraisal (Hager)",
+      "value": 234000,
+      "disputed": false,
+      "quote": "who valued the property at $234,000",
+      "computed": null
+     },
+     {
+      "label": "Owners' counter-offer of judgment",
+      "value": 360000,
+      "disputed": true,
+      "quote": "defendants responded with a counter-offer of judgment in the amount of $360,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Township's premature summary disposition motion",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 360000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 256000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-03-21",
+  "description": "The trial court granted the township summary disposition and entered a just-compensation judgment for the owners of $256,000, the township's appraised figure.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 256000,
+  "finalNote": "The Michigan Court of Appeals affirmed the judgment and the denial of reconsideration, finding the owners raised no genuine issue that the property was worth more."
+ },
+ "source": {
+  "caseName": "Worth Township v. Slavko Dimoski, Zorica Dimoski, Vojno Dimovski, and Grozdana Dimovski (Land Services, Inc., defendant)",
+  "court": "Michigan Court of Appeals (unpublished), on appeal from the Sanilac Circuit Court",
+  "docket": "332825 (LC No. 15-036290-CC)",
+  "decided": "2017-06-22",
+  "url": "https://publicdocs.courts.mi.gov/OPINIONS/FINAL/COA/20170622_C332825_30_332825.OPN.PDF",
+  "excerptNote": "Copied whole sentences from Part I (Pertinent Facts and Procedural History) in original order. Removed the opening summary, every sentence stating the township's $256,000 offer or demand, the sentences with footnote markers, the trial court's statement that it would grant the motion, the grant of summary disposition, the post-judgment motion and its denial, and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

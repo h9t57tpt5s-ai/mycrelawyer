@@ -1,0 +1,180 @@
+{
+ "id": "hot-rods-v-northrop-grumman-2024",
+ "ranAt": "2026-12-22T17:39:07+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "environmental",
+  "roleLabel": "Property Owner / PRP",
+  "damagesRange": [
+   0,
+   1847902
+  ],
+  "bestGuessValue": 923951,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "This is a roughly even proposition on liability and a contested one on amount. The 2016 judgment's payment language is Hot Rods' best asset, but the PSA access defense, the fully-leased buildings and a single-appraisal damages case make a full award unlikely. Settlement should be priced well below the $1,847,902 past-period request, with the ongoing monthly claim as leverage.",
+  "issues": [
+   {
+    "label": "Loss-of-use rent for remediation footprint",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 1,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2013-02-07",
+     "throughDate": "2020-09-30",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "PSA permits free access for remediation",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Collateral estoppel",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Statute of limitations",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Amounts unsupported / no trespass, unjust enrichment or easement analogy",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 24,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1403370,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-01-25",
+  "description": "The referee awarded Hot Rods $1,403,370 in back rent for loss of use through September 30, 2020, plus $32,057 per month going forward until remediation is complete; the trial court confirmed the order.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Court of Appeal reversed the postjudgment order, holding the PSA consented to rent-free remediation access and Hot Rods showed no actual damages, though it may seek damages tied to actual losses in the future."
+ },
+ "source": {
+  "caseName": "Hot Rods, LLC v. Northrop Grumman Systems Corporation",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Three, from Orange County Superior Court (referee proceeding)",
+  "docket": "G062150",
+  "decided": "2024-01-25",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/G062150.PDF",
+  "excerptNote": "Copied whole sentences from the opening paragraph, the Relevant Background Facts and The Instant Litigation sections. Removed the opening summary of the result, the prior-appeal history and prior awards, the referee's findings and awards, two sentences carrying footnote markers, and the entire discussion and disposition."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

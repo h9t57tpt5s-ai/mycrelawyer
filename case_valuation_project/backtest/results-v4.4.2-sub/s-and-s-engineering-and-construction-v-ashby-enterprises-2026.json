@@ -1,0 +1,196 @@
+{
+ "id": "s-and-s-engineering-and-construction-v-ashby-enterprises-2026",
+ "ranAt": "2026-12-22T17:36:54+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   -33489.450000000004,
+   238147.2
+  ],
+  "bestGuessValue": 62327.58750000001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The tenant is more likely than not to lose on its refund theory, because the 2008 certificate was active at signing, the landlord's agent made a documented inquiry of the City, and the tenant used the premises for two years. The tenant's net position is most likely a small positive or near-zero value, with real downside exposure of about six months of rent.",
+  "issues": [
+   {
+    "label": "Repayment of rent paid (fraud, negligent misrepresentation, illegality)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     238147.2
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 238147.2,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Rent paid, approx. January 2015 through August 2017 at the stated base rent",
+      "value": 238147.2,
+      "disputed": true,
+      "quote": "The base rent was $7,442.10 per month.",
+      "computed": "7442.1 x 32"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2015-01-01",
+     "throughDate": "2017-09-01",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's unpaid rent after tenant stopped paying",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     -44652.600000000006,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -44652.600000000006,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Unpaid rent, approx. October 2017 through March 2018 at the stated base rent",
+      "value": 44652.600000000006,
+      "disputed": true,
+      "quote": "The base rent was $7,442.10 per month.",
+      "computed": "7442.1 x 6"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's no-knowledge and tenant due-diligence defenses",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "CA",
+   "ratePct": 10,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Cal. Civ. Code \u00a7\u00a7 3287(a)-(b), 3289(a)-(b) (contract rate remains chargeable after breach; if contract made after 1/1/1986 stipulates no rate, 10% per annum after breach; 'contract' in 3289(b) excludes a note secured by a deed of trust on real property)",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3289",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    0,
+    253372
+   ],
+   "best": 82346,
+   "issues": [
+    {
+     "label": "Repayment of rent paid (fraud, negligent misrepresentation, illegality)",
+     "claimant": "represented",
+     "from": "2016-05-02",
+     "years": 10.64,
+     "interestBest": 82346
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Landlord's unpaid rent after tenant stopped paying",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 135676.1,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-01-22",
+  "description": "After a bench trial the tenant won $135,676.10 on its negligent misrepresentation claim, after a 50 percent comparative-fault reduction, and lost its fraud, breach of contract and unfair business practices claims.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 135676.1,
+  "finalNote": "The Court of Appeal affirmed the judgment and the denial of the tenant's attorney fees motion.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "The court also awarded prejudgment interest."
+  }
+ },
+ "source": {
+  "caseName": "S&S Engineering and Construction v. Ashby Enterprises CA4/3",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Three, on appeal from the Orange County Superior Court",
+  "docket": "G062701, G063229",
+  "decided": "2026-01-22",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/G062701.PDF",
+  "excerptNote": "Copied sentences from the Factual Background and from the Procedural Background (complaint, trial dispute, expert and tenant testimony). Removed the opening summary, the trial court's preliminary observations and ruling, the unlawful-detainer ruling, the fee-motion ruling, the footnoted sentences, and all of the discussion and disposition."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

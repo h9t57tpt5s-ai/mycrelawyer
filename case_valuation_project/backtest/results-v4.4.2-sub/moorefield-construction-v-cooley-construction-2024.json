@@ -1,0 +1,216 @@
+{
+ "id": "moorefield-construction-v-cooley-construction-2024",
+ "ranAt": "2026-12-22T17:39:04+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Contractor / Design Professional",
+  "damagesRange": [
+   -38287.26,
+   362241
+  ],
+  "bestGuessValue": 10821.591,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Moorefield most likely loses its $362,241 pass-through claim because it admitted the owner paid every dollar of the grading and demolition costs, and probably owes Cooley the $51,049.68 retention. Its net position is a modest payment, not a recovery.",
+  "issues": [
+   {
+    "label": "Pass-through breach of contract: grading and demolition overrun",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     362241
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 362241,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Grading and demolition cost overrun sought in FAC",
+      "value": 362241,
+      "disputed": true,
+      "quote": "However, Moorefield\u2019s grading and demolitions costs were $362,241 overbudget.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2019-06-18",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Cooley's cross-claim for unpaid retention",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     -51049.68,
+     -51049.68
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -51049.68,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Retention payment billed by Cooley",
+      "value": 51049.68,
+      "disputed": false,
+      "quote": "Cooley billed Moorefield for the retention payment in the amount of $51,049.68",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-12-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Mutual termination defense",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Forfeiture for missing lien releases",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "contractor_breach_negligence",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "CA",
+   "ratePct": 10,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Cal. Civ. Code \u00a7\u00a7 3287(a)-(b), 3289(a)-(b) (contract rate remains chargeable after breach; if contract made after 1/1/1986 stipulates no rate, 10% per annum after breach; 'contract' in 3289(b) excludes a note secured by a deed of trust on real property)",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=3289",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    -27024,
+    0
+   ],
+   "best": -24321,
+   "issues": [
+    {
+     "label": "Cooley's cross-claim for unpaid retention",
+     "claimant": "opposing",
+     "from": "2019-12-01",
+     "years": 7.06,
+     "interestBest": -24321
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Pass-through breach of contract: grading and demolition overrun",
+     "reason": "statutory interest on this kind of claim is usually set by the court, so it is not estimated"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 362241,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 0,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-01-05",
+  "description": "The general contractor's $362,241 pass-through claim against the grading subcontractor failed; the subcontractor prevailed on both the complaint and its cross-complaint for unpaid work and retention.",
+  "attorneysFeesAtTrial": 84507.5,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Court of Appeal affirmed the judgment in full, finding substantial evidence that the subcontract was mutually terminated and that the subcontractor timely supplied its lien releases."
+ },
+ "source": {
+  "caseName": "Moorefield Construction, Inc. v. Cooley Construction, Inc.",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Three (appeal from Orange County Superior Court, No. 30-2020-01130607)",
+  "docket": "G062153",
+  "decided": "2024-01-05",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/G062153.PDF",
+  "excerptNote": "Copied selected whole sentences from the Facts and Procedural History (Parts I.A and I.B) up to the referee's rulings. Removed the opening summary, sentences ending in footnote markers, the referee's rulings, findings and judgment, the issues on appeal, and all of the discussion and disposition."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "injured-visitor-v-mercy-hospital-joplin-2023",
+ "ranAt": "2026-12-22T17:36:18+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The client's medical expenses to date and projected future medical and care costs, lost wages and loss of earning capacity, any permanent-impairment findings, and any specific dollar amount demanded in the petition or a settlement demand.",
+  "likelyOutcome": "The hospital is more likely than not to prevail on the duty question, because what it knew was a car theft and not a threat of violence. The client keeps a real argument built on the unwatched surveillance footage, but no dollar value can be assigned without the damages facts.",
+  "issues": [
+   {
+    "label": "Negligent security: known third-person exception",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "inadequate_security_third_party_crime",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-12-23",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Hospital defense: no duty to protect from third-party crime",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "inadequate_security_third_party_crime",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Causation and comparative fault",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1500000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-07-27",
+  "description": "Jury found $2 million in damages, assigned 25 percent fault to the visitor, and the circuit court entered judgment for $1.5 million against the hospital.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Missouri Supreme Court reversed the judgment, holding the hospital owed the visitor no duty under the known third person exception, and remanded the case."
+ },
+ "source": {
+  "caseName": "Steven Harner v. Mercy Hospital Joplin",
+  "court": "Supreme Court of Missouri (en banc), on appeal from the Circuit Court of Newton County",
+  "docket": "SC100030",
+  "decided": "2023-12-19",
+  "url": "https://www.courts.mo.gov/file.jsp?id=203718",
+  "excerptNote": "Copied the principal opinion's Background section through the allegations of the petition and trial testimony of the dispatcher; removed the introduction, footnotes, the jury verdict and judgment, post-trial motions and appeal history, and the entire analysis, conclusion and dissent."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

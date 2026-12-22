@@ -100,7 +100,7 @@ exists, so nothing removes it.
 
 ## How the backtest runs
 
-- Cases: `case_valuation_project/backtest/cases.json` (98 cases, all eight
+- Cases: `case_valuation_project/backtest/cases.json` (173 cases, all eight
   categories), each a verbatim excerpt of a published opinion with the award
   removed and the outcome stored separately.
 - Runner: `scripts/backtest_case_valuation.py` sends each case to the **live**

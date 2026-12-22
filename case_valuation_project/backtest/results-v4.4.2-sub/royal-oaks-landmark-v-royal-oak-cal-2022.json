@@ -1,0 +1,249 @@
+{
+ "id": "royal-oaks-landmark-v-royal-oak-cal-2022",
+ "ranAt": "2026-12-22T17:38:46+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   876091.1399999999,
+   922201.2
+  ],
+  "bestGuessValue": 894535.1639999999,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Summary judgment of foreclosure for the vendor is likely, because the vendee admitted the nonpayment and did not dispute the amount. The open points are how much money is recoverable without a deficiency judgment, and the priority of MAC Lenders' mortgage.",
+  "issues": [
+   {
+    "label": "Vendor's foreclosure on land contract default",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     922201.2,
+     922201.2
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 922201.2,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "vendor's claimed damages for payment default and assignment",
+      "value": 922201.2,
+      "disputed": false,
+      "quote": "Plaintiff claimed damages in the amount of $922,201.20, plus interest.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "MAC Lenders senior mortgage priority",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Royal Oak counterclaims",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "lender_liability_claim",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "No-deficiency-judgment argument",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "lender_liability_claim",
+     "label": "Lender Liability (borrower-asserted)",
+     "probability": [
+      0.1,
+      0.25
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Historically borrower-unfriendly absent clear bad faith; recent real cases trend toward procedural wins rather than dollar outcomes. Damages, if any, are typically limited to contract damages and out-of-pocket costs.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "111 West 57th Investment LLC v. 111 W57 Mezz Investor LLC (Steinway Tower)",
+       "citation": "New York Court of Appeals, 2026 NY Slip Op 03376, decided May 28, 2026",
+       "year": 2026,
+       "outcome": "New York's highest court held that the lender's contractual 'sole discretion' to assign the loan does not categorically exculpate it from implied-covenant-of-good-faith claims where the discretion is alleged to have been exercised as part of a scheme to strip a joint-venture partner's equity, reinstating the good-faith claim and remitting the case to the Supreme Court, New York County for further proceedings (while affirming dismissal of a related tortious-interference claim).",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_03376.shtml",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Via Mizner Owner III LLC v. Via Mizner Lender 1 LLC (Mandarin Oriental Residences, Boca Raton)",
+       "citation": "Supreme Court of the State of New York, New York County, Commercial Division, filed August 17, 2026",
+       "year": 2026,
+       "outcome": "Justice Andrew Borrok signed a temporary restraining order blocking the UCC Article 9 equity sale and set a hearing on preliminary relief for October 1, 2026. The case remains pending with no ruling on the merits of the $500M+ lender-liability claim.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/miami/2026/08/17/mandarin-oriental-boca-raton-developer-sues-lender-madison/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "K.M.C. Co., Inc. v. Irving Trust Co.",
+       "citation": "757 F.2d 752 (6th Cir. 1985)",
+       "year": 1985,
+       "outcome": "Jury found Irving Trust breached an implied duty of good faith by cutting off funding without notice, and awarded $7.5M in damages plus pre-judgment interest; the Sixth Circuit affirmed, holding the lender owed a duty to give notice before exercising discretion to stop funding.",
+       "dollarAmount": 7500000,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/757/752/426206/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Barrett v. Bank of America",
+       "citation": "183 Cal. App. 3d 1362, 229 Cal. Rptr. 16 (Ct. App. 1986)",
+       "year": 1986,
+       "outcome": "After a three-month trial, the jury found the bank liable for improperly controlling the construction project and awarded $6.6M in punitive damages (with compensatory damages determined separately); the Court of Appeal later reversed on an unrelated jury-instruction issue regarding constructive fraud and remanded.",
+       "dollarAmount": 6600000,
+       "sourceUrl": "https://law.justia.com/cases/california/court-of-appeal/3d/183/1362.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Dooley Developments USA LLC and Colin Dooley v. Stallion Funding, LLC et al.",
+       "citation": "Cause No. DC-20-06471, 193rd Civil District Court, Dallas County, Texas (jury verdict Oct. 10, 2024)",
+       "year": 2024,
+       "outcome": "Jury found the lender liable for fraud, breach of contract, usury, wrongful foreclosure, and promissory estoppel (with malice) over 'loan-to-own' construction-loan tactics that engineered a default and foreclosure on a 25-unit condo development; awarded the developer over $6M (growing to ~$12.79M at final judgment) and rejected the lender's $16M counterclaims entirely. A fully-tried, borrower-favorable jury verdict on a bad-faith, loan-to-own workout/foreclosure fact pattern.",
+       "dollarAmount": 12790000,
+       "sourceUrl": "https://www.prnewswire.com/news-releases/reese-marketos-secures-trial-win-for-dallas-real-estate-developer-302280476.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Beaumont Lamar Apartments, LLC v. Wallis Bank et al.",
+       "citation": "No. 4:23-cv-00341-O (N.D. Tex. Feb. 6, 2024) (Memorandum Opinion and Order on Motion for Partial Summary Judgment)",
+       "year": 2024,
+       "outcome": "Denied the bank's motion for partial summary judgment on the borrower's breach of contract, fraud, conspiracy, gross negligence, breach of fiduciary duty, and Texas Insurance Code claims arising from a student-housing construction loan, allowing the fiduciary-duty and other tort claims to proceed toward trial. Notable summary-judgment survival of a borrower fiduciary-duty theory against a construction lender in a state (Texas) historically hostile to such claims.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.kslaw.com/news-and-insights/lender-liability-quarterly-april-2024",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Newage Garden Grove, LLC v. Wells Fargo Bank, N.A. (as Trustee) and Rialto Capital Advisors, LLC",
+       "citation": "2024 NY Slip Op 30855(U) (Sup. Ct., N.Y. Cnty., Commercial Div., Mar. 11, 2024)",
+       "year": 2024,
+       "outcome": "Allowed a borrower's breach of implied covenant of good faith and fair dealing claim against a CMBS trustee/special servicer to proceed on allegations the servicer 'stonewalled and delayed' workout negotiations on a defaulted $20.5M hotel loan during COVID, allowing ~$6.1M in default interest/fees to accumulate; fraud and UCL claims were dismissed. Directly on point for the delay/stonewalling-during-workout theory common in distressed CMBS loans; a pleading-stage win, not a final judgment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://lundinpllc.com/commercial-case-notes/contracts/court-upholds-covenant-of-good-faith-and-fair-dealing-claim-based-on-alleged-refusal-to-engage-in-settlement-negotiations/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 922201.2,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 911412.46,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-10-30",
+  "description": "On summary judgment the trial court ordered foreclosure and set the vendor's lien priority at up to $911,412.46 plus interest, behind the senior mortgage lender.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 911412.46,
+  "finalNote": "The Twelfth District affirmed the later distribution of sale proceeds, holding that the unappealed foreclosure order's lien priorities were final and the vendee had no claim to any excess funds.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "MAC Lenders was listed as the third-in-priority lienholder up to its interest of $1,040,277.74 plus interest and Plaintiff was listed as the fourth-in-priority lienholder up to its interest of $911,412.46 plus interest."
+  }
+ },
+ "source": {
+  "caseName": "Royal Oaks Landmark, L.L.C. v. Royal Oak Cal, L.L.C.",
+  "court": "Ohio Court of Appeals, Twelfth Appellate District, Clermont County (appeal from Clermont County Court of Common Pleas, No. 2020 CVE 00452)",
+  "docket": "CA2021-06-025",
+  "decided": "2022-04-04",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/12/2022/2022-Ohio-1144.pdf",
+  "excerptNote": "Copied paragraphs 2 through 6 (the land contract, the parties, the foreclosure complaint, the answers and counterclaim, and the summary judgment briefing). Removed the opening summary, the footnote, the trial court's foreclosure order and priorities, the sheriff's sale and later events, and all of the analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}
