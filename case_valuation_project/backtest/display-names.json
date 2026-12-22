@@ -561,6 +561,344 @@
   "gba-associates-v-united-states-2025": {
    "name": "GBA Associates Limited Partnership v. United States",
    "individuals": {}
+  },
+  "mgp-ix-properties-v-cafe-tenant-2024": {
+   "name": "MGP IX Properties, LLC v. a cafe tenant",
+   "individuals": {}
+  },
+  "publix-v-injured-shopper-2024": {
+   "name": "Publix Super Markets, Inc. v. an injured shopper",
+   "individuals": {
+    "Joseph Safonte": "the injured shopper"
+   }
+  },
+  "us-bank-v-in-retail-fund-2020": {
+   "name": "U.S. Bank National Association, as trustee v. IN Retail Fund Algonquin Commons, L.L.C. and IN Retail Fund, L.L.C.",
+   "individuals": {}
+  },
+  "rcb-equities-3-v-borrower-2021": {
+   "name": "RCB Equities #3, LLC v. a borrower",
+   "individuals": {
+    "Conrad Jakubow": "the borrower"
+   }
+  },
+  "injured-truck-driver-v-adm-milling-2021": {
+   "name": "an injured truck driver v. ADM Milling Co. and Archer Daniels Midland Company",
+   "individuals": {
+    "Roger Main": "the injured driver"
+   }
+  },
+  "norcor-cicero-associates-v-title-lenders-2024": {
+   "name": "Norcor Cicero Associates, LLC v. Title Lenders, Inc.",
+   "individuals": {}
+  },
+  "landowner-v-city-of-middleton-2022": {
+   "name": "a landowner v. City of Middleton",
+   "individuals": {}
+  },
+  "stockbridge-600-west-jackson-v-industrious-national-management-2024": {
+   "name": "Stockbridge 600 West Jackson, LLC v. Industrious National Management Company LLC",
+   "individuals": {}
+  },
+  "intershell-international-v-great-eastern-marine-service-2024": {
+   "name": "Intershell International Corp. v. Great Eastern Marine Service, Inc.",
+   "individuals": {}
+  },
+  "green-cross-medical-v-landlord-trust-2024": {
+   "name": "Green Cross Medical, Inc. v. a landlord trust",
+   "individuals": {}
+  },
+  "9-star-construction-v-cafe-86-2024": {
+   "name": "9 Star Construction v. Café 86 Corp. and its owners",
+   "individuals": {}
+  },
+  "jhs-family-limited-partnership-v-county-of-fresno-2024": {
+   "name": "JHS Family Limited Partnership v. County of Fresno",
+   "individuals": {}
+  },
+  "union-city-indiana-properties-v-derr-enterprises-2025": {
+   "name": "Union City Indiana Properties, LLC v. Derr Enterprises, LLC",
+   "individuals": {}
+  },
+  "family-investment-resources-v-city-of-ruston-2021": {
+   "name": "Family Investment Resources, L.L.C. v. City of Ruston",
+   "individuals": {
+    "Ben Annison": "a member of the owner",
+    "Joy Annison": "a member of the owner"
+   }
+  },
+  "injured-visitor-v-mercy-hospital-joplin-2023": {
+   "name": "a hospital visitor v. Mercy Hospital Joplin",
+   "individuals": {}
+  },
+  "trg-advisory-v-mg-realty-2025": {
+   "name": "TRG Advisory, Ltd v. M.G. Realty, LLC",
+   "individuals": {}
+  },
+  "3-tier-campus-pointe-v-richard-and-richard-construction-2025": {
+   "name": "3 Tier Campus Pointe, LLC v. Richard & Richard Construction Co., Inc. and Tony Reed Construction Co. Inc.",
+   "individuals": {}
+  },
+  "1046-munras-properties-v-kabod-coffee-2025": {
+   "name": "1046 Munras Properties, L.P. v. Kabod Coffee and a guarantor",
+   "individuals": {}
+  },
+  "cummings-properties-v-innovation-pharmaceuticals-2025": {
+   "name": "Innovation Pharmaceuticals Inc. v. Cummings Properties, LLC",
+   "individuals": {}
+  },
+  "landlord-v-la-hacienda-de-las-americas-2025": {
+   "name": "a landlord v. La Hacienda de las Americas, Inc. and Supermercado de La Hacienda, Inc.'s principal",
+   "individuals": {
+    "Jaime": "the tenants' principal",
+    "Nomanbhoy": "the landlord"
+   }
+  },
+  "fremont-cutting-dies-v-trigo-quality-solutions-2025": {
+   "name": "Fremont Cutting Dies, Inc. v. Trigo Quality Solutions US, Inc.",
+   "individuals": {}
+  },
+  "bitters-jsel-v-aa-pollo-2025": {
+   "name": "AA Pollo, Inc. d/b/a El Pollo Loco and a guarantor v. Bitters JSEL, LLC",
+   "individuals": {}
+  },
+  "johnson-properties-v-city-of-sioux-falls-2025": {
+   "name": "City of Sioux Falls v. Johnson Properties, LLC",
+   "individuals": {}
+  },
+  "injured-hotel-guest-v-aspyn-econo-lodge-2025": {
+   "name": "the estate of a hotel guest v. Aspyn, LLC d/b/a Econo Lodge of Erlanger, Kentucky",
+   "individuals": {
+    "Alex Chronis": "the guest"
+   }
+  },
+  "injured-customer-v-willimantic-partners-2026": {
+   "name": "Estate of a bank customer v. Willimantic Partners, LLC",
+   "individuals": {}
+  },
+  "walgreens-v-injured-customer-2026": {
+   "name": "Walgreens Co. v. an injured customer",
+   "individuals": {
+    "Chaux": "the injured customer",
+    "Maria Victoria Chaux": "the injured customer"
+   }
+  },
+  "s-and-s-engineering-and-construction-v-ashby-enterprises-2026": {
+   "name": "S&S Engineering and Construction v. Ashby Enterprises, LLC",
+   "individuals": {}
+  },
+  "joga-holdings-v-tt419-2026": {
+   "name": "TT419, Inc. v. JOGA Holdings Corp.",
+   "individuals": {}
+  },
+  "3939-williams-building-v-storage-tenant-2026": {
+   "name": "3939 Williams Building Corporation v. a storage tenant",
+   "individuals": {}
+  },
+  "w-c-investments-v-guarantor-2026": {
+   "name": "W&C Investments, LLC v. a guarantor",
+   "individuals": {
+    "Jose A. Castilla": "the guarantor"
+   }
+  },
+  "mtill-holdings-v-braverman-management-2026": {
+   "name": "MTill Holdings, LLC v. Braverman Management, Inc.",
+   "individuals": {}
+  },
+  "icon-psg-1-fl-v-jenkins-court-realty-2026": {
+   "name": "ICON PSG 1 FL, LLC v. Jenkins Court Realty Co., L.P.",
+   "individuals": {}
+  },
+  "uspa-city-center-v-tenant-law-firm-2026": {
+   "name": "USPA City Center, LLC v. a law-firm tenant",
+   "individuals": {}
+  },
+  "injured-shopper-v-wal-mart-stores-east-2026": {
+   "name": "an injured shopper v. Wal-Mart Stores East, LP",
+   "individuals": {}
+  },
+  "vfc-partners-26-v-cadlerocks-centennial-drive-2013": {
+   "name": "VFC Partners 26, LLC v. Cadlerocks Centennial Drive, LLC and a guarantor",
+   "individuals": {}
+  },
+  "pnl-pomona-v-guarantors-2014": {
+   "name": "PNL Pomona, L.P. v. the guarantors",
+   "individuals": {}
+  },
+  "city-wide-electronic-systems-v-ursus-real-estate-2014": {
+   "name": "City-Wide Electronic Systems, Inc. v. Ursus Real Estate, Inc.",
+   "individuals": {}
+  },
+  "property-buyer-v-california-pacific-bank-2014": {
+   "name": "a property buyer v. California Pacific Bank",
+   "individuals": {}
+  },
+  "washington-federal-v-guarantors-2014": {
+   "name": "Washington Federal Savings & Loan Association v. two guarantors",
+   "individuals": {
+    "Mark A. McNaughton": "a guarantor",
+    "Marna L. McNaughton": "a guarantor"
+   }
+  },
+  "tuscany-heights-v-shah-family-trust-2015": {
+   "name": "Tuscany Heights, LLC and its members v. an investor and a family trust",
+   "individuals": {}
+  },
+  "jack-in-the-box-v-injured-customer-2015": {
+   "name": "An injured customer v. Jack in the Box, Eastern Division, LP and Jack in the Box, Inc.",
+   "individuals": {}
+  },
+  "north-pacifica-llc-v-city-of-pacifica-2008": {
+   "name": "North Pacifica LLC v. City of Pacifica",
+   "individuals": {}
+  },
+  "bank-of-america-v-ddl-llc-2012": {
+   "name": "Bank of America, N.A. v. a guarantor and DDL LLC",
+   "individuals": {}
+  },
+  "mtr-builders-v-jahan-realty-management-2016": {
+   "name": "MTR Builders, Inc. v. Jahan Realty Management Corporation",
+   "individuals": {}
+  },
+  "696-north-robertson-v-injured-patron-2016": {
+   "name": "An injured patron v. 696 North Robertson, LLC (Here Lounge)",
+   "individuals": {}
+  },
+  "worth-township-v-landowners-2017": {
+   "name": "Worth Township v. a group of landowners",
+   "individuals": {}
+  },
+  "injured-employee-v-building-owner-2017": {
+   "name": "an injured employee v. the building owner (A & S Realty)",
+   "individuals": {
+    "Lorraine Smith": "the injured employee",
+    "Sidney Katz": "the building owner"
+   }
+  },
+  "mike-mcgarry-sons-v-construction-resources-one-2018": {
+   "name": "Mike McGarry & Sons, Inc. v. Construction Resources One, LLC and Cuyahoga Heights Commerce One, LLC",
+   "individuals": {}
+  },
+  "pennington-properties-v-oklahoma-department-of-transportation-2018": {
+   "name": "State ex rel. Department of Transportation v. Pennington Properties, L.L.C. and its individual co-owners",
+   "individuals": {}
+  },
+  "columbia-gas-transmission-v-landowners-easement-2018": {
+   "name": "Columbia Gas Transmission, LLC v. an easement across property of three landowners",
+   "individuals": {}
+  },
+  "property-owner-v-iowa-department-of-transportation-2019": {
+   "name": "a property owner v. Iowa Department of Transportation",
+   "individuals": {}
+  },
+  "united-states-v-landowner-2019": {
+   "name": "United States (Tennessee Valley Authority) v. Easements and Rights-of-Way over 15.66 Acres of Land in Gordon County, Georgia (a landowner)",
+   "individuals": {
+    "James W. Hobgood": "the landowner"
+   }
+  },
+  "injured-tenant-principal-v-mcclymonds-building-enterprises-2019": {
+   "name": "an injured tenant principal v. McClymonds Building Enterprises, Ltd.",
+   "individuals": {
+    "Michael Rashid": "the tenant's principal"
+   }
+  },
+  "injured-guest-v-marriott-international-2019": {
+   "name": "an injured hotel guest v. Marriott International, Inc. and Courtyard Management Corporation",
+   "individuals": {}
+  },
+  "sabal-trail-transmission-v-sunderman-groves-2020": {
+   "name": "Sabal Trail Transmission, LLC v. Sunderman Groves, Inc.",
+   "individuals": {}
+  },
+  "sabal-trail-transmission-v-landowner-2020": {
+   "name": "Sabal Trail Transmission, LLC v. a property owner",
+   "individuals": {}
+  },
+  "palmyra-associates-v-commissioner-of-highways-2020": {
+   "name": "Palmyra Associates, LLC v. Commissioner of Highways",
+   "individuals": {}
+  },
+  "injured-vendor-v-cherry-avenue-auction-2021": {
+   "name": "an injured vendor v. Cherry Avenue Auction, Inc., et al.",
+   "individuals": {}
+  },
+  "south-grande-view-development-company-v-city-of-alabaster-2021": {
+   "name": "South Grande View Development Company, Inc. v. City of Alabaster, Alabama",
+   "individuals": {}
+  },
+  "inland-products-v-ohio-department-of-transportation-2021": {
+   "name": "Ohio Department of Transportation v. Inland Products, Inc.",
+   "individuals": {}
+  },
+  "polycomp-trust-v-borrowers-2021": {
+   "name": "Polycomp Trust Company et al. v. two borrowers",
+   "individuals": {
+    "Sonny Agbede": "a borrower",
+    "George Karapanian": "a borrower"
+   }
+  },
+  "albi-holdings-v-ohio-department-of-transportation-2021": {
+   "name": "Albi Holdings, P.L.L. and Business Information Solutions, Inc. v. Ohio Department of Transportation",
+   "individuals": {}
+  },
+  "old-trace-partners-v-gunn-management-group-2021": {
+   "name": "Old Trace Partners, L.P., et al. v. Gunn Management Group, Inc., et al.",
+   "individuals": {}
+  },
+  "royal-oaks-landmark-v-royal-oak-cal-2022": {
+   "name": "Royal Oaks Landmark, LLC v. Royal Oak Cal, LLC",
+   "individuals": {}
+  },
+  "sheffield-development-co-v-city-of-glenn-heights-2004": {
+   "name": "Sheffield Development Co., Inc. v. City of Glenn Heights",
+   "individuals": {}
+  },
+  "dolly-investments-v-mmg-sioux-city-2023": {
+   "name": "Dolly Investments, LLC v. MMG Sioux City, LLC",
+   "individuals": {}
+  },
+  "medical-office-tenant-v-landlord-2023": {
+   "name": "a medical-office tenant v. a landlord (El Monte lease)",
+   "individuals": {
+    "Hannah Vu": "the tenant",
+    "Hung-Chih Yang": "the landlord"
+   }
+  },
+  "elqare-enterprises-v-red-whale-2023": {
+   "name": "Elqare Enterprises, Inc. v. Red Whale, LLC",
+   "individuals": {}
+  },
+  "property-buyers-v-seller-2023": {
+   "name": "a buyers' family trust v. a property seller (Compton, CA contaminated industrial parcel)",
+   "individuals": {
+    "Perera": "the buyers' trustee",
+    "Moine": "the seller"
+   }
+  },
+  "moorefield-construction-v-cooley-construction-2024": {
+   "name": "Moorefield Construction, Inc. v. Cooley Construction, Inc.",
+   "individuals": {}
+  },
+  "hot-rods-v-northrop-grumman-2024": {
+   "name": "Hot Rods, LLC v. Northrop Grumman Systems Corporation",
+   "individuals": {}
+  },
+  "august-ventures-v-gedney-foods-2024": {
+   "name": "August Ventures, LLC v. Gedney Foods Company",
+   "individuals": {}
+  },
+  "lincoln-learning-solutions-v-county-of-beaver-2024": {
+   "name": "Lincoln Learning Solutions, Inc. v. County of Beaver",
+   "individuals": {}
+  },
+  "cbs-mn-properties-v-county-of-hennepin-2024": {
+   "name": "CBS MN Properties, LLC v. County of Hennepin",
+   "individuals": {}
+  },
+  "solo-trading-v-cubework-com-2024": {
+   "name": "Cubework.com, Inc. v. Solo Trading, Inc.",
+   "individuals": {}
   }
  }
 }

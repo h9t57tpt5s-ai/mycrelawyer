@@ -116,6 +116,36 @@ Scoring: from v4.4 on, a run's value is scored against the award minus the court
 
 Jeff's rule: "an unopposed msj should get scored at 100% for any unopposed claims." The model reports whether a summary-judgment motion went unopposed, with a verbatim quote (`unopposedMotion`). Code accepts it only when the quote is found word for word, names the motion, and says it was not opposed or not responded to. Claims in that motion (`liabilityStatus: "unopposed"`) are then carried at 100%. A claim marked unopposed without a verified quote falls back to the 95% defaulted floor, as before. A free replay of the saved v4.4.1 GSL run: the fees-excluded best guess becomes $107,711.80, the court's principal award to the dollar (previously -15.5%). Only GSL among the backtest cases has an unopposed motion in its input.
 
+## Expansion to 173 cases (2026-12-22)
+
+75 cases added, taking the backtest from 98 to 173: leases 57, eminent domain 39,
+premises 21, construction 19, lending 19, environmental 7, zoning 7, REIT
+securities 4. 19 of the 75 are held out by the same id hash (36 of 173 in all).
+
+How they were found and checked, at no API cost:
+
+- Candidates came from court opinions already read for the private calibration
+  research, limited to opinions whose court-hosted link still opens and whose
+  first pages match the case name or docket number. 119 opinions qualified.
+- A reader prepared each case from the opinion's full text under the protocol
+  above (word-for-word fact excerpts, every ruling, finding and award sentence
+  removed). 40 opinions were set aside by the reader: no stated trial figure,
+  not commercial real estate, facts too thin, or a side that fits no category.
+- A second reader that did not prepare the case checked each one against the
+  opinion: the trial figure, the final figure after appeal, fees, the side,
+  commercial-real-estate scope, and any sentence that gives away the result.
+  Its corrections were taken only when its quote was found in the opinion text.
+  One final figure and one fee figure were corrected, result-revealing
+  sentences were removed from six cases, and three cases were rejected (a
+  mobile-home park rent-control case and two contamination suits that are not
+  commercial real estate disputes on their face).
+- `scripts/intake_backtest_cases.py` then ran its own checks. Sentences it could
+  not match word for word were deleted (eight cases, one or two sentences each),
+  never reworded. One case was a duplicate of an existing case.
+
+The thin categories are still thin: few zoning, environmental and REIT
+securities opinions state a dollar result at trial and a final figure on appeal.
+
 ## Running with no API charges (2026-12-22)
 
 `scripts/run_local_calculator_bridge.sh` runs the function on this Mac with every

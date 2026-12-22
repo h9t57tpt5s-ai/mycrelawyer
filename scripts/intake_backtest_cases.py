@@ -17,6 +17,7 @@ Every candidate must pass before it enters cases.json:
 """
 
 import argparse
+import datetime
 import difflib
 import hashlib
 import json
@@ -201,7 +202,7 @@ def main():
                 continue
             case["category"] = ROLE_TO_CATEGORY[case["expectedRole"]][0]
             case["holdout"] = int(hashlib.sha1(case["id"].encode()).hexdigest(), 16) % HOLDOUT_SHARE == 0
-            case["addedToBacktest"] = "2026-09-26"
+            case["addedToBacktest"] = datetime.date.today().isoformat()
             passed.append(case)
             existing_names.add(key(case["source"].get("caseName", "")))
 
