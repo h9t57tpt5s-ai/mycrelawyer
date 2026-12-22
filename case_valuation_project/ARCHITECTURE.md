@@ -39,13 +39,25 @@ Both model names are constants in the file. Neither is a setting.
 
 ## How long it can run
 
-Supabase stops an Edge Function at 150 seconds of wall-clock time on the free
-plan (400 on Pro), and sending partial output does not extend it. The code is
-written for the 150-second limit. On
-Opus 5 about half of real-length inputs ran past that, which is why the
-analysis moved to Sonnet 5 on 2026-09-23. The server accepts up to 50,000
-characters of document text, but the browser's 18,000 cap is the limit a
-visitor actually hits.
+Corrected 2026-12-22: the first version of this note said the code was
+written for the free plan's 150-second limit. That was wrong.
+
+- The project moved to Supabase Pro on 2026-09-24 (code comments in
+  `index.ts` and the daily database backups, which only paid plans have).
+  Pro stops an Edge Function at 400 seconds of wall-clock time.
+- Supabase's gateway also closes any request that sends no bytes for 150
+  seconds, on every plan. The `Deno.serve` wrapper at the end of `index.ts`
+  handles that: a request still running after 5 seconds switches to a
+  streamed response with a heartbeat byte every 15 seconds, then the JSON.
+- So a run has about 400 seconds. The analysis runs at `effort: "medium"`
+  with up to 32,000 output tokens.
+- The analysis moved from Opus 5 to Sonnet 5 on 2026-09-23, the day before
+  the upgrade, when about half of real-length inputs ran past the old
+  150-second limit. It has not been moved back or re-timed on Pro.
+- The server accepts up to 50,000 characters of document text, but the
+  browser's 18,000 cap is the limit a visitor actually hits. The comment on
+  that cap calls it a stopgap until a paid plan; the plan changed and the
+  cap did not.
 
 ## What is stored
 
