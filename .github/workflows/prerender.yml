@@ -20,6 +20,8 @@ on:
       - "scripts/build_trackers.ts"
       - "scripts/build_value_pages.ts"
       - "scripts/build_calibration_page.ts"
+      - "scripts/build_benchmarks_summary.ts"
+      - "settlement-benchmarks.html"
       - "case-valuation-calibration.html"
       - "scripts/build_outcome_pages.ts"
       - "scripts/build_search_index.ts"
@@ -95,6 +97,8 @@ jobs:
       - run: deno run --allow-read --allow-write scripts/build_value_pages.ts
       # The calibration scorecard, baked into its page so it reads without JavaScript.
       - run: deno run --allow-read --allow-write scripts/build_calibration_page.ts
+      # Settlement benchmark counts (counts only), read from the public search function.
+      - run: deno run --allow-read --allow-write --allow-net scripts/build_benchmarks_summary.ts
       # Court-outcome pages (outcomes/, outcomes.html) and the outcomes block on the value pages.
       - run: deno run --allow-read --allow-write scripts/build_outcome_pages.ts
       - run: deno run --allow-read --allow-write scripts/build_entity_pages.ts
@@ -122,7 +126,7 @@ jobs:
       - run: python3 scripts/build_sitemap.py
       - name: Commit prerendered pages
         run: |
-          git add -A matters chapter-11 federal-cases parties properties js/entity-index.json img/og img/og-image.png js/topic-index.json *-tracker.html litigation-index*.html case-valuation.html commercial-lease-dispute-damages.html commercial-foreclosure-guaranty-damages.html construction-defect-damages.html condemnation-compensation.html land-use-litigation-damages.html commercial-premises-liability-damages.html reit-securities-claim-value.html environmental-cleanup-cost-claims.html outcomes outcomes.html case-valuation-calibration.html
+          git add -A matters chapter-11 federal-cases parties properties js/entity-index.json img/og img/og-image.png js/topic-index.json *-tracker.html litigation-index*.html case-valuation.html commercial-lease-dispute-damages.html commercial-foreclosure-guaranty-damages.html construction-defect-damages.html condemnation-compensation.html land-use-litigation-damages.html commercial-premises-liability-damages.html reit-securities-claim-value.html environmental-cleanup-cost-claims.html outcomes outcomes.html case-valuation-calibration.html settlement-benchmarks.html
           git add bankruptcy-watch.html lawsuit-watch.html state-court-watch.html state-cases cmbs-watch.html cmbs texas-foreclosures.html
           git add js/search-index.json js/radar-data.json js/radar-geo.json ops/geocode-cache.json ops/radar-seen.json email-preview.html markets markets.html distress-radar.html
           git add brief-*.html briefs.html cre-distress-index*.html
