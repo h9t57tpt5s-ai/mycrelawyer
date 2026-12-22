@@ -1,7 +1,26 @@
 {
- "updatedAt": "2026-12-22T14:58:01+00:00",
+ "updatedAt": "2026-12-22T23:48:18+00:00",
  "about": "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "0001104659-26-140102:tm2632492d1_8k.htm",
+   "company": "American Strategic Investment Co.  (NYC)",
+   "cik": "1595527",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-22",
+   "periodEnding": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1595527/000110465926140102/tm2632492d1_8k.htm",
+   "phrases": [
+    "appointment of a receiver"
+   ],
+   "excerpts": [
+    "Emerging growth company \u00a8 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8 Item 7.01 Other Events. As previously disclosed in the Quarterly Report on Form 10-Q of American Strategic Investment Co. (the \u201cCompany\u201d) for the quarter ended September 30, 2026, on October 1, 2026, a court granted the appointment of a receiver for the Company\u2019s 400 E. 67th Street and 200 Riverside Blvd. properties (collectively, the \u201cProperties\u201d). On October 21, 2026, the court-appointed receiver took control of the properties, and the Company ceased managing the properties. The Company expects the deconsolidation of the Properties to be reflected in its Annual Report on Form 10-K for the year ending December 31, 2026."
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-22"
+  },
   {
    "key": "0001437749-26-039502:clpr20261211_8k.htm",
    "company": "Clipper Realty Inc.  (CLPR)",
