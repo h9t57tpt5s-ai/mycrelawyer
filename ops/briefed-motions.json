@@ -1,10 +1,14 @@
 {
- "updatedAt": "2026-12-21T23:45:17Z",
+ "updatedAt": "2026-12-22T22:10:46Z",
  "note": "Pending motions with an opposition filed and no order yet, in tracked federal cases (CourtListener RECAP). bothPdfs: the motion and opposition are free to read.",
- "docketsChecked": 241,
+ "docketsChecked": 240,
  "orders": {},
- "requestsUsed": 19,
- "errors": [],
+ "requestsUsed": 14,
+ "errors": [
+  "stage1 75075399..: The read operation timed out",
+  "stage1 75110853..: CourtListener request budget used up (time limit)",
+  "stage2 73580832: CourtListener request budget used up (time limit)"
+ ],
  "motions": [
   {
    "kind": "injunction",
@@ -43,82 +47,6 @@
    "slug": null,
    "url": "https://www.courtlistener.com/docket/73673010/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/",
    "id": "73673010-117"
-  },
-  {
-   "kind": "dismiss",
-   "motion": {
-    "entry": 15,
-    "date": "2026-10-07",
-    "text": "Dismiss",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73580832/15/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
-   },
-   "opposition": {
-    "entry": 17,
-    "date": "2026-10-28",
-    "text": "Brief in Opposition to Motion",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73580832/17/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
-   },
-   "reply": {
-    "entry": 20,
-    "date": "2026-11-11",
-    "text": "Reply Brief to Opposition to Motion",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73580832/20/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
-   },
-   "bothPdfs": false,
-   "docketId": "73580832",
-   "caseName": "",
-   "court": "D.N.J.",
-   "docketNumber": "1:26-cv-08284",
-   "caseIds": [
-    "live-257"
-   ],
-   "slug": null,
-   "url": "https://www.courtlistener.com/docket/73580832/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/",
-   "id": "73580832-15"
-  },
-  {
-   "kind": "remand",
-   "motion": {
-    "entry": 8,
-    "date": "2026-08-31",
-    "text": "Remand to State Court",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73738334/8/stines-v-primeblock-operations-llc/"
-   },
-   "opposition": {
-    "entry": 14,
-    "date": "2026-09-21",
-    "text": "Memorandum in Opposition to Motion",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73738334/14/stines-v-primeblock-operations-llc/"
-   },
-   "reply": {
-    "entry": 16,
-    "date": "2026-09-24",
-    "text": "Extension of Time",
-    "pdf": null,
-    "pages": null,
-    "url": "https://www.courtlistener.com/docket/73738334/16/stines-v-primeblock-operations-llc/"
-   },
-   "bothPdfs": false,
-   "docketId": "73738334",
-   "caseName": "",
-   "court": "W.D.N.C.",
-   "docketNumber": "1:26-cv-00225",
-   "caseIds": [
-    "live-078"
-   ],
-   "slug": null,
-   "url": "https://www.courtlistener.com/docket/73738334/stines-v-primeblock-operations-llc/",
-   "id": "73738334-8"
   }
  ]
 }
