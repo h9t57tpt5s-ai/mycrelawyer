@@ -1,0 +1,202 @@
+{
+ "id": "walmart-v-howell-2024",
+ "ranAt": "2026-12-22T16:47:05+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   60600,
+   385000
+  ],
+  "bestGuessValue": 259875.00000000003,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Plaintiffs are more likely than not to establish Walmart's notice of the spill through the video, the radio chatter, and Redding's affidavit, though apportionment to the spraying customers and Redding's shifting account are real risks. The only post-suit figures in the record are Walmart's $101,000 offer and plaintiffs' $385,000 demand, so the weighted range sits between them. The numbers describe plaintiffs' net position.",
+  "issues": [
+   {
+    "label": "Slip-and-Fall / Hazardous Condition (Walmart notice and negligence)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     101000,
+     385000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 385000,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Walmart's OCGA 9-11-68 settlement offer",
+      "value": 101000,
+      "disputed": false,
+      "quote": "extended an offer of settlement to plaintiffs pursuant to OCGA \u00a7 9-11-68 in the amount of $101,000",
+      "computed": null
+     },
+     {
+      "label": "Plaintiffs' January 2021 settlement demand",
+      "value": 385000,
+      "disputed": true,
+      "quote": "Plaintiffs demanded $385,000 to settle the case in January 2021.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2018-02-27",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Oscar Howell's Loss of Consortium",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2018-02-27",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Apportionment of Fault to Spraying Customers",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "$75,000 Cap From Federal Remand Order",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    51808.830500000004,
+    132023.12750000003
+   ],
+   "claims": [
+    {
+     "claimKey": "slip_and_fall_hazardous_condition",
+     "label": "Slip-and-Fall / Hazardous Condition",
+     "probability": [
+      0.35,
+      0.55
+     ],
+     "damagesRange": [
+      148025.23,
+      240042.05000000002
+     ],
+     "expectedValueRange": [
+      51808.830500000004,
+      132023.12750000003
+     ],
+     "note": "Slip-and-fall claims turn overwhelmingly on whether the property owner had actual or constructive NOTICE of the hazardous condition long enough before the injury to have fixed or warned of it -- most claims that fail, fail on notice, not on whether a hazard existed at all. PLEADING NOTE: Georgia treats premises liability as legally distinct from an ordinary negligent-activity claim -- confirm this is pled/argued under the correct theory, since mischaracterizing it can be outcome-determinative here. Uses the general-damages \"multiplier method\" common in personal-injury claims practice (medical specials x a severity-tiered multiplier, plus lost wages added separately) -- an industry rule-of-thumb range, not itself drawn from a specific cited case; actual jury/settlement values in a given matter can fall well outside it.",
+     "isBenchmark": false,
+     "citations": []
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 300000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-03-12",
+  "description": "The jury awarded the plaintiffs $300,000; the trial court denied Walmart's motion for JNOV (to cut the award to $75,000 under the federal remand order) or new trial. The Court of Appeals affirmed on March 12, 2024, holding the trial court did not abuse its discretion in declining to apply judicial estoppel. The opinion notes no judgment had yet been entered on the verdict. No attorney's fees.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 300000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Wal-Mart Stores East, LP v. Maria Howell and Oscar Howell",
+  "court": "Court of Appeals of Georgia, Third Division",
+  "docket": "A23A1198",
+  "decided": "2024-03-12",
+  "url": "https://storage.courtlistener.com/pdf/2024/03/12/wal-mart_stores_east_lp_v._maria_howell.pdf",
+  "excerptNote": "Verbatim from the statement of facts: the fall, the store video and witness, the pre-suit demand and counteroffer, the complaint's medical and wage figures, the removal and remand with its $75,000 limit, the functional capacity evaluation, the June 2020 offer of settlement and the January 2021 demand, the later evidence that an employee caused the spill, and the pre-trial order lifting the $75,000 limit. Removed: the opening paragraph (states the verdict and holding), the standard-of-review paragraph, footnotes 1-6 and the footnote marker '6' after 'OCGA \u00a7 9-11-68', the verdict, the post-trial motions, and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,290 @@
+{
+ "id": "1700-market-v-common-grounds-2024",
+ "ranAt": "2026-12-22T16:46:29+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   626803.3200000001,
+   3238504.15
+  ],
+  "bestGuessValue": 1478478.5275,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord is very likely to recover the pleaded $783,504.15 in unpaid rent and additional rent, with post-surrender rent as an upside the record cannot yet price. The $2,500,000 deposit-replenishment demand looks like a double-recovery risk and is the main source of downside to the headline number.",
+  "issues": [
+   {
+    "label": "Unpaid rent and additional rent",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     783504.15,
+     783504.15
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 783504.15,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Pleaded unpaid rent and additional rent",
+      "value": 783504.15,
+      "disputed": false,
+      "quote": "$783,504.15 in unpaid rent and additional rent",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2021-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Security deposit replenishment",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     2500000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 2500000,
+    "kind": "claim",
+    "claimType": "security_deposit",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Deposit replenishment demanded",
+      "value": 2500000,
+      "disputed": true,
+      "quote": "$2,500,000.00 to replenish the security deposit",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Ongoing rent and additional rent after surrender",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's eviction / termination defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Mitigation and reletting offset",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    705153.735,
+    759999.0255
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.9,
+      0.97
+     ],
+     "damagesRange": [
+      783504.15,
+      783504.15
+     ],
+     "expectedValueRange": [
+      705153.735,
+      759999.0255
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "PA",
+   "ratePct": 6,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "41 P.S. 202; Fernandez v. Levin, 548 A.2d 1191 (Pa. 1988)",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&yr=1974&sessInd=0&smthLwInd=0&act=006&chpt=2",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    218493,
+    269373
+   ],
+   "best": 232149,
+   "issues": [
+    {
+     "label": "Unpaid rent and additional rent",
+     "claimant": "represented",
+     "from": "2021-03-01",
+     "years": 5.81,
+     "interestBest": 232149
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Security deposit replenishment",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 3238504.15,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 223000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-04-01",
+  "description": "After a non-jury trial the court entered judgment for the landlord for $223,000, the rent due through July 1, 2022 when it regained possession, holding the tenant had been evicted (not abandoned) so the landlord could not recover post-possession rent; it denied the landlord's post-trial claim to $2,149,435.75 in actual damages. The Superior Court affirmed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 223000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "1700 Market Street Associates, L.P., SRI Eleven 1700 Market Holdings REIT, LLC, and 1700 Property Owner, LLC v. Common Grounds 1700 Market Street, LLC and Common Grounds Holdings, LLC",
+  "court": "Superior Court of Pennsylvania (published, 2024 PA Super 63), on appeal from the Court of Common Pleas of Philadelphia County (No. 02451 May Term 2022)",
+  "docket": "No. 1314 EDA 2023",
+  "decided": "2024-04-01",
+  "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A28029-23o.pdf",
+  "excerptNote": "Verbatim from the opinion's background (lease terms, abatement, the \u00b625(b) remedies clause, the default notices, the Municipal Court complaint and itemization, the breach-of-contract complaint) and the record facts recited in the discussion (the writ of possession, its notice, the alias writ and the return of keys), plus the landlord's appellate position that the tenant abandoned the premises. Removed: the opening paragraph (which states the award), the \u00b625(c) confession-of-judgment clause (for length), footnotes 1-3 and markers, page headers, the paragraph stating the trial court's judgment and post-trial rulings, the questions presented, and all appellate analysis and holdings (including 'The record demonstrates that Appellants followed this procedure to legally evict Appellees')."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

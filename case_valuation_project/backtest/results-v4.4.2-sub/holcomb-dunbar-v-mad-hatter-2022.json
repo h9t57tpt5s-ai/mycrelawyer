@@ -1,0 +1,374 @@
+{
+ "id": "holcomb-dunbar-v-mad-hatter-2022",
+ "ranAt": "2026-12-22T16:46:35+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   130000
+  ],
+  "bestGuessValue": 87750,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord is more likely than not to recover most of the rent it claims, with a real risk that the court cuts rent off at the date it demanded possession, which would reduce the claim to roughly three months. The tenant's counterclaim is unlikely to produce a recovery on this record.",
+  "issues": [
+   {
+    "label": "Unpaid and remaining-term rent",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     130000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 130000,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Rent May 2017 to December 2018",
+      "value": 130000,
+      "disputed": true,
+      "quote": "twenty months of rent, from May 2017 to December 2018 at $6,500 a month, plus late fees",
+      "computed": "6500 x 20"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-05-01",
+     "throughDate": "2018-12-01",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant defense: possession received, rent ended",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant counterclaim: breach, quiet possession, good faith",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "quiet_enjoyment_breach",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    90992.69219446325,
+    143705.5786239476
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      130000,
+      130000
+     ],
+     "expectedValueRange": [
+      71500,
+      97500
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "accelerated_rent",
+     "label": "Accelerated / Future Rent",
+     "probability": [
+      0.15,
+      0.3
+     ],
+     "damagesRange": [
+      129951.28129642166,
+      154018.59541315868
+     ],
+     "expectedValueRange": [
+      19492.69219446325,
+      46205.5786239476
+     ],
+     "note": "Discounted to present value using a 5%-9% annual rate range (industry/court practice, not a flat percentage haircut).",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Cummings Properties, LLC v. Hines",
+       "citation": "492 Mass. 867, 217 N.E.3d 604 (2023) (SJC-13406)",
+       "year": 2023,
+       "outcome": "Trial court awarded Cummings $68,650.24, the balance of accelerated rent owed after crediting payments already made and rent from the replacement tenant. The Supreme Judicial Court affirmed, holding the guarantor (a sophisticated businessperson) failed to prove the liquidated-damages clause was an unreasonable forecast of damages at lease signing, applying the 'single look' approach to assess reasonableness at contract formation rather than in hindsight.",
+       "dollarAmount": 68650,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ma-supreme-judicial-court/115141290.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CSRA Columbus OH Fitness Master Lessee, L.L.C. v. Fitness & Sports Clubs, L.L.C.",
+       "citation": "2025-Ohio-2645 (5th Dist. Ct. App., Delaware County, July 24, 2025) (Case No. 24 CAE 08 0052)",
+       "year": 2025,
+       "outcome": "Trial court granted summary judgment to the landlord and, after a damages hearing, awarded $6,616,025.53 total, including $4,603,463.36 in accelerated rent for the remaining ~3.5 years of the lease term. The Court of Appeals affirmed, holding that two sophisticated commercial parties may contractually waive the landlord's common-law duty to mitigate, and the express no-mitigation/acceleration language was clear, unambiguous, and enforceable (not a void penalty), even though the landlord in fact tried but failed to re-let the space for 21 months.",
+       "dollarAmount": 6616025,
+       "sourceUrl": "https://www.supremecourt.ohio.gov/rod/docs/pdf/5/2025/2025-Ohio-2645.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Bistro Manila, LLC v. Alvah I, LLC",
+       "citation": "83 Va. App. 300 (2025) (Record No. 0463-23-4)",
+       "year": 2025,
+       "outcome": "The circuit court entered judgment for the landlord of $410,391.77 in damages plus $18,000 in attorney fees; the Court of Appeals of Virginia affirmed, holding the accelerated-rent liquidated-damages clause enforceable (since it included mechanisms preventing over-recovery) and that the landlord had no duty to mitigate under the lease's terms.",
+       "dollarAmount": 410391,
+       "sourceUrl": "https://law.justia.com/cases/virginia/court-of-appeals-published/2025/0463-23-4.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.",
+       "citation": "948 S.W.2d 293 (Tex. 1997); jury verdict from underlying case at 938 S.W.2d 469 (Tex. App.-Austin 1995)",
+       "year": 1997,
+       "outcome": "Jury awarded Palisades $29,716 in damages plus $16,500 in attorney's fees; trial court entered judgment on the verdict, and the court of appeals affirmed. The Texas Supreme Court then held, as a matter of first impression for the state, that a commercial landlord has a duty to use reasonable efforts to mitigate damages when a tenant breaches and abandons the lease, unless the lease itself provides otherwise -- rejecting the trial judge's instruction that landlords have no such duty.",
+       "dollarAmount": 29716,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-supreme-court/1013257.html",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "quiet_enjoyment_breach",
+     "label": "Breach of Quiet Enjoyment / Constructive Eviction",
+     "probability": [
+      0.4,
+      0.65
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Fact-intensive claim, informed by comparable cases rather than a formula -- see cited cases.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Tenants of Mint Urban Infinity Apartments v. Cardinal Group Management, Glendale Properties I & II",
+       "citation": "Jury verdict, U.S. District Court for the District of Colorado (Denver) (filed Oct. 22, 2021; verdict Mar. 2025)",
+       "year": 2025,
+       "outcome": "After an 8-day jury trial, tenants of the 561-unit Mint Urban Infinity complex won $13.5 million against property manager Cardinal Group Management (30% at fault) and owner entities Glendale Properties I and II (70% at fault, Mapletree Investments affiliates) for violating Colorado's warranty of habitability statute (chronic nonfunctional AC, elevators, pool, plumbing, pests, mold over ~4 years); damages included a 31.42% rent abatement for Oct. 22, 2018-June 28, 2022 plus $200/unit/month. Large-scale, multi-hundred-unit implied warranty of habitability jury verdict against an institutional owner/manager.",
+       "dollarAmount": 13500000,
+       "sourceUrl": "https://www.multifamilydive.com/news/denver-mint-urban-lawsuit-cardinal/744664/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Genesco, Inc. v. Monumental Life Insurance Co. (aff'd sub nom. Jaffe-Spindler Co. v. Genesco, Inc.)",
+       "citation": "577 F. Supp. 72 (D.S.C. 1983), aff'd, 747 F.2d 253 (4th Cir. 1984)",
+       "year": 1983,
+       "outcome": "The most frequently cited federal landmark on commercial constructive eviction: the landlord's roughly 4.5-year failure to fix a leaking roof at a retail strip-center store (despite an express covenant to keep the building watertight) constituted constructive eviction. The tenant was awarded $120,309 in rent restitution for rent paid after the constructive-eviction date (a separate $449,115.57 waste award went to the mortgagee, not the tenant). The Fourth Circuit affirmed in full.",
+       "dollarAmount": 120309,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/FSupp/577/72/1497107/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McKinney/Pearl Restaurant Partners, L.P. v. Metropolitan Life Insurance Co.",
+       "citation": "241 F. Supp. 3d 737 (N.D. Tex. 2017, decided Mar. 15, 2017)",
+       "year": 2017,
+       "outcome": "The court denied summary judgment on a restaurant tenant's breach of the express warranty of quiet enjoyment claim based on the landlord's multi-year failure to repair a structural defect, holding that a tenant asserting the claim affirmatively (rather than defensively against a rent claim) is not required to prove the traditional elements, including abandonment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7324716/mckinneypearl-restaurant-partners-lp-v-metropolitan-life-insurance-co/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Whole Foods Market Group, Inc. v. Wical Limited Partnership",
+       "citation": "288 F. Supp. 3d 176 (D.D.C. 2018, decided Jan. 23, 2018)",
+       "year": 2018,
+       "outcome": "The court denied the landlord's motion to dismiss quiet enjoyment and constructive eviction claims where the landlord's refusal to engage with or approve the tenant's renovation plans -- needed to obtain permits to reopen a Georgetown, D.C. store closed after a rodent infestation -- adequately alleged an interruption of the tenant's possession and enjoyment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7328251/whole-foods-mkt-grp-inc-v-wical-ltd-pship/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Southern Motors, Inc. v. Virginia National Bank (aff'd sub nom. Mullins v. Southern Motors, Inc.)",
+       "citation": "73 B.R. 261 (W.D. Va. 1987), aff'd, 829 F.2d 1120 (4th Cir. 1987)",
+       "year": 1987,
+       "outcome": "Recurring sewage backups flooded an auto dealership's showroom, service area, and customer lounge because the landlord failed to repair the septic system as the lease required. The court held the tenant was constructively evicted and that its roughly one-year delay before vacating was reasonable given the recurring nature of the problem. The Fourth Circuit affirmed.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/2026280/southern-motors-inc-v-virginia-national-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Leeber Realty LLC v. Trustco Bank",
+       "citation": "316 F. Supp. 3d 594 (S.D.N.Y. 2018, decided June 4, 2018)",
+       "year": 2018,
+       "outcome": "The court granted summary judgment for the LANDLORD against the tenant's constructive-eviction defense over sewage and mold problems, holding the tenant failed to show the problems were caused by a wrongful act of the landlord within the scope of its express repair obligation, and separately failed to give the written notice the lease required. An instructive example of what defeats the doctrine, not just what supports it.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7330689/leeber-realty-llc-v-trustco-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "In re Print Harmony, LLC",
+       "citation": "567 B.R. 632 (Bankr. M.D. Fla. 2017, decided Apr. 4, 2017)",
+       "year": 2017,
+       "outcome": "A flood affected only 3.84% of the tenant's leased premises. The court held the landlord breached the lease by failing to make insurance proceeds available for repairs, but that breach was not material enough to excuse the tenant's entire rent obligation -- the tenant was instead entitled to a proportional 3.84% rent abatement ($4,918.57) under the lease's own abatement clause, an exact, real-dollar illustration of the partial constructive eviction / proportional remedy doctrine.",
+       "dollarAmount": 4918.57,
+       "sourceUrl": "https://www.courtlistener.com/opinion/8528009/in-re-print-harmony-llc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "American National Bank & Trust Co. of Chicago v. K-Mart Corp.",
+       "citation": "717 F.2d 394 (7th Cir. 1983, decided Sept. 13, 1983)",
+       "year": 1983,
+       "outcome": "The Seventh Circuit affirmed the landlord's liability for breach of its covenant to repair and maintain five retail stores, holding that diminution in rental value is a proper measure of damages for breach of a landlord's repair covenant and that a tenant need not actually sublease the property to prove such damages. The court vacated the jury's $205,700 verdict and remanded for a new trial on damages only, because the trial court had wrongly excluded the tenant's expert testimony on diminution in rental value.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/717/394/74827/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "MS",
+   "ratePct": 8,
+   "formula": false,
+   "discretionary": true,
+   "contractRateControls": true,
+   "citation": "Miss. Code Ann. \u00a7 75-17-1(1) (legal rate 8% on notes, accounts and contracts absent a written contract rate); award governed by case law",
+   "url": "https://law.justia.com/codes/mississippi/title-75/chapter-17/general-provisions/section-75-17-1/",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    0,
+    92055
+   ],
+   "best": 62137,
+   "issues": [
+    {
+     "label": "Unpaid and remaining-term rent",
+     "claimant": "represented",
+     "from": "2018-02-14",
+     "years": 8.85,
+     "interestBest": 62137
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 133900,
+  "amountIsTheRequestedAmount": true,
+  "date": "2022-03-17",
+  "description": "The trial court granted the landlord summary judgment for all twenty months of unpaid rent (May 2017 through December 2018 at $6,500 a month) plus late fees, $133,900 in total, the full amount claimed in the motion; the tenant's remaining counterclaims went to a jury, which found against it. The Mississippi Court of Appeals affirmed (May 18, 2021) and the Supreme Court of Mississippi, on certiorari, affirmed on March 17, 2022, holding the default letters did not terminate the lease, the election-of-remedies and mitigation arguments were waived, and the alleged breaches were immaterial.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 133900,
+  "finalNote": "Affirmed by the Court of Appeals and, on certiorari, by the Supreme Court of Mississippi."
+ },
+ "source": {
+  "caseName": "Holcomb, Dunbar, Watts, Best, Masters & Golmon, P.A. f/k/a Holcomb Dunbar, P.A. v. 400 South Lamar Oxford Mad Hatter Partners, LLC and Blake Tartt III",
+  "court": "Supreme Court of Mississippi (en banc, on writ of certiorari to the Court of Appeals), on appeal from the Lafayette County Circuit Court",
+  "docket": "No. 2019-CT-01702-SCT",
+  "decided": "2022-03-17",
+  "url": "https://courts.ms.gov/images/Opinions/CO160186.pdf",
+  "excerptNote": "Verbatim from paragraphs 1, 2 (first two sentences only), 3-5, 6 (first two sentences only), the tenant's arguments and the quoted lease paragraph 21 in paragraphs 9-10, and the tenant's material-breach allegations and related lease facts in paragraphs 16-17 and 19-20. Page numbers removed. Removed: every sentence stating the summary-judgment ruling or the $133,900 award, the jury verdict on the counterclaims, the Court of Appeals' and Supreme Court's holdings, the mitigation-waiver discussion, and the motion-to-quash and motion-to-amend rulings."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

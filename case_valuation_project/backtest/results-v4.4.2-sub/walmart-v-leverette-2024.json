@@ -1,0 +1,172 @@
+{
+ "id": "walmart-v-leverette-2024",
+ "ranAt": "2026-12-22T16:46:02+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   0,
+   5596168
+  ],
+  "bestGuessValue": 3777413.4000000004,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Negligence liability is very likely, but the amount is genuinely uncertain: the jury may award nominal damages if it accepts Walmart's experts, or a substantial award if it credits the treating neurologist and the life care plan. The claimant's request is capped at the $5,596,168 she asked for, and a verdict in the low-to-middle millions is the realistic upper scenario.",
+  "issues": [
+   {
+    "label": "Negligence and negligent training/supervision: damages",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     5596168
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 5596168,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Future pain and suffering requested at closing",
+      "value": 3679200,
+      "disputed": true,
+      "quote": "$3,679,200 for future pain and suffering",
+      "computed": null
+     },
+     {
+      "label": "Future medical care requested at closing",
+      "value": 1916968,
+      "disputed": true,
+      "quote": "$1,916,968 for future medical care",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Preexisting conditions and causation defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Nominal damages argument and verdict form option",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive damages",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "premises_punitive_damages",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 5596168,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1000000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-05-10",
+  "description": "The jury, given a nominal-damages option at Walmart's request, awarded the claimant $1,000,000 in nominal damages and nothing for future medical expenses or pain and suffering; the claimant had asked for $5,596,168. The trial court entered judgment on the verdict and denied Walmart's motion for new trial arguing the nominal award was excessive as a matter of law. The Court of Appeals of Georgia affirmed on May 10, 2024. No attorney's fees.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1000000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Walmart Stores East, LP v. Bettie Leverette",
+  "court": "Court of Appeals of Georgia (Fourth Division), on appeal from the Georgia trial court case no. 18C06082 (the opinion does not name the trial court)",
+  "docket": "A24A0115",
+  "decided": "2024-05-10",
+  "url": "https://efast.gaappeals.gov/download?filingId=7f690487-1379-4cfd-a92b-cc3bd5e95c36",
+  "excerptNote": "Verbatim from 'The Incident', 'Leverette's Medical History Following the Incident' and 'The Lawsuit and Trial' sections, through the parties' closing arguments, the nominal-damages jury charge and the verdict-form request. Removed: the opening summary paragraph (states the verdict and disposition), the lead-in clause 'Viewed in the light most favorable to the jury's verdict' sentence, two sentences interrupted by footnotes 1 and 2 (the original complaint's claims and one sentence of the defense neurologist's cervical-MRI testimony), the footnotes, the verdict, the motion for new trial and the trial court's order, and all appellate analysis and holdings."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "marchbanks-v-ice-house-ventures-2024",
+ "ranAt": "2026-12-22T16:47:48+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   111000,
+   2509777
+  ],
+  "bestGuessValue": 878421.95,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Compensation is likely to land well above ODOT's $370,000 but below the owner's $2,509,777, because both appraisers accept that lost parking significantly damages the residue and the fight is over magnitude. The numbers describe the owner's net total compensation, of which $343,280 is already on deposit.",
+  "issues": [
+   {
+    "label": "Just compensation: land taken and residue damages (lost parking)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     370000,
+     2509777
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 2509777,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "ODOT appraiser's total compensation",
+      "value": 370000,
+      "disputed": false,
+      "quote": "the total compensation due IHV was $370,000",
+      "computed": null
+     },
+     {
+      "label": "Owner's appraiser's total compensation",
+      "value": 2509777,
+      "disputed": true,
+      "quote": "the total compensation due IHV was $2,509,777",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2016-08-17",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    1029840,
+    2059680
+   ],
+   "claims": [
+    {
+     "claimKey": "just_compensation_valuation",
+     "label": "Just Compensation Valuation",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": [
+      1029840,
+      2059680
+     ],
+     "expectedValueRange": [
+      1029840,
+      2059680
+     ],
+     "note": "Severance/access/business-value disputes ran 2x-5x+ above the initial offer in the research sample (one case ~49x).",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "North Carolina Department of Transportation v. AJA Investments",
+       "citation": "Moore County Superior Court, Case No. 23 CVS 1525",
+       "year": 2025,
+       "outcome": "Settled for $1,150,000, exceeding NCDOT's highest initial offer of $693,800 by $456,200.",
+       "dollarAmount": 1150000,
+       "sourceUrl": "https://nclawyersweekly.com/2026/01/05/condemnation-case-ends-in-1-15m-settlement-for-commercial-property-owner/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Gleannloch Commercial Development, LP",
+       "citation": "585 S.W.3d 509 (Tex. App.\u2014Houston [1st Dist.] 2019)",
+       "year": 2019,
+       "outcome": "Jury awarded $19.4 million in combined just compensation for the two parcels \u2014 292% above the State's combined initial offer, representing 100% of the compensation the landowner sought at trial. Judgment affirmed on appeal.",
+       "dollarAmount": 19400000,
+       "sourceUrl": "https://www.velaw.com/practices/houston-i-45-highway-expansion-project/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Moore Outdoor Properties, LP / Arrington Outdoor of Fort Worth, L.P.",
+       "citation": "No. 08-12-00034-CV (Tex. App.\u2014El Paso, Nov. 13, 2013) (transferred from Fort Worth)",
+       "year": 2013,
+       "outcome": "After a jury trial, Arrington was awarded $969,243 for its leasehold and billboard-structure interest (affirmed on appeal); Moore Outdoor Properties separately settled for $480,000.",
+       "dollarAmount": 969243,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-court-of-appeals/1649615.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of North Canton v. Julius Brown, LLC",
+       "citation": "Case No. 2024CA00030 (Ohio Ct. App., 5th Dist., Jan. 6, 2025)",
+       "year": 2025,
+       "outcome": "The Fifth District reversed, holding that county-auditor property-tax valuations are admissible evidence in an eminent-domain trial to help the jury determine fair compensation, and remanded for a new compensation trial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://harpstbecker.com/2025/01/06/appellate-court-ruling-protects-commercial-property-owners-from-government-overreach-in-eminent-domain-cases/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1800000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-02-06",
+  "description": "The case settled before trial by an October 11, 2018 agreed judgment entry: ODOT would pay $900,000 'as partial consideration' and convey a 12-space parking lot (the Parking Mitigation Property). ODOT could not convey the lot because the City of Columbus would not transfer it, and on June 18, 2019 (re-entered with Civ.R. 54(B) language on January 12, 2021) the trial court held ODOT in breach and awarded $900,000 damages for the failure to convey, plus attorney fees and costs to be set later. The Tenth District first reversed (2021-Ohio-4195), the Supreme Court of Ohio reversed that decision (2023-Ohio-1866), and on remand the Tenth District affirmed the trial court on February 6, 2024.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1800000,
+  "finalNote": "JUDGMENT CALL, reviewer to confirm: amount = $900,000 settlement cash + $900,000 court-found damages standing in for the undelivered parking lot = $1,800,000 total compensation for the taking, fees excluded (fees awarded, amount not stated). Settlement, not a verdict. The opinion does not say whether ODOT's $343,280 deposit is part of the $900,000 cash or paid on top of it; if on top, the total would be $2,143,280. Final outcome is after the Supreme Court remand and the 2024 affirmance."
+ },
+ "source": {
+  "caseName": "Marchbanks v. Ice House Ventures, L.L.C.",
+  "court": "Court of Appeals of Ohio, Tenth Appellate District (Franklin County), on remand from the Supreme Court of Ohio, on appeal from the Franklin County Court of Common Pleas",
+  "docket": "No. 21AP-24, 2024-Ohio-417 (trial court No. 16CV-7726)",
+  "decided": "2024-02-06",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2024/2024-Ohio-417.pdf",
+  "excerptNote": "Verbatim from the first quoted paragraph of the background (quoting Ice House II/Ice House I): the project, the appropriation and ODOT's deposit, both appraisals with their components, and the parking-loss sentence. Removed: the record citations in parentheses (the first of which spans a line the PDF splits), and everything from 'Ultimately, the parties reached a settlement prior to trial' on: the settlement terms, the Parking Mitigation Property, ODOT's failure to convey, the motion to enforce and the $900,000 breach award, the appellate history, footnotes and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,230 @@
+{
+ "id": "cajun-contractors-v-laguerre-2021",
+ "ranAt": "2026-12-22T16:46:59+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   45000,
+   1000000
+  ],
+  "bestGuessValue": 675000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Liability against Cajun is more likely than not on the control and no-safety-plan record, though the pipe's origin and fault apportionment to the hotel and RYR could cut the share. The only dollar anchors are settlement figures, so the range of $75,000 to $1,000,000 is wide and the award itself cannot be priced from this record.",
+  "issues": [
+   {
+    "label": "Cajun's direct negligence (no safety plan, no overhead protection, no warnings)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     75000,
+     1000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1000000,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Laguerre's offer to Cajun to resolve all claims",
+      "value": 75000,
+      "disputed": true,
+      "quote": "Laguerre served Cajun with an offer to settle the case for $75,000",
+      "computed": null
+     },
+     {
+      "label": "Hotel Defendants' settlement payment to Laguerre",
+      "value": 1000000,
+      "disputed": true,
+      "quote": "they agreed to pay him $1,000,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-07-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Vicarious liability for RYR's negligence",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-07-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive damages",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "premises_punitive_damages",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-07-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Cajun's causation defense: who placed the pipe",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Fault apportionment to settled hotel defendants and RYR",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Fee exposure from rejected settlement offers",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 5250000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-06-30",
+  "description": "The jury found Cajun vicariously liable for its subcontractor, apportioned 100% of fault to Cajun, and awarded $5,000,000 compensatory and $500,336 punitive damages; the trial court entered judgment of $5,250,000 (punitive capped at $250,000) and awarded Laguerre $1,050,000 in attorney fees plus $45,196.47 in expenses under OCGA 9-11-68 based on the rejected $75,000 offer. The Court of Appeals affirmed the judgment and fee award on June 30, 2021 (A21A1120) and reversed the hotel defendants' indemnity judgment against Cajun (A21A0311). Laguerre separately received $1,000,000 from the hotel defendants' pre-trial settlement, which is not part of this amount.",
+  "attorneysFeesAtTrial": 1050000,
+  "attorneysFeesOnAppeal": "affirmed",
+  "appellateChange": "affirmed",
+  "finalAmount": 5250000,
+  "finalNote": "Affirmed as to Laguerre's judgment and fees."
+ },
+ "source": {
+  "caseName": "Cajun Contractors, Inc. v. Max Laguerre et al. (companion: Cajun Contractors, Inc. v. Peachtree Property Sub, LLC, d/b/a Crowne Plaza Hotel Atlanta-Midtown)",
+  "court": "Court of Appeals of Georgia, First Division",
+  "docket": "A21A1120, A21A0311",
+  "decided": "2021-06-30",
+  "url": "https://storage.courtlistener.com/pdf/2021/06/30/cajun_contractors_inc._v._peachtree_property_sub_llc_dba_crowne_plaza.pdf",
+  "excerptNote": "Verbatim from the Case No. A21A1120 statement of facts (the trade contract, the rooftop pool-deck demolition, safety measures, the falling pipe and injuries, footnote 3 on conflicting testimony, the complaint, and the pre-trial hotel settlement), with the clause 'So viewed, the evidence shows that' cut from the first sentence; from Division 2, the offer history (the $75,000 April 2018 offer, Cajun's $25,000 and $50,000 counteroffers, and the first sentence of footnote 11 on the $250,000 global offer); and from Case No. A21A0311, the hotel defendants' indemnity tender and the $1,000,000 settlement. Removed: the opening paragraphs (state the verdict, fee award and holdings), footnotes 1, 2, 4, 5 and markers, the verdict, punitive phase and judgment, the post-trial motions and fee award, the rest of footnote 11, and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

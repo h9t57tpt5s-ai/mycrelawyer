@@ -1,0 +1,145 @@
+{
+ "id": "marion-armar-drive-rausch-2022",
+ "ranAt": "2026-12-22T16:47:39+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   24870,
+   800000
+  ],
+  "bestGuessValue": 280000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The Trust is most likely to end up between the City's $82,900 and the commission's $403,000, with a real chance of a verdict near the commission figure but little chance of approaching $1 million. The lack of any expert and the exclusion of comparable sales leave only uncorroborated owner opinion against a certified appraiser. The numbers describe the Trust's recovery in the condemnation appeal.",
+  "issues": [
+   {
+    "label": "Just Compensation for Partial Taking",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     82900,
+     800000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 800000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "City expert's just compensation opinion",
+      "value": 82900,
+      "disputed": true,
+      "quote": "The City timely designated an expert who opined that just compensation was $82,900.",
+      "computed": null
+     },
+     {
+      "label": "Trust's pre-litigation appraiser",
+      "value": 280625,
+      "disputed": false,
+      "quote": "The Trust retained an appraiser who opined the loss in value was $280,625.",
+      "computed": null
+     },
+     {
+      "label": "Compensation commission award",
+      "value": 403000,
+      "disputed": true,
+      "quote": "the compensation commission awarded $403,000 as just compensation",
+      "computed": null
+     },
+     {
+      "label": "Owner's opinion of decrease in value",
+      "value": 800000,
+      "disputed": true,
+      "quote": "the fair market value of the property decreased by around $800,000 after the partial taking",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Exclusion of Trust's Experts and Comparable Sales",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 1000000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 82900,
+  "amountIsTheRequestedAmount": true,
+  "date": "2022-05-06",
+  "description": "The Linn County jury awarded the Trust $82,900, exactly the City's expert's figure (against the commission's $403,000, the Trust's appraiser's $280,625 opinion from the commission proceeding, and James Rausch's roughly $800,000 opinion). The Court of Appeals affirmed; on further review the Iowa Supreme Court vacated the Court of Appeals decision but affirmed the district court judgment on May 6, 2022 (the owner was not qualified as an expert to testify about comparable sales).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 82900,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "In re Condemnation of Certain Rights in Land for the Extension of Armar Drive Project by the City of Marion, Iowa (Phyllis M. Rausch, as Trustee of the William J. Rausch Family Trust v. City of Marion)",
+  "court": "Supreme Court of Iowa, on further review from the Iowa Court of Appeals, appeal from the Iowa District Court for Linn County",
+  "docket": "No. 19-1582",
+  "decided": "2022-05-06",
+  "url": "https://storage.courtlistener.com/pdf/2022/05/06/in_the_matter_of_the_condemnation_of_certain_rights_in_land_for_the.pdf",
+  "excerptNote": "Verbatim from Part I, Background Facts and Proceedings: the property, its zoning and location, the trustee's son's qualifications, the partial taking, the Trust's appraiser's $280,625, the commission's $403,000 award, the Trust's $1 million demand, the expert-exclusion order, the City's expert's $82,900, the City's motion in limine and the ruling barring James Rausch's comparable-sales testimony, the three offered comparable sales, and the trial testimony the court allowed (James's $12-per-square-foot value and roughly $800,000 loss; the City appraiser's reasons for rejecting the comparables). The City's appraiser's figure, which the jury adopted, is kept as a party's stated position, so amountIsTheRequestedAmount is true (following lcra-st-louis-v-osher-2020). Removed: the caption summary and introduction (the issue and holding), the trust-income and family details, James's long testimony transcripts, the sentence stating the jury's award, and all of the appellate arguments and analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

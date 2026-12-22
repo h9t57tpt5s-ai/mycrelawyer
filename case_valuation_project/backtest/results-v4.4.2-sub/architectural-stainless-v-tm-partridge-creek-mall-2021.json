@@ -1,0 +1,195 @@
+{
+ "id": "architectural-stainless-v-tm-partridge-creek-mall-2021",
+ "ranAt": "2026-12-22T16:45:10+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Contractor / Design Professional",
+  "damagesRange": [
+   0,
+   213389.2
+  ],
+  "bestGuessValue": 69351.49,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Plaintiff more likely loses the foreclosure against the owner, either on the missing sworn statement or because the removed equipment leaves nothing for the lien to attach to. If the agency theory prevails and the sworn-statement defense is excused, it recovers at most the $213,389.20 requested.",
+  "issues": [
+   {
+    "label": "Lien foreclosure against owner",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     213389.2
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 213389.2,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Construction lien amount and judgment requested",
+      "value": 213389.2,
+      "disputed": true,
+      "quote": "plaintiff filed a construction lien in the amount of $213,389.20",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-12-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Agency between tenant and owner",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Missing sworn statement defense",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Removed trade fixtures and no guarantor liability",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "MI",
+   "ratePct": 4.959,
+   "formula": true,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "MCL \u00a7 600.6013(1), (7), (8)",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-6013",
+   "valuationDate": "2026-12-22",
+   "filedDate": "2018-07-26",
+   "range": [
+    0,
+    88973
+   ],
+   "best": 28916,
+   "issues": [
+    {
+     "label": "Lien foreclosure against owner",
+     "claimant": "represented",
+     "from": "2018-07-26",
+     "years": 8.41,
+     "interestBest": 28916
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 213389.2,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 0.0,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-05-13",
+  "description": "After a bench trial the court held the construction lien attached only to the tenant's terminated leasehold interest, not the mall owner's real property (the lease permitted but did not require the improvements), found no cause of action and entered judgment for the mall owner against the $213,389.20 lien claim. The Court of Appeals affirmed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0.0,
+  "finalNote": "No-cause judgment for the owner affirmed."
+ },
+ "source": {
+  "caseName": "Architectural Stainless, Inc., d/b/a ASI Equipment v. Karet Projects, LLC, Thomas Lefevre, and TM Partridge Creek Mall, LP",
+  "court": "Michigan Court of Appeals (unpublished), on appeal from the Macomb County Circuit Court",
+  "docket": "No. 353660 (LC No. 2018-002821-CB)",
+  "decided": "2021-05-13",
+  "url": "https://www.courts.michigan.gov/4a4ed7/siteassets/case-documents/uploads/opinions/final/coa/20210513_c353660_35_353660.opn.pdf",
+  "excerptNote": "documentText is verbatim from Part I (Background) through the start of the bench trial and the mall owner\u2019s directed-verdict motion; it includes the pretrial April 2019 summary-disposition ruling for the owner and its later reversal on reconsideration. Removed: the opening summary (which states the no-cause judgment and affirmance), footnotes 1-4 and their markers, running page numbers, the trial court's May 20, 2020 opinion and judgment, and all appellate analysis. Note: the supplier recovered nothing against the mall owner; the outcome is zero."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

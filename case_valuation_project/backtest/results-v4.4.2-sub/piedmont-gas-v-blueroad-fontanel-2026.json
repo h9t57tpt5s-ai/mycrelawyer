@@ -1,0 +1,240 @@
+{
+ "id": "piedmont-gas-v-blueroad-fontanel-2026",
+ "ranAt": "2026-12-22T16:45:20+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   46265,
+   98700
+  ],
+  "bestGuessValue": 95739,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "BlueRoad should recover at least the $98,700 direct damages Piedmont's own appraiser stated, and the jury has a real but even-odds path to a much larger award for damage to the remainder. The numbers computed here capture only the stated direct damages. The incidental-damages claim is unpriced because the record gives no damages figure for it.",
+  "issues": [
+   {
+    "label": "Direct damages for the easement strip",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     48700,
+     98700
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 98700,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Piedmont's deposited compensation",
+      "value": 48700,
+      "disputed": true,
+      "quote": "the amount of just compensation proposed by Piedmont, $48,700",
+      "computed": null
+     },
+     {
+      "label": "Piedmont's appraiser's direct damages for the right-of-way",
+      "value": 98700,
+      "disputed": false,
+      "quote": "the direct damages were $98,700",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2019-10-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Incidental damages to the remainder (loss of access across the easement)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2019-10-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Piedmont's attack on the before-only appraisal",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Piedmont's authority to take",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "quick_take_challenge",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    146100,
+    292200
+   ],
+   "claims": [
+    {
+     "claimKey": "just_compensation_valuation",
+     "label": "Just Compensation Valuation",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": [
+      146100,
+      292200
+     ],
+     "expectedValueRange": [
+      146100,
+      292200
+     ],
+     "note": "Severance/access/business-value disputes ran 2x-5x+ above the initial offer in the research sample (one case ~49x).",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "North Carolina Department of Transportation v. AJA Investments",
+       "citation": "Moore County Superior Court, Case No. 23 CVS 1525",
+       "year": 2025,
+       "outcome": "Settled for $1,150,000, exceeding NCDOT's highest initial offer of $693,800 by $456,200.",
+       "dollarAmount": 1150000,
+       "sourceUrl": "https://nclawyersweekly.com/2026/01/05/condemnation-case-ends-in-1-15m-settlement-for-commercial-property-owner/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Gleannloch Commercial Development, LP",
+       "citation": "585 S.W.3d 509 (Tex. App.\u2014Houston [1st Dist.] 2019)",
+       "year": 2019,
+       "outcome": "Jury awarded $19.4 million in combined just compensation for the two parcels \u2014 292% above the State's combined initial offer, representing 100% of the compensation the landowner sought at trial. Judgment affirmed on appeal.",
+       "dollarAmount": 19400000,
+       "sourceUrl": "https://www.velaw.com/practices/houston-i-45-highway-expansion-project/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Moore Outdoor Properties, LP / Arrington Outdoor of Fort Worth, L.P.",
+       "citation": "No. 08-12-00034-CV (Tex. App.\u2014El Paso, Nov. 13, 2013) (transferred from Fort Worth)",
+       "year": 2013,
+       "outcome": "After a jury trial, Arrington was awarded $969,243 for its leasehold and billboard-structure interest (affirmed on appeal); Moore Outdoor Properties separately settled for $480,000.",
+       "dollarAmount": 969243,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-court-of-appeals/1649615.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of North Canton v. Julius Brown, LLC",
+       "citation": "Case No. 2024CA00030 (Ohio Ct. App., 5th Dist., Jan. 6, 2025)",
+       "year": 2025,
+       "outcome": "The Fifth District reversed, holding that county-auditor property-tax valuations are admissible evidence in an eminent-domain trial to help the jury determine fair compensation, and remanded for a new compensation trial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://harpstbecker.com/2025/01/06/appellate-court-ruling-protects-commercial-property-owners-from-government-overreach-in-eminent-domain-cases/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 13896800,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-04-01",
+  "description": "The Davidson County jury (August 2024) found a before-taking value of $25,500,000 and an after-taking value of $11,603,200, i.e. incidental damages of $13,896,800; judgment was entered for $13,798,100 after crediting Piedmont's $98,700 deposit, plus $14,203 discretionary costs. The Tennessee Court of Appeals affirmed on April 1, 2026, upholding admission of the owner's before-only appraisal and the jury's blending of the two experts' values. Amount used is the total compensation found (the deposit is part of it).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 13896800,
+  "finalNote": "Affirmed; judgment of $13,798,100 is the $13,896,800 verdict net of the $98,700 already deposited."
+ },
+ "source": {
+  "caseName": "Piedmont Natural Gas Company, Inc. v. BlueRoad Fontanel, LLC",
+  "court": "Court of Appeals of Tennessee at Nashville, on appeal from the Circuit Court for Davidson County",
+  "docket": "No. M2024-01860-COA-R3-CV (trial court No. 19C1900)",
+  "decided": "2026-04-01",
+  "url": "https://storage.courtlistener.com/pdf/2026/04/01/piedmont_natural_gas_company_inc._v._blueroad_fontanel_llc.pdf",
+  "excerptNote": "Verbatim from the Factual and Procedural Background: property and easement description, motion in limine, and a selection of the trial testimony of the owner (Farrell), land planner (Haas), Piedmont's asset-protection manager (Foster), and both appraisers (Gibson, Turner). Removed: the syllabus (disposition), parcel-map captions, footnotes 1-9 (including a footnote marker attached to Gibson's before-value figure, dropped from that sentence), long quoted testimony blocks and the Fox/Garner/Wiggins testimony (length), the paragraph stating the jury's before/after findings, incidental-damages figure and the judgment, the costs award, and all issues and analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

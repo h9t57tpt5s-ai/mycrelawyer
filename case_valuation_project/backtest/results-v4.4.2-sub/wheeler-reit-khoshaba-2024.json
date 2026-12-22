@@ -1,0 +1,264 @@
+{
+ "id": "wheeler-reit-khoshaba-2024",
+ "ranAt": "2026-12-22T16:46:17+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "reit-securities",
+  "roleLabel": "Shareholder / Plaintiff Class",
+  "damagesRange": [
+   0,
+   14000000
+  ],
+  "bestGuessValue": 7175000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The fiduciary-duty claim against the Conflicted Insiders is more likely than not to survive and is the main route to recovery, but any money the record supports (about $7 million in company investments in Stilwell-controlled funds) may go to Wheeler through the derivative claim, not to the class. The dilution damages that drove the case are not quantified in the materials and are not included.",
+  "issues": [
+   {
+    "label": "Breach of fiduciary duty by Conflicted Insiders (direct and derivative)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     7000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 7000000,
+    "kind": "claim",
+    "claimType": "breach_fiduciary_duty_derivative",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "First investment in Stilwell Activist Investments, L.P.",
+      "value": 3500000,
+      "disputed": true,
+      "quote": "the Board invested $3.5 million for",
+      "computed": null
+     },
+     {
+      "label": "Second investment in Stilwell Activist Investments, L.P.",
+      "value": 3500000,
+      "disputed": true,
+      "quote": "authorized Wheeler to make a second $3.5 million investment for limited partnership interests",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2023-06-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Aiding and abetting by Stilwell Fund Defendants",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "breach_fiduciary_duty_derivative",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unjust enrichment against Conflicted Insiders and Fund Defendants",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     7000000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 7000000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Company investments in Stilwell-controlled funds in lieu of buying back D Stock",
+      "value": 7000000,
+      "disputed": true,
+      "quote": "were unjustly enriched in receiving at least $7 million in investments by the Company in lieu of buying back Series D Shares",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "breach_fiduciary_duty_derivative",
+     "label": "Breach of Fiduciary Duty (Derivative)",
+     "probability": [
+      0.55,
+      0.8
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Tied to a concrete, quantifiable self-dealing transaction -- real recoveries in this pattern ran $15M-$90M.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Milliken v. American Realty Capital Hospitality Advisors, LLC, et al. (Hospitality Investors Trust Shareholder Derivative Litigation)",
+       "citation": "No. 1:18-cv-01757 (S.D.N.Y.)",
+       "year": 2020,
+       "outcome": "On February 20, 2020, the court granted preliminary approval to a proposed settlement providing for an aggregate cash payment to the company of $15,181,108.47 (with $250,000 of that paid personally by the former CFO and the remainder by the company's D&O insurers), plus the tender of 83,504 shares of common stock back to the company. Final approval followed a June 9, 2020 settlement hearing, alongside a separate $2,250,000 award for plaintiff's counsel fees, expenses, and a case-contribution award. (Hospitality Investors Trust itself later filed for Chapter 11 bankruptcy in 2021, unrelated to this settlement.)",
+       "dollarAmount": 15181108,
+       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1583077/000110465920023347/tm209391-1_8k.htm",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Quinn v. Knight (Apple REIT Ten / Apple Hospitality REIT Derivative Litigation)",
+       "citation": "No. 3:16-cv-00610 (E.D. Va.)",
+       "year": 2017,
+       "outcome": "The parties reached a settlement just days before trial; the court approved it on March 16, 2017, requiring Apple Hospitality REIT to pay $32 million to former Apple REIT Ten shareholders. Class counsel were awarded $8.96 million in fees (28% of the fund) plus roughly $430,000 in expense reimbursement, and the named plaintiff received a $15,000 incentive award. It was reported at the time as the largest derivative settlement in the Fourth Circuit.",
+       "dollarAmount": 32000000,
+       "sourceUrl": "https://richmondbizsense.com/2017/03/29/real-estate-firm-settles-shareholder-suit-for-32m/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "In re Inland Western Retail Real Estate Trust, Inc. Shareholder Litigation",
+       "citation": "Shareholder derivative/class action, N.D. Ill. (filed Nov. 2007, settled 2010)",
+       "year": 2010,
+       "outcome": "The parties reached a settlement that received preliminary court approval in July 2010: the insider sellers agreed to forfeit and return 9 million of the 37.5 million shares they had received in the internalization deal (valued at approximately $90 million at the time of the original transaction), and Inland Western separately agreed to cover up to $10 million of the plaintiffs' legal fees.",
+       "dollarAmount": 90000000,
+       "sourceUrl": "https://www.chicagobusiness.com/article/20100723/CRED03/200038980/inland-western-settles-shareholder-lawsuit",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Katz v. CommonWealth REIT; Central Laborers' Pension Fund v. CommonWealth REIT (Equity Commonwealth Trustee Litigation)",
+       "citation": "Circuit Court for Baltimore City, Maryland (Katz Action, filed March 2013; Central Laborers Action, filed April 2013)",
+       "year": 2015,
+       "outcome": "Equity Commonwealth (the REIT's new name/management following the 2014 board overhaul) entered into a Settlement and Release Agreement on July 31, 2015 resolving both actions. The settlement was overwhelmingly non-monetary \u2014 largely mooted by the 2014 change in control and governance reforms already implemented \u2014 with the company agreeing to pay $200,000 toward plaintiffs' counsel's costs and expenses.",
+       "dollarAmount": 200000,
+       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000803649/000141057815000405/a15-16477_18k.htm",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "In re Match Group, Inc. Derivative Litigation",
+       "citation": "No. 368, 2022, 2024 WL 1449815 (Del. Apr. 4, 2024)",
+       "year": 2024,
+       "outcome": "Delaware Supreme Court held business-judgment-rule review (not entire fairness) applies to a conflicted-controller transaction only if both MFW procedural safeguards are met from the outset -- an independent special committee (every member, not just a majority) AND an uncoerced, fully informed disinterested-stockholder vote -- and extended MFW beyond freeze-out mergers to any transaction giving a controller a non-ratable benefit. Controlling framework for when entire fairness vs. business-judgment deference applies to REIT sponsor/board self-dealing and internalization transactions.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.dechert.com/knowledge/onpoint/2024/4/in-long-awaited-match-decision--delaware-supreme-court-expands-m.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Maffei v. Palkon",
+       "citation": "Del. Supr., Feb. 18, 2025 (reversing Court of Chancery)",
+       "year": 2025,
+       "outcome": "Delaware Supreme Court unanimously held the business judgment rule, not entire fairness, applies to a reincorporation decision even where it arguably favors a controller by reducing speculative future litigation exposure -- a hypothetical, non-particularized liability reduction is not a material non-ratable benefit that triggers entire-fairness review. Clarifies what does/does not rebut business-judgment deference for REIT board decisions alleged to indirectly benefit a sponsor.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.paulweiss.com/insights/client-memos/delaware-supreme-court-applies-business-judgment-rule-to-clear-day-approval-of-reincorporation",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Meyer v. Weil (In re Necessity Retail REIT / AR Global stockholder litigation)",
+       "citation": "Case No. 24-C-23-003628, Circuit Court for Baltimore City, Maryland",
+       "year": 2024,
+       "outcome": "Stockholders sued AR Global and RTL directors over an internalization tied to the RTL/Global Net Lease merger, alleging an unratable ~$375M windfall to the sponsor; court dismissed for failure to rebut Maryland's statutory business-judgment presumption. The case later settled for $3,250,000 on separate, unrelated claims. On-point Maryland REIT internalization/self-dealing case illustrating the high bar Maryland's statutory business-judgment presumption sets for plaintiffs. Note: exact dismissal date is an unconfirmed approximation.",
+       "dollarAmount": 3250000,
+       "sourceUrl": "https://www.globenewswire.com/news-release/2025/08/01/3125831/3080/en/Levi-Korsinsky-LLP-Announces-Pendency-of-Stockholder-Class-Action-and-Proposed-Settlement-Settlement-Hearing-and-Right-To-Appear-Involving-Owners-of-The-Necessity-Retail-Reit-Inc-C.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Aquino v. Schanzer",
+       "citation": "No. C-15-CV-25-731; Maryland Business & Technology Case No. MDBT 1-2026 (Md. Cir. Ct., Jan. 2, 2026)",
+       "year": 2026,
+       "outcome": "Denied directors' motion to dismiss preferred stockholders' fiduciary-duty claims (Cedar Property Trust/Wheeler REIT merger series alleged to benefit common stockholders at preferred stockholders' expense, ~$83M in alleged damages), holding Maryland's statutory good-faith duty runs to preferred stockholders notwithstanding Delaware case law to the contrary. Addresses director independence/conflict analysis and the Maryland-vs-Delaware statutory divergence directly relevant to REIT boards.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.hunton.com/insights/legal/maryland-court-allows-preferred-stockholder-claims-against-reit-directors-to-proceed",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Kim v. Cedar Realty Trust, Inc.",
+       "citation": "No. 23-1905 (4th Cir. Sept. 4, 2024)",
+       "year": 2024,
+       "outcome": "Fourth Circuit affirmed dismissal, holding a REIT board does not owe fiduciary duties to preferred stockholders when taking action that triggers or circumvents their purely contractual preferences (Maryland/Delaware corporate law principles); rejected an implied-covenant-of-good-faith theory. Creates a genuine, citable doctrinal split with Aquino v. Schanzer on whether REIT directors owe fiduciary duties to preferred stockholders.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.ca4.uscourts.gov/opinions/231905.P.pdf",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 7125000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-04-01",
+  "description": "After the court's September 13, 2024 ruling on the motions to dismiss, discovery proceeded and the plaintiff moved for class certification in July 2025. The parties reached a settlement in principle on August 20, 2025. In a Memorandum Opinion of November 25, 2025 (ECF No. 99, https://storage.courtlistener.com/recap/gov.uscourts.vaed.552123/gov.uscourts.vaed.552123.99.0.pdf) the court certified a settlement class of holders of Wheeler common stock as of August 16, 2021 and purchasers from August 16, 2021 through September 20, 2023, and preliminarily approved a settlement under which defendants pay $7.125 million for release of all claims. After a fairness hearing on March 31, 2026, the court entered its Final Judgment Approving Class Action Settlement on April 1, 2026 (ECF No. 113) and on April 6, 2026 awarded attorneys' fees and expenses out of the fund (counsel had sought up to 28% plus up to $665,000 in expenses).",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "none",
+  "finalAmount": 7125000,
+  "finalNote": "Court-approved class settlement of $7.125 million (preliminary approval opinion Nov. 25, 2025; final judgment Apr. 1, 2026); fees paid from the fund; no appeal."
+ },
+ "source": {
+  "caseName": "Khoshaba v. Stilwell (Wheeler Real Estate Investment Trust stockholder class action)",
+  "court": "U.S. District Court for the Eastern District of Virginia, Norfolk Division",
+  "docket": "2:24-cv-00237-MSD-DEM",
+  "decided": "2024-09-13",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.vaed.552123/gov.uscourts.vaed.552123.40.0.pdf",
+  "outcomeUrl": "https://storage.courtlistener.com/recap/gov.uscourts.vaed.552123/gov.uscourts.vaed.552123.99.0.pdf",
+  "excerptNote": "documentText is verbatim from the court's September 13, 2024 Opinion and Order on the defendants' motions to dismiss (ECF No. 40): most of Part I (Background, sections A-F and the description of the three counts and relief sought), plus the sentences in Part III that summarize the Individual Defendants' arguments (direct vs. derivative harm, business judgment rule, charter exculpation, unjust enrichment) and the plaintiff's response on the business judgment rule. Removed: the opening paragraph's ruling, parts of the proxy-fight history, individual note-purchase figures for three directors, the plaintiff's tenure as CEO, the Exchange Offer's terms, the August 2023 Form 10-Q quotation, the injunctive relief sought, several of the plaintiff's letters to the board, the Stilwell ownership-limit agreement paragraph, the procedural history, legal standards, and every sentence of the court's analysis or rulings (including which claims were dismissed). The PDF is a scanned image; the source file is its OCR text layer re-ordered by word position, with page headers removed and footnotes moved to the end; OCR artifacts (e.g. stray '//', 'u', 'tt' for quotation marks) are left exactly as extracted. The settlement amount comes from the court's November 25, 2025 Memorandum Opinion granting preliminary approval (ECF No. 99) and the April 1, 2026 final judgment, not from the excerpt."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

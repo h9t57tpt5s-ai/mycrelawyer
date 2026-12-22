@@ -1,0 +1,136 @@
+{
+ "id": "omega-healthcare-securities-2019",
+ "ranAt": "2026-12-22T16:46:14+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "reit-securities",
+  "roleLabel": "Shareholder / Plaintiff Class",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The number of Omega shares purchased by class members during the class period (May 3 to October 31, 2017) and still held or sold at a loss, the share price over that period, an expert's per-share inflation figure tied to the undisclosed Orianna working capital loan (as distinct from Orianna's nonpayment), and the PSLRA 90-day lookback average price. Add any damages figure pleaded in the complaint or stated in a mediation brief.",
+  "likelyOutcome": "The claims are contested and, on this record, lean against plaintiffs: loss causation and scienter are real problems and the loan was small relative to Omega's assets. No damages figure is in the record, so no dollar value is given.",
+  "issues": [
+   {
+    "label": "Section 10(b)/Rule 10b-5 claim and Section 20(a) control-person claim",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "securities_fraud_10b5",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2017-05-03",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Scienter (PSLRA conscious misbehavior or recklessness)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "pslra_scienter_pleading_survival",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Loss causation and damages",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 30750000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2023-04-25",
+  "description": "After the district court dismissed the first amended complaint in 2019, the Second Circuit reversed in 2020 (968 F.3d 204), holding the non-disclosure of the working capital loan to the operator actionable and scienter adequately pleaded. On remand the court largely denied a renewed motion to dismiss (Sept. 28, 2021). The parties then settled; the court granted preliminary approval on December 27, 2022, and on April 25, 2023 entered an Order and Final Judgment approving a $30,750,000 cash settlement for the class of Omega securities purchasers (https://storage.courtlistener.com/recap/gov.uscourts.nysd.484014/gov.uscourts.nysd.484014.167.0.pdf). Attorneys' fees were paid out of the settlement fund.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "none",
+  "finalAmount": 30750000,
+  "finalNote": "Court-approved class settlement of $30.75 million (S.D.N.Y. Order and Final Judgment, ECF No. 167, April 25, 2023); fees came out of the fund; no appeal of the settlement."
+ },
+ "source": {
+  "caseName": "In re Omega Healthcare Investors, Inc. Securities Litigation",
+  "court": "U.S. District Court for the Southern District of New York (dismissal reversed and remanded by the Second Circuit, Setzer v. Omega Healthcare Investors, Inc., 968 F.3d 204 (2d Cir. 2020))",
+  "docket": "1:17-cv-08983-NRB",
+  "decided": "2019-03-25",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.484014/gov.uscourts.nysd.484014.62.0.pdf",
+  "outcomeUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.484014/gov.uscourts.nysd.484014.167.0.pdf",
+  "excerptNote": "documentText is verbatim from the court's March 25, 2019 Memorandum and Order on the first motion to dismiss (ECF No. 62): the opening paragraph (minus its final sentence stating the ruling), the entire Background (Parts I-IV), and the sentences in the Discussion that summarize plaintiffs' and defendants' arguments on falsity, materiality and scienter. Removed: the procedural history, the pleading standards, and every sentence stating the court's analysis or conclusions. Footnote text was moved to the end of the source file and page numbers were stripped; inline footnote reference numerals (e.g. 'EBITDAR3') remain as extracted. The settlement amount comes from the Order and Final Judgment (ECF No. 167), not from the excerpt."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

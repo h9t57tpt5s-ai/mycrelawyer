@@ -1,0 +1,136 @@
+{
+ "id": "khalia-v-rosebud-2019",
+ "ranAt": "2026-12-22T16:46:56+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Rosebud's medical bills to date and projected future medical costs, his documented lost wages or earning capacity, a description of his injuries and permanency, any pain-and-suffering demand or figure stated in the complaint or a settlement demand, and any insurance policy limits for Khalia.",
+  "likelyOutcome": "Liability looks favorable for Rosebud on a negligent-security theory given the prior shootings, the manager's knowledge and the thin security measures, though apportionment of fault to the shooter will reduce any award. No dollar figure appears in the materials, so no value can be given.",
+  "issues": [
+   {
+    "label": "Negligent security (third-party criminal act)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "inadequate_security_third_party_crime",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-11-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Apportionment of fault to shooter and others",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive damages",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "premises_punitive_damages",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1134122.52,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-12-06",
+  "description": "The jury returned a verdict of $1,718,367.46 in total damages, finding Khalia 66% at fault and the driver and the shooter 17% each; the trial court entered judgment against Khalia of approximately $1.134 million (66% of the verdict is $1,134,122.52), denied JNOV and new trial, and awarded Rosebud $140,951.17 in fees and expenses under OCGA 9-11-68 after Khalia rejected his $150,000 demand (Khalia's highest offer was $50,000). The Court of Appeals affirmed on December 6, 2019.",
+  "attorneysFeesAtTrial": 140951.17,
+  "attorneysFeesOnAppeal": "affirmed",
+  "appellateChange": "affirmed",
+  "finalAmount": 1134122.52,
+  "finalNote": "Affirmed. The opinion states the judgment only as approximately $1.134 million; the figure here is 66% of the stated verdict."
+ },
+ "source": {
+  "caseName": "Khalia, Inc. v. Daniel Rosebud (and vice versa)",
+  "court": "Court of Appeals of Georgia, Fifth Division",
+  "docket": "A19A1891, A19A1969",
+  "decided": "2019-12-06",
+  "url": "https://storage.courtlistener.com/pdf/2019/12/24/khalia_inc._v._daniel_rosebud.pdf",
+  "excerptNote": "Verbatim from the statement of facts (the shooting at 490 Fairburn Road and the evidence of prior crime, security practices and cameras), with the opening clause 'Thus viewed in favor of the verdict, the record shows that' cut from the first sentence. Removed: the opening paragraph (states the demand together with the verdict amount), the standard-of-review paragraph, the directed-verdict rulings, verdict, apportionment and judgment, the post-trial motions, and all analysis, including the fee section where the parties' highest offers ($50,000 and $150,000) are recited; those offers are not in the input because every sentence stating them also states or implies the outcome. The opinion gives no medical or economic damages figures."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "epochal-v-lf-encinitas-2024",
+ "ranAt": "2026-12-22T16:46:38+00:00",
+ "status": 409,
+ "prediction": null,
+ "error": {
+  "error": "valued as 'Injured Party / Claimant', but the client is the 'Tenant'; fix userSide"
+ },
+ "outcome": {
+  "amount": 222000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-01-12",
+  "description": "The jury found the landlord liable for premises liability and negligence (no liability for concealment), awarded the tenant $144,300 in lost profits and $77,700 in other past economic loss ($222,000), and found the tenant's unpaid rent caused the landlord no harm on the cross-complaint. The trial court then granted JNOV for the landlord under the lease's limitation-of-liability clause. The Court of Appeal reversed the JNOV (the clause is invalid under Civil Code section 1668 as applied to the Health and Safety Code disclosure violations, and the indemnity clause does not reach gross negligence), affirmed the denial of the landlord's partial JNOV on the $77,700, and remanded.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "reversed JNOV; verdict reinstated",
+  "finalAmount": 222000,
+  "finalNote": "JNOV reversed and the $222,000 verdict upheld against the damages challenge; on remand the landlord may still ask the trial court to rule on its alternative new-trial motion, which had been denied as moot."
+ },
+ "source": {
+  "caseName": "Epochal Enterprises, Inc., dba Divine Orchids v. LF Encinitas Properties, LLC and Leichtag Foundation",
+  "court": "California Court of Appeal, Fourth Appellate District, Division One (certified for publication; modified Jan. 31, 2024 with no change in judgment), on appeal from San Diego County Superior Court (No. 37-2018-00027797-CU-CO-NC)",
+  "docket": "D079905",
+  "decided": "2024-01-12",
+  "url": "https://www.courts.ca.gov/opinions/archive/D079905.PDF",
+  "excerptNote": "Verbatim from the Factual and Procedural Background parts A-D (through 'Defendants filed a cross-complaint against plaintiff for breach of lease.') and the damages testimony in part III.A (Brinig's three lost-profit methods, Mr. Le's testimony, and the defense expert's criticisms). Removed: the introduction; footnote 2 (the lease's as-is clause) and footnote markers; inline page numbers; the jury's special-verdict findings and damages, the judgment, the JNOV proceedings, the jury instructions and verdict form, the parties' appellate arguments (including plaintiff's characterization of the award), and all appellate analysis and holdings. The Jan. 31, 2024 modification changed one sentence of the introduction, which is not excerpted."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

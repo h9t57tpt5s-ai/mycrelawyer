@@ -1,0 +1,266 @@
+{
+ "id": "inglewood-v-aklilu-2007",
+ "ranAt": "2026-12-22T16:47:14+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   8750,
+   270095
+  ],
+  "bestGuessValue": 88558.25,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Aklilu is likely to recover something for the taking, but the business's lack of profits and the unusual cost-to-create method make a large goodwill award unlikely. The realistic range runs from the Agency's $35,000 offer up to the $355,668 demand, with expected value nearer the low end.",
+  "issues": [
+   {
+    "label": "Lost goodwill (CCP 1263.510)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     35000,
+     239000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 239000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Agency's offer for lost goodwill",
+      "value": 35000,
+      "disputed": false,
+      "quote": "The Agency offered Aklilu $35,000 for lost goodwill.",
+      "computed": null
+     },
+     {
+      "label": "Aklilu's pre-trial goodwill demand",
+      "value": 239000,
+      "disputed": true,
+      "quote": "$239,000 for lost goodwill",
+      "computed": null
+     },
+     {
+      "label": "Pedersen's cost-to-create total of adjusted annual losses",
+      "value": 238716,
+      "disputed": true,
+      "quote": "a total loss of $238,716",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2003-10-22",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Improvements and moveable equipment",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     31095
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": 31095,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Improvements to the real property",
+      "value": 31095,
+      "disputed": true,
+      "quote": "$31,095 for improvements to the real property",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 1,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2003-10-22",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Agency's no-goodwill / unprofitability defense",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Nguyen cross-complaint (resolved)",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": [
+     {
+      "label": "Payment to Nguyen in settlement",
+      "value": 2000,
+      "disputed": false,
+      "quote": "Aklilu paid Nguyen $2,000",
+      "computed": null
+     }
+    ]
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    105000,
+    210000
+   ],
+   "claims": [
+    {
+     "claimKey": "just_compensation_valuation",
+     "label": "Just Compensation Valuation",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": [
+      105000,
+      210000
+     ],
+     "expectedValueRange": [
+      105000,
+      210000
+     ],
+     "note": "Severance/access/business-value disputes ran 2x-5x+ above the initial offer in the research sample (one case ~49x).",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "North Carolina Department of Transportation v. AJA Investments",
+       "citation": "Moore County Superior Court, Case No. 23 CVS 1525",
+       "year": 2025,
+       "outcome": "Settled for $1,150,000, exceeding NCDOT's highest initial offer of $693,800 by $456,200.",
+       "dollarAmount": 1150000,
+       "sourceUrl": "https://nclawyersweekly.com/2026/01/05/condemnation-case-ends-in-1-15m-settlement-for-commercial-property-owner/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Gleannloch Commercial Development, LP",
+       "citation": "585 S.W.3d 509 (Tex. App.\u2014Houston [1st Dist.] 2019)",
+       "year": 2019,
+       "outcome": "Jury awarded $19.4 million in combined just compensation for the two parcels \u2014 292% above the State's combined initial offer, representing 100% of the compensation the landowner sought at trial. Judgment affirmed on appeal.",
+       "dollarAmount": 19400000,
+       "sourceUrl": "https://www.velaw.com/practices/houston-i-45-highway-expansion-project/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Moore Outdoor Properties, LP / Arrington Outdoor of Fort Worth, L.P.",
+       "citation": "No. 08-12-00034-CV (Tex. App.\u2014El Paso, Nov. 13, 2013) (transferred from Fort Worth)",
+       "year": 2013,
+       "outcome": "After a jury trial, Arrington was awarded $969,243 for its leasehold and billboard-structure interest (affirmed on appeal); Moore Outdoor Properties separately settled for $480,000.",
+       "dollarAmount": 969243,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-court-of-appeals/1649615.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of North Canton v. Julius Brown, LLC",
+       "citation": "Case No. 2024CA00030 (Ohio Ct. App., 5th Dist., Jan. 6, 2025)",
+       "year": 2025,
+       "outcome": "The Fifth District reversed, holding that county-auditor property-tax valuations are admissible evidence in an eminent-domain trial to help the jury determine fair compensation, and remanded for a new compensation trial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://harpstbecker.com/2025/01/06/appellate-court-ruling-protects-commercial-property-owners-from-government-overreach-in-eminent-domain-cases/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 355668,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 200000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2007-07-30",
+  "description": "The jury found Aklilu suffered lost goodwill of $200,000 (his expert said $238,716; the Agency's said none). In a separate proceeding the court apportioned $4,265 of the $34,525 paid for fixtures and equipment to Aklilu (not included here), denied his motion for litigation expenses, and gave the Agency a setoff against interest for post-possession rent. The Second District affirmed on July 30, 2007 (rehearing denied and opinion modified August 20, 2007), approving the 'cost to create' goodwill valuation.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 200000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "Inglewood Redevelopment Agency v. Elias Aklilu, d/b/a Auto Inn Lube and Oil",
+  "court": "California Court of Appeal, Second Appellate District, Division Three",
+  "docket": "B185107 (153 Cal.App.4th 1095)",
+  "decided": "2007-07-30",
+  "url": "https://static.case.law/cal-app-4th/153/cases/1095-01.json",
+  "excerptNote": "Verbatim from Facts and Procedural Background parts 1 (redevelopment plan, condemnation, settlements with the fee owners and the subtenant, the demand and the offer) and 2.a-2.c (Aklilu's testimony, his business-valuation expert, the Agency's expert). Removed: the Summary (states the verdict and holdings), part 2.d (jury instructions), part 2.e (verdict and fixtures allocation), part 3 (post-verdict proceedings), and all analysis. Source text is the Caselaw Access Project copy of the official report (no court-hosted PDF for this 2007 opinion; CourtListener opinion 2250303). The reviewer should confirm the source URL resolves; the saved text is the CAP case body."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

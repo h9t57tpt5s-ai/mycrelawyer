@@ -1,0 +1,166 @@
+{
+ "id": "caltrans-v-acosta-2009",
+ "ranAt": "2026-12-22T16:47:11+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   90000,
+   705000
+  ],
+  "bestGuessValue": 493425.00000000006,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Acosta is more likely than not to get goodwill to the jury given the favorable trial rulings, with a recovery between Caltrans's $150,000 offer and Acosta's $705,000 demand. The legal exposure on PMPA preemption and the stipulated-judgment question keeps this from being a strong case, and any judgment is exposed to appeal.",
+  "issues": [
+   {
+    "label": "Loss of business goodwill (CCP 1263.510)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     150000,
+     731000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 731000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Caltrans final offer",
+      "value": 150000,
+      "disputed": false,
+      "quote": "final offer of compensation in the amount of $150,000",
+      "computed": null
+     },
+     {
+      "label": "Caltrans appraiser value",
+      "value": 678000,
+      "disputed": true,
+      "quote": "arrived at a value of $678,000",
+      "computed": null
+     },
+     {
+      "label": "Acosta final demand",
+      "value": 705000,
+      "disputed": true,
+      "quote": "final demand for compensation in the amount of $705,000",
+      "computed": null
+     },
+     {
+      "label": "Acosta appraiser value",
+      "value": 731000,
+      "disputed": true,
+      "quote": "appraiser put the value at $731,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "PMPA federal preemption of goodwill",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "BP assignment vs. stipulated judgment",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 705000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 704500,
+  "amountIsTheRequestedAmount": false,
+  "date": "2009-10-26",
+  "description": "After the court denied Caltrans's summary-adjudication motion and its motion in limine to exclude goodwill evidence, Caltrans and Acosta stipulated (March 26, 2008) to judgment of $704,500 on the goodwill claim, reserving Caltrans's right to appeal issues of law; the court entered judgment as stipulated and awarded Acosta $288,537.75 in litigation expenses and expert fees under section 1250.410 (final demand $705,000 reasonable, final offer $150,000 unreasonable). The Third District affirmed both on October 26, 2009, holding the goodwill claim is not preempted by the PMPA. This is a stipulated judgment, not a verdict.",
+  "attorneysFeesAtTrial": 288537.75,
+  "attorneysFeesOnAppeal": "affirmed",
+  "appellateChange": "affirmed",
+  "finalAmount": 704500,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "People ex rel. Department of Transportation v. Mercedes Acosta and Hammer 99, Inc.",
+  "court": "California Court of Appeal, Third Appellate District",
+  "docket": "C059064 (178 Cal.App.4th 762)",
+  "decided": "2009-10-26",
+  "url": "https://static.case.law/cal-app-4th/178/cases/0762-01.json",
+  "excerptNote": "Verbatim from Facts and Proceedings, from the filing of the condemnation through the denial of Caltrans's motion in limine (the franchise and sublease, the PMPA demurrers, the BP and owner settlements, the BP assignment, the summary-adjudication ruling, the final demand and final offer), and two sentences from Part III giving each side's appraisal of the goodwill. Removed: the introduction (states the stipulated judgment and holdings), the March 2008 stipulated judgment and everything after it in Facts and Proceedings, the litigation-expense ruling and amounts, the trial court's reasonableness findings, and all other analysis. Source text is the Caselaw Access Project copy of the official report (no court-hosted PDF for this 2009 opinion; CourtListener opinion 2260340). The reviewer should confirm the source URL resolves; the saved text is the CAP case body."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

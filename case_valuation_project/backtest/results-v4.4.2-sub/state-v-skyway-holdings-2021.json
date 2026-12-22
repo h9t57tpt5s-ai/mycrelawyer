@@ -1,0 +1,178 @@
+{
+ "id": "state-v-skyway-holdings-2021",
+ "ranAt": "2026-12-22T16:45:14+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   44657.4,
+   508548
+  ],
+  "bestGuessValue": 343269.9,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict between the State's roughly $75,000-$96,000 and the owners' $508,548 to $1 million request is most likely, with Korman's $451,377 as the anchor. The owners' evidentiary rulings have been favorable so far, but their depreciation opinion on the back acreage is the soft spot.",
+  "issues": [
+   {
+    "label": "Just compensation: part taken and damage to remainder",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     74429,
+     508548
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 508548,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Special commissioners' award",
+      "value": 74429,
+      "disputed": false,
+      "quote": "The special commissioners awarded $74,429 in damages",
+      "computed": null
+     },
+     {
+      "label": "State's low request",
+      "value": 74875,
+      "disputed": true,
+      "quote": "the State asked for between $74,875 and $96,206",
+      "computed": null
+     },
+     {
+      "label": "State's high request",
+      "value": 96206,
+      "disputed": true,
+      "quote": "the State asked for between $74,875 and $96,206",
+      "computed": null
+     },
+     {
+      "label": "Korman's damages opinion (before minus after)",
+      "value": 451377,
+      "disputed": true,
+      "quote": "$451,377 in damages",
+      "computed": null
+     },
+     {
+      "label": "Owners' low request",
+      "value": 508548,
+      "disputed": true,
+      "quote": "requested between $508,548 and $1 million in compensation",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2013-04-11",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "State's challenge to Korman's depreciation opinion",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Post-taking business income evidence",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 1000000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 508548,
+  "amountIsTheRequestedAmount": true,
+  "date": "2021-03-05",
+  "description": "After a three-day jury trial in October 2018 the jury awarded $508,548 (exactly the owners' appraiser Korman's cost-approach figure and the low end of the owners' requested range), against the State's requested $74,875-$96,206 and the special commissioners' $74,429; judgment was rendered on the verdict. The Austin Court of Appeals affirmed on March 5, 2021, holding Korman's functional-obsolescence testimony admissible and the exclusion of post-taking revenue evidence not reversible. No attorney's fees in a Texas condemnation award.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 508548,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "The State of Texas v. Skyway Holdings LLC and Anderson Auto Salvage a/k/a Anderson Towing Inc.",
+  "court": "Texas Third Court of Appeals (Austin), on appeal from County Court at Law No. 3, Bell County",
+  "docket": "03-19-00143-CV (trial court No. 76172)",
+  "decided": "2021-03-05",
+  "url": "https://storage.courtlistener.com/pdf/2021/03/05/state_v._skyway_holdings_llc_and_anderson_auto_salvage_aka_anderson_1.pdf",
+  "excerptNote": "Verbatim from the Background and from the opinion's descriptions of Korman's appraisal testimony, the State's challenges, and the State's offer of proof. Removed: the opening paragraph (jury award and holding), the jury's deliberation question and the court's answer, the sentence stating the jury's verdict and judgment, the sentence noting Korman's total 'the same amount that the jury awarded', footnotes 1 and 3 and the Hutson footnote marker, the standard of review, and every sentence stating the court's conclusions. The owners' closing request range (whose low end equals the verdict) is retained as a genuine party demand, so amountIsTheRequestedAmount is true. Page numbers removed; whitespace normalized."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

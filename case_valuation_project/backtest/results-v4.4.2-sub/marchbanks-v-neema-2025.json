@@ -1,0 +1,200 @@
+{
+ "id": "marchbanks-v-neema-2025",
+ "ranAt": "2026-12-22T16:47:45+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   13827,
+   612090
+  ],
+  "bestGuessValue": 214231.5,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury award above ODOT's $47,475 deposit is likely, because ODOT's own appraiser concedes a sign cost, but the size of the residue-damage award is a toss-up between the parties' experts. Figures describe the owner's position.",
+  "issues": [
+   {
+    "label": "Just compensation: take, temporary easements, sign and residue damage",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     46090,
+     612090
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 612090,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "owner's opinion of loss in value after construction",
+      "value": 500000,
+      "disputed": true,
+      "quote": "He believed that the property decreased approximately $500,000 in value after the construction.",
+      "computed": null
+     },
+     {
+      "label": "temporary easements per owner's appraiser",
+      "value": 66000,
+      "disputed": true,
+      "quote": "concluded that $66,000 was fair compensation",
+      "computed": null
+     },
+     {
+      "label": "ODOT's own total for the takings",
+      "value": 46090,
+      "disputed": false,
+      "quote": "He set the total amount of compensation for the takings at $46,090",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2022-09-16",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "ODOT's no-residue-damage and unit-rule defenses",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    142425,
+    284850
+   ],
+   "claims": [
+    {
+     "claimKey": "just_compensation_valuation",
+     "label": "Just Compensation Valuation",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": [
+      142425,
+      284850
+     ],
+     "expectedValueRange": [
+      142425,
+      284850
+     ],
+     "note": "Severance/access/business-value disputes ran 2x-5x+ above the initial offer in the research sample (one case ~49x).",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "North Carolina Department of Transportation v. AJA Investments",
+       "citation": "Moore County Superior Court, Case No. 23 CVS 1525",
+       "year": 2025,
+       "outcome": "Settled for $1,150,000, exceeding NCDOT's highest initial offer of $693,800 by $456,200.",
+       "dollarAmount": 1150000,
+       "sourceUrl": "https://nclawyersweekly.com/2026/01/05/condemnation-case-ends-in-1-15m-settlement-for-commercial-property-owner/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Gleannloch Commercial Development, LP",
+       "citation": "585 S.W.3d 509 (Tex. App.\u2014Houston [1st Dist.] 2019)",
+       "year": 2019,
+       "outcome": "Jury awarded $19.4 million in combined just compensation for the two parcels \u2014 292% above the State's combined initial offer, representing 100% of the compensation the landowner sought at trial. Judgment affirmed on appeal.",
+       "dollarAmount": 19400000,
+       "sourceUrl": "https://www.velaw.com/practices/houston-i-45-highway-expansion-project/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Moore Outdoor Properties, LP / Arrington Outdoor of Fort Worth, L.P.",
+       "citation": "No. 08-12-00034-CV (Tex. App.\u2014El Paso, Nov. 13, 2013) (transferred from Fort Worth)",
+       "year": 2013,
+       "outcome": "After a jury trial, Arrington was awarded $969,243 for its leasehold and billboard-structure interest (affirmed on appeal); Moore Outdoor Properties separately settled for $480,000.",
+       "dollarAmount": 969243,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-court-of-appeals/1649615.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of North Canton v. Julius Brown, LLC",
+       "citation": "Case No. 2024CA00030 (Ohio Ct. App., 5th Dist., Jan. 6, 2025)",
+       "year": 2025,
+       "outcome": "The Fifth District reversed, holding that county-auditor property-tax valuations are admissible evidence in an eminent-domain trial to help the jury determine fair compensation, and remanded for a new compensation trial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://harpstbecker.com/2025/01/06/appellate-court-ruling-protects-commercial-property-owners-from-government-overreach-in-eminent-domain-cases/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 452020,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-03-07",
+  "description": "The jury awarded Neema $452,020: $19,500 for the 0.2447 acre taken, $38,000 for improvements taken, $520 for the temporary easements and $394,000 damage to the residue (against ODOT's $47,475 deposit and its appraiser's $46,090), and the Erie County Court of Common Pleas entered judgment on February 6, 2024. The Sixth District affirmed on March 7, 2025, holding the owner's appraiser could value the two tax parcels separately and that his residue damages were not shown to rest on the non-compensable stop-sign removal.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 452020,
+  "finalNote": "Affirmed. Verified against paragraphs 1 and 39. The opinion never states the owner's appraiser's total compensation as one figure (only his $1,518,000 before value and components), so the verdict cannot be compared to it; the owner's own opinion was a decrease of about $500,000."
+ },
+ "source": {
+  "caseName": "Marchbanks v. Neema, L.L.C.",
+  "court": "Court of Appeals of Ohio, Sixth Appellate District (Erie County), on appeal from the Erie County Court of Common Pleas",
+  "docket": "No. E-24-010, 2025-Ohio-777 (trial court No. 2022 CV 0397)",
+  "decided": "2025-03-07",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2025/2025-Ohio-777.pdf",
+  "excerptNote": "Verbatim paragraphs 2-38 of the Facts and Procedural History (the project and parcels, ODOT's deposit, the motion in limine and voir dire request, the owner representative's testimony, the owner's appraiser Kumler, ODOT's traffic engineer Balsamo and appraiser Farmer), each paragraph whole. Removed: paragraph 1 (the verdict total and the holding), paragraph 39 (the jury's itemized award and total), paragraph 40 onward (assignments of error and all analysis), the {\u00b6 n} paragraph numbers, page numbers and the caption. Also removed: Kumler's indented quotation of his report in paragraph 21 (two sentences), because the PDF page number falls between its introduction and the quote so it cannot be matched without a trim; its substance (corner parcel reduced to interior parcel, inhibited circulation) is in paragraphs 15, 21 and 22."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,199 @@
+{
+ "id": "cle-venture-fund-v-coventry-2025",
+ "ranAt": "2026-12-22T16:44:55+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   0,
+   2446775.94
+  ],
+  "bestGuessValue": 2373372.6618,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Lender should recover a deficiency judgment against the borrowers and guarantors; the open question is only the credit for the property's value on March 27, 2018. The most likely finding is at or under the $1,548,000 sale price, which supports most or all of the $2,446,775.94 requested.",
+  "issues": [
+   {
+    "label": "Deficiency on note and guaranty after deed in lieu",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     0,
+     2446775.94
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 2446775.94,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "deficiency requested in complaint",
+      "value": 2446775.94,
+      "disputed": true,
+      "quote": "requesting $2,446,775.94 in damages",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-09-05",
+     "throughDate": null,
+     "includesInterest": true
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guaranty against Coventry II and Crigler",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees and collection costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrowers' property-value credit ($2,030,000 appraisal)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrowers' res judicata and transfer-extinguished-debt defenses",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 2446775.94,
+  "requestIncludesInterest": true,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1735579.45,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-07-10",
+  "description": "After a bench trial on value the court adopted the lender's expert's retrospective value of $1,310,000 as of the March 27, 2018 transfer, credited it against the debt, and on June 14, 2024 entered judgment against the borrowers and guarantor, jointly and severally, for $1,735,579.45 plus default-rate interest (the lender later withdrew its fee request). The Eighth District affirmed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1735579.45,
+  "finalNote": "Affirmed.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "contractRate": true,
+   "quote": "plus default-rate interest",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "CLE Venture Fund, L.P. v. Coventry Partners, L.L.C., et al. (Coventry Courts LLC, Coventry Court LLC and John Crigler)",
+  "court": "Court of Appeals of Ohio, Eighth Appellate District (Cuyahoga County)",
+  "docket": "No. 114383, 2025-Ohio-2451 (C.P. No. CV-21-952010)",
+  "decided": "2025-07-10",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2025/2025-Ohio-2451.pdf",
+  "excerptNote": "documentText is verbatim from the Factual and Procedural History: the loan, default, forbearance and deed in lieu, the lender's complaint and demand, the trial court's summary-judgment ruling on liability (which left the property's value at transfer for trial), and the trial testimony of both valuation experts. Removed: the opening summary, the trial court's valuation ruling and scrivener's-error correction, the damages judgment amount, the fee withdrawal, the assignments of error and all appellate analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,321 @@
+{
+ "id": "stark-v-mccarthy-corp-2021",
+ "ranAt": "2026-12-22T16:44:34+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Owner / Developer",
+  "damagesRange": [
+   -66118.66399999999,
+   7596.7
+  ],
+  "bestGuessValue": -47261.94637500001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Stark likely defeats most of McCarthy's inflated invoice and lien claim, paying at most the contract-rate value of fill actually imported beyond the $49,399.99 already paid. Stark recovers his documented lien-related costs and likely fees as prevailing party, with the collateral-interest and ICPA theories as upside.",
+  "issues": [
+   {
+    "label": "McCarthy lien foreclosure and unpaid invoices",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     -176691.71,
+     -145706.56
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -176691.71,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Claim of Lien amount",
+      "value": 145706.56,
+      "disputed": true,
+      "quote": "for $145,706.56 with the Kootenai County Recorder",
+      "computed": null
+     },
+     {
+      "label": "Latest invoice amount due",
+      "value": 176691.71,
+      "disputed": true,
+      "quote": "stated the amount due was $176,691.71",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2017-07-25",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Stark breach of contract counterclaim: lien-related costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     7596.7,
+     7596.7
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 7596.7,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Cost to indemnify and defend U.S. Bank",
+      "value": 4646.7,
+      "disputed": false,
+      "quote": "the costs to indemnify and defend U.S. Bank were $4,646.70",
+      "computed": null
+     },
+     {
+      "label": "Additional construction loan costs",
+      "value": 2050,
+      "disputed": false,
+      "quote": "The additional construction loan costs were $2,050.00",
+      "computed": null
+     },
+     {
+      "label": "Two inspection fees",
+      "value": 900,
+      "disputed": false,
+      "quote": "the two inspection fees totaled $900.00",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2017-11-10",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Slander of title / unjust lien",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Implied covenant of good faith",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Idaho Consumer Protection Act counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unauthorized change / no written change order defense",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees under 12-120(3) (both sides)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Fraudulent misrepresentation counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "ID",
+   "ratePct": 12,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Idaho Code \u00a7 28-22-104(1) (12% a year when there is no express written contract fixing a different rate)",
+   "url": "https://legislature.idaho.gov/statutesrules/idstat/Title28/T28CH22/SECT28-22-104/",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    -79808,
+    0
+   ],
+   "best": -59158,
+   "issues": [
+    {
+     "label": "McCarthy lien foreclosure and unpaid invoices",
+     "claimant": "opposing",
+     "from": "2017-07-25",
+     "years": 9.41,
+     "interestBest": -59158
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Stark breach of contract counterclaim: lien-related costs",
+     "reason": "statutory interest on this kind of claim is usually set by the court, so it is not estimated"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 85861.29,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-06-24",
+  "description": "After a seven-day bench trial the district court dismissed McCarthy's lien-foreclosure and contract claims and awarded Stark $51,760.83 on his breach-of-contract counterclaim (completion cost of $202,090.81 less $150,329.98 unpaid contract balance) plus $34,100.46 in ICPA damages (total $85,861.29), and $129,434 in attorney fees and $4,535.33 costs. The Idaho Supreme Court affirmed in full and awarded Stark fees on appeal.",
+  "attorneysFeesAtTrial": 129434.0,
+  "attorneysFeesOnAppeal": "awarded (amount not stated)",
+  "finalAmount": 85861.29,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "McCarthy Corporation v. Stark Investment Group, LLC, Craig Stark, and U.S. Bank, N.A.",
+  "court": "Idaho Supreme Court, on appeal from the District Court of the First Judicial District, Kootenai County",
+  "docket": "Docket No. 47749",
+  "decided": "2021-06-24",
+  "url": "https://storage.courtlistener.com/pdf/2021/06/24/mccarthy_corporation_v._stark_investment_group.pdf",
+  "excerptNote": "documentText is verbatim from Part I (Factual Background, and the Procedural History through the statement that the case proceeded to a seven-day bench trial), plus the trial evidence on Stark's lender-related costs and the banker's testimony, which the opinion recites inside the discussion of the ICPA award. Removed: the opening summary of the bench-trial result, the trial court's findings on breach, completion-cost damages, lien, slander of title and ICPA liability, the ICPA damages total, the fee award, and all appellate analysis. Whitespace and page-number artifacts normalized; the bid-item and invoice-summary tables (and the sentences introducing them) are omitted."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

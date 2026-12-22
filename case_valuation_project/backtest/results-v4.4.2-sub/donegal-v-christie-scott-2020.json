@@ -1,0 +1,339 @@
+{
+ "id": "donegal-v-christie-scott-2020",
+ "ranAt": "2026-12-22T16:46:23+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   -67206.467,
+   146562.35
+  ],
+  "bestGuessValue": 6194.864500000003,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Expect a modest compensatory conversion award in the range of the landlord's own inventory, a split result on the holdover counterclaim given Donegal's acceptance of normal rent, and no punitive damages. The numbers describe the tenant's net position, which is close to break-even, with downside if the court applies double rent.",
+  "issues": [
+   {
+    "label": "Conversion of salon contents",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     32645.11,
+     146562.35
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 146562.35,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Retail products inventory (Exhibit 5)",
+      "value": 113917.24,
+      "disputed": true,
+      "quote": "The retail value of the 2,719 retail products listed on Exhibit 5 was $113,917.24.",
+      "computed": null
+     },
+     {
+      "label": "Remaining furniture, equipment and fixtures (Exhibit 24)",
+      "value": 32645.11,
+      "disputed": false,
+      "quote": "The inventory list reflected a total estimated market value of $32,645.11",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2017-11-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive damages on conversion",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Wrongful eviction, trespass and tortious interference (abandoned)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "wrongful_lockout",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   },
+   {
+    "label": "Landlord's holdover rent counterclaim",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     -155000,
+     -75939.76
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -155000,
+    "kind": "claim",
+    "claimType": "holdover_damages",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Holdover rent demanded in JLL's June 30, 2017 letter",
+      "value": 75939.76,
+      "disputed": true,
+      "quote": "a total of $75,939.76",
+      "computed": null
+     },
+     {
+      "label": "Holdover damages pleaded in the counterclaim",
+      "value": 155000,
+      "disputed": true,
+      "quote": "resulting in damages in excess of $155,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2016-11-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's misrepresentation counterclaim",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -75000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -75000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Compensatory damages pleaded",
+      "value": 75000,
+      "disputed": true,
+      "quote": "an amount in excess of $75,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's lease lien and self-help defense to conversion",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "wrongful_lockout",
+     "label": "Wrongful Eviction / Unlawful Lockout",
+     "probability": [
+      0.3,
+      0.6
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "No damages amount entered -- probability shown reflects state self-help law and whether statutory process was followed.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Palm Beach Florida Hotel & Office Building Corp. v. Nantucket Enterprises, Inc.",
+       "citation": "211 So. 3d 42",
+       "year": 2016,
+       "outcome": "Directed verdict for the tenant on wrongful eviction affirmed on appeal; the appellate court held that Florida Statutes section 83.20 requires a landlord to recover possession only by court order, tenant surrender, or tenant abandonment, and a lease's private self-help clause cannot override that statutory requirement. The $8.8 million damages award was affirmed.",
+       "dollarAmount": 8800000,
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Berg v. Wiley",
+       "citation": "264 N.W.2d 145",
+       "year": 1978,
+       "outcome": "Minnesota Supreme Court affirmed judgment for the tenant, holding that a landlord may no longer use self-help/forcible re-entry against a tenant in possession, even a holdover tenant, and must use judicial process. This case abolished self-help eviction for commercial landlords in Minnesota.",
+       "dollarAmount": 34540,
+       "sourceUrl": "https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Rucker v. Wynn",
+       "citation": "212 Ga. App. 69",
+       "year": 1994,
+       "outcome": "Trial court's summary judgment for the landlord affirmed. The Georgia Court of Appeals held that where a commercial lease grants the landlord a right to reenter and retake possession without judicial process, the landlord may lawfully do so if it can be accomplished without a breach of the peace.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Platinum City, LLC v. Boudreaux",
+       "citation": "81 So. 3d 780",
+       "year": 2011,
+       "outcome": "The Third Circuit held the landlord's self-help lockout was a wrongful eviction under Louisiana law (which requires judicial process, absent abandonment), but found the tenant failed to prove its claimed lost-equipment and lost-profits damages. The court also reduced the landlord's attorney-fee award from $12,725 to $1,750 because most fees stemmed from defending the improper eviction rather than collecting rent.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.steeglaw.com/louisiana-getting-court-order-evict-tenant-essential/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "MD",
+   "ratePct": 6,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "Md. Const. art. III, \u00a7 57 (legal rate 6% unless otherwise provided by the General Assembly); Md. Code, Com. Law \u00a7 12-102 (6% simple default ceiling on loans except as otherwise provided by law)",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=12-102&enactments=false",
+   "valuationDate": "2026-12-22",
+   "filedDate": null,
+   "range": [
+    -37714,
+    0
+   ],
+   "best": -24584,
+   "issues": [
+    {
+     "label": "Landlord's holdover rent counterclaim",
+     "claimant": "opposing",
+     "from": "2016-11-01",
+     "years": 10.14,
+     "interestBest": -24584
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Conversion of salon contents",
+     "reason": "statutory interest on this kind of claim is usually set by the court, so it is not estimated"
+    },
+    {
+     "label": "Landlord's misrepresentation counterclaim",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 96633.96,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-11-19",
+  "description": "After a four-day bench trial (the tenant having abandoned all counts but conversion), the court found the landlord liable for conversion, valued the converted property at $139,938.87 ($113,917.24 retail products plus $26,021.63 furniture, fixtures and equipment), offset $43,304.91 the tenant owed on the landlord's holdover-rent counterclaim, and awarded the tenant a net $96,633.96 in compensatory damages plus $1,000,000 in punitive damages. The amount recorded is the net compensatory award, excluding punitive damages. The Court of Special Appeals held the lockout was a lawful commercial self-help repossession and constructive conversion failed for lack of a pre-suit demand, reversed the compensatory and punitive awards, and remanded for the circuit court to revise its judgment (the unappealed $43,304.91 counterclaim finding stands).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "reversed",
+  "finalAmount": -43304.91,
+  "finalNote": "Tenant award reversed; the landlord's $43,304.91 counterclaim stands, so the tenant's net position is a loss of that amount."
+ },
+ "source": {
+  "caseName": "Donegal Associates v. Christie-Scott, LLC",
+  "court": "Court of Special Appeals of Maryland (reported opinion), on appeal from the Circuit Court for Howard County (No. 13-C-17-113337)",
+  "docket": "No. 385, September Term, 2019",
+  "decided": "2020-11-19",
+  "url": "https://www.mdcourts.gov/data/opinions/cosa/2020/0385s19.pdf",
+  "excerptNote": "Verbatim from the Factual and Procedural Background, from its first sentence through Mr. Healy's testimony about permitting Ms. Bosley to operate from the space, plus the first sentence of footnote 4 (the monthly rent) appended at the end. Removed for length: the paragraphs on JLL's December 2016 holdover-rent e-mail, the two trial postponements, JLL's refusal to participate, the stylists' later retrieval of tools, the summary-judgment rulings, Exhibit 13, and the testimony of Ms. Frantz, Mr. Hearn, the 'squatters' witnesses, Ms. Bosley, and Mr. Healy's answers to the court's questions. Also removed: the headnote and the appellant's questions presented; footnotes 1-11 and footnote markers; page numbers; and everything from 'As indicated, counsel for Christie-Scott, in closing argument, abandoned all claims except the conversion claim. The court then made its oral ruling.' onward (the circuit court's findings on the tenancy, the counterclaim amount, lien, conversion, damages and punitive damages, and all appellate analysis and holdings). Paragraph breaks re-inserted at the opinion's own paragraph starts."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

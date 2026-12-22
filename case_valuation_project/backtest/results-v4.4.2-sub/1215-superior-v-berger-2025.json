@@ -1,0 +1,156 @@
+{
+ "id": "1215-superior-v-berger-2025",
+ "ranAt": "2026-12-22T16:44:58+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   1006814.336,
+   1258517.92
+  ],
+  "bestGuessValue": 1069740.232,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The lender should win on the guaranty. Berger's consideration defense is weak against a contemporaneous guaranty and three forbearance agreements in which he acknowledged the debt and waived defenses. Expect a judgment near the stated Loan A balance, reduced by 2022 partial payments the record does not quantify, plus contractual attorney fees and interest.",
+  "issues": [
+   {
+    "label": "Guaranty and forbearance agreement enforcement",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     1258517.92,
+     1258517.92
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1258517.92,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Loan A outstanding balance per second amended forbearance agreement",
+      "value": 1258517.92,
+      "disputed": false,
+      "quote": "the outstanding balance of Loan A was $1,258,517.92",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2021-03-01",
+     "throughDate": null,
+     "includesInterest": true
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Contractual attorney fees and enforcement costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Berger's lack-of-consideration defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1510705.93,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-02-27",
+  "description": "The trial court granted the lender summary judgment on the guaranty and forbearance agreements; as corrected on limited remand, the judgment awarded $1,091,479 in outstanding principal and $419,226.93 in interest ($1,510,705.93), plus $36,211.50 in attorney fees and $441.75 in litigation expenses. The Eighth District affirmed, rejecting the lack-of-consideration defense.",
+  "attorneysFeesAtTrial": 36211.5,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1510705.93,
+  "finalNote": "Affirmed.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 419226.93,
+   "inAmount": true,
+   "quote": "$1,091,479 in outstanding principal and $419,226.93 in interest ($1,510,705.93)",
+   "quoteFrom": "outcome.description"
+  }
+ },
+ "source": {
+  "caseName": "1215 Superior, L.L.C. v. Jacob Berger",
+  "court": "Court of Appeals of Ohio, Eighth Appellate District (Cuyahoga County)",
+  "docket": "No. 113882, 2025-Ohio-645 (C.P. No. CV-23-977211)",
+  "decided": "2025-02-27",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/8/2025/2025-Ohio-645.pdf",
+  "excerptNote": "documentText is verbatim from Part I (Factual History), the first sentence of Part II describing the complaint, the sentence that the guarantor appeared and answered, and two sentences from Part III stating the guarantor's lack-of-consideration defense. Removed: the opening summary, the sentences reporting the summary judgment, fee award, clerical correction and judgment components, and all appellate analysis and holdings. Note: judgment was entered on summary judgment, not after trial."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

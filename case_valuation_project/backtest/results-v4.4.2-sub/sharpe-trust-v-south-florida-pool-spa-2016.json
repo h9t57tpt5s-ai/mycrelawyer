@@ -1,0 +1,199 @@
+{
+ "id": "sharpe-trust-v-south-florida-pool-spa-2016",
+ "ranAt": "2026-12-22T16:46:47+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The monthly rent and how many months went unpaid; how long the lease had left to run when the eviction was decided and whether the space was relet and at what rent; the fire damage amount (repair estimate or invoices) and any insurance payout; the attorney's fees incurred and the lease's fee clause; and the guaranty text with the result of the eviction appeal (3D10-3403).",
+  "likelyOutcome": "The landlord is well positioned on lease breach through the eviction ruling, subject to the appeal, and the fire negligence count is a toss-up on this thin record. No rent, damages or fire-loss figure is stated, so no dollar range is given.",
+  "issues": [
+   {
+    "label": "Unpaid rent",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Breach of lease: failure to maintain required insurance",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Negligence from the fire in the premises",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2010-02-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Guarantor Sanchez's unconditional guaranty",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's attorney's fees",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's proposal-for-settlement fee exposure",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 0,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-11-16",
+  "description": "After a November 2014 trial on the landlord's damages claims, the trial court entered final judgment for the tenant, involuntarily dismissing all of the landlord's damages claims (lease breach and fire negligence). The tenant's motion for fees under its $15,000 proposal for settlement was denied because the proposal was ambiguous; the Third District affirmed that denial and the eviction summary judgment on November 16, 2016. The landlord separately recovered about $56,000 in attorney's fees for the eviction proceedings, which is not part of the damages outcome.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 0,
+  "finalNote": "Affirmed; the landlord took nothing on its damages claims."
+ },
+ "source": {
+  "caseName": "South Florida Pool and Spa Corp. and Candido Sanchez v. Sharpe Investment Land Trust Number J, d/b/a Miller Heights Shopping Center",
+  "court": "Florida Third District Court of Appeal, on appeal from the Circuit Court for Miami-Dade County (Lower Tribunal No. 10-3721)",
+  "docket": "No. 3D15-102",
+  "decided": "2016-11-16",
+  "url": "https://storage.courtlistener.com/pdf/2016/11/16/south_florida_pool_and_spa_corp._v._sharpe_investment_land_trust_number_j.pdf",
+  "excerptNote": "Verbatim from Part I (Relevant Facts and Procedural Background): the eviction suit, the fire, the amended complaint's damages and negligence counts, the severed eviction summary judgment, and the tenant's January 2012 proposal for settlement. Removed: the opening two paragraphs (state the result of the damages trial and the appeal), the sentence and everything after it stating the result of the November 2014 damages trial, footnote 1, and all analysis and footnotes 2-7 (one of which states the landlord's eviction fee award). The opinion states no figure for the landlord's claimed damages."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "gba-associates-v-united-states-2025",
+ "ranAt": "2026-12-22T16:48:03+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   853317.78,
+   3413275.92
+  ],
+  "bestGuessValue": 1109314.674,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The numbers describe the landlord's position as plaintiff: the likeliest result is that the court finds full assessment first occurred in 2015, so GSA's reset and withholding stand. The landlord's claim for the roughly $3.4 million withheld is carried as an unfavorable but real chance given its expert evidence for 2013.",
+  "issues": [
+   {
+    "label": "Breach of lease: withheld rent and base-year reset",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     3413271.12,
+     3413275.92
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 3413275.92,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Overpayment found and recouped by GSA",
+      "value": 3413275.92,
+      "disputed": true,
+      "quote": "the Government had overpaid real estate tax adjustments in the amount of $3,413,275.92",
+      "computed": null
+     },
+     {
+      "label": "Monthly rent withholding over 24 months",
+      "value": 3413271.12,
+      "disputed": true,
+      "quote": "its intent to withhold rent in the amount of $142,219.63 per month for a period of 24 months",
+      "computed": "142219.63 x 24"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: GSA's correction of base year to 2015 and recoupment",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Post-trial alternative windfall theory (cost vs. income method)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord's course-of-dealing / 2012 base-year theory",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 0,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-09-19",
+  "description": "After a five-day bench trial the court found that Fairfax County did not assess the Property taking into account all lease-contemplated renovations until tax year 2015, so GSA properly reestablished the Real Estate Tax Base at the 2015 bill ($1,993,293.46) and did not breach the Lease by withholding rent to recoup its claimed $3.4 million of excess tax adjustments; it also declined the lessor's post-trial windfall-damages theory (that the County should have used the cost approach in 2015). Judgment was directed for the United States; the lessor recovered nothing. No appeal is reflected in the opinion.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "none",
+  "finalAmount": 0,
+  "finalNote": "Defense judgment. No appeal reflected in the opinion text (subsequent history not otherwise checked). The opinion states no dollar demand by the lessor; its economic stake is the roughly $3.4 million GSA recouped by withholding rent."
+ },
+ "source": {
+  "caseName": "GBA Associates Limited Partnership v. United States",
+  "court": "U.S. Court of Federal Claims (Judge Kathryn C. Davis; five-day bench trial)",
+  "docket": "No. 20-116",
+  "decided": "2025-09-19",
+  "url": "https://storage.courtlistener.com/pdf/2025/09/19/gba_associates_limited_partnership_v._united_states.pdf",
+  "excerptNote": "Verbatim from the introduction (lease, tax-base mechanism, the dispute, the earlier partial summary-judgment ruling, the trial question and each side's position; the 'for the reasons explained below' findings and holding sentences removed) and Background Parts A-E (proposal and tax estimate, lease terms and tax-base/full-assessment definitions, renovation timeline, the late-closed permit, County assessment timing, 2012-2015 assessed values and reasons for change, the 2015 tax bill, the tax-adjustment history, the Altus contact and Forte email, Morrison's investigation, final decision and rent withholding), footnote 24 (plaintiff's abandoned 2012 theory), and the Discussion's neutral statements of each expert's opinion and of Plaintiff's arguments, including its post-trial windfall theory. Removed: the court's findings and inferences (e.g., the inference drawn from the Forte email, the credibility ruling on who assessed in 2015, 'one would expect' effective-age reasoning), the per-parcel tax lines and 2012-2014 tax-bill totals (the checker's running-header filter strips those recurring lines), most valuation detail (length), the entire legal analysis, conclusion and judgment, footnotes other than 24, and page numbers."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

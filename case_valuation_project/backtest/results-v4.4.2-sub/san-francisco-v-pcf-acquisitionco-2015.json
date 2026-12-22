@@ -1,0 +1,188 @@
+{
+ "id": "san-francisco-v-pcf-acquisitionco-2015",
+ "ranAt": "2026-12-22T16:47:23+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   4750000,
+   8600000
+  ],
+  "bestGuessValue": 8342000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict on just compensation between the City's $5,000,000 final offer and PCF's $8,600,000 final demand, with the result driven by how the jury treats rezoning probability and remediation cost. The numbers describe PCF's recovery as property owner; nothing is owed back to the City.",
+  "issues": [
+   {
+    "label": "Just Compensation Valuation",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     5000000,
+     8600000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 8600000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "City's final offer",
+      "value": 5000000,
+      "disputed": true,
+      "quote": "offer, for $5,000,000, was expressly made",
+      "computed": null
+     },
+     {
+      "label": "PCF's final demand",
+      "value": 8600000,
+      "disputed": true,
+      "quote": "PCF demanded $8,600,000 plus statutory costs and interest",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Statutory Costs And Interest",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "eminent_domain_attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    5700000,
+    7600000
+   ],
+   "claims": [
+    {
+     "claimKey": "just_compensation_valuation",
+     "label": "Just Compensation Valuation",
+     "probability": [
+      1,
+      1
+     ],
+     "damagesRange": [
+      5700000,
+      7600000
+     ],
+     "expectedValueRange": [
+      5700000,
+      7600000
+     ],
+     "note": "Routine comparable-sales-driven disputes ran ~50-100% above the initial offer in the research sample.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "North Carolina Department of Transportation v. AJA Investments",
+       "citation": "Moore County Superior Court, Case No. 23 CVS 1525",
+       "year": 2025,
+       "outcome": "Settled for $1,150,000, exceeding NCDOT's highest initial offer of $693,800 by $456,200.",
+       "dollarAmount": 1150000,
+       "sourceUrl": "https://nclawyersweekly.com/2026/01/05/condemnation-case-ends-in-1-15m-settlement-for-commercial-property-owner/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Gleannloch Commercial Development, LP",
+       "citation": "585 S.W.3d 509 (Tex. App.\u2014Houston [1st Dist.] 2019)",
+       "year": 2019,
+       "outcome": "Jury awarded $19.4 million in combined just compensation for the two parcels \u2014 292% above the State's combined initial offer, representing 100% of the compensation the landowner sought at trial. Judgment affirmed on appeal.",
+       "dollarAmount": 19400000,
+       "sourceUrl": "https://www.velaw.com/practices/houston-i-45-highway-expansion-project/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "State v. Moore Outdoor Properties, LP / Arrington Outdoor of Fort Worth, L.P.",
+       "citation": "No. 08-12-00034-CV (Tex. App.\u2014El Paso, Nov. 13, 2013) (transferred from Fort Worth)",
+       "year": 2013,
+       "outcome": "After a jury trial, Arrington was awarded $969,243 for its leasehold and billboard-structure interest (affirmed on appeal); Moore Outdoor Properties separately settled for $480,000.",
+       "dollarAmount": 969243,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-court-of-appeals/1649615.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "City of North Canton v. Julius Brown, LLC",
+       "citation": "Case No. 2024CA00030 (Ohio Ct. App., 5th Dist., Jan. 6, 2025)",
+       "year": 2025,
+       "outcome": "The Fifth District reversed, holding that county-auditor property-tax valuations are admissible evidence in an eminent-domain trial to help the jury determine fair compensation, and remanded for a new compensation trial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://harpstbecker.com/2025/01/06/appellate-court-ruling-protects-commercial-property-owners-from-government-overreach-in-eminent-domain-cases/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 8600000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 7319000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2015-05-26",
+  "description": "The jury determined total compensation of $7,319,000 (fair market value $7,400,000 minus $81,000 for environmental remediation), against the City's contingent $5,000,000 final offer and PCF's $8,600,000 final demand. The trial court denied PCF's motion for litigation expenses; the Court of Appeal reversed that order on May 26, 2015 (the contingent offer was unreasonable as a matter of law) and remanded. The verdict was not appealed.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "none",
+  "finalAmount": 7319000,
+  "finalNote": "Verdict undisturbed; only the litigation-expense order was reversed and remanded."
+ },
+ "source": {
+  "caseName": "City and County of San Francisco v. PCF Acquisitionco, LLC, et al.",
+  "court": "California Court of Appeal, First Appellate District, Division Three, on appeal from San Francisco Superior Court (No. CGC11507339)",
+  "docket": "A139836",
+  "decided": "2015-05-26",
+  "url": "https://storage.courtlistener.com/pdf/2015/05/26/city_and_county_of_s.f._v._pcf_acquisitionco_ca13.pdf",
+  "excerptNote": "Verbatim from the Background (the property, the range of exchanged valuations, the City's contingent final offer, PCF's final demand and the two disputed value drivers). Removed: the introduction and holding; the sentence stating the jury's total compensation, fair market value and remediation deduction; the litigation-expense motion and the trial court's ruling (which states the City's final offer exceeded its own appraisal by $1,872,000); the discussion and disposition; footnotes. The PDF renders quotation marks as odd glyphs, which are kept as extracted. The appeal concerned only litigation expenses; the verdict was not disturbed."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

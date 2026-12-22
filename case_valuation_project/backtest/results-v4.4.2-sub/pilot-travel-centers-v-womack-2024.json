@@ -1,0 +1,203 @@
+{
+ "id": "pilot-travel-centers-v-womack-2024",
+ "ranAt": "2026-12-22T16:45:56+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical bills and costs for the right-knee surgery and the projected left-knee replacement, other past and future medical expenses, any lost wages or earning capacity, and any demand or stated prayer amount. The noneconomic cap figure and the amount of any prior settlement offer would also help.",
+  "likelyOutcome": "Liability looks favorable for the plaintiff: the manager's video-documented proximity to the fallen sign supports notice, and Pilot's safety-feature argument is weak. Causation of the bilateral knee replacements is the real fight, and the noneconomic cap limits that part of any verdict. No dollar value can be given because the materials state no damages figure.",
+  "issues": [
+   {
+    "label": "Premises liability: collapsed wet-floor sign",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2020-01-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Knee injuries and bilateral knee replacement causation",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2020-01-06",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: fallen sign is a safety feature, not a dangerous condition",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: no notice, customer knocked sign over, ten minutes too short",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: knee replacement not caused by the fall",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Statutory cap on noneconomic damages",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1393000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-12-17",
+  "description": "The jury found the defendants' negligence the sole proximate cause of the fall and awarded $393,000 in economic damages (past and future medical expenses) and $3,000,000 in noneconomic damages. The circuit court reduced the noneconomic award to the $1,000,000 statutory cap (Miss. Code Ann. 11-1-60(2)(b)), entering an amended final judgment for $1,393,000, and denied JNOV or new trial. The Court of Appeals of Mississippi, en banc, affirmed on December 17, 2024, rejecting the dangerous-condition, notice, expert and further-remittitur arguments. No attorney's fees.",
+  "attorneysFeesAtTrial": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 1393000,
+  "finalNote": "Affirmed at the capped $1,393,000."
+ },
+ "source": {
+  "caseName": "Pilot Travel Centers, LLC and Gina Franklin, Individually v. Willa Womack",
+  "court": "Court of Appeals of Mississippi (en banc), on appeal from the Circuit Court of Hinds County, First Judicial District",
+  "docket": "2023-CA-00035-COA",
+  "decided": "2024-12-17",
+  "url": "https://courts.ms.gov/images/Opinions/CO180911.pdf",
+  "excerptNote": "Verbatim from the FACTS (paragraphs 3-5), the defendants' contentions on dangerous condition and notice (paragraphs 8, 15, 18), record facts about the general manager, the vestibule doors and the video recited in paragraphs 21-23, and the orthopedic evidence and pretrial motion practice in paragraphs 32-38. Removed: paragraphs 1-2 and 6 (verdict, statutory reduction, judgment, post-trial motions), all standard-of-review and case-law discussion, the court's analysis and holdings, the expert-qualification rulings, and the damages-remittitur section (paragraphs 46-51, whose only medical-expense figure is stated together with the jury's award)."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

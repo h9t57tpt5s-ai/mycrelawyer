@@ -14,7 +14,13 @@ import re
 RESULT_DIRS = {"v1": "case_valuation_project/backtest/results", "v2": "case_valuation_project/backtest/results-v2",
                "v3": "case_valuation_project/backtest/results-v3",
                "v4": "case_valuation_project/backtest/results-v4",
-               "v4.3": "case_valuation_project/backtest/results-v4.3"}
+               "v4.3": "case_valuation_project/backtest/results-v4.3",
+               # The live version on all 98 cases, 2026-12-22, run with no API
+               # charges: the function ran locally with its own instructions,
+               # quote checks and arithmetic, and the reading was done by Claude
+               # models in a subscription session (scripts/local_model_bridge.ts).
+               # Not the live API model, so it is published under its own label.
+               "v4.4.2 (no-API run)": "case_valuation_project/backtest/results-v4.4.2-sub"}
 # A second, independent run of the same version on the same 25 inputs.
 # Consistency is the spread between the two runs, published beside
 # accuracy (Jeff, 2026-09-25: "without consistency, this is nothing more

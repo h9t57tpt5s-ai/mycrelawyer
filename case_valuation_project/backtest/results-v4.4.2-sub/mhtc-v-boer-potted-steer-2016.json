@@ -1,0 +1,152 @@
+{
+ "id": "mhtc-v-boer-potted-steer-2016",
+ "ranAt": "2026-12-22T16:47:29+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   720000,
+   3300000
+  ],
+  "bestGuessValue": 2227500,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The jury is most likely to return a verdict near or modestly above the commissioners' $2,500,000 award, bracketed by the owners' appraiser at $2,085,000 and Mr. Boer's $3,300,000. Downside risk is the MHTC appraisals of $1,200,000-$1,500,000 if the owner-testimony and remote-sale objections gain traction. The numbers describe the owners' gross compensation.",
+  "issues": [
+   {
+    "label": "Just compensation for partial taking",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     1200000,
+     3300000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 3300000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Commissioners' award",
+      "value": 2500000,
+      "disputed": true,
+      "quote": "Commissioners filed a report awarding the Boers $2,500,000 for the acquired property",
+      "computed": null
+     },
+     {
+      "label": "Mr. Boer's requested difference",
+      "value": 3300000,
+      "disputed": true,
+      "quote": "Mr. Boer asked the jury to award him the difference of $3,300,000.",
+      "computed": null
+     },
+     {
+      "label": "Owners' appraiser (Kirby)",
+      "value": 2085000,
+      "disputed": true,
+      "quote": "opined that just compensation for the Potted Steer was $2,085,000",
+      "computed": null
+     },
+     {
+      "label": "MHTC appraisers (Moore and Nunn)",
+      "value": 1200000,
+      "disputed": true,
+      "quote": "opined that just compensation was $1,200,000 and $1,500,000, respectively",
+      "computed": null
+     },
+     {
+      "label": "MHTC appraiser Nunn",
+      "value": 1500000,
+      "disputed": true,
+      "quote": "opined that just compensation was $1,200,000 and $1,500,000, respectively",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "MHTC objections to owner opinion and remote sale",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 3300000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 2900000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-01-27",
+  "description": "After a three-day December 2014 jury trial the jury awarded the Boers $2,900,000 in damages for the Potted Steer (against the commissioners' $2,500,000, the owners' appraiser's $2,085,000, MHTC's appraisers' $1,200,000 and $1,500,000, and Mr. Boer's own $3,300,000 request); the figure equals what MHTC paid for the nearby Link's Landing property in 1992. Judgment was entered on the verdict less adjustments for interest and prior payments, and remittitur was denied. The Southern District affirmed on January 27, 2016.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "affirmed",
+  "finalAmount": 2900000,
+  "finalNote": "Affirmed."
+ },
+ "source": {
+  "caseName": "State ex rel. Missouri Highways and Transportation Commission v. Joseph H. Boer, et al. (Exceptions of Joseph H. Boer, Mary Christine Boer and Joseph Boer's Food Service d/b/a The Potted Steer Restaurant)",
+  "court": "Missouri Court of Appeals, Southern District, on appeal from the Circuit Court of Laclede County",
+  "docket": "No. SD33804",
+  "decided": "2016-01-27",
+  "url": "https://storage.courtlistener.com/pdf/2016/01/27/state_ex_rel._missouri_highways_and_transportation_commission.pdf",
+  "excerptNote": "Verbatim from Facts and Procedural History: the petition and commissioners' award, Mr. Boer's testimony about the property, the effect of the taking, his real-estate knowledge, the Link's Landing and BOLO sales, his opinion of value and request, and each side's appraisers' figures; plus MHTC's objections and the trial court's evidentiary rulings, footnote 1 (both sides agreed the property was unique) and Kirby's cross-examination answers on the age of the Link's Landing sale. Removed: the opening paragraph (verdict and affirmance), the sentence stating MHTC's 1992 purchase price for Link's Landing ($2,900,000, which equals the verdict and is not a party demand, so the leak guard bars it; the excerpt keeps that MHTC bought it in 1992 and that the sale informed Mr. Boer's opinion), the verdict and judgment sentences, the closing-argument dispute, and all points and holdings; footnote markers."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

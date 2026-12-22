@@ -1,0 +1,343 @@
+{
+ "id": "pml-development-v-hawthorn-woods-2023",
+ "ranAt": "2026-12-22T16:45:41+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "zoning-land-use",
+  "roleLabel": "Property Owner / Developer",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "A dollar figure for your side's own claims: PML Breach Of Development Agreement. The other side's claims could be priced from the record but yours could not, so a net figure would show only what you might pay. Add the amounts you are claiming (rent, balance, contract price, invoices) and run it again.",
+  "likelyOutcome": "A split result is most likely: PML probably gets some credit for the Village's permit interference but remains exposed on taxes, conveyance, the drawdown deficit and Kruger Road, with the Village's conveyance relief largely non-monetary. No net dollar figure can be responsibly stated because PML's own damages are not priced in the record.",
+  "issues": [
+   {
+    "label": "PML Breach Of Development Agreement",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2013-03-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Village Counterclaim: Taxes And Failure To Convey",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Village Counterclaim: Drawdown Account Deficit",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     -58103.25,
+     -58103.25
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -58103.25,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "drawdown account deficit",
+      "value": 58103.25,
+      "disputed": false,
+      "quote": "which had a $58,103.25 deficit",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Village Counterclaim: Kruger Road Reconstruction",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     -200000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -200000,
+    "kind": "claim",
+    "claimType": "development_agreement_breach",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Village's claimed Kruger Road damages",
+      "value": 200000,
+      "disputed": true,
+      "quote": "damages in excess of $200,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Prior Material Breach And Hindrance",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "development_agreement_breach",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Village's Failure To Mitigate",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Village's Attorney Fees",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 20,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "variance_permit_denial_appeal",
+     "label": "Variance / Permit Denial Appeal",
+     "probability": [
+      0.25,
+      0.45
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Zoning boards get significant judicial deference; reversal requires a clear legal or procedural error.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Lockaway Storage v. County of Alameda",
+       "citation": "216 Cal. App. 4th 161 (2013)",
+       "year": 2013,
+       "outcome": "The Court of Appeal affirmed a damages award against the County for the temporary regulatory-taking effect of its erroneous permit-extension denial, plus attorney's fees; the California Supreme Court denied the County's petition for review (6-0), leaving the award intact.",
+       "dollarAmount": 1700000,
+       "sourceUrl": "https://www.counties.org/post/lockaway-storage-v-county-alameda-s211470",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Sam Commercial Properties LLC v. Town of Mooresville",
+       "citation": "No. COA22-1006 (N.C. Ct. App. Nov. 7, 2023)",
+       "year": 2023,
+       "outcome": "The Court of Appeals reversed, holding the Board misinterpreted the ordinance and that ambiguity in a billboard-permitting ordinance must be resolved in favor of the free use of property; the court remanded with instructions that the permit be issued.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/115416824.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Matter of Franklin Sq. Realty Assoc., LLC v. Board of Appeals of the Town of Hempstead",
+       "citation": "2025 NY Slip Op 02065 (App. Div., 2d Dep't 2025)",
+       "year": 2025,
+       "outcome": "The Appellate Division upheld the Board's determination as having a rational basis and not being arbitrary and capricious, denying the petitioner's Article 78 challenge to the permit denial.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.nycourts.gov/reporter/3dseries/2025/2025_02065.htm",
+       "confidence": "high"
+      },
+      {
+       "caseName": "The Smoking Tree LLC (Jacob Schlichter) v. City of Albert Lea",
+       "citation": "Minnesota Court of Appeals, decided May 18, 2026 (unpublished)",
+       "year": 2026,
+       "outcome": "The Court of Appeals reversed, holding the City Council's denial violated its own ordinance and was arbitrary and made without reason, and remanded for the City to reconsider the application under the correct standard.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.startribune.com/albert-lea-cannabis-business-appeals-court-overturn-rejection-smoking-tree/601847996",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "claimKey": "section_1983_zoning_claim",
+     "label": "Section 1983 Civil Rights Claim",
+     "probability": [
+      0.35,
+      0.55
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Ordinary administrative error is not enough -- only 2 of 8 sampled real cases produced a disclosed recovery. Mandatory fee-shifting under 42 U.S.C. Section 1988 stacks on top of a merits win.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "City of Monterey v. Del Monte Dunes at Monterey, Ltd.",
+       "citation": "526 U.S. 687 (1999)",
+       "year": 1999,
+       "outcome": "The case was tried to a jury, which found for the developer on the takings theory and awarded damages. The Ninth Circuit and, in a 5-4 decision, the Supreme Court affirmed both the jury's verdict and its authority to decide the takings-liability question -- a first for a regulatory-takings damages suit.",
+       "dollarAmount": 1450000,
+       "sourceUrl": "https://supreme.justia.com/cases/federal/us/526/687/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Town of Orangetown v. Magee",
+       "citation": "88 N.Y.2d 41, 665 N.E.2d 1061, 643 N.Y.S.2d 25 (1996)",
+       "year": 1996,
+       "outcome": "The Court of Appeals affirmed reinstatement of the building permit and a damages award to the developer for the Town's Section 1983 violation of the developer's vested property rights, plus costs and attorneys' fees.",
+       "dollarAmount": 5137126,
+       "sourceUrl": "https://www.law.cornell.edu/nyctap/I96_0091.htm",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Green Genie, Inc. v. City of Detroit",
+       "citation": "63 F.4th 521 (6th Cir. 2023)",
+       "year": 2023,
+       "outcome": "The Sixth Circuit affirmed summary judgment for the City, holding Green Genie failed to identify valid similarly-situated comparators and that the City had denied numerous other applicants for the same drug-free-zone reason. The plaintiff lost.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/ca6/22-1441/22-1441-2023-03-21.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Rubicon Real Estate Holdings, LLC v. City of Pontiac",
+       "citation": "No. 25-1631 (6th Cir. June 18, 2026)",
+       "year": 2026,
+       "outcome": "The district court granted summary judgment for the City; the Sixth Circuit affirmed, holding the developer lacked a constitutionally protected property interest in discretionary permits and that the bureaucratic delay, however frustrating, was not 'extraordinary' enough to constitute a taking or a due process violation.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/us-6th-circuit/139569.html",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 5349676.7,
+  "amountIsTheRequestedAmount": false,
+  "date": "2023-06-15",
+  "description": "After the November 2020 bench trial the Lake County circuit court found the Village materially breached first and awarded PML $268,223.70 in lost revenue, $4,898,161 in added site-preparation costs and $183,292 in plan-revision costs (total $5,349,676.70), plus $1,571,795.60 in attorney fees and $2,654.74 costs, and entered judgment for PML on the Village's counterclaims. The appellate court vacated all damages (2022). The Illinois Supreme Court on June 15, 2023 reversed the appellate court, affirmed judgment for PML on its breach claim, but reversed on the Village's counterclaims and remanded for the circuit court to calculate the Village's damages, offset them, reconsider fees, and address unresolved challenges to PML's damages.",
+  "attorneysFeesAtTrial": 1571795.6,
+  "attorneysFeesOnAppeal": null,
+  "appellateChange": "reversed",
+  "finalAmount": null,
+  "finalNote": "Liability for PML affirmed, but remanded to compute the Village's offsetting counterclaim damages, revisit fees and the unaddressed challenges to PML's damages; no final net figure."
+ },
+ "source": {
+  "caseName": "PML Development LLC v. The Village of Hawthorn Woods",
+  "court": "Supreme Court of Illinois, on appeal from the Appellate Court, Second District (2022 IL App (2d) 200779), on appeal from the Circuit Court of Lake County",
+  "docket": "No. 128770; 2023 IL 128770 (circuit court No. 15-CH-848)",
+  "decided": "2023-06-15",
+  "url": "https://storage.courtlistener.com/pdf/2023/06/15/pml_development_llc_v._village_of_hawthorn_woods.pdf",
+  "excerptNote": "Verbatim from the Background, paras. 4-24 (omitting paras. 25-26, the court's colloquy, and all of para. 27 except its first sentence reporting the pretrial partial-summary-judgment ruling) and paras. 28-31 (pretrial and posttrial positions). Removed: paras. 1-2 (procedural history and dispositions), footnote 1 and its marker, para. 32 onward (reopened proofs, the circuit court's findings, its damages and fee awards, the appellate history) and all analysis."
+ },
+ "harness": "no-API run: local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}
