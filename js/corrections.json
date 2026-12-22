@@ -6,6 +6,16 @@
    "date": "2026-12-22",
    "scope": "tool",
    "caseId": null,
+   "subject": "Case count on the calculator's calibration scorecard",
+   "kind": "Corrected: displayed count",
+   "was": "5 versions of the tool scored on the same 47 cases. Target set: 25.",
+   "now": "The page lists the cases run for each version: 25 each for versions 1 to 4 and 47 for version 4.3. The versions were not all run on the same set.",
+   "basis": "The per-version case counts in js/backtest-results-data.js"
+  },
+  {
+   "date": "2026-12-22",
+   "scope": "tool",
+   "caseId": null,
    "subject": "Sample result on the Case Value Calculator page",
    "kind": "Corrected: displayed figures",
    "was": "The made-up sample showed a range of $580,000 to $740,000 and a best guess of $655,000, with claim values that did not add up to that range and likelihoods (90-97%, 65-90%) the calculator does not use.",
