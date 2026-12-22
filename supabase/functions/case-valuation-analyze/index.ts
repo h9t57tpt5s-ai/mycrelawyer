@@ -98,7 +98,19 @@ const CASE_DATA_URL = "https://credocket.com/js/case-valuation-data.js";
 // Supabase's 150-second request limit or its compute cap on roughly half
 // of real-length inputs (see case_valuation_project/backtest/results/).
 // Every response reports the model that produced it.
-const NARRATIVE_MODEL = "claude-sonnet-5";
+// The analysis model is a setting (build brief, Dec 2026): the ANALYSIS_MODEL
+// secret switches it with no code change. Only a model listed here (each has
+// a row in MODEL_PRICING_PER_MTOK below, so its cost is logged) is accepted;
+// anything else, or no setting, keeps the default. A stronger model costs
+// more per run and runs longer, so time it against the 400-second limit
+// before setting it in production.
+const DEFAULT_ANALYSIS_MODEL = "claude-sonnet-5";
+const ANALYSIS_MODEL_CHOICES = [DEFAULT_ANALYSIS_MODEL, "claude-opus-5"];
+const ANALYSIS_MODEL_SETTING = (Deno.env.get("ANALYSIS_MODEL") ?? "").trim();
+const NARRATIVE_MODEL = ANALYSIS_MODEL_CHOICES.includes(ANALYSIS_MODEL_SETTING) ? ANALYSIS_MODEL_SETTING : DEFAULT_ANALYSIS_MODEL;
+if (ANALYSIS_MODEL_SETTING && ANALYSIS_MODEL_SETTING !== NARRATIVE_MODEL) {
+  console.error(`ANALYSIS_MODEL "${ANALYSIS_MODEL_SETTING}" is not an allowed choice; using ${NARRATIVE_MODEL}`);
+}
 // Analysis revision, reported on every response so calibration results
 // are attributed to the prompt/schema version that produced them.
 // v2 (2026-09-23): liability floor for conceded claims, per-issue
