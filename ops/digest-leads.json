@@ -1,4 +1,23 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-22",
+      "title": "50 Murray St. Acquisition LLC v. Ernst Klein 6th Ave. Foods Inc.",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11453095/50-murray-st-acquisition-llc-v-ernst-klein-6th-ave-foods-inc/"
+      ],
+      "why": "Appellate Division, First Department (NY), decided today (Dec. 22, 2026; opinion key 11453095 in ops/opinion-leads.json). A commercial landlord, 50 Murray St. Acquisition LLC, had a $2,054,116.23 summary-judgment award against its tenant, Ernst Klein 6th Ave. Foods Inc., and the tenant's guarantor Paul S. Conte, for unpaid and accelerated rent. The First Department modified the judgment, holding the landlord-tenant relationship ended by a 'surrender by operation of law' when the landlord changed the locks on Sept. 30, 2020 after the tenant vacated in response to the landlord's own demand -- so accelerated/post-vacatur rent wasn't available as a matter of law -- and remanded to Supreme Court on damages only. Real CRE commercial-lease dispute, real dollar figure, real court, primary-source opinion text already in hand (ops/opinion-leads.json's 'text' field); no secondary press coverage checked yet.",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "found": "2026-12-22",
+      "title": "Elco Fisherman's Marina, LLC v. Zoning Board of Adjustment of the City of Bayonne",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11452748/elco-fishermans-marina-llc-v-zoning-board-of-adjustment-of-the-city-of/"
+      ],
+      "why": "NJ Superior Court, Appellate Division, decided today (Dec. 22, 2026; opinion key 11452748). Commercial marina owner Elco Fisherman's Marina, LLC appealed a Bayonne Zoning Board of Adjustment determination (upheld by the trial court) that a jet-ski rental operation run by a separate business, Fly Jet Ski, LLC, at the marina required further municipal zoning approval beyond what the marina's own use allows. The Appellate Division affirmed. Genuine commercial real estate zoning/land-use dispute (a commercial marina property, a municipal zoning board, a business-use determination), but modest in stakes/significance -- no dollar figure, a narrow procedural affirmance, not clearly flagship-worthy; queuing as a comprehensive-sweep-style lead for the newsroom to judge.",
+      "eventDate": "2026-12-22"
+    }
+  ]
 }
