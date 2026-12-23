@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-22T23:48:18+00:00",
+ "updatedAt": "2026-12-23T07:12:48+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.globenewswire.com/news-release/2026/12/22/3425993/0/en/arbor-realty-trust-inc-nyse-abr-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-arbor-realty-trust-inc-securities-lawsuit-contact-portnoy-law-firm.html",
+   "title": "Arbor Realty Trust, Inc. (NYSE:\u00a0ABR) SHAREHOLDER ALERT: Investors\u00a0With\u00a0Losses May Seek to Lead the Class Action in\u00a0Arbor Realty Trust, Inc.\u00a0Securities Lawsuit - Contact Portnoy Law Firm",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425993/0/en/arbor-realty-trust-inc-nyse-abr-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-arbor-realty-trust-inc-securities-lawsuit-contact-portnoy-law-firm.html",
+   "published": "Tue, 22 Dec 2026 14:00 GMT",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": "Contact Portnoy Law Firm",
+   "source": "www.globenewswire.com",
+   "firstSeen": "2026-12-23"
+  },
   {
    "key": "https://www.globenewswire.com/news-release/2026/12/16/3423184/32719/en/abr-stock-drop-robbins-llp-reminds-investors-they-may-be-eligible-to-lead-the-class-action-lawsuit-against-arbor-realty-trust-inc.html",
    "title": "ABR Stock Drop \u2013 Robbins LLP Reminds Investors They May Be Eligible to Lead the Class Action Lawsuit Against Arbor Realty Trust, Inc.",
