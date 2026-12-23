@@ -18229,6 +18229,46 @@ const RELAW_DATA = {
         { when: "December 21, 2026", label: "Commercial Observer, crediting Bloomberg, reports Blackstone Mortgage Trust has initiated a foreclosure on the $244 million mezzanine loan; the date the foreclosure began is not reported", current: true },
         { when: "March 4, 2027", label: "Scheduled date of the note sale auction, per Commercial Observer" }
       ]
+    },
+    {
+      id: "live-537",
+      seoTitle: "Simmons Bank v. Reedmont: $24.75 Million Jonesboro Loan Suit",
+      seoDescription: "Simmons Bank sued Reedmont, LLC in Craighead County Circuit Court over a $24.75 million construction loan on 2914 McClellan Drive, Jonesboro, seeking foreclosure.",
+      property: {"name": null, "address": "2914 McClellan Drive", "city": "Jonesboro", "state": "AR"},
+      addedDate: "2026-12-23",
+      title: "Simmons Bank Sues Reedmont, LLC Over $24.75 Million Construction Loan for Jonesboro, Ark. Mixed-Use Development, Seeking Foreclosure and a Receiver",
+      brief: "Simmons Bank's Dec. 4 complaint alleges default on a $24.75 million construction loan for a mixed-use development at 2914 McClellan Drive in Jonesboro and seeks foreclosure and a receiver, KAIT reports.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-04",
+      jurisdiction: "Craighead County Circuit Court, Arkansas",
+      state: "AR",
+      amount: "$24.75 million construction loan",
+      source: "live",
+      sourceUrl: "https://www.kait8.com/2026/12/21/simmons-bank-sues-jonesboro-developer-over-2475-million-construction-loan/",
+      propertyType: "Mixed-Use",
+      summary: "KAIT reported on Dec. 21, 2026 that Simmons Bank is suing Reedmont, LLC, a Jonesboro developer and others, alleging default on a $24.75 million construction loan for a mixed-use development on McClellan Drive, according to a complaint filed Dec. 4 in Craighead County Circuit Court. The complaint seeks a judgment of at least $24.8 million, plus interest, attorneys' fees and collection costs, foreclosure on the property at 2914 McClellan Drive in Jonesboro and a court-appointed receiver, KAIT reported.",
+      significance: "The complaint, as KAIT describes it, pairs a claim on the note with a request to foreclose a construction mortgage and to have a receiver appointed over a mixed-use project. It also names as a defendant a contracting company the complaint identifies as a guarantor of the loan.",
+      body: [
+        "KAIT reported on Dec. 21, 2026 that Simmons Bank is suing Reedmont, LLC, a Jonesboro developer and others, alleging default on a $24.75 million construction loan for a mixed-use development on McClellan Drive. The station said the complaint was filed Dec. 4 in Craighead County Circuit Court and that the other defendants include Hammerhead Contracting & Development LLC and Shasta Capital LLC. According to KAIT, the complaint identifies the developer and Hammerhead as guarantors of the loan.",
+        "According to KAIT's account of the complaint, Reedmont signed a $24.75 million promissory note at 5% interest on July 25, 2022, and the note was secured by a construction mortgage on the McClellan Drive property. The complaint says Reedmont failed to make timely payments required by the note, that Simmons sent four demand letters, and that the amounts owed were not paid and the defaults were not cured. The bank says $24,810,827.82 is owed as of Nov. 23, plus interest at 5% a year, according to the complaint as reported by KAIT.",
+        "The complaint seeks a judgment of at least $24.8 million, plus interest, attorneys' fees and collection costs, and also seeks foreclosure on the property at 2914 McClellan Drive in Jonesboro and a court-appointed receiver, KAIT reported. Citing its own earlier reporting, KAIT said plans for the development called for around eight to 10 commercial business options on the first floor and 145 to 160 condominiums on the second through fourth floors."
+      ],
+      tags: ["construction loan", "foreclosure", "receiver", "mixed-use", "arkansas"],
+      parties: [
+        { name: "Simmons Bank", role: "Plaintiff / Lender" },
+        { name: "Reedmont, LLC", role: "Defendant / Borrower" },
+        { name: "Hammerhead Contracting & Development LLC", role: "Defendant / Guarantor (per the complaint)" },
+        { name: "Shasta Capital LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 24750000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "July 25, 2022", label: "Reedmont signs a $24.75 million promissory note, according to the complaint" },
+        { when: "December 4, 2026", label: "Simmons Bank files its complaint in Craighead County Circuit Court" },
+        { when: "December 21, 2026", label: "KAIT reports the suit", current: true }
+      ]
     }
   ],
 

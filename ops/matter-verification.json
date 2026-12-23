@@ -2129,6 +2129,22 @@
      "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/"
     ]
    }
+  },
+  "live-537": {
+   "verifiedOn": "2026-12-23",
+   "sourceUrl": "https://www.kait8.com/2026/12/21/simmons-bank-sues-jonesboro-developer-over-2475-million-construction-loan/",
+   "urls": [
+    "https://www.kait8.com/2026/12/21/simmons-bank-sues-jonesboro-developer-over-2475-million-construction-loan/"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.kait8.com/2026/12/21/simmons-bank-sues-jonesboro-developer-over-2475-million-construction-loan/"
+    ]
+   }
   }
  }
 }
