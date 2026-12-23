@@ -1,0 +1,35 @@
+{
+ "id": "old-trace-partners-v-gunn-management-group-2021",
+ "ranAt": "2026-12-23T14:59:29+00:00",
+ "status": 400,
+ "prediction": null,
+ "error": {
+  "error": "unrecognized-category",
+  "message": "We couldn't confidently tell what kind of commercial real estate dispute this is \u2014 try adding a bit more detail, like the type of dispute (e.g. lease, injury on the property, construction defect, foreclosure) and who the parties are."
+ },
+ "outcome": {
+  "amount": 1136000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-11-29",
+  "description": "After an eleven-day JAMS arbitration, the arbitrator rescinded the investors' memberships and awarded them $1,136,000 in principal, plus separately stated simple interest; the trial court confirmed the award and entered judgment.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1136000,
+  "finalNote": "The Court of Appeal affirmed the judgment confirming the award, holding the arbitrator did not exceed his powers in granting rescission or 10 percent prejudgment interest.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 1113600,
+   "inAmount": false,
+   "quote": "He confirmed that Investors were entitled to an award of $1,136,000 in principal damages, plus simple interest at the legal rate of 10 percent, which from May 10, 2007, to May 9, 2017, amounted to $1,113,600."
+  }
+ },
+ "source": {
+  "caseName": "Old Trace Partners v. Sorensen",
+  "court": "California Court of Appeal, Sixth Appellate District, from Santa Clara County Superior Court (judgment confirming a JAMS arbitration award)",
+  "docket": "H045706",
+  "decided": "2021-11-29",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/H045706.PDF",
+  "excerptNote": "Copied whole sentences from the Factual and Procedural Background, up to the arbitration hearing. Removed the opening summary, the arbitrator's arbitrability ruling, the interim and final awards, the confirmation and judgment, all footnotes, and the entire discussion section. Skipped two sentences that carried footnote markers."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

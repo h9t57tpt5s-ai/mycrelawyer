@@ -1,0 +1,151 @@
+{
+ "id": "walgreens-v-injured-customer-2026",
+ "ranAt": "2026-12-23T14:57:37+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The total medical expenses billed and paid for the three-plus month hospitalization and follow-up care, any future care or life-care plan cost, the claimant's lost wages or earning capacity loss, any stated settlement demand or specific prayer amount, and any evidence of a physical substance on the floor and how long it was there (to judge notice).",
+  "likelyOutcome": "Liability turns on two unresolved points: whether the claimant can show a slippery substance with notice to Walgreens, and whether the seizure defense survives the motion in limine. The case is a genuine toss-up on current facts, and no dollar value can be responsibly assigned without damages figures.",
+  "issues": [
+   {
+    "label": "Slip-and-fall negligence (slippery floor / foreign substance)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to warn / failure to maintain",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Spoliation / negative inference for missing video",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Seizure / alcohol-withdrawal causation defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 5547733,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-01-14",
+  "description": "After a five-day jury trial, the injured customer won a verdict against Walgreens Co. for $5,547,733 in damages, and the trial court entered final judgment on the verdict.",
+  "attorneysFeesAtTrial": 179850,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": null,
+  "finalNote": "The appeals court reversed and remanded for a new trial, and also reversed the $179,850 judgment for attorney's fees and costs awarded as a spoliation sanction, so there is no final figure."
+ },
+ "source": {
+  "caseName": "Walgreens Co. v. Maria Victoria Chaux",
+  "court": "Florida Third District Court of Appeal, on appeal from the Circuit Court for Miami-Dade County",
+  "docket": "3D24-0288 (consolidated with 3D24-0761)",
+  "decided": "2026-01-14",
+  "url": "https://flcourts-media.flcourts.gov/content/download/2483650/opinion/Opinion_2024-0288.pdf",
+  "excerptNote": "Copied whole sentences from the Background section and the factual recitals under Parts I-III (the fall, the preservation requests and Sedgwick's reply, the amended complaint, the spoliation motion, the defense experts and the motion in limine). Removed the opening summary, the verdict and judgment sentences, the trial court's rulings, orders and jury instruction, the fee award, footnotes, the standard of review and all analysis and holdings."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

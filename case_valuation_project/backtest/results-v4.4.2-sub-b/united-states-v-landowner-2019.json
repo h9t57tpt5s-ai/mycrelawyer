@@ -1,0 +1,128 @@
+{
+ "id": "united-states-v-landowner-2019",
+ "ranAt": "2026-12-23T14:58:55+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   65013.25,
+   68435
+  ],
+  "bestGuessValue": 66381.95,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict above TVA's $68,435 is likely, since a 150-foot tower corridor with a market 'blemish' is real evidence of damage beyond the strip itself. Penn's full $921,125 is unlikely to be accepted given the highest-and-best-use attack, so the expected award sits materially between the two. This describes the owner's net recovery.",
+  "issues": [
+   {
+    "label": "Just compensation for the farm (before-and-after value)",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     68435,
+     68435
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 68435,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "TVA appraiser's just compensation figure",
+      "value": 68435,
+      "disputed": false,
+      "quote": "just compensation was $68,435",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "other",
+     "fromDate": "2016-11-17",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Highest and best use and admissibility of Penn's investor-market theory",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 996462.5,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-06-19",
+  "description": "The jury awarded the landowner $921,125 for the farm easements (adopting its appraiser's before-and-after valuation) and $75,337.50 for the two residential lots, $996,462.50 in all.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 996462.5,
+  "finalNote": "The Eleventh Circuit affirmed the denial of TVA's renewed motion for judgment as a matter of law, so the farm award stood; TVA did not challenge the lots award."
+ },
+ "source": {
+  "caseName": "United States v. Easements and Rights-Of-Way over a Total of 15.66 Acres of Land, More or Less, in Gordon County, Georgia (James W. Hobgood)",
+  "court": "U.S. Court of Appeals for the Eleventh Circuit, on appeal from the U.S. District Court for the Northern District of Georgia",
+  "docket": "18-13567",
+  "decided": "2019-06-19",
+  "url": "https://media.ca11.uscourts.gov/opinions/unpub/files/201813567.pdf",
+  "excerptNote": "Copied whole sentences from Parts I, II and V.A (the facts, trial evidence and appraisers' testimony). Removed the opening summary, footnotes, the court's pretrial evidentiary ruling, the jury's award, the sentence stating the landowner appraiser's compensation figure (it equals the award), the legal standards, and all appellate analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "polycomp-trust-v-borrowers-2021",
+ "ranAt": "2026-12-23T14:59:23+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   233473.592,
+   426979.49
+  ],
+  "bestGuessValue": 291190.0665,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The lenders should obtain a deficiency judgment against the borrowers. The court will most likely credit the $49,000 credit bid, or a fair value near it, rather than the borrowers' $149,000 figure based on a single comparable. The net deficiency most likely lands near $378,000, with downside to about $278,000 if the borrowers' valuation prevails.",
+  "issues": [
+   {
+    "label": "Deficiency judgment on total indebtedness",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     426979.49,
+     426979.49
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": 426979.49,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "total indebtedness claimed, including attorney fees",
+      "value": 426979.49,
+      "disputed": false,
+      "quote": "We claim total indebtedness of $426,979.49, which includes $45,266 in attorney fees.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-04-24",
+     "throughDate": null,
+     "includesInterest": true
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Credit for the foreclosure sale price",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     -49000,
+     -49000
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": -49000,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "credit bid at the foreclosure sale",
+      "value": 49000,
+      "disputed": false,
+      "quote": "Polycomp bought in the property, with a credit bid of $49,000.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrowers' fair value of $149,000",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     -149000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -149000,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "borrowers' fair value of the property",
+      "value": 149000,
+      "disputed": true,
+      "quote": "We contend the property's fair value on the sale date was $15,000, while the borrowers contend it was $149,000.",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees component",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 426979.49,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 411979.49,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-10-07",
+  "description": "The trial court adopted the lenders' $15,000 fair value and entered a deficiency judgment of $411,979.49 against the borrowers.",
+  "attorneysFeesAtTrial": 45266,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 377979.49,
+  "finalNote": "The Court of Appeal affirmed the fair value finding but modified the deficiency to $377,979.49 because the $49,000 sale price exceeded the fair value and was the correct credit."
+ },
+ "source": {
+  "caseName": "Polycomp Trust Company, as Custodian, etc. et al. v. Sonny Agbede et al.",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Two (on appeal from San Bernardino County Superior Court)",
+  "docket": "E075924",
+  "decided": "2021-10-07",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/E075924.PDF",
+  "excerptNote": "Copied whole sentences from the Statement of the Case and the additional factual background in original order, leaving out the opening summary, the foreclosure judgment and fee rulings, footnote-marked sentences, the trial court's ruling, and all discussion, the typographical-error section and the disposition."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

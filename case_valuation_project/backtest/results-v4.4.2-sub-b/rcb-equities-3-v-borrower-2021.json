@@ -1,0 +1,258 @@
+{
+ "id": "rcb-equities-3-v-borrower-2021",
+ "ranAt": "2026-12-23T14:56:31+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": [
+   0,
+   600000
+  ],
+  "bestGuessValue": 195000,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The lender is more likely than not to lose the foreclosure because the father's own testimony that he signed the borrower's name undercuts the power of attorney, and the forensic opinion is only 'highly probable' on a photocopy. Ratification through the borrower's post-2009 payments is the lender's best route to a win; the dollar value is anchored only to the $600,000 principal, not a computed balance.",
+  "issues": [
+   {
+    "label": "Foreclosure judgment on note and mortgage",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     600000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 600000,
+    "kind": "claim",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Original loan principal (balance due not stated)",
+      "value": 600000,
+      "disputed": true,
+      "quote": "it had loaned $600,000 to defendant",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2010-01-02",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Borrower's forged-power-of-attorney and notary defenses",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Receiver to collect rents pending sale",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "receivership_dispute",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "receivership_dispute",
+     "label": "Receivership Grant/Denial",
+     "probability": [
+      0.65,
+      0.85
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Not a dollar claim -- operational-control relief. Sample has grown to 10 real matters; of the 8 with a reported ruling, 7 resulted in a receiver appointed and 1 (Brick Air Capital v. NLD Props.) was denied outright even with a consent-to-receivership clause, on the court's equitable discretion.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "U.S. Bank National Association v. Brookfield Republic Plaza LLC",
+       "citation": "Denver District Court, Colorado, filed August 10, 2026",
+       "year": 2026,
+       "outcome": "Complaint filed seeking appointment of a receiver rather than proceeding directly to foreclosure; as of this research, no ruling on the receivership motion had been reported.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.denvergazette.com/2026/08/14/downtown-denvers-tallest-building-faces-receivership-after-loan-default/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Citibank, N.A. / LNR Partners v. Golub & Company and BlueFive Capital (625 North Michigan Avenue)",
+       "citation": "Cook County Circuit Court, Illinois, receiver appointed June 16, 2026",
+       "year": 2026,
+       "outcome": "Cook County court granted the lender's request and appointed Scott Shefman of Friedman Real Estate Management as receiver on June 16, 2026, giving the special servicer (LNR Partners) operational control of the office component pending resolution.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/06/27/receiver-appointed-in-625-n-michigan-ave-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Wells Fargo Bank, N.A. (as trustee) v. Hertz Investment Group (Riverfront Plaza)",
+       "citation": "Richmond Circuit Court, Virginia, receiver appointed August 27, 2025",
+       "year": 2025,
+       "outcome": "The court granted the receivership motion on August 27, 2025, installing Lewis Taulbee of JLL as receiver. As of March 2026, the property remained under receivership, with the receiver managing operations and positioning the asset for sale; no foreclosure auction had yet been scheduled.",
+       "dollarAmount": null,
+       "sourceUrl": "https://richmondbizsense.com/2025/08/21/lawsuit-looks-to-put-riverfront-plaza-office-towers-into-receivership-ahead-of-potential-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CWCapital (special servicer) v. Kawa Capital (One Parkway North Boulevard, Deerfield)",
+       "citation": "Lake County Circuit Court, Illinois, receiver granted February 11, 2026",
+       "year": 2026,
+       "outcome": "Lake County Judge Daniel Jasica granted CWCapital's emergency motion on February 11, 2026, appointing Matthew Tarshis of Frontline Real Estate Partners as receiver over the property while the underlying foreclosure litigation proceeds.",
+       "dollarAmount": null,
+       "sourceUrl": "https://therealdeal.com/chicago/2026/04/23/cwcapital-hits-suburban-chicago-office-with-foreclosure/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SKW Hillside Bleecker Lender, LLC v. 145 Bleecker LLC",
+       "citation": "217 A.D.3d 536 (N.Y. App. Div., 1st Dep't 2023)",
+       "year": 2023,
+       "outcome": "Affirmed appointment of a receiver in a commercial mortgage foreclosure. Under the mortgage's contract language and New York Real Property Law Section 254(10), the lender could obtain a receiver 'without regard for adequacy of the security for the debt' -- illustrating that New York does not require an equitable showing of waste when the loan documents contain a receivership consent clause.",
+       "dollarAmount": null,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ny-supreme-court-appellate-division/2276280.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "M&T Bank v. 428 Hartford Turnpike Associates, LLP",
+       "citation": "Docket No. TTD-CV-24-6028908-S (Conn. Super. Ct. Feb. 19, 2026)",
+       "year": 2026,
+       "outcome": "The borrower argued the lender hadn't shown the property was in danger of waste, loss, dissipation, or impairment as required for a receiver. The court held Connecticut's Uniform Commercial Real Estate Receivership Act makes receiver appointment mandatory (not discretionary/waste-dependent) once the loan documents contain a receivership-consent provision -- a notable departure from Connecticut's older multi-factor balancing test.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.pullcom.com/newsroom-publications-BANKRUPTCY-BEAT-Landmark-Connecticut-Superior-Court-Decision-Holds-That-Appointment-of-Reciever-Mandatory",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McHenry Savings Bank v. Margaret Daniel Trust",
+       "citation": "2021 IL App (1st) 210070-U (Ill. App. Ct., July 27, 2021) (non-precedential Rule 23 order)",
+       "year": 2021,
+       "outcome": "After a trust failed to pay property taxes ($251,451.11 owed), the borrower argued the property's $1.2 million appraised value (far exceeding the loan balance) was 'good cause' to deny a receiver. The court affirmed the receiver appointment, holding a receiver may issue on a showing of contractual authorization and reasonable probability of prevailing, with no separate waste showing required, and that adequate collateral value alone is not good cause to block a receiver.",
+       "dollarAmount": 251451.11,
+       "sourceUrl": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/2fb87fe3-6cfe-4af7-b524-95f165eefea0/1210070_R23.pdf",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "IL",
+   "ratePct": 5,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "815 ILCS 205/2 (Interest Act)",
+   "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=081502050K2",
+   "valuationDate": "2026-12-23",
+   "filedDate": null,
+   "range": [
+    0,
+    509158
+   ],
+   "best": 165476,
+   "issues": [
+    {
+     "label": "Foreclosure judgment on note and mortgage",
+     "claimant": "represented",
+     "from": "2010-01-02",
+     "years": 16.97,
+     "interestBest": 165476
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1387346.54,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-07-26",
+  "description": "After an evidentiary hearing rejecting the borrower's forgery defense, the circuit court entered a judgment of foreclosure for the lender for $1,387,346.54 in arrears (principal, interest, certain damages and fees, and default interest), not including legal fees.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1387346.54,
+  "finalNote": "The appellate court affirmed the order confirming the $175,000 judicial sale and held the borrower's remaining claims waived; the foreclosure judgment amount stood.",
+  "interest": {
+   "status": "included-not-separated",
+   "prejudgment": null,
+   "inAmount": true,
+   "quote": "the total amount due in arrears for principal, interest, certain damages and fees and default interest is $1,387,346.54"
+  }
+ },
+ "source": {
+  "caseName": "RCB Equities #3, LLC v. Jakubow",
+  "court": "Appellate Court of Illinois, First District (from the Circuit Court of Cook County, Chancery Division)",
+  "docket": "1-20-0256",
+  "decided": "2021-03-09",
+  "url": "https://www.illinoiscourts.gov/resources/9ddd5db6-f23a-460b-8789-a9895aad0c6b/file",
+  "excerptNote": "Copied whole sentences from the Background section (paras. 5, 8, 10, 11, 14-16, 18-24, 26-27), omitting footnotes, rulings on motions, the circuit court's findings and judgment, the sale and its price, and all appellate analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "jack-in-the-box-v-injured-customer-2015",
+ "ranAt": "2026-12-23T14:58:22+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": [
+   10945200,
+   19298000
+  ],
+  "bestGuessValue": 13026150,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The plaintiff is more likely than not to establish liability on the facts described, because the restaurant ignored its own policies for a prolonged disruption and the manager admitted inattention. The recovery that can be priced from this record is the life care plan, $18,242,000 to $19,298,000, subject to attack on the plan's medical foundation. Damages beyond that have no stated figure and are not priced.",
+  "issues": [
+   {
+    "label": "Inadequate Security / Failure to Act on Known Disruption",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     18242000,
+     19298000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 19298000,
+    "kind": "claim",
+    "claimType": "inadequate_security_third_party_crime",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Lifetime care costs at home (life care plan)",
+      "value": 19298000,
+      "disputed": false,
+      "quote": "$493,000 annually, or $19,298,000 over his lifetime",
+      "computed": null
+     },
+     {
+      "label": "Lifetime care costs at a facility (life care plan)",
+      "value": 18242000,
+      "disputed": false,
+      "quote": "The total lifetime costs to meet his needs at a facility would be $18,242,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2010-06-20",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: No Duty / Not an Invitee / No Time to Prevent",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: Challenge to Life Care Plan Foundation",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    15438400,
+    54034400
+   ],
+   "claims": [
+    {
+     "claimKey": "inadequate_security_third_party_crime",
+     "label": "Inadequate Security / Third-Party Criminal Act",
+     "probability": [
+      0.2,
+      0.35
+     ],
+     "damagesRange": [
+      77192000,
+      154384000
+     ],
+     "expectedValueRange": [
+      15438400,
+      54034400
+     ],
+     "note": "Inadequate/negligent-security claims require proving the criminal act was FORESEEABLE to the property owner -- a genuinely harder bar than an ordinary hazard claim, and the state's specific foreseeability test (see below) usually matters more than any other single fact. No prior similar incidents have been identified here. Missouri uses a totality of the circumstances (L.A.C. v. Ward Parkway Shopping Center Co., 75 S.W.3d 247 (Mo. 2002); Faheen v. City Parking Corp., 734 S.W.2d 270 (Mo. Ct. App. 1987)) -- prior incidents are only one factor among several (nature of the business, location, area crime patterns, existing security measures), so this claim carries real weight even without them, and is stronger still with them. Uses the general-damages \"multiplier method\" common in personal-injury claims practice (medical specials x a severity-tiered multiplier, plus lost wages added separately) -- an industry rule-of-thumb range, not itself drawn from a specific cited case; actual jury/settlement values in a given matter can fall well outside it.",
+     "isBenchmark": false,
+     "citations": []
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 20500000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2015-09-01",
+  "description": "Jury trial: verdict for the injured customer with total damages of $25 million, 82 percent of fault assigned to the restaurant defendants and 18 percent to the customer, so judgment was entered for $20.5 million (judgment date not stated; decision date used).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 20500000,
+  "finalNote": "The Missouri Court of Appeals affirmed the denial of judgment notwithstanding the verdict and of a new trial, leaving the judgment intact."
+ },
+ "source": {
+  "caseName": "Ali Aziz, by and through his natural mother and next friend, Annette Brown v. Jack in the Box, Eastern Division, LP, and Jack in the Box, Inc.",
+  "court": "Missouri Court of Appeals, Eastern District, Division Four (appeal from Circuit Court of the City of St. Louis, No. 1122-CC00629)",
+  "docket": "ED101003",
+  "decided": "2015-09-01",
+  "url": "https://www.courts.mo.gov/file.jsp?id=91213",
+  "excerptNote": "Copied sentences from the Background section only, in original order. Removed the opening summary and footnote, the sentence about the facts being viewed in the light most favorable to the verdict, the sentence about one employee's description of customers, the trial court's evidentiary ruling, the verdict, fault percentages, damages total and judgment, the post-trial motions, and the entire Discussion and Conclusion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "norcor-cicero-associates-v-title-lenders-2024",
+ "ranAt": "2026-12-23T14:56:37+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The monthly base rent and any additional rent under the lease, the lease expiration date (the description says only 'through 2023'), the amount of rent unpaid through the date of valuation, any reletting or new-tenant rent and dates, the dollar amount of consequential damages claimed, and the amount of attorney fees and costs incurred or claimed.",
+  "likelyOutcome": "Title Lenders has the stronger position on the termination clause on this record, because its sworn affidavit is unrebutted and Norcor's motion did not address the Act's effect. Norcor's recovery of post-surrender rent is therefore less likely than not, and no dollar value can be computed from the materials provided.",
+  "issues": [
+   {
+    "label": "Tenant's early-termination defense (Predatory Loan Prevention Act)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unpaid rent after surrender",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure-to-mitigate defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Consequential damages",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees and costs under the lease",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 65827.91,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-08-22",
+  "description": "Cross-motions for summary judgment: the trial court granted the landlord's motion and entered judgment for $65,827.91 in unpaid rent, plus $22,780.50 in attorney fees and $468.85 in costs (judgment date not stated; decision date used).",
+  "attorneysFeesAtTrial": 22780.5,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 65827.91,
+  "finalNote": "The appellate court affirmed summary judgment for the landlord, holding the rate cap did not prohibit the tenant's payday-loan operations and so did not trigger the early-termination right."
+ },
+ "source": {
+  "caseName": "Norcor Cicero Associates, LLC v. Title Lenders, Inc.",
+  "court": "Appellate Court of Illinois, First District, Fourth Division (appeal from Circuit Court of Cook County No. 21 M1 702178)",
+  "docket": "1-23-2161",
+  "decided": "2024-08-22",
+  "url": "https://www.illinoiscourts.gov/resources/62df1e3b-4e63-4cd1-addd-abdd8e68db2c/file",
+  "excerptNote": "Copied sentences from paragraphs 2 and 4 through 11 (the description of the dispute and the Background), in original order. Removed the Held summary, the end of paragraph 2 stating the trial court's and the appellate court's conclusions, footnote 1, the last sentence of paragraph 11, the trial court's ruling and judgment (paragraph 12), and the entire Analysis and Conclusion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "hot-rods-v-northrop-grumman-2024",
+ "ranAt": "2026-12-23T14:59:53+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "environmental",
+  "roleLabel": "Property Owner / PRP",
+  "damagesRange": [
+   0,
+   1847902
+  ],
+  "bestGuessValue": 646765.7,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "This is a toss-up on liability and a larger fight on amount. The 2016 judgment language supports some award for the post-2013 period, but Northrop's PSA access argument and its attack on the owner's appraisal could reduce or defeat it. The priced past-period request is $1,847,902, and the ongoing $33,049 monthly claim is not priced because no end date is stated.",
+  "issues": [
+   {
+    "label": "Loss of Use Under 2016 Amended Judgment and PSA",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     1847902
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 1847902,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Loss of use Feb. 7, 2013 - Sept. 30, 2020",
+      "value": 1847902,
+      "disputed": true,
+      "quote": "seeking an order for Northrop to pay $1,847,902 for its loss between February 7, 2013 and September 30, 2020",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2013-02-07",
+     "throughDate": "2020-09-30",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "PSA Access Right Without Payment",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Collateral Estoppel and Statute of Limitations",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 24,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1403370,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-01-25",
+  "description": "The referee awarded Hot Rods $1,403,370 in back rent for loss of use through September 30, 2020, plus $32,057 per month going forward until remediation is complete; the trial court confirmed the order.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Court of Appeal reversed the postjudgment order, holding the PSA consented to rent-free remediation access and Hot Rods showed no actual damages, though it may seek damages tied to actual losses in the future."
+ },
+ "source": {
+  "caseName": "Hot Rods, LLC v. Northrop Grumman Systems Corporation",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Three, from Orange County Superior Court (referee proceeding)",
+  "docket": "G062150",
+  "decided": "2024-01-25",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/G062150.PDF",
+  "excerptNote": "Copied whole sentences from the opening paragraph, the Relevant Background Facts and The Instant Litigation sections. Removed the opening summary of the result, the prior-appeal history and prior awards, the referee's findings and awards, two sentences carrying footnote markers, and the entire discussion and disposition."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

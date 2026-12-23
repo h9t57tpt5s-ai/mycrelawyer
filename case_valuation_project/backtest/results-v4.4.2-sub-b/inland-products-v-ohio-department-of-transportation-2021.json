@@ -1,0 +1,109 @@
+{
+ "id": "inland-products-v-ohio-department-of-transportation-2021",
+ "ranAt": "2026-12-23T14:59:20+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Your appraiser's before-take and after-take values (or the dollar value he assigns to the 3.793 acres and to each residue), ODOT's appraisal and the amount ODOT deposited or offered, and any requested or awarded amount. With those two sides' numbers, a range can be computed from the actual gap between them.",
+  "likelyOutcome": "The owner is more likely than not to get the access evidence in and to win some residue damages, because ODOT's own witnesses conceded the driveways do not fit semi-truck traffic. No dollar value can be given because the record states no appraisal, offer, or award figure.",
+  "issues": [
+   {
+    "label": "Just compensation for parcels and damages to residues",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Access evidence and ODOT's motion in limine",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "pre_condemnation_access_dispute",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1368893.19,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-09-03",
+  "description": "Jury awarded the property owner $815,447.59 for the three parcels taken and $553,445.60 in damages to the residue, $1,368,893.19 in total, and the court entered judgment on the verdict.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1368893.19,
+  "finalNote": "The Tenth District affirmed the judgment, holding the residue-driveway access evidence was admissible on damages to the residue."
+ },
+ "source": {
+  "caseName": "Marchbanks v. Inland Prods., Inc.",
+  "court": "Ohio Court of Appeals, Tenth Appellate District, on appeal from the Franklin County Court of Common Pleas",
+  "docket": "19AP-670",
+  "decided": "2021-08-03",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2021/2021-Ohio-2655.pdf",
+  "excerptNote": "Copied paragraphs 2-9 and 11-15 (facts and the parties' pretrial positions and trial evidence), omitting footnotes and paragraph numbers; removed the opening summary, the ruling on the motion in limine, the jury award and judgment, the assignment of error and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

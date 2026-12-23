@@ -1,0 +1,161 @@
+{
+ "id": "injured-hotel-guest-v-aspyn-econo-lodge-2025",
+ "ranAt": "2026-12-23T14:57:31+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The total medical bills for the hospitalizations at Miami Valley Hospital, the Knoxville nursing facility and Fort Sanders Medical Center; funeral and burial costs; the decedent's earnings or income as a food vendor and his work-life expectancy; any dependents or survivors and their losses; whether the estate has stated a specific demand or prayer amount; and any punitive-damages demand.",
+  "likelyOutcome": "On the described facts, the estate has a strong liability case against the hotel for negligent maintenance, with notice from a prior guest complaint, subject to apportionment to the plumber and a comparative-fault argument about delayed care. No dollar value can be given because the materials contain no damages figures.",
+  "issues": [
+   {
+    "label": "Negligent maintenance of hot-water system",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "negligent_maintenance_structural_failure",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2021-11-19",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Dangerous condition and failure to warn",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2021-11-19",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Gross negligence and wanton disregard (punitive)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "premises_punitive_damages",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Third-party fault of plumber and comparative fault",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 2037545.33,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-11-21",
+  "description": "Jury found the hotel negligent and grossly negligent, assigned no fault to the third-party plumber, and awarded the guest's estate $2,037,545.33 in total: $1,271,486.60 past medical expenses, $250,000 pain and suffering, $16,058.73 funeral expenses and $500,000 punitive damages.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 2037545.33,
+  "finalNote": "The Kentucky Court of Appeals affirmed in all respects, upholding submission of punitive damages and refusing to reduce the medical-expense award for provider write-offs under the collateral-source rule."
+ },
+ "source": {
+  "caseName": "Aspyn, LLC, D/B/A Econo Lodge of Erlanger, Kentucky v. Margaret Peroulas, as Administrator Ad Litem for a Limited Purpose of the Estate of Alex Chronis",
+  "court": "Kentucky Court of Appeals, on appeal from the Kenton Circuit Court (Action No. 22-CI-01491)",
+  "docket": "2024-CA-1221-MR",
+  "decided": "2025-11-21",
+  "url": "https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/92b13f0a1c8b83463af8df016d98a827c3ffbb40ab0f066d00e863da88c88f4c/download",
+  "excerptNote": "Whole sentences from the opinion's description of the incident and the Background section, in original order, stopping before the jury verdict. Removed the opening summary giving the award, the verdict and post-trial motion sentences, and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

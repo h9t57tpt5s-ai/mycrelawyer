@@ -1,0 +1,130 @@
+{
+ "id": "north-pacifica-llc-v-city-of-pacifica-2008",
+ "ranAt": "2026-12-23T14:58:25+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "zoning-land-use",
+  "roleLabel": "Property Owner / Developer",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The dollar damages NP claims from the delay and from condition 13(b), such as carrying costs during the two-year processing period, lost sales or profit on the condominium units, and any costs of complying with or challenging the condition, plus the amount of attorney's fees sought.",
+  "likelyOutcome": "NP's delay and equal protection claims are weak and its condition 13(b) claim is unfavorable, because the City repeatedly disclaimed the condition and the record shows no similarly situated comparators. No number can be given because the materials state no dollar figure.",
+  "issues": [
+   {
+    "label": "Delay in processing permit application (due process / equal protection)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "section_1983_zoning_claim",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Condition 13(b) joint-and-several liability requirement",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "section_1983_zoning_claim",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "City's defenses: no violation, mootness, third-party causation",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 20,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 156741.19,
+  "amountIsTheRequestedAmount": false,
+  "date": "2008-05-13",
+  "description": "After a bench trial, the district court awarded North Pacifica LLC $156,741.19 in compensatory damages on its equal protection claim over permit condition 13(b), plus attorney's fees and costs.",
+  "attorneysFeesAtTrial": 453810.75,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Ninth Circuit affirmed dismissal of the due process claim, reversed the equal protection judgment, vacated the damages, fees and costs, and remanded for entry of judgment for the City."
+ },
+ "source": {
+  "caseName": "North Pacifica LLC v. City of Pacifica",
+  "court": "U.S. Court of Appeals for the Ninth Circuit, on appeal from the U.S. District Court for the Northern District of California",
+  "docket": "05-16069",
+  "decided": "2008-05-13",
+  "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2008/05/13/0516069.pdf",
+  "excerptNote": "Copied whole sentences from the Background section (Part I) only, in order. Removed sentences reporting what the district court dismissed, granted, found, concluded or awarded, the outcome of the separate Edgemar Road suit, the Coastal Commission's 2006 denial, the opinion's introduction, and all of Part II and III. Rejoined words split by line-break hyphens."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

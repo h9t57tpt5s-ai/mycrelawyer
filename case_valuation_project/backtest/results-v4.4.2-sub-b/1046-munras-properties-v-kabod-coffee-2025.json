@@ -1,0 +1,198 @@
+{
+ "id": "1046-munras-properties-v-kabod-coffee-2025",
+ "ranAt": "2026-12-23T14:57:13+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "A dollar figure for your side's own claims: Breach of continuous-operation clause and possession; Money damages from tenant; Money damages from guarantor; Attorney fees under lease and guaranty. The other side's claims could be priced from the record but yours could not, so a net figure would show only what you might pay. Add the amounts you are claiming (rent, balance, contract price, invoices) and run it again.",
+  "likelyOutcome": "The landlord is likely to establish the breach, win possession and hold the guarantor liable, and the good-faith counterclaim looks like a long shot. The amount of the landlord's money recovery cannot be estimated from this record. The numbers describe the landlord's net position, which is not computable.",
+  "issues": [
+   {
+    "label": "Breach of continuous-operation clause and possession",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2022-01-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Money damages from tenant",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2022-01-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Money damages from guarantor",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2022-01-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Attorney fees under lease and guaranty",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant and guarantor counterclaim for breach of good faith and fair dealing",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -1100000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -1100000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Counterclaim damages sought",
+      "value": 1100000,
+      "disputed": true,
+      "quote": "more than $1.1 million",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 157058.59,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-08-07",
+  "description": "After a bench trial the landlord won judgment of $157,058.59 against the tenant and guarantor, jointly and severally, on the lease and guaranty claims, and defeated their $1.1 million good-faith counterclaim.",
+  "attorneysFeesAtTrial": 57857.17,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 157058.59,
+  "finalNote": "The appeal concerned only attorney fee orders (reversed in part and remanded for findings and fees on fees); the money judgment was not challenged and stands."
+ },
+ "source": {
+  "caseName": "1046 Munras Properties, L.P. v. Kabod",
+  "court": "Colorado Court of Appeals (appeal from Denver District Court)",
+  "docket": "24CA0934",
+  "decided": "2025-08-07",
+  "url": "https://colorado.vlex.io/pdf_viewer/1088574225",
+  "excerptNote": "Copied paragraphs 4-10 and 12 of the Background section (lease, guaranty, default, complaint, counterclaim). Removed paragraph 11 (rulings on default and possession), paragraph 13 onward (trial result, fee motions, all analysis and holdings) and the opening summary."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

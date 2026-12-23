@@ -1,0 +1,217 @@
+{
+ "id": "mgp-ix-properties-v-cafe-tenant-2024",
+ "ranAt": "2026-12-23T14:56:22+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   6532.984,
+   91883.3
+  ],
+  "bestGuessValue": 63450.31775000001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "MGP is likely to recover the move-out rent and most of the remaining rent and expense charges, up to about $91,883.30. The tenant pleaded no affirmative defenses and offered only an unquantified offset, and the main uncertainty is whether the court trims the post-vacancy portion over the 17-month gap before the replacement tenant.",
+  "issues": [
+   {
+    "label": "Unpaid rent at move-out",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": [
+     8166.23,
+     8166.23
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 8166.23,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [
+     {
+      "label": "Rent owed at move-out",
+      "value": 8166.23,
+      "disputed": false,
+      "quote": "$8,166.23 for rent Towfik owed when he vacated the premises",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Remaining rent and expense charges net of reletting",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     83717.07
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 83717.07,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Remaining rent and expense charges for the rest of the lease, net of new-tenant rent",
+      "value": 83717.07,
+      "disputed": true,
+      "quote": "$83,717.07 for the remaining rent and expense charges Towfik owed for the remainder of the lease",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2020-01-01",
+     "throughDate": "2022-10-01",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's offset for alleged lease violations",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    4491.4265000000005,
+    6124.6725
+   ],
+   "claims": [
+    {
+     "claimKey": "unpaid_rent",
+     "label": "Unpaid Rent",
+     "probability": [
+      0.55,
+      0.75
+     ],
+     "damagesRange": [
+      8166.23,
+      8166.23
+     ],
+     "expectedValueRange": [
+      4491.4265000000005,
+      6124.6725
+     ],
+     "note": "",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Grand Prospect Partners, L.P. v. Ross Dress for Less, Inc.",
+       "citation": "F067327 (Cal. Ct. App., 5th Dist., Jan. 12, 2015) (unpublished/partially published)",
+       "year": 2015,
+       "outcome": "Jury awarded landlord $672,100 in unpaid rent plus roughly $3.1 million in termination damages (about $3.785 million total, plus ~$916,275 in attorney fees). On appeal, the rent-abatement provision was held an unenforceable penalty (no reasonable relationship to anticipated harm), but the termination provision itself was upheld as valid. Judgment was modified to award only the $672,100 in unpaid rent (final modified judgment approximately $1,588,375.97 with costs).",
+       "dollarAmount": 672100,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/1689590.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "SVAP III Poway Crossings, LLC v. Fitness International, LLC",
+       "citation": "D079903 (Cal. Ct. App., 4th Dist., Div. 1, Jan. 20, 2023)",
+       "year": 2023,
+       "outcome": "Trial court granted summary judgment for the landlord, finding $520,361.29 in unpaid rent owed as of October 2021; the Court of Appeal affirmed, holding that force majeure, impossibility, impracticability, and frustration-of-purpose defenses did not excuse the tenant's rent obligation because payment of rent (not operation of the gym) was the relevant contractual performance.",
+       "dollarAmount": 520361,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ca-court-of-appeal/2181216.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CPUS Anson Building 8A, LP v. Tradewinds Holding Company, Inc.",
+       "citation": "Court of Appeals of Indiana (2026) (exact docket number not independently confirmed)",
+       "year": 2026,
+       "outcome": "After a damages hearing, the trial court awarded Anson $3,559,407.17 plus post-judgment interest, attorney fees, and costs. The Court of Appeals affirmed the finding of breach but reversed and remanded the damages calculation, holding the trial court improperly accrued interest and late fees on the full unpaid balance before subtracting the replacement tenant's rent, instead of crediting the mitigation offset starting when the new tenant's rent obligation began (February 2024).",
+       "dollarAmount": 3559407,
+       "sourceUrl": "https://www.mpamag.com/us/mortgage-industry/industry-trends/indiana-court-dismantles-35m-damages-award-in-commercial-lease-dispute/573141",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Sylva Shops Limited Partnership v. Hibbard",
+       "citation": "No. COA04-1485 (N.C. Ct. App. Jan. 17, 2006) (unpublished)",
+       "year": 2006,
+       "outcome": "At trial, actual damages were calculated at $35,511.70, but the jury applied a mitigation offset of $22,401.70, awarding the landlord only $13,110.00. On appeal, the North Carolina Court of Appeals held the lease's clause relieving the landlord of any duty to mitigate was enforceable and not against public policy, vacating the reduced verdict and remanding for entry of judgment on the full $35,511.70 in actual damages without any mitigation offset.",
+       "dollarAmount": 35511,
+       "sourceUrl": "https://caselaw.findlaw.com/court/nc-court-of-appeals/1431214.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 91883.3,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 75564.53,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-06-13",
+  "description": "After a bench trial the court rejected the tenant's offsets and entered judgment for the landlord for $75,564.53 of the roughly $92,000 sought.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 75564.53,
+  "finalNote": "The Court of Appeal affirmed the judgment in full and awarded the landlord its costs on appeal."
+ },
+ "source": {
+  "caseName": "MGP IX Properties, LLC v. Towfix (Towfik)",
+  "court": "California Court of Appeal, Fourth District, Division Two (unpublished), on appeal from the Riverside County Superior Court",
+  "docket": "E079918 (Super. Ct. No. CVSW2001012)",
+  "decided": "2024-06-13",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/E079918.PDF",
+  "excerptNote": "Copied whole sentences from the Introduction and the Factual and Procedural Background in original order. Removed the Introduction's result sentence, the sentences on the court's tentative ruling, the damages finding, the judgment and the appeal, and all of the Discussion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

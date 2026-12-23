@@ -146,12 +146,17 @@ How they were found and checked, at no API cost:
 The thin categories are still thin: few zoning, environmental and REIT
 securities opinions state a dollar result at trial and a final figure on appeal.
 
-### First result on the 173 (2026-12-22, no-API run)
+### Results on the 173 (no-API runs, 2026-12-22 and 2026-12-23)
 
-Version 4.4.2 on all 173 cases, run 1: 73 of 109 ultimate outcomes inside the
-range (first 98 cases 52 of 69; the 75 added cases 21 of 40). 10 cases could
-not be sorted into a category and 5 were stopped by the side check. The second
-run covers the first 98 cases only so far; the 75 added cases get theirs next.
+Version 4.4.2 on all 173 cases, run twice independently.
+Run 1: 73 of 109 ultimate outcomes inside the range (first 98 cases 52 of 69;
+the 75 added cases 21 of 40); 10 cases could not be sorted into a category and
+5 were stopped by the side check.
+Run 2: 80 of 109 (first 98 cases 52 of 67; the 75 added cases 28 of 42); 13
+could not be sorted (9 the same cases as run 1) and 5 were stopped by the side
+check (4 the same).
+Between the two runs, of 112 cases priced both times, 65 best guesses were
+within 5% of each other and 101 hit-or-miss verdicts were the same.
 The runner re-runs old cases whose saved result was an error, so after any
 runner call restore those files with `git checkout --` before committing.
 

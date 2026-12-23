@@ -1,0 +1,221 @@
+{
+ "id": "mtr-builders-v-jahan-realty-management-2016",
+ "ranAt": "2026-12-23T14:58:31+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Contractor / Design Professional",
+  "damagesRange": [
+   0,
+   59224.18
+  ],
+  "bestGuessValue": 39976.321500000005,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The contractor has a better-than-even claim to the $59,224.18 final draw, supported by the later certificate of completion, owner occupancy and the owner's own obstruction of the inspector approval, but the defects expert dispute makes it genuinely contested. Net position described is the contractor's; the owner's counterclaim has no stated figure.",
+  "issues": [
+   {
+    "label": "Contractor's breach of contract claim for final draw",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     59224.18
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 59224.18,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Draw 5 final payment",
+      "value": 59224.18,
+      "disputed": true,
+      "quote": "requested payment for the work it had performed in the amount of $59,224.18",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2011-06-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Owner's counterclaim and defects offset",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Owner's conditions-precedent defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Prompt Pay Act claim",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2011-06-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unjust enrichment (alternative)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "AZ",
+   "ratePct": 10,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "A.R.S. \u00a7 44-1201(A)(2) (10% a year on any loan, indebtedness or other obligation unless a different rate is contracted for in writing), (D)(1) (no prejudgment interest on unliquidated damages), (F) (prejudgment interest, if awarded, at the rate in subsection A or B)",
+   "url": "https://www.azleg.gov/ars/44/01201.htm",
+   "valuationDate": "2026-12-23",
+   "filedDate": null,
+   "range": [
+    0,
+    92164
+   ],
+   "best": 62211,
+   "issues": [
+    {
+     "label": "Contractor's breach of contract claim for final draw",
+     "claimant": "represented",
+     "from": "2011-06-01",
+     "years": 15.56,
+     "interestBest": 62211
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 52129.18,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-04-12",
+  "description": "Jury found the owner breached the construction contract and awarded the contractor $52,129.18 against a $59,224.18 demand, and rejected the owner's counterclaim.",
+  "attorneysFeesAtTrial": 105000,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 52129.18,
+  "finalNote": "The Court of Appeals affirmed the verdict, the fee award and the summary judgment against the contractor on its Prompt Pay Act claim."
+ },
+ "source": {
+  "caseName": "MTR Builders, Inc. v. Jahan Realty Management Corporation",
+  "court": "Arizona Court of Appeals, Division One, on appeal from the Maricopa County Superior Court",
+  "docket": "1 CA-CV 14-0650",
+  "decided": "2016-04-12",
+  "url": "https://www.azcourts.gov/Portals/0/OpinionFiles/Div1/2016/1%20CA-CV%2014-0650.pdf",
+  "excerptNote": "Copied paragraphs 2-10 and 12 and the second and third sentences of paragraph 13 of the Facts and Procedural Background, omitting footnote markers and footnotes; removed the opening summary, the rulings on summary judgment and the Rule 50 motion, the instruction ruling, the jury verdict and judgment, and all discussion and conclusion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

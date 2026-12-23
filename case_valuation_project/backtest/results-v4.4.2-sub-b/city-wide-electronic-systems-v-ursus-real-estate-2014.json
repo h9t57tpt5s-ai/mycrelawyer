@@ -1,0 +1,28 @@
+{
+ "id": "city-wide-electronic-systems-v-ursus-real-estate-2014",
+ "ranAt": "2026-12-23T14:58:10+00:00",
+ "status": 409,
+ "prediction": null,
+ "error": {
+  "error": "valued as 'Borrower / Guarantor', but the client is the 'Contractor / Design Professional'; fix userSide"
+ },
+ "outcome": {
+  "amount": 246023.26,
+  "amountIsTheRequestedAmount": false,
+  "date": "2012-02-07",
+  "description": "After a bench trial the subcontractor won foreclosure of its two mechanics' liens against the lender's subsidiary in the total amount of $246,023.26, with priority over the construction deed of trust.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 246023.26,
+  "finalNote": "The Court of Appeal affirmed the judgment, holding the lender's subsidiary did not prove the 90-day limitations bar."
+ },
+ "source": {
+  "caseName": "City-Wide Electronic Systems, Inc. v. Ursus Real Estate, Inc.",
+  "court": "California Court of Appeal, Fourth Appellate District, Division One (unpublished), appeal from the Riverside County Superior Court, Nos. RIC490984, RIC496163",
+  "docket": "D065612",
+  "decided": "2014-07-23",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/D065612.PDF",
+  "excerptNote": "Copied the factual sentences from the Factual and Procedural Background in original order. Left out footnotes and sentences carrying footnote markers, the ruling on the demurrer, the statement of decision, the judgment and costs, and all of the Discussion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

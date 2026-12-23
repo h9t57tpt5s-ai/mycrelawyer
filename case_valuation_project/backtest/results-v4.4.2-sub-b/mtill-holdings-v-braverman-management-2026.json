@@ -1,0 +1,191 @@
+{
+ "id": "mtill-holdings-v-braverman-management-2026",
+ "ranAt": "2026-12-23T14:57:52+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   472745.52
+  ],
+  "bestGuessValue": 458563.1544,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "MTill should prevail on liability, since the breach is undisputed, and recover most of its claim after credits for re-letting proceeds and the security deposits, with some trimming of CAM, fees and commissions likely. The figures describe MTill's net recovery and cannot exceed the roughly $472,745.52 it seeks.",
+  "issues": [
+   {
+    "label": "Unpaid base rent and CAM through re-letting",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     0,
+     472745.52
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 472745.52,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Total sought by MTill (rent, CAM, late fees and commissions, less deposits)",
+      "value": 472745.52,
+      "disputed": true,
+      "quote": "seeks roughly $472,745.52 in total",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2022-10-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Re-letting commissions and landlord costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Late fees and attorney's fees",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Braverman's re-letting offset",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Security deposits",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "security_deposit",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 472745.52,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 153418.11,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-06-25",
+  "description": "After a bench trial the sublessor recovered $153,418.11 in damages (unpaid rent and CAM, late fees and re-letting commissions, net of security deposits) against the roughly $472,745.52 it sought, plus attorney's fees.",
+  "attorneysFeesAtTrial": 37498.53,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 153418.11,
+  "finalNote": "The Texas Court of Appeals affirmed the judgment in full, overruling all five of the subtenant's issues."
+ },
+ "source": {
+  "caseName": "Braverman Management, Inc. v. MTill Holdings, LLC",
+  "court": "Texas Court of Appeals, Ninth District (Beaumont), on appeal from the 284th District Court, Montgomery County",
+  "docket": "09-24-00301-CV",
+  "decided": "2026-06-25",
+  "url": "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=963b1264-e974-41e3-8084-e9a93c58cf59&coa=coa09&DT=Opinion&MediaID=f519046f-888f-4768-95b0-60ccd3528005",
+  "excerptNote": "Copied the Background section from the Prime Lease through the filing of suit and the bench-trial date, with page numbers removed; removed the opening summary, the sentences giving MTill's damages breakdown and attorney fees and the trial court's judgment, and everything from the appellate issues onward."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

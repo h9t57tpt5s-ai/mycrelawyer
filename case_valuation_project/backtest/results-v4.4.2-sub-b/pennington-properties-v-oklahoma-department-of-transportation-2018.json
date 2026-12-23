@@ -1,0 +1,130 @@
+{
+ "id": "pennington-properties-v-oklahoma-department-of-transportation-2018",
+ "ranAt": "2026-12-23T14:58:46+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   5580,
+   161700
+  ],
+  "bestGuessValue": 56595,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "A jury verdict between the two appraisals, $18,600.00 and $161,700.00, is most likely. The State's revised driveway plan and engineering testimony weaken the access and remainder damages, and the owners also face a possible refund of the excess of the withdrawn $342,000.00 over any verdict. Figures describe the owners' net just-compensation recovery.",
+  "issues": [
+   {
+    "label": "Just compensation for taking and damage to remainder",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     18600,
+     161700
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 161700,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Owners' appraiser Hoyt: taking and damage to remainder",
+      "value": 161700,
+      "disputed": true,
+      "quote": "in the sum of $161,700.00",
+      "computed": null
+     },
+     {
+      "label": "State's appraiser Grace: total damage",
+      "value": 18600,
+      "disputed": true,
+      "quote": "in the sum of $18,600.00",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "State's revised-plan defense to access impairment",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 55600,
+  "amountIsTheRequestedAmount": false,
+  "date": "2018-04-12",
+  "description": "Jury fixed the owners' just compensation at $55,600, between the owners' appraiser's $161,700 and the State's appraiser's $18,600; the trial court ordered the owners to repay the $286,400 excess of the $342,000 commissioners' deposit they had withdrawn.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 55600,
+  "finalNote": "The Court of Civil Appeals affirmed the judgment on the jury's verdict, finding no abuse of discretion in the excluded evidence, the refused instruction or the refused rebuttal testimony."
+ },
+ "source": {
+  "caseName": "State ex rel. Department of Transportation v. Pennington",
+  "court": "Court of Civil Appeals of Oklahoma, Division I, on appeal from the District Court of Pontotoc County",
+  "docket": "115103 (2018 OK CIV APP 39, 417 P.3d 1274)",
+  "decided": "2018-04-12",
+  "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=482043",
+  "excerptNote": "Copied paragraphs 2-3 in full, the first two sentences of paragraph 4, the first sentence of paragraph 6 and the second, and all of paragraph 7. Removed the opening summary of the appeal, the evidentiary rulings and the verdict and judgment sentences, and all analysis and holdings."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

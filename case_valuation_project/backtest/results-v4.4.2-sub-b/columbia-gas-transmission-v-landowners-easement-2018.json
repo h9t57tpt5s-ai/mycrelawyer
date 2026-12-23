@@ -1,0 +1,129 @@
+{
+ "id": "columbia-gas-transmission-v-landowners-easement-2018",
+ "ranAt": "2026-12-23T14:58:49+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   29450,
+   31000
+  ],
+  "bestGuessValue": 30070,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The Landowners are likely to recover at least something close to Columbia's $31,000 loss figure, and the jury could go higher if it credits development value and road-crossing restrictions. The Landowners' own valuation lacks a before-taking value and rests on development they do not plan, so the high end is uncertain and cannot be priced from this record.",
+  "issues": [
+   {
+    "label": "Just compensation for the permanent and temporary easements",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     31000,
+     31000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 31000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Columbia's experts' loss in value",
+      "value": 31000,
+      "disputed": false,
+      "quote": "the easement decreased its value by $31,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Speculative development value and road-crossing restriction",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 47000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2018-08-09",
+  "description": "A jury awarded the landowners $47,000 in just compensation, consisting of $23,000 for diminution in fair market value and $24,000 for the cost of replacing and replanting removed trees.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 47000,
+  "finalNote": "The Third Circuit affirmed, upholding the exclusion of speculative subdivision-profit testimony and the admission of Columbia's evidence of its practice of allowing crossings.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "The judgment was subsequently amended to include interest, for a total final judgment of $48,622.47."
+  }
+ },
+ "source": {
+  "caseName": "Columbia Gas Transmission, LLC v. An Easement to Construct Operate and Maintain a 20 Inch Gas Transmission Pipeline Across Properties in Washington County, Pennsylvania (appellants Nernberg, Sovchen and Kubacka)",
+  "court": "United States Court of Appeals for the Third Circuit (not precedential), appeal from the U.S. District Court for the Western District of Pennsylvania, No. 2:16-cv-01243",
+  "docket": "17-2096 & 17-3312",
+  "decided": "2018-08-09",
+  "url": "https://www2.ca3.uscourts.gov/opinarch/172096np.pdf",
+  "excerptNote": "Copied factual sentences from Part I in original order, leaving out the opening paragraph that states the verdict, the footnotes, the evidentiary rulings of the District Court, the jury verdict and all of Part II."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

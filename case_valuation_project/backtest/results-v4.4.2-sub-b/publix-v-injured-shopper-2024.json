@@ -1,0 +1,130 @@
+{
+ "id": "publix-v-injured-shopper-2024",
+ "ranAt": "2026-12-23T14:56:25+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The claimant's injuries and treatment, the medical bills to date and estimated future care, any lost wages and time out of work, any amount demanded in the complaint or a demand letter, and any evidence of how the fault would be split between the store and the customer who dropped the yogurt.",
+  "likelyOutcome": "The claimant's direct claim turns on whether two minutes plus an employee nearby with his back turned is enough for constructive knowledge. That is close to a toss-up, with a real risk of a directed verdict for the store. The non-delegable duty theory is unlikely to succeed, and the Fabre defense would reduce any recovery, but no dollar range can be given from this record.",
+  "issues": [
+   {
+    "label": "Store's own negligence: notice of the spill",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Joint and several liability through non-delegable duty",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Store's Fabre defense and no-notice defense",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 241460,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-06-20",
+  "description": "A jury found the supermarket 40% at fault and the other customer 60% at fault and set total compensatory damages at $241,460; the trial court then held the supermarket jointly and severally liable and entered judgment for the injured shopper.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The appeals court reversed the judgment and costs judgment and directed entry of judgment for the supermarket, so the injured shopper recovers nothing."
+ },
+ "source": {
+  "caseName": "Publix Super Markets, Inc. v. Joseph Safonte",
+  "court": "Florida Fourth District Court of Appeal, on appeal from the Circuit Court for the Seventeenth Judicial Circuit, Broward County",
+  "docket": "4D2023-0216 and 4D2023-0815",
+  "decided": "2024-06-20",
+  "url": "https://4dca.flcourts.gov/pre_opinion_content_download/2436210",
+  "excerptNote": "Copied whole sentences from the Background section (the spill, the fall, the lawsuit, the Fabre defense, the directed-verdict motion and the joint-and-several motion). Removed the opening summary, the jury's findings and damages, the trial court's rulings and judgments, footnotes, and all analysis, holdings and the disposition."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

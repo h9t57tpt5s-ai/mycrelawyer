@@ -1,0 +1,135 @@
+{
+ "id": "injured-truck-driver-v-adm-milling-2021",
+ "ranAt": "2026-12-23T14:56:34+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical bills incurred so far (MRI, the January and February 2016 cortisone injections, other treatment), the cost of projected future care for the permanent L4-5 and L5-S1 injuries, any amount demanded in the complaint or in a settlement demand, and any verdict or offer figures you have. Also helpful: Dr. Gornet's permanency opinion in writing and plaintiff's life expectancy, so non-economic damages can be anchored to something stated.",
+  "likelyOutcome": "Plaintiff has a better-than-even chance of establishing that defendants breached a duty to provide a reasonably safe exit given their knowledge of the open trench and slippery wheat midds, but his own admitted familiarity with the trench and slippery boots makes a meaningful comparative-fault reduction likely. No dollar value can be given because the materials state no damages figure.",
+  "issues": [
+   {
+    "label": "Negligent failure to provide safe ingress/egress at the scale",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2015-04-08",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Comparative negligence defense",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Non-economic damages for permanent back injury",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "slip_and_fall_hazardous_condition",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 450000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2021-03-19",
+  "description": "Jury found for the injured driver, found no comparative negligence, and awarded $300,000 for past and future pain and suffering and $150,000 for past and future loss of normal life ($450,000 total).",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 450000,
+  "finalNote": "The appellate court affirmed the judgment, finding the verdicts not legally inconsistent, the no-comparative-fault finding not against the manifest weight of the evidence, and the award not excessive."
+ },
+ "source": {
+  "caseName": "Main v. ADM Milling Co.",
+  "court": "Appellate Court of Illinois, Fourth District, on appeal from the Circuit Court of Macon County (No. 16L129)",
+  "docket": "4-20-0313",
+  "decided": "2021-03-19",
+  "url": "https://www.illinoiscourts.gov/resources/5f3d7382-7986-4505-9390-871592922e64/file",
+  "excerptNote": "Selected whole sentences from the Background section (paragraphs 4-8, 10, 12, 15-19, 21-22, 26-29, 31), in original order. Removed the opening held/summary paragraphs, the jury verdict and posttrial motion paragraphs (33-34), and all analysis; also omitted some testimony sentences for length."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

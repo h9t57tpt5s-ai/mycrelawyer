@@ -1,0 +1,182 @@
+{
+ "id": "injured-tenant-principal-v-mcclymonds-building-enterprises-2019",
+ "ranAt": "2026-12-23T14:58:58+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The medical expenses incurred and expected for the leg and back injuries, any lost income or lost earning capacity (including time away from reopening the sports bar), and any dollar demand made in the complaint.",
+  "likelyOutcome": "The negligence claim is more likely than not to survive summary judgment because the landlord created the hazard and the tenant had no notice, though the indemnity clause is a genuine risk. No number can be given because the materials state no dollar figure.",
+  "issues": [
+   {
+    "label": "Negligent maintenance of staircase without handrail",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "negligent_maintenance_structural_failure",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2013-08-19",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to warn of the changed staircase",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2013-08-19",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord defense: open and obvious / caveat emptor / no duty",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord defense: lease indemnification and hold-harmless (Section 14)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Landlord defense: comparative fault of the tenant",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 212700,
+  "amountIsTheRequestedAmount": false,
+  "date": "2019-07-08",
+  "description": "Jury found for the injured tenant principal against the landlord, finding total compensatory damages of $212,700 (stated without regard to the plaintiff's negligence) and allocating 71% of fault to the landlord and 29% to the plaintiff; the jury was not instructed to reduce the amount by that percentage.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 212700,
+  "finalNote": "The appellate court affirmed the judgment, rejecting the open-and-obvious, lease indemnity, evidentiary and manifest-weight arguments and holding the landlord waived its comparative-fault reduction argument by not objecting before the jury was discharged."
+ },
+ "source": {
+  "caseName": "Rashid v. McClymonds Bldg. Ents., Ltd.",
+  "court": "Ohio Court of Appeals, Fifth Appellate District (Stark County), on appeal from the Stark County Court of Common Pleas (No. 2017CV01096)",
+  "docket": "2018CA00104 and 2018CA00139",
+  "decided": "2019-07-08",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/5/2019/2019-Ohio-2817.pdf",
+  "excerptNote": "Whole sentences from the Statement of the Facts and Case (paragraphs 2-4 and the summary-judgment motion sentences of paragraph 5) and the lease indemnification clause quoted in paragraph 14. Removed the footnoted complaint sentence, the trial court's summary-judgment and licensee/waiver rulings, the assignments of error, the jury interrogatory answers and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

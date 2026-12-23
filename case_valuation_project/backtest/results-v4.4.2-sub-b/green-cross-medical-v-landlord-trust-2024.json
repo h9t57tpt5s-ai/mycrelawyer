@@ -1,0 +1,232 @@
+{
+ "id": "green-cross-medical-v-landlord-trust-2024",
+ "ranAt": "2026-12-23T14:56:49+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   0,
+   0
+  ],
+  "bestGuessValue": 0,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The tenant is likely to establish breach and recover some damages, but the amount depends on whether the court accepts an ex-ante, lost-chance valuation over the trust's argument that the lottery result shows no loss. No dollar estimate can be given because the record states no lease rent, expert figure or other damages number.",
+  "issues": [
+   {
+    "label": "Breach of Lease and Lockout",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "wrongful_lockout",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Lost Expectancy and Lost Profits",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Trust's Illegality Defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Trust's Causation Defense (Lottery Ball Replacement)",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Mitigation: Redirected $150,000 Deposit",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "wrongful_lockout",
+     "label": "Wrongful Eviction / Unlawful Lockout",
+     "probability": [
+      0.3,
+      0.6
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "No damages amount entered -- probability shown reflects state self-help law and whether statutory process was followed.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Palm Beach Florida Hotel & Office Building Corp. v. Nantucket Enterprises, Inc.",
+       "citation": "211 So. 3d 42",
+       "year": 2016,
+       "outcome": "Directed verdict for the tenant on wrongful eviction affirmed on appeal; the appellate court held that Florida Statutes section 83.20 requires a landlord to recover possession only by court order, tenant surrender, or tenant abandonment, and a lease's private self-help clause cannot override that statutory requirement. The $8.8 million damages award was affirmed.",
+       "dollarAmount": 8800000,
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Berg v. Wiley",
+       "citation": "264 N.W.2d 145",
+       "year": 1978,
+       "outcome": "Minnesota Supreme Court affirmed judgment for the tenant, holding that a landlord may no longer use self-help/forcible re-entry against a tenant in possession, even a holdover tenant, and must use judicial process. This case abolished self-help eviction for commercial landlords in Minnesota.",
+       "dollarAmount": 34540,
+       "sourceUrl": "https://law.justia.com/cases/minnesota/supreme-court/1978/47317-1.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Rucker v. Wynn",
+       "citation": "212 Ga. App. 69",
+       "year": 1994,
+       "outcome": "Trial court's summary judgment for the landlord affirmed. The Georgia Court of Appeals held that where a commercial lease grants the landlord a right to reenter and retake possession without judicial process, the landlord may lawfully do so if it can be accomplished without a breach of the peace.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.hklaw.com/en/insights/publications/2022/09/can-a-commercial-landlord-engage-in-self-help-against-a-tenant",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Platinum City, LLC v. Boudreaux",
+       "citation": "81 So. 3d 780",
+       "year": 2011,
+       "outcome": "The Third Circuit held the landlord's self-help lockout was a wrongful eviction under Louisiana law (which requires judicial process, absent abandonment), but found the tenant failed to prove its claimed lost-equipment and lost-profits damages. The court also reduced the landlord's attorney-fee award from $12,725 to $1,750 because most fees stemmed from defending the improper eviction rather than collecting rent.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.steeglaw.com/louisiana-getting-court-order-evict-tenant-essential/",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 3565000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-10-08",
+  "description": "After a two-day bench trial on damages, the superior court awarded the tenant $3,565,000 in lost-expectancy and lost-profit damages against the landlord trust, plus attorneys' fees, expert fees and accruing interest.",
+  "attorneysFeesAtTrial": 95024.87,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 3565000,
+  "finalNote": "The Arizona Court of Appeals affirmed the judgment in full and granted the tenant its taxable costs and attorneys' fees on appeal.",
+  "interest": {
+   "status": "awarded-not-stated",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "The court later entered judgment under Rule 54(c), Ariz. R. Civ. P., in favor of Green Cross and against the Trust, awarding the above damages, $95,024.87 in attorneys\u2019 fees, and $49,866.25 in expert witness fees, along with accruing interest."
+  }
+ },
+ "source": {
+  "caseName": "Green Cross Medical, Inc. v. Mangisi, Trustee of the John V. Gally Family Protective Trust",
+  "court": "Arizona Court of Appeals, Division One, on appeal from the Navajo County Superior Court",
+  "docket": "1 CA-CV 23-0692",
+  "decided": "2024-10-08",
+  "url": "https://www.azcourts.gov/Portals/0/OpinionFiles/Div1/2024/1%20CA-CV%2023-0692%20Green%20Cross.pdf",
+  "excerptNote": "Copied sentences from the Facts and Procedural History section only (paragraphs 2-3, part of 4, 5-6, part of 8, part of 10, part of 11, and 12). Removed the footnotes, the opening summary, the injunction rulings, the summary-judgment rulings, the prior appeals' holdings, the denial of the Trust's motions, and the award and judgment paragraph."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

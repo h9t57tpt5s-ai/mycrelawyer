@@ -1,0 +1,156 @@
+{
+ "id": "august-ventures-v-gedney-foods-2024",
+ "ranAt": "2026-12-23T14:59:56+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The monthly base rent (and any escalations) under the lease as amended in 2010, the date through which rent has been claimed or the lease expiration date (the description says only 'into 2023'), the amount of rent Gedney paid or owes from September 2019, any security deposit or guaranty, any reletting income or reletting date, and whether the lease has an attorney-fee clause and what fees have been incurred.",
+  "likelyOutcome": "The landlord very likely wins liability: the Premises were not taken, the Pond Parcel risk was contractually assigned to Gedney, and Gedney chose to leave. No dollar estimate is possible because the materials state no rent or damages figure.",
+  "issues": [
+   {
+    "label": "Unpaid rent after September 2019",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-09-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Clause 8.1 government-taking termination",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Impossibility and frustration of purpose",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Pond Parcel indemnity and attorney fees",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 1459952.3,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-03-18",
+  "description": "Landlord won summary judgment for breach of the sale-leaseback lease, with damages of $1,459,952.30; the tenant's taking, impossibility and frustration defenses were rejected.",
+  "attorneysFeesAtTrial": 271456.3,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 1459952.3,
+  "finalNote": "The Minnesota Court of Appeals affirmed, holding the lease's definition of the Premises excluded the tenant's separately owned pond parcel and rejecting the impossibility and frustration defenses."
+ },
+ "source": {
+  "caseName": "August Ventures, LLC, et al. v. Gedney Foods Company",
+  "court": "Court of Appeals of Minnesota (from Carver County District Court)",
+  "docket": "A23-0760",
+  "decided": "2024-03-18",
+  "url": "https://mn.gov/law-library-stat/archive/ctapun/2024/OPa230760-031824.pdf",
+  "excerptNote": "Copied the FACTS section (minus footnote 1); removed the sentences stating the district court's summary-judgment ruling, the damages and fee awards, and 'Gedney appeals'; omitted the introduction and all Decision/analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

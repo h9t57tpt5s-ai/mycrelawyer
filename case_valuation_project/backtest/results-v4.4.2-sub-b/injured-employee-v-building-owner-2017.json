@@ -1,0 +1,130 @@
+{
+ "id": "injured-employee-v-building-owner-2017",
+ "ranAt": "2026-12-23T14:58:40+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Smith's medical expenses to date and projected future treatment costs, any lost wages or lost earning capacity, the amount of any damages she demanded in the complaint or at trial, and the treating physicians' opinion on how much of her respiratory condition is attributable to the mold versus her pre-existing asthma.",
+  "likelyOutcome": "Liability against the landlord looks more likely than not on duty and breach, but causation of the aggravation of pre-existing asthma is a genuine toss-up. No dollar figure appears anywhere in the materials, so no value can be given until damages inputs are supplied.",
+  "issues": [
+   {
+    "label": "Negligent construction/maintenance of building (mold, water intrusion, HVAC)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "negligent_maintenance_structural_failure",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to warn of dangerous mold condition",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: no duty for build-out and no causation (pre-existing asthma)",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "negligent_maintenance_structural_failure",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 75000,
+  "amountIsTheRequestedAmount": false,
+  "date": "2017-06-27",
+  "description": "After a first jury verdict was remitted and the injured employee demanded a damages-only retrial, the second jury's award produced a judgment of $75,000 against the building owner.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 75000,
+  "finalNote": "The Third Circuit affirmed the denial of judgment as a matter of law, the earlier remittitur, and the judgment after the damages-only retrial."
+ },
+ "source": {
+  "caseName": "Lorraine Smith v. Sidney Katz; Alfred Marshall",
+  "court": "United States Court of Appeals for the Third Circuit (on appeal from the District Court of the Virgin Islands)",
+  "docket": "15-1086, 15-1127",
+  "decided": "2017-06-27",
+  "url": "https://www2.ca3.uscourts.gov/opinarch/151086np.pdf",
+  "excerptNote": "Copied whole sentences from Part I (facts and procedural background) in original order, leaving out footnote-marked sentences, standalone record citations, the opening summary, the verdicts, remittitur, retrial award and judgment, and all of Parts II-V (analysis and holdings)."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

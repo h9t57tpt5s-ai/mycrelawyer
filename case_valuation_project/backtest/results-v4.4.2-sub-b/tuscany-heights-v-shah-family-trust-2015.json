@@ -1,0 +1,35 @@
+{
+ "id": "tuscany-heights-v-shah-family-trust-2015",
+ "ranAt": "2026-12-23T14:58:19+00:00",
+ "status": 400,
+ "prediction": null,
+ "error": {
+  "error": "unrecognized-category",
+  "message": "We couldn't confidently tell what kind of commercial real estate dispute this is \u2014 try adding a bit more detail, like the type of dispute (e.g. lease, injury on the property, construction defect, foreclosure) and who the parties are."
+ },
+ "outcome": {
+  "amount": 858506.24,
+  "amountIsTheRequestedAmount": false,
+  "date": "2015-05-26",
+  "description": "Jury found for the developer members and LLC on breach of contract and negligent misrepresentation and awarded $858,506.24 against the investor and his family trust.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 858506.24,
+  "finalNote": "The appellate court affirmed the jury verdict on the legal claims, and reversed and remanded the larger equitable indemnity award and the attorney fee award for a new statement of decision.",
+  "interest": {
+   "status": "denied",
+   "prejudgment": null,
+   "inAmount": false,
+   "quote": "The court denied plaintiffs\u2019 request for prejudgment interest."
+  }
+ },
+ "source": {
+  "caseName": "Oliphant v. Shah (Cross-complainants and Appellants v. Cross-defendant, Cross-complainant and Appellant)",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Three (from Riverside County Superior Court, No. INC080090)",
+  "docket": "G050693",
+  "decided": "2015-05-26",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/G050693.PDF",
+  "excerptNote": "Copied sentences from the Facts section only, in order. Omitted the opening summary, footnotes, sentences that cross a page break, the bifurcation, verdict, equitable ruling, fee and interest rulings, and all of the discussion and disposition."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

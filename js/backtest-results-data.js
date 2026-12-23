@@ -19015,16 +19015,33 @@ window.BACKTEST_RESULTS = {
     }
    },
    "consistency": {
-    "pairs": 85,
-    "sameDecline": 85,
-    "medianBestGuessDiff": 0.01820921917316834,
-    "bestGuessWithin5": 40,
-    "bestGuessWithin10": 44,
-    "bestGuessCompared": 73,
+    "pairs": 153,
+    "sameDecline": 151,
+    "medianBestGuessDiff": 0.0,
+    "bestGuessWithin5": 65,
+    "bestGuessWithin10": 73,
+    "bestGuessCompared": 112,
     "medianBoundDiff": 0.0,
-    "sameHitVerdict": 66,
-    "verdictsCompared": 73,
+    "sameHitVerdict": 101,
+    "verdictsCompared": 112,
     "cases": [
+     {
+      "id": "1046-munras-properties-v-kabod-coffee-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": -68750.0
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -68750.0
+      }
+     },
      {
       "id": "1215-superior-v-berger-2025",
       "bothPriced": true,
@@ -19072,6 +19089,40 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "3-tier-campus-pointe-v-richard-and-richard-construction-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "3939-williams-building-v-storage-tenant-2026",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
       "id": "5th-and-walnut-v-des-moines-2026",
       "bothPriced": true,
       "sameDecline": true,
@@ -19092,6 +19143,29 @@ window.BACKTEST_RESULTS = {
         19621222
        ],
        "bestGuess": 6591694.925
+      }
+     },
+     {
+      "id": "696-north-robertson-v-injured-patron-2016",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.18235021288349004,
+      "lowDiff": 0.9980281690140845,
+      "highDiff": 0.3658427768359061,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        2130000,
+        11207000
+       ],
+       "bestGuess": 3922449.9999999995
+      },
+      "repeat": {
+       "range": [
+        4200,
+        7107000
+       ],
+       "bestGuess": 4797225.0
       }
      },
      {
@@ -19118,6 +19192,52 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "9-star-construction-v-cafe-86-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.5501783109650769,
+      "lowDiff": 0.0,
+      "highDiff": 0.48089027318149374,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        -32248,
+        80000
+       ],
+       "bestGuess": 40899.25
+      },
+      "repeat": {
+       "range": [
+        -32248,
+        154110
+       ],
+       "bestGuess": 90923.25025000001
+      }
+     },
+     {
+      "id": "albi-holdings-v-ohio-department-of-transportation-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        0,
+        212990
+       ],
+       "bestGuess": 69221.75
+      },
+      "repeat": {
+       "range": [
+        53247,
+        212990
+       ],
+       "bestGuess": 69221.75
+      }
+     },
+     {
       "id": "asarco-v-atlantic-richfield-2020",
       "bothPriced": true,
       "sameDecline": true,
@@ -19138,6 +19258,69 @@ window.BACKTEST_RESULTS = {
         45674000
        ],
        "bestGuess": 30829950.000000004
+      }
+     },
+     {
+      "id": "august-ventures-v-gedney-foods-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "bank-of-america-v-ddl-llc-2012",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.48148148148148157,
+      "lowDiff": 0.5,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        15097500,
+        144263190
+       ],
+       "bestGuess": 50492116.41599999
+      },
+      "repeat": {
+       "range": [
+        30195000,
+        144263190
+       ],
+       "bestGuess": 97377653.088
+      }
+     },
+     {
+      "id": "bitters-jsel-v-aa-pollo-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.07967914438502688,
+      "lowDiff": 0.15789592402950398,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        37333,
+        128334
+       ],
+       "bestGuess": 109083.36450000001
+      },
+      "repeat": {
+       "range": [
+        44333,
+        128334
+       ],
+       "bestGuess": 100391.69535
       }
      },
      {
@@ -19325,6 +19508,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "cbs-mn-properties-v-county-of-hennepin-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.298981075332961,
+      "lowDiff": 1.0,
+      "highDiff": 0.2989816213631275,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        41263,
+        387000
+       ],
+       "bestGuess": 125775.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        552054
+       ],
+       "bestGuess": 179417.41025000002
+      }
+     },
+     {
       "id": "cle-venture-fund-v-coventry-2025",
       "bothPriced": true,
       "sameDecline": true,
@@ -19348,6 +19554,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "columbia-gas-transmission-v-landowners-easement-2018",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        29450,
+        31000
+       ],
+       "bestGuess": 30070.0
+      },
+      "repeat": {
+       "range": [
+        29450,
+        31000
+       ],
+       "bestGuess": 30070.0
+      }
+     },
+     {
       "id": "cumberland-lakefront-blackwing-2025",
       "bothPriced": false,
       "sameDecline": true,
@@ -19362,6 +19591,23 @@ window.BACKTEST_RESULTS = {
       "repeat": {
        "range": null,
        "bestGuess": -27145.625
+      }
+     },
+     {
+      "id": "cummings-properties-v-innovation-pharmaceuticals-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
       }
      },
      {
@@ -19385,6 +19631,29 @@ window.BACKTEST_RESULTS = {
         725800
        ],
        "bestGuess": 489915.00000000006
+      }
+     },
+     {
+      "id": "dolly-investments-v-mmg-sioux-city-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.6091954022988506,
+      "lowDiff": 0.25,
+      "highDiff": 0.9230769230769231,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        22500,
+        28125
+       ],
+       "bestGuess": 23906.250000000004
+      },
+      "repeat": {
+       "range": [
+        16875,
+        365625
+       ],
+       "bestGuess": 61171.875
       }
      },
      {
@@ -19474,6 +19743,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "elqare-enterprises-v-red-whale-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        144000,
+        180000
+       ],
+       "bestGuess": 153000.00000000003
+      },
+      "repeat": {
+       "range": [
+        144000,
+        180000
+       ],
+       "bestGuess": 153000.00000000003
+      }
+     },
+     {
       "id": "empower-school-v-covenant-2026",
       "bothPriced": true,
       "sameDecline": true,
@@ -19540,6 +19832,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "family-investment-resources-v-city-of-ruston-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.007170868347338936,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        71400,
+        213000
+       ],
+       "bestGuess": 143775.0
+      },
+      "repeat": {
+       "range": [
+        70888,
+        213000
+       ],
+       "bestGuess": 143775.0
+      }
+     },
+     {
       "id": "franciscan-cvs-i69-2023",
       "bothPriced": true,
       "sameDecline": true,
@@ -19560,6 +19875,29 @@ window.BACKTEST_RESULTS = {
         7447400
        ],
        "bestGuess": 2450978.0
+      }
+     },
+     {
+      "id": "fremont-cutting-dies-v-trigo-quality-solutions-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        18000,
+        270000
+       ],
+       "bestGuess": 182250.0
+      },
+      "repeat": {
+       "range": [
+        18000,
+        270000
+       ],
+       "bestGuess": 182250.0
       }
      },
      {
@@ -19629,6 +19967,23 @@ window.BACKTEST_RESULTS = {
         61902
        ],
        "bestGuess": 41783.796
+      }
+     },
+     {
+      "id": "green-cross-medical-v-landlord-trust-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
       }
      },
      {
@@ -19724,6 +20079,26 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "hot-rods-v-northrop-grumman-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": [
+        0,
+        1847902
+       ],
+       "bestGuess": 646765.7
+      }
+     },
+     {
       "id": "howard-town-center-v-howard-university-2017",
       "bothPriced": true,
       "sameDecline": true,
@@ -19793,6 +20168,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "icon-psg-1-fl-v-jenkins-court-realty-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        16320000,
+        20400000
+       ],
+       "bestGuess": 17340000.0
+      },
+      "repeat": {
+       "range": [
+        16320000,
+        20400000
+       ],
+       "bestGuess": 17340000.0
+      }
+     },
+     {
       "id": "igcfco-iii-v-one-way-loans-2024",
       "bothPriced": true,
       "sameDecline": true,
@@ -19836,6 +20234,176 @@ window.BACKTEST_RESULTS = {
         270095
        ],
        "bestGuess": 98664.125
+      }
+     },
+     {
+      "id": "injured-customer-v-willimantic-partners-2026",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-employee-v-building-owner-2017",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-guest-v-marriott-international-2019",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-hotel-guest-v-aspyn-econo-lodge-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-shopper-v-wal-mart-stores-east-2026",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-tenant-principal-v-mcclymonds-building-enterprises-2019",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-truck-driver-v-adm-milling-2021",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-vendor-v-cherry-avenue-auction-2021",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "injured-visitor-v-mercy-hospital-joplin-2023",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "inland-products-v-ohio-department-of-transportation-2021",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
       }
      },
      {
@@ -19885,6 +20453,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "jack-in-the-box-v-injured-customer-2015",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        10945200,
+        19298000
+       ],
+       "bestGuess": 13026150.0
+      },
+      "repeat": {
+       "range": [
+        10945200,
+        19298000
+       ],
+       "bestGuess": 13026150.0
+      }
+     },
+     {
       "id": "jack-v-eldorado-casino-2019",
       "bothPriced": true,
       "sameDecline": true,
@@ -19908,6 +20499,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "jhs-family-limited-partnership-v-county-of-fresno-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        150000,
+        3150000
+       ],
+       "bestGuess": 1102500.0
+      },
+      "repeat": {
+       "range": [
+        150000,
+        3150000
+       ],
+       "bestGuess": 1102500.0
+      }
+     },
+     {
       "id": "jmr-construction-v-ear-2015",
       "bothPriced": true,
       "sameDecline": true,
@@ -19928,6 +20542,52 @@ window.BACKTEST_RESULTS = {
         347581
        ],
        "bestGuess": 215556.89349999998
+      }
+     },
+     {
+      "id": "joga-holdings-v-tt419-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        53288
+       ],
+       "bestGuess": 35969.0625
+      },
+      "repeat": {
+       "range": [
+        0,
+        53288
+       ],
+       "bestGuess": 35969.0625
+      }
+     },
+     {
+      "id": "johnson-properties-v-city-of-sioux-falls-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        31026,
+        405000
+       ],
+       "bestGuess": 273375.0
+      },
+      "repeat": {
+       "range": [
+        31026,
+        405000
+       ],
+       "bestGuess": 273375.0
       }
      },
      {
@@ -20011,6 +20671,52 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "landlord-v-la-hacienda-de-las-americas-2025",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.42943248829954234,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        872430
+       ],
+       "bestGuess": 194614.70325000002
+      },
+      "repeat": {
+       "range": [
+        9000,
+        872430
+       ],
+       "bestGuess": 341089.70325
+      }
+     },
+     {
+      "id": "landowner-v-city-of-middleton-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.7010631443298969,
+      "lowDiff": 0.3684210526315789,
+      "highDiff": 0.5704166666666667,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        293835,
+        720000
+       ],
+       "bestGuess": 698400.0
+      },
+      "repeat": {
+       "range": [
+        185580,
+        309300
+       ],
+       "bestGuess": 208777.5
+      }
+     },
+     {
       "id": "lbj-venture-v-kolaj-2025",
       "bothPriced": true,
       "sameDecline": true,
@@ -20054,6 +20760,29 @@ window.BACKTEST_RESULTS = {
         4930000
        ],
        "bestGuess": 1725500.0
+      }
+     },
+     {
+      "id": "lincoln-learning-solutions-v-county-of-beaver-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.4814814814814815,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        386667
+       ],
+       "bestGuess": 135333.3975
+      },
+      "repeat": {
+       "range": [
+        0,
+        386667
+       ],
+       "bestGuess": 261000.12375
       }
      },
      {
@@ -20172,6 +20901,46 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "medical-office-tenant-v-landlord-2023",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "mgp-ix-properties-v-cafe-tenant-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        6532,
+        91884
+       ],
+       "bestGuess": 63450.31775000001
+      },
+      "repeat": {
+       "range": [
+        6532,
+        91884
+       ],
+       "bestGuess": 63450.31775000001
+      }
+     },
+     {
       "id": "mhtc-v-boer-potted-steer-2016",
       "bothPriced": true,
       "sameDecline": true,
@@ -20195,6 +20964,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "moorefield-construction-v-cooley-construction-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -38288,
+        362241
+       ],
+       "bestGuess": 10821.591
+      },
+      "repeat": {
+       "range": [
+        -38288,
+        362241
+       ],
+       "bestGuess": 10821.591
+      }
+     },
+     {
       "id": "morale-v-state-texas-2018",
       "bothPriced": true,
       "sameDecline": true,
@@ -20215,6 +21007,52 @@ window.BACKTEST_RESULTS = {
         1262000
        ],
        "bestGuess": 1225058.5899999999
+      }
+     },
+     {
+      "id": "mtill-holdings-v-braverman-management-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        472746
+       ],
+       "bestGuess": 458563.1544
+      },
+      "repeat": {
+       "range": [
+        0,
+        472746
+       ],
+       "bestGuess": 458563.1544
+      }
+     },
+     {
+      "id": "mtr-builders-v-jahan-realty-management-2016",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        59225
+       ],
+       "bestGuess": 39976.321500000005
+      },
+      "repeat": {
+       "range": [
+        0,
+        59225
+       ],
+       "bestGuess": 39976.321500000005
       }
      },
      {
@@ -20264,6 +21102,40 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "norcor-cicero-associates-v-title-lenders-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "north-pacifica-llc-v-city-of-pacifica-2008",
+      "bothPriced": false,
+      "sameDecline": false,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
       "id": "odot-v-trade-winds-motor-hotel-2020",
       "bothPriced": true,
       "sameDecline": true,
@@ -20284,6 +21156,52 @@ window.BACKTEST_RESULTS = {
         1003000
        ],
        "bestGuess": 351050.0
+      }
+     },
+     {
+      "id": "palmyra-associates-v-commissioner-of-highways-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.07142857142857142,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        545000
+       ],
+       "bestGuess": 177125.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        545000
+       ],
+       "bestGuess": 190750.0
+      }
+     },
+     {
+      "id": "pennington-properties-v-oklahoma-department-of-transportation-2018",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        5580,
+        161700
+       ],
+       "bestGuess": 56595.0
+      },
+      "repeat": {
+       "range": [
+        5580,
+        161700
+       ],
+       "bestGuess": 56595.0
       }
      },
      {
@@ -20344,6 +21262,43 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "pnl-pomona-v-guarantors-2014",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "polycomp-trust-v-borrowers-2021",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": [
+        233473,
+        426980
+       ],
+       "bestGuess": 291190.0665
+      }
+     },
+     {
       "id": "preston-hollow-v-senior-care-living-vi-2024",
       "bothPriced": true,
       "sameDecline": true,
@@ -20364,6 +21319,75 @@ window.BACKTEST_RESULTS = {
         44675000
        ],
        "bestGuess": 30772433.080000002
+      }
+     },
+     {
+      "id": "property-buyer-v-california-pacific-bank-2014",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        313247,
+        3235770
+       ],
+       "bestGuess": 1045375.25
+      },
+      "repeat": {
+       "range": [
+        313247,
+        3235770
+       ],
+       "bestGuess": 1045375.25
+      }
+     },
+     {
+      "id": "property-buyers-v-seller-2023",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.03898584852199881,
+      "lowDiff": 0.14707162819438527,
+      "highDiff": 0.0486020483365851,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        854468,
+        4309448
+       ],
+       "bestGuess": 3626377.4000000004
+      },
+      "repeat": {
+       "range": [
+        728800,
+        4100000
+       ],
+       "bestGuess": 3485000.0000000005
+      }
+     },
+     {
+      "id": "property-owner-v-iowa-department-of-transportation-2019",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.3828961079954512,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        157934,
+        1430500
+       ],
+       "bestGuess": 356792.5
+      },
+      "repeat": {
+       "range": [
+        157934,
+        1430500
+       ],
+       "bestGuess": 578172.5
       }
      },
      {
@@ -20390,6 +21414,23 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "publix-v-injured-shopper-2024",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
       "id": "quantum-concrete-v-plaza-de-kaza-2023",
       "bothPriced": true,
       "sameDecline": true,
@@ -20410,6 +21451,121 @@ window.BACKTEST_RESULTS = {
         24180
        ],
        "bestGuess": 16321.06125
+      }
+     },
+     {
+      "id": "rcb-equities-3-v-borrower-2021",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.07142857142857142,
+      "lowDiff": 1.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        180000,
+        600000
+       ],
+       "bestGuess": 210000.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        600000
+       ],
+       "bestGuess": 195000.0
+      }
+     },
+     {
+      "id": "royal-oaks-landmark-v-royal-oak-cal-2022",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        876091,
+        922202
+       ],
+       "bestGuess": 894535.1639999999
+      },
+      "repeat": {
+       "range": [
+        876091,
+        922202
+       ],
+       "bestGuess": 894535.1639999999
+      }
+     },
+     {
+      "id": "s-and-s-engineering-and-construction-v-ashby-enterprises-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.037356321839080386,
+      "lowDiff": 0.0,
+      "highDiff": 0.030302536748238934,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        -33490,
+        238148
+       ],
+       "bestGuess": 62327.58750000001
+      },
+      "repeat": {
+       "range": [
+        -33490,
+        245590
+       ],
+       "bestGuess": 64746.270000000004
+      }
+     },
+     {
+      "id": "sabal-trail-transmission-v-landowner-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        19277,
+        24097
+       ],
+       "bestGuess": 20482.025
+      },
+      "repeat": {
+       "range": [
+        19277,
+        24097
+       ],
+       "bestGuess": 20482.025
+      }
+     },
+     {
+      "id": "sabal-trail-transmission-v-sunderman-groves-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        53960,
+        360000
+       ],
+       "bestGuess": 349200.0
+      },
+      "repeat": {
+       "range": [
+        53960,
+        360000
+       ],
+       "bestGuess": 349200.0
       }
      },
      {
@@ -20493,6 +21649,26 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "solo-trading-v-cubework-com-2024",
+      "bothPriced": false,
+      "sameDecline": false,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": [
+        -1405,
+        40000
+       ],
+       "bestGuess": 26429.4625
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -570.5375
+      }
+     },
+     {
       "id": "south-pacific-lumber-v-imperial-pacific-2023",
       "bothPriced": true,
       "sameDecline": true,
@@ -20562,6 +21738,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "stockbridge-600-west-jackson-v-industrious-national-management-2024",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.20588235294117657,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        0,
+        4284000
+       ],
+       "bestGuess": 2891700.0
+      },
+      "repeat": {
+       "range": [
+        0,
+        4284000
+       ],
+       "bestGuess": 3641400.0000000005
+      }
+     },
+     {
       "id": "tank-car-v-springfield-township-2023",
       "bothPriced": true,
       "sameDecline": true,
@@ -20608,6 +21807,23 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "trg-advisory-v-mg-realty-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": -23366.500000000004
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": -18555.75
+      }
+     },
+     {
       "id": "trout-v-shani-dev8-2025",
       "bothPriced": false,
       "sameDecline": true,
@@ -20642,6 +21858,46 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "union-city-indiana-properties-v-derr-enterprises-2025",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "united-states-v-landowner-2019",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        65013,
+        68435
+       ],
+       "bestGuess": 66381.95
+      },
+      "repeat": {
+       "range": [
+        65013,
+        68435
+       ],
+       "bestGuess": 66381.95
+      }
+     },
+     {
       "id": "universal-shopping-plaza-v-hong-2026",
       "bothPriced": true,
       "sameDecline": true,
@@ -20665,6 +21921,29 @@ window.BACKTEST_RESULTS = {
       }
      },
      {
+      "id": "us-bank-v-in-retail-fund-2020",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        18000000,
+        109500000
+       ],
+       "bestGuess": 47400000.0
+      },
+      "repeat": {
+       "range": [
+        18000000,
+        109500000
+       ],
+       "bestGuess": 47400000.0
+      }
+     },
+     {
       "id": "usbank-br-penn-realty-2025",
       "bothPriced": true,
       "sameDecline": true,
@@ -20685,6 +21964,89 @@ window.BACKTEST_RESULTS = {
         46290901
        ],
        "bestGuess": 31246357.668750003
+      }
+     },
+     {
+      "id": "uspa-city-center-v-tenant-law-firm-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        102237,
+        1563618
+       ],
+       "bestGuess": 1341989.3240000003
+      },
+      "repeat": {
+       "range": [
+        102237,
+        1563618
+       ],
+       "bestGuess": 1341989.3240000003
+      }
+     },
+     {
+      "id": "vfc-partners-26-v-cadlerocks-centennial-drive-2013",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": [
+        1171948,
+        1464935
+       ],
+       "bestGuess": 1245194.7500000002
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
+      }
+     },
+     {
+      "id": "w-c-investments-v-guarantor-2026",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0643285187810786,
+      "lowDiff": 0.07182468629256164,
+      "highDiff": 0.10215728586356357,
+      "sameVerdict": false,
+      "first": {
+       "range": [
+        137947,
+        145209
+       ],
+       "bestGuess": 140852.1286
+      },
+      "repeat": {
+       "range": [
+        128039,
+        161731
+       ],
+       "bestGuess": 131791.3198
+      }
+     },
+     {
+      "id": "walgreens-v-injured-customer-2026",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": null,
+       "bestGuess": null
       }
      },
      {
@@ -20731,6 +22093,26 @@ window.BACKTEST_RESULTS = {
         5596168
        ],
        "bestGuess": 1958658.7999999998
+      }
+     },
+     {
+      "id": "washington-federal-v-guarantors-2014",
+      "bothPriced": false,
+      "sameDecline": true,
+      "bestGuessDiff": null,
+      "lowDiff": null,
+      "highDiff": null,
+      "sameVerdict": null,
+      "first": {
+       "range": null,
+       "bestGuess": null
+      },
+      "repeat": {
+       "range": [
+        5586563,
+        12133225
+       ],
+       "bestGuess": 5949228.25
       }
      },
      {
@@ -20886,6 +22268,29 @@ window.BACKTEST_RESULTS = {
         69260
        ],
        "bestGuess": 41338.5
+      }
+     },
+     {
+      "id": "worth-township-v-landowners-2017",
+      "bothPriced": true,
+      "sameDecline": true,
+      "bestGuessDiff": 0.0,
+      "lowDiff": 0.0,
+      "highDiff": 0.0,
+      "sameVerdict": true,
+      "first": {
+       "range": [
+        222300,
+        360000
+       ],
+       "bestGuess": 349200.0
+      },
+      "repeat": {
+       "range": [
+        222300,
+        360000
+       ],
+       "bestGuess": 349200.0
       }
      },
      {

@@ -1,0 +1,304 @@
+{
+ "id": "3939-williams-building-v-storage-tenant-2026",
+ "ranAt": "2026-12-23T14:57:46+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   0,
+   0
+  ],
+  "bestGuessValue": 0,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord is likely to establish the unpaid-rent claim on the tenant's admission that it withheld rent, and the exculpatory clause should defeat the tenant's contract counterclaim. The gross-negligence counterclaim is the real risk because the clause carves out gross negligence, and it likely survives to a fact dispute. The record gives no rent figure or counterclaim damages, so no dollar range can be stated.",
+  "issues": [
+   {
+    "label": "Unpaid Rent (Four Months)",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Exculpatory Clause",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's Gross Negligence Counterclaim",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "property_damage",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Tenant's Breach of Contract Counterclaim (Broom-Clean Condition)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Prior Material Breach as Justification for Withholding Rent",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Fraudulent Inducement Defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Punitive Damages (Motion to Amend)",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": false,
+    "unpursuedFigures": []
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": [
+    {
+     "claimKey": "quiet_enjoyment_breach",
+     "label": "Breach of Quiet Enjoyment / Constructive Eviction",
+     "probability": [
+      0.4,
+      0.65
+     ],
+     "damagesRange": null,
+     "expectedValueRange": null,
+     "note": "Fact-intensive claim, informed by comparable cases rather than a formula -- see cited cases.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Tenants of Mint Urban Infinity Apartments v. Cardinal Group Management, Glendale Properties I & II",
+       "citation": "Jury verdict, U.S. District Court for the District of Colorado (Denver) (filed Oct. 22, 2021; verdict Mar. 2025)",
+       "year": 2025,
+       "outcome": "After an 8-day jury trial, tenants of the 561-unit Mint Urban Infinity complex won $13.5 million against property manager Cardinal Group Management (30% at fault) and owner entities Glendale Properties I and II (70% at fault, Mapletree Investments affiliates) for violating Colorado's warranty of habitability statute (chronic nonfunctional AC, elevators, pool, plumbing, pests, mold over ~4 years); damages included a 31.42% rent abatement for Oct. 22, 2018-June 28, 2022 plus $200/unit/month. Large-scale, multi-hundred-unit implied warranty of habitability jury verdict against an institutional owner/manager.",
+       "dollarAmount": 13500000,
+       "sourceUrl": "https://www.multifamilydive.com/news/denver-mint-urban-lawsuit-cardinal/744664/",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Genesco, Inc. v. Monumental Life Insurance Co. (aff'd sub nom. Jaffe-Spindler Co. v. Genesco, Inc.)",
+       "citation": "577 F. Supp. 72 (D.S.C. 1983), aff'd, 747 F.2d 253 (4th Cir. 1984)",
+       "year": 1983,
+       "outcome": "The most frequently cited federal landmark on commercial constructive eviction: the landlord's roughly 4.5-year failure to fix a leaking roof at a retail strip-center store (despite an express covenant to keep the building watertight) constituted constructive eviction. The tenant was awarded $120,309 in rent restitution for rent paid after the constructive-eviction date (a separate $449,115.57 waste award went to the mortgagee, not the tenant). The Fourth Circuit affirmed in full.",
+       "dollarAmount": 120309,
+       "sourceUrl": "https://law.justia.com/cases/federal/district-courts/FSupp/577/72/1497107/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "McKinney/Pearl Restaurant Partners, L.P. v. Metropolitan Life Insurance Co.",
+       "citation": "241 F. Supp. 3d 737 (N.D. Tex. 2017, decided Mar. 15, 2017)",
+       "year": 2017,
+       "outcome": "The court denied summary judgment on a restaurant tenant's breach of the express warranty of quiet enjoyment claim based on the landlord's multi-year failure to repair a structural defect, holding that a tenant asserting the claim affirmatively (rather than defensively against a rent claim) is not required to prove the traditional elements, including abandonment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7324716/mckinneypearl-restaurant-partners-lp-v-metropolitan-life-insurance-co/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Whole Foods Market Group, Inc. v. Wical Limited Partnership",
+       "citation": "288 F. Supp. 3d 176 (D.D.C. 2018, decided Jan. 23, 2018)",
+       "year": 2018,
+       "outcome": "The court denied the landlord's motion to dismiss quiet enjoyment and constructive eviction claims where the landlord's refusal to engage with or approve the tenant's renovation plans -- needed to obtain permits to reopen a Georgetown, D.C. store closed after a rodent infestation -- adequately alleged an interruption of the tenant's possession and enjoyment.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7328251/whole-foods-mkt-grp-inc-v-wical-ltd-pship/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Southern Motors, Inc. v. Virginia National Bank (aff'd sub nom. Mullins v. Southern Motors, Inc.)",
+       "citation": "73 B.R. 261 (W.D. Va. 1987), aff'd, 829 F.2d 1120 (4th Cir. 1987)",
+       "year": 1987,
+       "outcome": "Recurring sewage backups flooded an auto dealership's showroom, service area, and customer lounge because the landlord failed to repair the septic system as the lease required. The court held the tenant was constructively evicted and that its roughly one-year delay before vacating was reasonable given the recurring nature of the problem. The Fourth Circuit affirmed.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/2026280/southern-motors-inc-v-virginia-national-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Leeber Realty LLC v. Trustco Bank",
+       "citation": "316 F. Supp. 3d 594 (S.D.N.Y. 2018, decided June 4, 2018)",
+       "year": 2018,
+       "outcome": "The court granted summary judgment for the LANDLORD against the tenant's constructive-eviction defense over sewage and mold problems, holding the tenant failed to show the problems were caused by a wrongful act of the landlord within the scope of its express repair obligation, and separately failed to give the written notice the lease required. An instructive example of what defeats the doctrine, not just what supports it.",
+       "dollarAmount": null,
+       "sourceUrl": "https://www.courtlistener.com/opinion/7330689/leeber-realty-llc-v-trustco-bank/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "In re Print Harmony, LLC",
+       "citation": "567 B.R. 632 (Bankr. M.D. Fla. 2017, decided Apr. 4, 2017)",
+       "year": 2017,
+       "outcome": "A flood affected only 3.84% of the tenant's leased premises. The court held the landlord breached the lease by failing to make insurance proceeds available for repairs, but that breach was not material enough to excuse the tenant's entire rent obligation -- the tenant was instead entitled to a proportional 3.84% rent abatement ($4,918.57) under the lease's own abatement clause, an exact, real-dollar illustration of the partial constructive eviction / proportional remedy doctrine.",
+       "dollarAmount": 4918.57,
+       "sourceUrl": "https://www.courtlistener.com/opinion/8528009/in-re-print-harmony-llc/",
+       "confidence": "high"
+      },
+      {
+       "caseName": "American National Bank & Trust Co. of Chicago v. K-Mart Corp.",
+       "citation": "717 F.2d 394 (7th Cir. 1983, decided Sept. 13, 1983)",
+       "year": 1983,
+       "outcome": "The Seventh Circuit affirmed the landlord's liability for breach of its covenant to repair and maintain five retail stores, holding that diminution in rental value is a proper measure of damages for breach of a landlord's repair covenant and that a tenant need not actually sublease the property to prove such damages. The court vacated the jury's $205,700 verdict and remanded for a new trial on damages only, because the trial court had wrongly excluded the tenant's expert testimony on diminution in rental value.",
+       "dollarAmount": null,
+       "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F2/717/394/74827/",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 27416.85,
+  "amountIsTheRequestedAmount": false,
+  "date": "2026-03-26",
+  "description": "Summary judgment for the landlord on its breach of contract claim for unpaid rent, awarding $27,416.85; the tenant's counterclaims were rejected.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 27416.85,
+  "finalNote": "The Colorado Court of Appeals affirmed the summary judgment and denied the landlord's request for appellate attorney fees, awarding it only appellate costs."
+ },
+ "source": {
+  "caseName": "3939 Williams Building Corporation v. Weaver",
+  "court": "Colorado Court of Appeals (from Denver District Court, No. 23CV33398)",
+  "docket": "24CA2140",
+  "decided": "2026-03-26",
+  "url": "https://colorado.vlex.io/pdf_viewer/1115347333",
+  "excerptNote": "Copied sentences from the Background section (paragraphs 2-5) and omitted the opening summary, the trial court's rulings, the denial of the motions, the footnote, and all analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

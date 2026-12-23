@@ -1,0 +1,151 @@
+{
+ "id": "cbs-mn-properties-v-county-of-hennepin-2024",
+ "ranAt": "2026-12-23T15:00:02+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   0,
+   552053.57
+  ],
+  "bestGuessValue": 179417.41025000002,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "CBS is more likely than not to recover little or nothing on the access-interference claim, because the county's uncontradicted appraisal shows no loss in market value and CBS did not argue the market-value measure. The $387,000 and $165,053.57 figures are the upside if the court accepts rental value or cost to cure as the measure. The numbers describe CBS's recovery; the temporary easement compensation is owed in principle but unpriced.",
+  "issues": [
+   {
+    "label": "Interference with access: rental value and cost to cure",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     552053.5700000001
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 552053.5700000001,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Rental value, steeper driveway until permit",
+      "value": 387000,
+      "disputed": true,
+      "quote": "the rental value of the property during the period of time from when the driveway became steeper until the permit was issued was $387,000",
+      "computed": null
+     },
+     {
+      "label": "Cost to reconstruct the driveway",
+      "value": 165053.57,
+      "disputed": true,
+      "quote": "the cost to reconstruct the driveway was $165,053.57",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Compensation for temporary construction easement",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "County's no-diminution defense and delay argument",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 552053.57,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 141300,
+  "amountIsTheRequestedAmount": false,
+  "date": "2024-03-25",
+  "description": "After a jury trial on damages, the district court entered judgment for the property owner of $11,300 for the temporary construction easement and $130,000 (after remittitur) for interference with access, $141,300 in total.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 11300,
+  "finalNote": "The court of appeals reversed the $130,000 access award for lack of evidence of diminution in market value, leaving only the unchallenged $11,300 easement award."
+ },
+ "source": {
+  "caseName": "CBS MN Properties, LLC v. County of Hennepin",
+  "court": "Minnesota Court of Appeals, on appeal from Hennepin County District Court (File No. 27-CV-20-10355)",
+  "docket": "A23-0859",
+  "decided": "2024-03-25",
+  "url": "https://mn.gov/law-library-stat/archive/ctapun/2024/OPa230859-032524.pdf",
+  "excerptNote": "Copied sentences from the FACTS section (property, road project, petition, permit) and the parties' competing damages positions at trial. Removed the opening summary, the mandamus ruling, the commissioners' award, jury instructions, verdict and judgment, post-trial motions, and the entire Decision section."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

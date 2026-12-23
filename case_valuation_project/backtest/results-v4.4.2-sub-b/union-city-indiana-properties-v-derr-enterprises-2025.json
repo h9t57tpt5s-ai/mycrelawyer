@@ -1,0 +1,151 @@
+{
+ "id": "union-city-indiana-properties-v-derr-enterprises-2025",
+ "ranAt": "2026-12-23T14:56:58+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The monthly rent under the lease and its exact end date (to compute rent owed from December 2019 to the end of the term), the per-day late-fee rate and number of days, the dollar amounts of the unpaid insurance premiums, utilities and winterizing costs, the attorney fees incurred, and any security deposit or reletting income to credit against the claim.",
+  "likelyOutcome": "The landlord is more likely than not to prevail on unpaid rent through the end of the term, because the email asks for termination rather than recording an agreement. The oral modification defense is the main risk. No dollar value can be given because the materials state no rent or damages figures.",
+  "issues": [
+   {
+    "label": "Unpaid rent through end of term",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Late fees, insurance premiums, utilities and winterizing costs",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Contractual attorney fees",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "attorney_fees",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Oral modification / early termination defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 99046.6,
+  "amountIsTheRequestedAmount": false,
+  "date": "2025-02-18",
+  "description": "After a bench trial the landlord won judgment of $119,046.60 against the tenant, of which $20,000 was attorney fees, leaving $99,046.60 for rent, late fees, insurance premiums, utilities and winterizing.",
+  "attorneysFeesAtTrial": 20000,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": null,
+  "finalNote": "The Court of Appeals affirmed liability, the utilities award and the fee award, reversed the post-lease late fees ($53,750) and insurance premiums ($8,852.60), and remanded for adjustment of damages without stating a new total."
+ },
+ "source": {
+  "caseName": "Derr Enterprises, LLC v. Union City Indiana Properties, LLC",
+  "court": "Indiana Court of Appeals, on appeal from the Hamilton Superior Court",
+  "docket": "24A-CC-219",
+  "decided": "2025-02-18",
+  "url": "https://public.courts.in.gov/Decisions/api/Document/Opinion?Id=H54sWUkmNrv3kQBY-nBiu81kPsS059bJOWRHdrO6FC_54QmP2_uOThIY2TZqYKcA0",
+  "excerptNote": "Copied the Facts and Procedural History paragraphs [2] and the first sentence of [3]; removed the summary-judgment ruling, the prior appeal's holding, the bench-trial judgment and amount, the issues and all discussion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,295 @@
+{
+ "id": "bitters-jsel-v-aa-pollo-2025",
+ "ranAt": "2026-12-23T14:57:25+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Landlord",
+  "damagesRange": [
+   44333.346,
+   128333.37
+  ],
+  "bestGuessValue": 100391.69535,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The landlord very likely recovers the four unpaid installments, and probably the rent for the gap until the replacement lease began. The larger differential rent and cost claims are plausible but unpriced because the record gives no replacement rent or cost amounts. The figures here are the landlord's net recovery.",
+  "issues": [
+   {
+    "label": "Unpaid rent March through June 2020",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": [
+     46666.68,
+     46666.68
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": 46666.68,
+    "kind": "claim",
+    "claimType": "unpaid_rent",
+    "strength": "conceded",
+    "figures": [
+     {
+      "label": "Unpaid rent March-June 2020 (4 installments)",
+      "value": 46666.68,
+      "disputed": false,
+      "quote": "$11,666.67 per month for years one through five",
+      "computed": "11666.67 x 4"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2020-03-01",
+     "throughDate": "2020-06-01",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Rent for the vacancy gap until replacement lease",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     81666.69
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 81666.69,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Rent July 2020-January 2021 (7 installments)",
+      "value": 81666.69,
+      "disputed": true,
+      "quote": "$11,666.67 per month for years one through five",
+      "computed": "11666.67 x 7"
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Failure to mitigate (July 2020 offer)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Enforceability of rent acceleration",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "accelerated_rent",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Repair, re-leasing, management and property-tax costs",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "releasing_mitigation_costs",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    770260.3839056249,
+    1385807.8857436723
+   ],
+   "claims": [
+    {
+     "claimKey": "accelerated_rent",
+     "label": "Accelerated / Future Rent",
+     "probability": [
+      0.65,
+      0.9
+     ],
+     "damagesRange": [
+      1185015.9752394229,
+      1539786.5397151913
+     ],
+     "expectedValueRange": [
+      770260.3839056249,
+      1385807.8857436723
+     ],
+     "note": "Discounted to present value using a 5%-9% annual rate range (industry/court practice, not a flat percentage haircut). Net of actual/anticipated replacement-tenant rent.",
+     "isBenchmark": false,
+     "citations": [
+      {
+       "caseName": "Cummings Properties, LLC v. Hines",
+       "citation": "492 Mass. 867, 217 N.E.3d 604 (2023) (SJC-13406)",
+       "year": 2023,
+       "outcome": "Trial court awarded Cummings $68,650.24, the balance of accelerated rent owed after crediting payments already made and rent from the replacement tenant. The Supreme Judicial Court affirmed, holding the guarantor (a sophisticated businessperson) failed to prove the liquidated-damages clause was an unreasonable forecast of damages at lease signing, applying the 'single look' approach to assess reasonableness at contract formation rather than in hindsight.",
+       "dollarAmount": 68650,
+       "sourceUrl": "https://caselaw.findlaw.com/court/ma-supreme-judicial-court/115141290.html",
+       "confidence": "high"
+      },
+      {
+       "caseName": "CSRA Columbus OH Fitness Master Lessee, L.L.C. v. Fitness & Sports Clubs, L.L.C.",
+       "citation": "2025-Ohio-2645 (5th Dist. Ct. App., Delaware County, July 24, 2025) (Case No. 24 CAE 08 0052)",
+       "year": 2025,
+       "outcome": "Trial court granted summary judgment to the landlord and, after a damages hearing, awarded $6,616,025.53 total, including $4,603,463.36 in accelerated rent for the remaining ~3.5 years of the lease term. The Court of Appeals affirmed, holding that two sophisticated commercial parties may contractually waive the landlord's common-law duty to mitigate, and the express no-mitigation/acceleration language was clear, unambiguous, and enforceable (not a void penalty), even though the landlord in fact tried but failed to re-let the space for 21 months.",
+       "dollarAmount": 6616025,
+       "sourceUrl": "https://www.supremecourt.ohio.gov/rod/docs/pdf/5/2025/2025-Ohio-2645.pdf",
+       "confidence": "high"
+      },
+      {
+       "caseName": "Bistro Manila, LLC v. Alvah I, LLC",
+       "citation": "83 Va. App. 300 (2025) (Record No. 0463-23-4)",
+       "year": 2025,
+       "outcome": "The circuit court entered judgment for the landlord of $410,391.77 in damages plus $18,000 in attorney fees; the Court of Appeals of Virginia affirmed, holding the accelerated-rent liquidated-damages clause enforceable (since it included mechanisms preventing over-recovery) and that the landlord had no duty to mitigate under the lease's terms.",
+       "dollarAmount": 410391,
+       "sourceUrl": "https://law.justia.com/cases/virginia/court-of-appeals-published/2025/0463-23-4.html",
+       "confidence": "medium"
+      },
+      {
+       "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.",
+       "citation": "948 S.W.2d 293 (Tex. 1997); jury verdict from underlying case at 938 S.W.2d 469 (Tex. App.-Austin 1995)",
+       "year": 1997,
+       "outcome": "Jury awarded Palisades $29,716 in damages plus $16,500 in attorney's fees; trial court entered judgment on the verdict, and the court of appeals affirmed. The Texas Supreme Court then held, as a matter of first impression for the state, that a commercial landlord has a duty to use reasonable efforts to mitigate damages when a tenant breaches and abandons the lease, unless the lease itself provides otherwise -- rejecting the trial judge's instruction that landlords have no such duty.",
+       "dollarAmount": 29716,
+       "sourceUrl": "https://caselaw.findlaw.com/court/tx-supreme-court/1013257.html",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "TX",
+   "ratePct": 6.75,
+   "formula": true,
+   "discretionary": false,
+   "contractRateControls": false,
+   "citation": "Johnson & Higgins of Tex., Inc. v. Kenneco Energy, Inc., 962 S.W.2d 507 (Tex. 1998) (common law, applies to all judgments on or after Dec. 11, 1997, including breach of contract); Tex. Fin. Code 304.003, 304.103, 304.104 (statutory subchapter B itself applies only to wrongful death, personal injury, and property damage cases, per 304.101)",
+   "url": "https://caselaw.findlaw.com/court/tx-supreme-court/1007312.html",
+   "valuationDate": "2026-12-23",
+   "filedDate": "2020-06-09",
+   "range": [
+    19565,
+    20595
+   ],
+   "best": 19977,
+   "issues": [
+    {
+     "label": "Unpaid rent March through June 2020",
+     "claimant": "represented",
+     "from": "2020-06-09",
+     "years": 6.54,
+     "interestBest": 19977
+    }
+   ],
+   "notComputed": [
+    {
+     "label": "Rent for the vacancy gap until replacement lease",
+     "reason": "the materials do not state, in words that could be checked, when the money became owed"
+    }
+   ]
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 793115.73,
+  "amountIsTheRequestedAmount": false,
+  "date": "2023-10-05",
+  "description": "After a bench trial the landlord won a lump-sum damages judgment of $793,115.73 against the tenant and guarantor for breach of the ground lease, plus prejudgment interest, attorney's fees and costs.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 793115.73,
+  "finalNote": "The court of appeals affirmed the judgment in full, rejecting the tenant's mitigation and void-acceleration arguments and the landlord's cross-appeal.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 118761.55,
+   "inAmount": false,
+   "quote": "According to Bitters, the trial court awarded $118,761.55 in prejudgment interest based solely on accrued unpaid rent, and Bitters argues it should be awarded $548,626.88 in prejudgment interest (based on accrued and unaccrued rent)."
+  }
+ },
+ "source": {
+  "caseName": "AA Pollo, Inc. D/B/A El Pollo Loco and Anil Yadav, Individually v. Bitters JSEL, LLC",
+  "court": "Texas Court of Appeals, 13th District (Corpus Christi-Edinburg), on appeal from the 224th District Court, Bexar County",
+  "docket": "13-23-00513-CV",
+  "decided": "2025-11-13",
+  "url": "https://search.txcourts.gov/SearchMedia.aspx?MediaID=3255a3a1-f41e-4943-baee-99ac7a9c7bbe",
+  "excerptNote": "Copied most of the Background section up to the filing of the petition and the start of the bench trial, plus the tenant's two appellate mitigation sentences stating its contention. Removed the opening summary, the CFO footnote sentence, the sentences on the trial judgment and post-trial motion, and all analysis and holdings."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

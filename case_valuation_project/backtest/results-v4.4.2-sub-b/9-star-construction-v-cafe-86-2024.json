@@ -1,0 +1,179 @@
+{
+ "id": "9-star-construction-v-cafe-86-2024",
+ "ranAt": "2026-12-23T14:56:52+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Owner / Developer",
+  "damagesRange": [
+   -32248,
+   154109.63
+  ],
+  "bestGuessValue": 90923.25025000001,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The owner side is more likely than not to recover on its cross-claim, but 9 Star's $80,620 balance claim is the offset that drives the net, and the net is modest. The numbers describe the owner side's NET position (cross-claim recovery less the exposure on 9 Star's balance claim), and the record, which is the client's account only, is unverified on lateness and percent complete.",
+  "issues": [
+   {
+    "label": "Owner's cross-claim: breach of construction contract (late, incomplete work; cost to complete, lien payoff, delay rent)",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     154109.63
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 154109.63,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Replacement contractor cost to complete the work",
+      "value": 130666.08,
+      "disputed": true,
+      "quote": "The Dimapasoks paid another contractor $130,666.08 to complete the work",
+      "computed": null
+     },
+     {
+      "label": "Payment to 9 Star's supplier to satisfy a mechanic's lien claim",
+      "value": 6943.55,
+      "disputed": true,
+      "quote": "paid an additional $6,943.55 to one of 9 Star",
+      "computed": null
+     },
+     {
+      "label": "Rent incurred on the leasehold due to the three-month delay in opening",
+      "value": 16500,
+      "disputed": true,
+      "quote": "The cross-complaint also sought $16,500 in rental expenses",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2019-02-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "9 Star's claim for unpaid contract balance and mechanic's lien foreclosure",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     -80620,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -80620,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "9 Star's claimed unpaid contract balance",
+      "value": 80620,
+      "disputed": true,
+      "quote": "owed 9 Star a balance of $80,620.00",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2019-02-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "9 Star defense: Dimapasoks not real parties in interest / lack standing",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 94273.63,
+  "amountIsTheRequestedAmount": false,
+  "date": "2022-10-25",
+  "description": "After a bench trial the owner and its principals won $94,273.63 in damages on the cross-complaint for breach of the construction contract, and the contractor's claim for the unpaid balance was denied.",
+  "attorneysFeesAtTrial": 40230,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 94273.63,
+  "finalNote": "The Court of Appeal affirmed the damages award but remanded with directions to strike the $40,230 attorney fee award for lack of any contractual or statutory basis."
+ },
+ "source": {
+  "caseName": "9 Star Construction et al. v. Ginger Dimapasok et al.",
+  "court": "California Court of Appeal, Fourth Appellate District, Division Two (appeal from the Superior Court of San Bernardino County)",
+  "docket": "E080273",
+  "decided": "2024-10-25",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/E080273.PDF",
+  "excerptNote": "Copied whole sentences from section II.B.1 (The Pleadings) and the first two paragraphs of II.B.2 (The Closing Argument Briefs). Removed the introduction, the record-settling section, the sentences on attorney fees and the amount sought and awarded in the closing briefs, the Judgment section, and the entire discussion, disposition and separate opinion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

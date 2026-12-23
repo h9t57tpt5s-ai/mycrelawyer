@@ -1,0 +1,156 @@
+{
+ "id": "pnl-pomona-v-guarantors-2014",
+ "ranAt": "2026-12-23T14:58:07+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lending-foreclosure",
+  "roleLabel": "Lender",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "The unpaid principal, accrued interest, default interest and fees owed on the loan as of the August 25, 2011 foreclosure sale (a payoff statement), the property's fair market value on that date (appraisal), whether the guaranty contains a waiver of California antideficiency protections, and the dollar amount the lender is asking for in its complaint or reference proceeding.",
+  "likelyOutcome": "The lender is likely to establish guarantor liability, since the guaranty was unconditional and reaffirmed with a waiver of defenses, and the sham-guaranty argument is weak. The deficiency amount cannot be estimated from this record, and a fair-market-value offset is the main risk to the number.",
+  "issues": [
+   {
+    "label": "Guaranty enforcement and deficiency",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "guaranty_enforcement",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2011-08-25",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Sham guaranty defense",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "guaranty_enforcement",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Deficiency measure and fair value offset",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "foreclosure_deficiency_judgment",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Missing assignment document and chain of title",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "unknown",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 32,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 3306941.05,
+  "amountIsTheRequestedAmount": false,
+  "date": "2012-05-29",
+  "description": "A referee and the trial court found the guaranty enforceable and entered judgment for the lender for its claimed deficiency of $3,306,941.05 against the guarantors.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 0,
+  "finalNote": "The Court of Appeal reversed the judgment, holding the guarantors were primary obligors on the trust loan and so protected from any deficiency after nonjudicial foreclosure under California's antideficiency statutes."
+ },
+ "source": {
+  "caseName": "PNL Pomona, L.P. v. Meruelo (Belinda Meruelo, et al.)",
+  "court": "California Court of Appeal, Second Appellate District, Division One, on appeal from the Superior Court of Los Angeles County",
+  "docket": "B243334",
+  "decided": "2014-01-27",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/B243334.PDF",
+  "excerptNote": "Copied the Background sections A through D in order. Removed the opening summary paragraph, footnotes, the parenthetical definition of a credit bid, the referee's statement of decision and the trial court's judgment, and the entire Discussion and Disposition."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

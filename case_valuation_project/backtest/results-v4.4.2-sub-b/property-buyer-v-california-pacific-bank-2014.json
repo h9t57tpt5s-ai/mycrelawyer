@@ -1,0 +1,183 @@
+{
+ "id": "property-buyer-v-california-pacific-bank-2014",
+ "ranAt": "2026-12-23T14:58:13+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "environmental",
+  "roleLabel": "Property Owner / PRP",
+  "damagesRange": [
+   313247.5,
+   3235770
+  ],
+  "bestGuessValue": 1045375.25,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "Plaintiff is less likely than not to recover on the contract claim, because the Bank's remediation duty past the Gribi work looks discretionary and plaintiff blocked access in 2012. If he does recover, the stated remediation range, not the $4.5 million prayer, is what the record supports. The Bank's cross-complaint is weak on the described terms.",
+  "issues": [
+   {
+    "label": "Breach of contract: failure to remediate and obtain closure",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": [
+     1332990,
+     3235770
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 3235770,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [
+     {
+      "label": "Expert's low remediation estimate",
+      "value": 1332990,
+      "disputed": true,
+      "quote": "it would cost between $3,235,770 and $1,332,990 to remediate the property",
+      "computed": null
+     },
+     {
+      "label": "Expert's high remediation estimate",
+      "value": 3235770,
+      "disputed": true,
+      "quote": "it would cost between $3,235,770 and $1,332,990 to remediate the property",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "competing",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Bank's cross-complaint for plaintiff's share of remediation cost",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     -100000,
+     0
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -100000,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Amount the Bank alleges it paid toward remediation",
+      "value": 100000,
+      "disputed": true,
+      "quote": "It alleged that it had paid in excess of $100,000 toward the remediation of the property",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: plaintiff denied access and prevented performance",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: as-is sale and limited-liability clause",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 24,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": 4500000,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 2320373,
+  "amountIsTheRequestedAmount": false,
+  "date": "2013-03-14",
+  "description": "A jury found for the buyer on the breach of contract claim and awarded $2,320,373 in total: remediation cost plus excess refinancing costs, with nothing for the lost sale, and the Bank lost on its cross-complaint.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 2320373,
+  "finalNote": "The Court of Appeal affirmed the judgment in full, rejecting the Bank's arguments that the remedy was limited to indemnity, that the damages were speculative or excessive, and that specific performance was the only remedy."
+ },
+ "source": {
+  "caseName": "Hoang v. California Pacific Bank",
+  "court": "California Court of Appeal, First District, Division One (appeal from Alameda County Superior Court, No. RG10528400)",
+  "docket": "A139139",
+  "decided": "2014-07-23",
+  "url": "https://www.courts.ca.gov/opinions/nonpub/A139139.PDF",
+  "excerptNote": "Copied sentences from the Factual Background and Procedural History (The Property; Plaintiff Purchases the Property; History of Litigation: pre-trial, first amended complaint, expert cost testimony). Removed the opening summary, the verdict and judgment, post-trial motions, the trial court's contract-interpretation findings, footnotes, and all of the Discussion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "palmyra-associates-v-commissioner-of-highways-2020",
+ "ranAt": "2026-12-23T14:59:10+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "eminent-domain",
+  "roleLabel": "Property Owner",
+  "damagesRange": [
+   0,
+   545000
+  ],
+  "bestGuessValue": 190750,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The taking itself is undisputed, so the owner will recover something; the fight is over residue damages, where VDOT's pad-site and speculation objection puts a real portion of the claimed $545,000 at risk. Compensation for the land and easements taken is unpriced in the record, so the range reflects the residue claim alone.",
+  "issues": [
+   {
+    "label": "Residue damages from loss of frontage and development potential",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     0,
+     545000
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 545000,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Owner's claimed damages to the residue",
+      "value": 545000,
+      "disputed": true,
+      "quote": "resulting in damages to the residue in the amount of $545,000",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2016-01-07",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Compensation for land, drainage easement and temporary easements taken",
+    "probabilityRange": [
+     0.95,
+     0.99
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "conceded",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "just_compensation_valuation",
+    "strength": "conceded",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "condemnation",
+     "fromDate": "2016-01-07",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "VDOT objection: non-existent pad site and speculative site plans",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "just_compensation_valuation",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 22,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: the case's state was not identified.",
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 107131,
+  "amountIsTheRequestedAmount": false,
+  "date": "2020-12-17",
+  "description": "Circuit court confirmed only the award for the land and easements taken, $107,131, and set aside the residue-damages award after striking the owner's residue testimony; the owner had sought $545,000 for residue damages.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 107131,
+  "finalNote": "The Supreme Court of Virginia affirmed, upholding the exclusion of the site plans and the striking of the residue testimony."
+ },
+ "source": {
+  "caseName": "Palmyra Associates, LLC v. Commissioner of Highways",
+  "court": "Supreme Court of Virginia (from the Circuit Court of Fluvanna County)",
+  "docket": "191680",
+  "decided": "2020-12-17",
+  "url": "https://www.courts.state.va.us/opinions/opnscvwp/1191680.pdf",
+  "excerptNote": "Copied sentences from the Background section about the property, the taking, the owner's expert disclosures and the site-plan facts. Removed the opening summary, the circuit court's pre-trial and post-trial rulings, the commissioners' awards, the final order and all of the Analysis."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

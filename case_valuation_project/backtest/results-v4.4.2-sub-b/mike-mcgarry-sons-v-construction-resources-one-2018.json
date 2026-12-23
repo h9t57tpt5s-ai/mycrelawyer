@@ -1,0 +1,251 @@
+{
+ "id": "mike-mcgarry-sons-v-construction-resources-one-2018",
+ "ranAt": "2026-12-23T14:58:43+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "construction-defect",
+  "roleLabel": "Contractor / Design Professional",
+  "damagesRange": [
+   -165240,
+   269960
+  ],
+  "bestGuessValue": -29290,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "The subcontractor most likely recovers little or nothing on its $269,960 extras claim because the written change-order process was never used, its own sworn payment applications reported no change orders, and it chose its own methods. The lien looks overstated and the owner's tortious-interference counterclaim is a real exposure; the numbers describe MMS's net position.",
+  "issues": [
+   {
+    "label": "Breach: agreement to pay extra costs",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     269960
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 269960,
+    "kind": "claim",
+    "claimType": "contractor_breach_negligence",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "Damages alleged over contract price",
+      "value": 269960,
+      "disputed": true,
+      "quote": "damages in the amount of $269,960, over and above the contract price of $118,340",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Mechanic's lien foreclosure",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2014-01-31",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Unjust enrichment",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": [
+     0,
+     85400
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 85400,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [
+     {
+      "label": "March 2013 email extra costs",
+      "value": 85400,
+      "disputed": true,
+      "quote": "for a total of $85,400",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "unliquidated-contract",
+     "fromDate": "2013-03-25",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Prompt Payment Act violation",
+    "probabilityRange": [
+     0.05,
+     0.2
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "weak",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Owner's counterclaim: lien-based tortious interference and fraud",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": [
+     -413100,
+     -8100
+    ],
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": -413100,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [
+     {
+      "label": "Bond premiums paid",
+      "value": 8100,
+      "disputed": false,
+      "quote": "pay $8,100 in premiums",
+      "computed": null
+     },
+     {
+      "label": "Escrow deposit for bond (cost of funds, not a full loss)",
+      "value": 405000,
+      "disputed": true,
+      "quote": "Cuyahoga Heights had to make a deposit of $405,000 into an escrow account",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2014-11-01",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Written change-order process and defective-work defenses",
+    "probabilityRange": [
+     0.8,
+     0.9
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "contractor_breach_negligence",
+    "strength": "strong",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 29,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": "Statutory interest is not estimated: no claim in the value has a stated due date on a fixed sum.",
+  "requestedReliefCeiling": 269960,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 18834,
+  "amountIsTheRequestedAmount": false,
+  "date": "2016-12-29",
+  "description": "After a bench trial the court rejected the subcontractor's claim for extra costs above the contract price and ordered the general contractor to pay the subcontractor $18,834 (unbilled retainage plus delay compensation) against a $269,960 claim.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 18834,
+  "finalNote": "The court of appeals affirmed the ruling on the subcontractor's breach of contract claim and the invalidity of its lien, and reversed the owner's $63,570 counterclaim award, so the subcontractor's recovery stayed at $18,834."
+ },
+ "source": {
+  "caseName": "Mike McGarry & Sons, Inc. v. Construction Resources One, LLC, et al.",
+  "court": "Ohio Court of Appeals, Sixth Appellate District, Sandusky County (appeal from Sandusky County Court of Common Pleas, No. 14 CV 926)",
+  "docket": "S-17-005",
+  "decided": "2018-02-09",
+  "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/6/2018/2018-Ohio-528.pdf",
+  "excerptNote": "Copied selected whole sentences from the introduction (paras. 1-4), the facts and procedural history (paras. 7-9, 10 in part, 13-20, 21-23, 24-26, 27-29, 31, 34-37, 38-40 in part) and the breach-of-contract allegation and change-order clause (paras. 89, 100). Removed the summary of the trial court's rulings, findings of fact, the sanctions discussion, sentences ending in footnote markers, the appellate analysis and every sentence stating or implying a ruling, payment order or amount awarded."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

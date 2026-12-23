@@ -1,0 +1,180 @@
+{
+ "id": "lincoln-learning-solutions-v-county-of-beaver-2024",
+ "ranAt": "2026-12-23T14:59:59+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "lease-disputes",
+  "roleLabel": "Tenant",
+  "damagesRange": [
+   0,
+   386666.85
+  ],
+  "bestGuessValue": 261000.12375,
+  "whatIsNeededForEstimate": null,
+  "likelyOutcome": "LLS is likely to establish that the lease terminated in May 2016 and to recover at least a substantial part of the $386,666.85 in rent paid after that date, with the County's voluntary-payment defense most threatening the 2017-2021 payments. Title to the Property likely follows from the stipulated redemption and LLS's March 2021 request. The figures describe LLS's net position.",
+  "issues": [
+   {
+    "label": "Rent reimbursement after bond redemption",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": [
+     0,
+     386666.85
+    ],
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": 386666.85,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [
+     {
+      "label": "Rent paid after redemption, 58 months",
+      "value": 386666.85,
+      "disputed": true,
+      "quote": "in the total amount of $386,666.85 (58 x $6,666.67)",
+      "computed": null
+     }
+    ],
+    "droppedFigures": 0,
+    "basis": "itemized",
+    "interest": null,
+    "accrual": {
+     "claimType": "liquidated-contract",
+     "fromDate": "2016-05-01",
+     "throughDate": "2021-02-28",
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Title to the property for no additional consideration",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "County's knowledge, waiver and voluntary-payment defense",
+    "probabilityRange": [
+     0.25,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "unfavorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 39,
+   "tier": "strong"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": {
+   "state": "PA",
+   "ratePct": 6,
+   "formula": false,
+   "discretionary": false,
+   "contractRateControls": true,
+   "citation": "41 P.S. 202; Fernandez v. Levin, 548 A.2d 1191 (Pa. 1988)",
+   "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?iFrame=true&txtType=HTM&yr=1974&sessInd=0&smthLwInd=0&act=006&chpt=2",
+   "valuationDate": "2026-12-23",
+   "filedDate": null,
+   "range": [
+    0,
+    190936
+   ],
+   "best": 128882,
+   "issues": [
+    {
+     "label": "Rent reimbursement after bond redemption",
+     "claimant": "represented",
+     "from": "2018-09-30",
+     "years": 8.23,
+     "interestBest": 128882
+    }
+   ],
+   "notComputed": []
+  },
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": 386666.85,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 393333.53,
+  "amountIsTheRequestedAmount": false,
+  "date": "2022-12-28",
+  "description": "After a non-jury trial on damages the tenant won reimbursement of rent totaling $393,333.53 for payments made after the lease terminated, plus separately awarded prejudgment interest, and a declaration of its right to take title; reimbursement of real estate taxes was denied.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 393333.53,
+  "finalNote": "The Commonwealth Court affirmed the judgment, finding the tenant lacked notice of the lease termination and that the County waived, and in any event lost, its holdover-tenancy argument.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 123200,
+   "inAmount": false,
+   "quote": "By order dated April 26, 2023, the trial court denied the County\u2019s post-trial motion and granted LLS\u2019s motion and awarded LLS $123,200.00 in prejudgment interest."
+  }
+ },
+ "source": {
+  "caseName": "Lincoln Learning Solutions, Inc. v. County of Beaver",
+  "court": "Commonwealth Court of Pennsylvania, appeal from the Beaver County Court of Common Pleas",
+  "docket": "550 C.D. 2023",
+  "decided": "2024-03-20",
+  "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/550CD23_3-20-24.pdf",
+  "excerptNote": "Copied factual sentences from Part I (Background) in original order, leaving out the opening summary, record citations, footnotes and footnote markers, and every sentence reporting the trial court's rulings, findings, awards and the post-trial orders; stopped before Parts II and III."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}

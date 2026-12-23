@@ -1,0 +1,167 @@
+{
+ "id": "injured-vendor-v-cherry-avenue-auction-2021",
+ "ranAt": "2026-12-23T14:59:13+00:00",
+ "status": 200,
+ "prediction": {
+  "model": "Claude Sonnet, subscription session (not the API)",
+  "analysisVersion": "v4.4.2",
+  "cost": {
+   "totalUsd": 0,
+   "analysisUsd": 0,
+   "analysisUsage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "category": "premises-liability",
+  "roleLabel": "Injured Party / Claimant",
+  "damagesRange": null,
+  "bestGuessValue": null,
+  "whatIsNeededForEstimate": "Your own medical bills and any continuing-treatment cost, the decedent's annual earnings and work-life expectancy, funeral costs, any wage loss for you, the amount of damages demanded in the complaint, and any expert's estimate of economic loss. The rent of $25 to $100 per space is not a measure of any of these losses.",
+  "likelyOutcome": "Liability is a genuine toss-up: the owners knew the lines were deadly and did nothing about pole use, but the lines were the utility's, were visible, and the vendors shared fault. No dollar estimate can be given because the record states no damages figure.",
+  "issues": [
+   {
+    "label": "Premises liability: dangerous condition and failure to warn",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "dangerous_condition_failure_to_warn",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2013-08-24",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Bystander emotional distress",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "represented",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "claim",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": {
+     "claimType": "tort",
+     "fromDate": "2013-08-24",
+     "throughDate": null,
+     "includesInterest": false
+    },
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: open and obvious danger",
+    "probabilityRange": [
+     0.3,
+     0.4
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "even",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   },
+   {
+    "label": "Defense: comparative fault of plaintiff and her husband",
+    "probabilityRange": [
+     0.6,
+     0.75
+    ],
+    "damagesRange": null,
+    "claimant": "opposing",
+    "liabilityStatus": "contested",
+    "supportedCeiling": null,
+    "kind": "defense",
+    "claimType": "other",
+    "strength": "favorable",
+    "figures": [],
+    "droppedFigures": 0,
+    "basis": null,
+    "interest": null,
+    "accrual": null,
+    "pursued": true,
+    "unpursuedFigures": null
+   }
+  ],
+  "citationCoverage": {
+   "count": 0,
+   "tier": "none"
+  },
+  "scenarios": null,
+  "missingFacts": null,
+  "valuationDate": null,
+  "baseline": {
+   "damagesRange": [
+    0,
+    0
+   ],
+   "claims": []
+  },
+  "extractedFacts": null,
+  "statutoryInterest": null,
+  "statutoryInterestNote": null,
+  "requestedReliefCeiling": null,
+  "requestIncludesInterest": false,
+  "unopposedMotion": false
+ },
+ "error": null,
+ "outcome": {
+  "amount": 9493750,
+  "amountIsTheRequestedAmount": false,
+  "date": "2018-09-06",
+  "description": "A jury found the swap-meet operator, landowner and manager 77.5 percent at fault and total damages of $12.25 million; judgment was entered for the injured vendor for $9,493,750.",
+  "attorneysFeesAtTrial": null,
+  "attorneysFeesOnAppeal": null,
+  "finalAmount": 9493750,
+  "finalNote": "The Court of Appeal affirmed the judgment and the costs order, holding the power-line danger was not open and obvious as a matter of law.",
+  "interest": {
+   "status": "stated",
+   "prejudgment": 470785.96,
+   "inAmount": false,
+   "quote": "The court also awarded prejudgment interest of $470,785.96 pursuant to Code of Civil Procedure section 998 and Civil Code section 3291."
+  }
+ },
+ "source": {
+  "caseName": "Zuniga v. Cherry Avenue Auction, Inc., et al.",
+  "court": "California Court of Appeal, Fifth Appellate District, from Fresno County Superior Court (jury trial)",
+  "docket": "F078402 & F078557",
+  "decided": "2021-03-16",
+  "url": "https://www.courts.ca.gov/opinions/documents/F078402.PDF",
+  "excerptNote": "Copied whole sentences from the FACTS section and the first sentence of PROCEEDINGS. Removed the opening summary, the jury instructions, the verdict, judgment, post-trial motions and costs orders, the expert's block-quoted fault opinion, and the entire discussion."
+ },
+ "harness": "no-API run (second, independent): local function, reading by Claude models in a subscription session (scripts/local_model_bridge.ts)"
+}
