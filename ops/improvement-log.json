@@ -3592,6 +3592,28 @@
       },
       "checkAfter": "2026-12-24",
       "status": "watching"
+    },
+    {
+      "id": "imp-153",
+      "date": "2026-12-23",
+      "track": "calculator",
+      "title": "Wrote up the 173-case no-API v4.4.2 backtest (merged by a local session between this routine's two runs today) as G15/decision-1 evidence: 67.0% published vs 73.4% on an unpublished second run, with the rise driven entirely by the original 98 cases",
+      "why": "ops/metrics/goals.json (2026-12-23, second run): mostBehind is calculator/conversion/traffic/news (calculator gap 0.483). The last 2 log entries (imp-151 audit, imp-152 calculator) meant calculator had a track-labeled change in the last 2 runs, but imp-152 was an audit-driven heavyPages fix, not a touch on calculator's own metric lever -- re-checked by metric, not track label, per the 2026-10-25 standing instruction: finalRangeHitRate currently has no open watcher at all (the first time in weeks), while calculatorViews7 is still covered by imp-143 until 2027-01-01. Conversion (next in mostBehind order) is fully blocked instead -- both of its behind metrics (follows7, multiPageRate7) already have open watchers (imp-141, imp-150). With finalRangeHitRate genuinely free, found that a local/Jeff session had, between this routine's two runs today, expanded the backtest set 98 -> 173 cases and run v4.4.2 twice through a free no-API local bridge (case_valuation_project/backtest/README.md's \"Expansion to 173 cases\" section), already merging the published figures into goals.json/js/backtest-results-data.js/case-valuation-calibration.html -- but with no write-up anywhere and G15's decision 1 still describing the old, pre-expansion state (no multi-case run of v4.4/v4.4.2 existed). Published finalRangeHitRate is 67.0% (73/109, holdout 71.0%), a real rise over v4.3's long-standing 53.1% -- but an unpublished second run on the identical 173 cases scored 73.4% (a 6.4-point swing from run-to-run variance alone, with only 101/112 overlapping verdicts agreeing and 65/112 best guesses within 5%), and the rise is concentrated entirely in the original 98 cases (75-78%) while the 75 newly added cases score only 52-67%, at or below the old baseline -- a cohort effect, not clean evidence the method itself improved. Wrote this up as a dated entry in ops/calculator-proposals.md and updated G15/decision 1 in ops/improvement-playbook.md's Backlog with the same numbers and a sharper NEEDS JEFF ask (is a no-API multi-case run enough to call decision 1 answered, or is a live-API paid run on the full 173-case set still wanted). No code, public page or goals.json was changed by this entry -- all three were already current from the session that ran the backtest; this only adds the missing analysis so it isn't lost under an unreviewed 10th G15 decision.",
+      "files": [
+        "ops/calculator-proposals.md",
+        "ops/improvement-playbook.md"
+      ],
+      "commit": "f0b0eab09ec4e4daf2b97772b3829615e867cbdf",
+      "metric": "No goals.json number moves directly -- this did not change the live site or the valuation method; what to check next time is whether Jeff has reviewed this entry and ops/calculator-proposals.md's G15 decision summary and ruled on decision 1",
+      "window": "n/a",
+      "baseline": {
+        "finalRangeHitRate": 0.67,
+        "casesScored": 127,
+        "version": "v4.4.2 (no-API run)",
+        "note": "published Run 1 figure as of 2026-12-23; an unpublished Run 2 on the identical 173 cases scored 0.734"
+      },
+      "checkAfter": "2027-01-06",
+      "status": "watching"
     }
   ]
 }
