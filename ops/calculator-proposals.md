@@ -1518,3 +1518,70 @@ Nothing in code, any public page, or `ops/metrics/goals.json` was changed.
 No API calls were made (saved results only). The decision summary's group
 D entry above should be read together with this refinement before Jeff
 rules on it.
+
+## 2026-12-23 (second run) — the 173-case no-API backtest of v4.4.2 updates decision 1/group A, but isn't the live-API run decision 1 asked for
+
+A local/Jeff session, between this routine's two runs today, expanded the
+backtest case set from 98 to 173 (`case_valuation_project/backtest/README.md`'s
+"Expansion to 173 cases" section) and ran v4.4.2 on all 173 twice,
+independently, through `scripts/run_local_calculator_bridge.sh` — the
+edge function's own prompts, math and scoring, but with each model call
+answered by a Claude Code subscription session instead of the Anthropic
+API, so it costs nothing but is explicitly "never reported as the live
+tool's own result" (README, "Running with no API charges"). The result
+(`results-v4.4.2-sub`, published as `"v4.4.2 (no-API run)"`) has already
+been merged into `js/backtest-results-data.js`,
+`case-valuation-calibration.html` and `ops/metrics/goals.json` — nothing
+in this entry changed any of those; this is a write-up of evidence that
+already shipped, so it isn't lost and decision 1 gets updated instead of
+piling up an unreviewed 10th decision.
+
+**The numbers (Run 1, the one actually published):** 173 cases, 127
+scored, 109 scorable against the ultimate outcome, 73 hits — 67.0% final
+hit rate (goals.json rounds to 0.67), holdout 22/31 = 71.0%. That is a
+real rise over v4.3's long-standing 53.1% (47 cases, 2026-09-26 run) — the
+first multi-case figure the live v4.4.2 method has ever had, after two
+months of decision 1 asking for exactly that.
+
+**Two things make this less clean than "67% beats 53.1%" sounds, both
+worth Jeff seeing before trusting the headline:**
+
+1. **Run-to-run variance is large even with the prompt, math and case set
+   held identical.** Run 2 (not published) scored 80/109 = 73.4% on the
+   same 109 cases — a 6.4-point swing from nothing but which run got
+   recorded. Of the 112 cases priced in both runs, only 101 (90.2%) got
+   the same hit/miss verdict, and only 65 (58.0%) had best guesses within
+   5% of each other. The published 67.0% happens to be the lower of the
+   two runs, not an average or the better one.
+2. **The accuracy rise is concentrated entirely in the new cases' absence
+   from the problem, not a new strength on them.** Split by cohort: the
+   original 98 cases alone score 75.4% (Run 1, 52/69) to 77.6% (Run 2,
+   52/67) — well above both the 53.1% baseline and the 75% target. The 75
+   newly added cases score only 52.5% (Run 1, 21/40) to 66.7% (Run 2,
+   28/42) — at or below the old baseline. The 67.0%/73.4% overall figures
+   are a blend of a strong old cohort and a weak new one, not evidence the
+   method itself improved since v4.3 — the new cases just happen to be
+   harder (the README notes the added categories skew toward eminent
+   domain, premises and lease disputes, where few opinions state a trial
+   figure and a final figure both, i.e. a selection effect on top of any
+   real difficulty difference).
+
+**Updates decision 1 (`ops/improvement-playbook.md` G15, group A):** this
+is real, new, multi-case evidence that v4.4.2 is NOT still untested the
+way v4.4 was when decision 1 was written — but it is a no-API run, not
+the live-API paid run decision 1 originally asked for, and the two
+caveats above (run-to-run swing, weak-cohort-driven headline) mean 67.0%
+should not be read as a confirmed, stable number the way 53.1% had become
+through repeated citation. **NEEDS JEFF:** decide whether this no-API
+evidence is enough to call decision 1 answered (v4.4.2 now has its own
+multi-case backtest, published, honestly labeled as a no-API run), or
+whether a live-API paid run is still wanted — on the full 173-case set,
+now that it exists — before anyone treats 67.0% (or 73.4%) as more
+trustworthy than v4.3's 53.1% was. Decision 2 (v6/v6.1 vs. v4.4) is
+unaffected either way; it still needs its own matched run against
+whichever version Jeff settles on.
+
+Nothing in code, any public page, or `ops/metrics/goals.json` was changed
+by this entry — those were already updated by the session that ran the
+no-API backtest, before this run started. No API calls were made by this
+routine either.
