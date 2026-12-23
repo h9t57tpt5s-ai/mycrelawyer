@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-23T07:12:48+00:00",
+ "updatedAt": "2026-12-23T23:43:07+00:00",
  "about": "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "0001437749-26-040676:ex_1061229.htm",
+   "company": "CNL Strategic Residential Credit, Inc.",
+   "cik": "2066337",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-23",
+   "periodEnding": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2066337/000143774926040676/ex_1061229.htm",
+   "phrases": [
+    "appointment of a receiver",
+    "deed in lieu of foreclosure"
+   ],
+   "excerpts": [
+    "\u201c REO Proceeds \u201d: All revenues, receipts and/or proceeds received with respect to an REO Property, including any proceeds from an REO Disposition, reduced by real estate commissions, escrow fees, title costs, transfer taxes, termite abatement costs, credits owed to the buyer and senior lien amounts (such as outstanding homeowner association fees, tax liens and mechanics liens). \u201c REO Property \u201d: Any Mortgaged Property acquired by the Underlying LLC, the Underlying Trust or the Underlying Corporation after the Cut-off Date through foreclosure or grant of a deed in lieu of foreclosure or other comparable conversion of the ownership of a Mortgage Loan. \u201c Repurchase Price \u201d: With respect to any Mortgage Loan required to be repurchased by the Sponsor or the Guarantor as a result of a breach of a representation or warranty or missing or defective documentation pursuant to the Mortgage Loan Sale Agreement, an amount equal to the sum of (i) the Unpaid Principal Balance of such Mortgage Loan as of the date of repurchase, (ii) any accrued and unpaid interest for such Mortgage Loan as of the date of repurchase, (iii) amounts representing accrued and unpaid Servicing Fees and unreimbursed Serv"
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "key": "0001437749-26-040676:ex_1061230.htm",
+   "company": "CNL Strategic Residential Credit, Inc.",
+   "cik": "2066337",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-23",
+   "periodEnding": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2066337/000143774926040676/ex_1061230.htm",
+   "phrases": [
+    "deed in lieu of foreclosure"
+   ],
+   "excerpts": [
+    "The Notes are collateralized by three previously issued certificates: (i) the trust certificate (the \u201c Underlying Trust Certificate \u201d) of RCRED Victorian 2026 Trust, a Delaware statutory trust (the \u201c Underlying Trust \u201d), representing a 100% beneficial ownership interest in a pool of recently originated and seasoned, fixed-rate and adjustable-rate, fully amortizing, interest-only and balloon, performing and re-performing mortgage loans secured by senior and junior liens on primarily single family residential properties, planned unit developments, two-to-four family residential properties and condominiums (the \u201c Mortgage Loans \u201d) and (ii) the membership certificate of RCRED Victorian REO, LLC, a Delaware limited liability company (the \u201c Underlying LLC \u201d) and the stock certificate (collectively with the membership certificate of the Underlying LLC and the Underlying Trust Certificate, the \u201c Underlying Certificates \u201d) of RCRED Victorian REO TRS, Inc., a Delaware corporation (the \u201c Underlying Corporation \u201d), together representing a 100% beneficial ownership interest in any REO properties acquired in respect of the Mortgage Loans after October 31, 2026 (the \u201c Cut-off Date \u201d) through fore"
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-23"
+  },
   {
    "key": "0001104659-26-140102:tm2632492d1_8k.htm",
    "company": "American Strategic Investment Co.  (NYC)",
