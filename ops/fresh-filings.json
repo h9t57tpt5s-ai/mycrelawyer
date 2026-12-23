@@ -1,7 +1,18 @@
 {
- "updatedAt": "2026-12-22T18:26:31+00:00",
+ "updatedAt": "2026-12-23T02:50:21+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "406 S 12th St, LLC",
+   "court": "United States Bankruptcy Court, D. Nebraska",
+   "courtId": "nebraskab",
+   "docketNumber": "26-81506",
+   "dateFiled": "2026-12-22",
+   "docketUrl": "https://www.courtlistener.com/docket/75562348/406-s-12th-st-llc/",
+   "docketId": 75562348,
+   "slug": "406-s-12th-st-llc-nebraskab-26-81506",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "Rochester Development Group LLC",
    "court": "United States Bankruptcy Court, W.D. New York",
@@ -22,28 +33,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75555622/2312-washington-llc/",
    "docketId": 75555622,
    "slug": "2312-washington-llc-arb-2-26-bk-13055",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "Gylmar Developments, Inc.",
-   "court": "United States Bankruptcy Court, S.D. Florida.",
-   "courtId": "flsb",
-   "docketNumber": "26-26771",
-   "dateFiled": "2026-12-18",
-   "docketUrl": "https://www.courtlistener.com/docket/75548169/gylmar-developments-inc/",
-   "docketId": 75548169,
-   "slug": "gylmar-developments-inc-flsb-26-26771",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "175 Ave LLC",
-   "court": "United States Bankruptcy Court, E.D. New York",
-   "courtId": "nyeb",
-   "docketNumber": "1-26-45799",
-   "dateFiled": "2026-12-18",
-   "docketUrl": "https://www.courtlistener.com/docket/75541871/175-ave-llc/",
-   "docketId": 75541871,
-   "slug": "175-ave-llc-nyeb-1-26-45799",
    "type": "Chapter 11 petition"
   }
  ]

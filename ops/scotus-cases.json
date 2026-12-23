@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-22T18:26:31+00:00",
+ "updatedAt": "2026-12-23T02:50:21+00:00",
  "about": "Cases and applications docketed at the Supreme Court of the United States in the last year where both captioned sides are businesses or governments and a party's name indicates a commercial real estate business, from the Court's docket via CourtListener; is_cre_scotus_case in scripts/ingest_court_filings.py decides which. dateFiled is the day the Court docketed the matter. None is a new lawsuit: each is a petition or application in a case that began in a lower court. Kept apart from ops/federal-suits.json on purpose. Builds the Supreme Court list on lawsuit-watch.html (scripts/build_record_pages.ts).",
  "lastPull": {
   "window": [
-   "2026-08-24",
-   "2026-12-22"
+   "2026-08-25",
+   "2026-12-23"
   ],
   "returned": 0,
   "wellFormed": 0,
