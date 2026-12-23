@@ -91,7 +91,11 @@ import Anthropic from "npm:@anthropic-ai/sdk@0.120";
 
 const ANTHROPIC_API_KEY = Deno.env.get("ANTHROPIC_API_KEY") ?? "";
 const DAILY_BURST_CAP = 15;
-const MAX_DOC_CHARS = 50000; // server-side mirror of the client-side cap -- never trust the client alone
+// Server-side mirror of the browser's cap (js/case-valuation.js) -- never
+// trust the client alone. 150,000 characters is about 75 pages. Raised from
+// 50,000 on 2026-12-23 after timing real long documents: run time follows
+// output length, not input length (see case_valuation_project/ARCHITECTURE.md).
+const MAX_DOC_CHARS = 150000;
 const MAX_DESCRIPTION_CHARS = 8000; // the user's own freeform case description -- shorter cap than documents, but still a real source of facts, never trust the client alone
 const CASE_DATA_URL = "https://credocket.com/js/case-valuation-data.js";
 // Sonnet 5 as of 2026-09-23: on Opus 5 the analysis pass ran past

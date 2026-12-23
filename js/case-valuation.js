@@ -97,12 +97,17 @@
   // client-side by design (Supabase governs access via RLS).
   const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_77xSJub0DOpnTSM4nzhVaQ_aztB5p3f";
   const ANALYZE_FN_URL = SUPABASE_URL + "/functions/v1/case-valuation-analyze";
-  // 50,000 was confirmed (via Supabase's own function logs -- execution_time_ms
-  // 150325, sb_error_code WORKER_RESOURCE_LIMIT) to run past the free-tier
-  // 150s wall-clock ceiling on a real 3-document submission. Cut hard until
-  // the project is on a paid plan with real headroom (400s) -- this is a
-  // stopgap to keep testing usable, not a permanent size target.
-  const MAX_DOC_CHARS = 18000;
+  // 150,000 characters is about 75 pages of court-format text. Raised from
+  // 18,000 on 2026-12-23. The 18,000 cap dated from the free hosting plan's
+  // 150-second limit; the project has been on the 400-second plan since
+  // 2026-09-24. Timed on 2026-12-23 with the calculator's own instructions:
+  // a real 49-page opinion (about 102,000 characters) finished in 117 to 142
+  // seconds on either analysis model, and about 197,000 characters in 141
+  // seconds. Run time follows how much the model writes, not how much it
+  // reads. Kept under 200,000 so the fact-extraction model, which reads the
+  // whole text in one pass, stays inside its input limit on dense documents.
+  // Must match MAX_DOC_CHARS in supabase/functions/case-valuation-analyze/index.ts.
+  const MAX_DOC_CHARS = 150000;
   // --------------------------------------------------------------------
 
   const sb = window.RELAW_SUPABASE;
@@ -996,10 +1001,9 @@
         // document. A reply brief with no dollar figures of its own then
         // reported "can't estimate a dollar value" even though the
         // original petition/lease (now completely gone from the request)
-        // had every figure needed. Raising MAX_DOC_CHARS isn't the fix --
-        // it's deliberately capped below the server's own ceiling after a
-        // real Supabase free-tier timeout on a 3-document submission (see
-        // the comment on MAX_DOC_CHARS above).
+        // had every figure needed. A higher MAX_DOC_CHARS makes this rarer
+        // but does not remove it: any cap can be filled by the new material
+        // alone.
         //
         // Fix: carry the PREVIOUS PASS'S ALREADY-EXTRACTED FACTS forward
         // as a compact, never-trimmed summary, separate from the raw

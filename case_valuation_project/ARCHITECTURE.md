@@ -11,8 +11,8 @@ this changes. Line references are to the files as of that date.
 2. `js/case-valuation.js` reads each uploaded PDF or Word file **in the
    browser** (pdf.js, mammoth) and keeps only its text. The file itself is
    never uploaded.
-3. The browser cuts the combined document text to **18,000 characters**
-   (`MAX_DOC_CHARS` in `js/case-valuation.js`), about six pages, and shows a
+3. The browser cuts the combined document text to **150,000 characters**
+   (`MAX_DOC_CHARS` in `js/case-valuation.js`), about 75 pages, and shows a
    "part of your document wasn't read" note when it cuts. The description box
    is capped at 8,000 characters.
 4. One POST goes to the Supabase Edge Function `case-valuation-analyze`
@@ -53,11 +53,26 @@ written for the free plan's 150-second limit. That was wrong.
   with up to 32,000 output tokens.
 - The analysis moved from Opus 5 to Sonnet 5 on 2026-09-23, the day before
   the upgrade, when about half of real-length inputs ran past the old
-  150-second limit. It has not been moved back or re-timed on Pro.
-- The server accepts up to 50,000 characters of document text, but the
-  browser's 18,000 cap is the limit a visitor actually hits. The comment on
-  that cap calls it a stopgap until a paid plan; the plan changed and the
-  cap did not.
+  150-second limit. It has not been moved back.
+- Timed on 2026-12-23 (paid API, local copy of the function with the cap
+  lifted, a real 49-page federal lease opinion of about 102,000 characters):
+
+  | Analysis model | Document text | Whole run | API cost |
+  |---|---|---|---|
+  | Sonnet 5 | first 50,000 characters | 200 s | $0.42 |
+  | Sonnet 5 | all 49 pages | 142 s | $0.42 |
+  | Opus 5 | all 49 pages | 139 s, repeat 117 s | $0.64, $0.53 |
+  | Opus 5 | about 197,000 characters (two opinions joined, timing only) | 141 s | $0.89 |
+
+  Run time follows how much the model writes (about 88 tokens a second),
+  not how much it reads. Sonnet 5 wrote more thinking than Opus 5 at the
+  same effort setting, so Opus 5 was no slower. All runs were far inside
+  400 seconds, so documents of this length do not need a background job.
+- Both caps were raised to 150,000 characters on 2026-12-23 (browser from
+  18,000, server from 50,000). The fact-extraction model reads the whole
+  text in one pass and used about 121,000 input tokens at 197,000
+  characters, so the cap stays under 200,000. Longer files still need the
+  split-and-summarize handling in the build brief.
 
 ## What is stored
 
