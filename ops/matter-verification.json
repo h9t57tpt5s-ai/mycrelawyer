@@ -2081,6 +2081,22 @@
      "https://okcfox.com/news/local/lawsuit-filed-in-federal-court-after-yukon-pauses-data-center-applications"
     ]
    }
+  },
+  "live-534": {
+   "verifiedOn": "2026-12-23",
+   "sourceUrl": "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html",
+   "urls": [
+    "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html"
+   ],
+   "quotes": 21,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html"
+    ]
+   }
   }
  }
 }

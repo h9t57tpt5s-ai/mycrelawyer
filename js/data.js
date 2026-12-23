@@ -18112,6 +18112,47 @@ const RELAW_DATA = {
         { when: "December 17, 2026", label: "BLE gives the authority a written notice of default over an ordinance requiring a special use permit for data centers, according to the filing as described by The Oklahoman" },
         { when: "December 18, 2026", label: "City council and authority vote for a data center moratorium; BLE Landholdings files its federal suit the same day", current: true }
       ]
+    },
+    {
+      id: "live-534",
+      seoTitle: "50 Murray St. Acquisition: $2,054,116.23 Rent Award Vacated",
+      seoDescription: "First Department vacates the monetary part of a $2,054,116.23 judgment for 50 Murray Street Acquisition LLC, finding surrender by operation of law.",
+      addedDate: "2026-12-23",
+      title: "50 Murray St. Acquisition LLC v. Ernst Klein 6th Ave. Foods Inc.: First Department Vacates Monetary Part of $2,054,116.23 Rent Judgment, Finds Surrender by Operation of Law",
+      brief: "The First Department vacated the monetary part of a $2,054,116.23 judgment a commercial landlord won against its restaurant tenant, finding the landlord-tenant relationship ended by surrender by operation of law when the landlord changed the locks.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-22",
+      jurisdiction: "New York Supreme Court, Appellate Division, First Department",
+      state: "NY",
+      amount: "$2,054,116.23 judgment (monetary part vacated)",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html",
+      propertyType: "Retail",
+      summary: "On December 22, 2026, the Appellate Division, First Department, modified a judgment in the total amount of $2,054,116.23 that Supreme Court, New York County, had entered for the landlord, 50 Murray Street Acquisition LLC, against its tenant, Ernst Klein 6th Ave. Foods Inc., and the tenant's guarantor. The court vacated the monetary aspect of the judgment, sent the case back to Supreme Court only on the issue of damages, and otherwise affirmed. It found that the landlord-tenant relationship was terminated by a surrender by operation of law as of September 30, 2020, when the landlord changed the locks after the tenant vacated in direct response to the landlord's demand to surrender the premises.",
+      significance: "The decision leaves summary judgment on liability against the tenant in place but vacates the money award, with damages to be decided on remand. The court tied the end of the landlord-tenant relationship to the landlord's own notice demanding payment or surrender and its change of the locks after the tenant left. It also said accelerated rent should not have been awarded where the landlord did not issue the notice its lease rider required, and it found that the guaranty law applies in this case.",
+      body: [
+        "The Appellate Division, First Department, ruled on December 22, 2026 in an appeal by the tenant, Ernst Klein 6th Ave. Foods Inc., and its guarantor from a judgment entered March 10, 2026 in Supreme Court, New York County, in the total amount of $2,054,116.23 in favor of the landlord, 50 Murray Street Acquisition LLC. The landlord's cross-motion for summary judgment had sought $1,888,241.41 in rent with accelerated rent and additional rent, plus interest and attorneys' fees. The appeals court unanimously vacated the monetary aspect of the judgment and remitted the case to Supreme Court only on the issue of damages, and otherwise affirmed. It said Supreme Court correctly granted summary judgment as to liability against the tenant, but the landlord did not establish its entitlement to rents after the tenant vacated as a matter of law.",
+        "According to the decision, the landlord's September 3, 2020 notice demanded payment of rents due from May 1, 2020 in the amount of $200,125.25 or surrender of the premises. The tenant vacated on September 28, 2020, notified the landlord's agent and returned the keys, and the landlord changed the locks on September 30, 2020. The court found the landlord-tenant relationship was terminated based on a surrender by operation of law as of that date. The landlord contended that the tenant's failure to leave the premises in broom-clean condition precluded a finding of surrender under the lease or guaranty; the court said the landlord did not submit evidence of its damages from the items of personal property left behind or otherwise explain how it was prejudiced.",
+        "The court added that even if there had not been a surrender by operation of law, Supreme Court should not have determined that the landlord was entitled to accelerated rent and additional rent through the end of the lease term. The lease rider required the landlord to declare all rent for the remainder of the term due and payable in a notice to the tenant, and the landlord did not issue any such notice, the court said. It also said accelerated rents, undiscounted for present value, should not have been awarded without evidence that the premises had not been relet in the 31 months between the filing of the May 6, 2021 cross-motion and the end of the lease.",
+        "The First Department also addressed the part of the order that found New York City's guaranty law unconstitutional. It said neither party raised the constitutional question below and that the trial court should not have addressed it without first requiring the City to be served with notice and given an opportunity to intervene. The appeals court found that the guaranty law applies here and directed Supreme Court, on remand, to establish whether any amounts due and owing by the tenant fall outside the ambit of that law. It affirmed the denial of the guarantor's motion to dismiss for lack of proper service."
+      ],
+      tags: ["commercial lease", "surrender by operation of law", "accelerated rent", "guaranty", "restaurant tenant"],
+      parties: [
+        { name: "50 Murray Street Acquisition LLC", role: "Landlord / Plaintiff-Respondent" },
+        { name: "Ernst Klein 6th Ave. Foods Inc.", role: "Tenant / Defendant-Appellant" }
+      ],
+      judge: null,
+      amountUsd: 2054116.23,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "September 3, 2020", label: "Landlord's notice demands payment of $200,125.25 in rents or surrender of the premises" },
+        { when: "September 28, 2020", label: "Tenant vacates the premises" },
+        { when: "September 30, 2020", label: "Landlord changes the locks" },
+        { when: "January 13, 2026", label: "Supreme Court, New York County, order denies the guarantor's motion to dismiss and grants the landlord's cross-motion for summary judgment" },
+        { when: "March 10, 2026", label: "Judgment entered in the total amount of $2,054,116.23 in favor of the landlord" },
+        { when: "December 22, 2026", label: "First Department vacates the monetary aspect of the judgment and remits to Supreme Court on damages only", current: true }
+      ]
     }
   ],
 

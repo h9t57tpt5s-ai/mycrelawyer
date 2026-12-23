@@ -1,0 +1,22 @@
+{
+ "id": "live-534",
+ "title": "50 Murray St. Acquisition LLC v. Ernst Klein 6th Ave. Foods Inc.: First Department Vacates Monetary Part of $2,054,116.23 Rent Judgment, Finds Surrender by Operation of Law",
+ "category": "lease-disputes",
+ "status": "ruling",
+ "date": "2026-12-22",
+ "jurisdiction": "New York Supreme Court, Appellate Division, First Department",
+ "state": "NY",
+ "amount": "$2,054,116.23 judgment (monetary part vacated)",
+ "source": "live",
+ "source_url": "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html",
+ "summary": "On December 22, 2026, the Appellate Division, First Department, modified a judgment in the total amount of $2,054,116.23 that Supreme Court, New York County, had entered for the landlord, 50 Murray Street Acquisition LLC, against its tenant, Ernst Klein 6th Ave. Foods Inc., and the tenant's guarantor. The court vacated the monetary aspect of the judgment, sent the case back to Supreme Court only on the issue of damages, and otherwise affirmed. It found that the landlord-tenant relationship was terminated by a surrender by operation of law as of September 30, 2020, when the landlord changed the locks after the tenant vacated in direct response to the landlord's demand to surrender the premises.",
+ "significance": "The decision leaves summary judgment on liability against the tenant in place but vacates the money award, with damages to be decided on remand. The court tied the end of the landlord-tenant relationship to the landlord's own notice demanding payment or surrender and its change of the locks after the tenant left. It also said accelerated rent should not have been awarded where the landlord did not issue the notice its lease rider required, and it found that the guaranty law applies in this case.",
+ "judge": null,
+ "tags": [
+  "commercial lease",
+  "surrender by operation of law",
+  "accelerated rent",
+  "guaranty",
+  "restaurant tenant"
+ ]
+}
