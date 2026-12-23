@@ -2063,6 +2063,24 @@
      "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/"
     ]
    }
+  },
+  "live-533": {
+   "verifiedOn": "2026-12-23",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/data-center-developer-sues-yukon-110622294.html",
+   "urls": [
+    "https://okcfox.com/news/local/lawsuit-filed-in-federal-court-after-yukon-pauses-data-center-applications",
+    "https://www.yahoo.com/news/us/articles/data-center-developer-sues-yukon-110622294.html"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/data-center-developer-sues-yukon-110622294.html",
+     "https://okcfox.com/news/local/lawsuit-filed-in-federal-court-after-yukon-pauses-data-center-applications"
+    ]
+   }
   }
  }
 }

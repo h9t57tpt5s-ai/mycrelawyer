@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-22",
+  lastUpdatedDate: "2026-12-23",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -18070,6 +18070,47 @@ const RELAW_DATA = {
         { when: "October 2026", label: "Plaintiffs file suit against Miami-Dade County and Terra affiliate Resilient Aquarium, per The Real Deal" },
         { when: "December 8, 2026", label: "Miami-Dade County commissioners approve Terra's 99-year lease takeover in a 9-2 vote, per The Real Deal" },
         { when: "December 17, 2026", label: "Judge denies a temporary injunction and rules the Seaquarium's exemption applies to the marina plan; motion to dismiss deferred", current: true }
+      ]
+    },
+    {
+      id: "live-533",
+      seoTitle: "Yukon, Okla. Data Center: Beltline Energy Affiliate Sues City",
+      seoDescription: "BLE Landholdings, a Beltline Energy affiliate, sued Yukon, Okla., in federal court Dec. 18 over a $15.6 million land deal and a data center moratorium.",
+      property: {"name": null, "address": null, "city": "Yukon", "state": "OK"},
+      addedDate: "2026-12-23",
+      title: "Beltline Energy Affiliate BLE Landholdings Sues Yukon, Okla., in Federal Court the Day the City Enacts a Data Center Moratorium",
+      brief: "BLE Landholdings LLC, a Beltline Energy affiliate, sued the city of Yukon, Okla., and the Yukon Municipal Authority in federal court on Dec. 18 over its $15.6 million agreement to buy 184.5 acres of city-owned land for a data center, The Oklahoman reported.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-18",
+      jurisdiction: "U.S. District Court, Western District of Oklahoma",
+      state: "OK",
+      amount: "$15.6 million land purchase agreement (184.5 acres); declaratory relief",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/data-center-developer-sues-yukon-110622294.html",
+      propertyType: "Data Center",
+      summary: "BLE Landholdings LLC, an affiliate of the development company Beltline Energy, filed a federal civil lawsuit on Dec. 18, 2026 against the city of Yukon and the Yukon Municipal Authority, The Oklahoman reported. The suit was filed the same day the Yukon City Council and the authority voted unanimously to enact a moratorium on data center applications. BLE is asking a federal judge to declare that its deal for 184.5 acres of city-owned land in Canadian County is binding.",
+      significance: "According to The Oklahoman, the suit asks a federal judge to declare a land purchase agreement with a municipal authority binding, and it was filed on the day the city enacted a data center moratorium. The paper reported that the council also authorized city legal counsel to seek interpretation of the same agreement in Canadian County District Court.",
+      body: [
+        "BLE Landholdings LLC, an affiliate of the development company Beltline Energy, filed a federal civil lawsuit on Friday, Dec. 18, 2026 in the U.S. District Court for the Western District of Oklahoma against the city of Yukon and the Yukon Municipal Authority, The Oklahoman reported in a story republished by Yahoo News. The paper said the suit alleges the city's officials are attempting to undermine a binding contract. FOX 25 reported that court documents show Beltline Energy's subsidiary filed the lawsuit on Friday.",
+        "According to The Oklahoman, the lawsuit centers on two parcels near Route 66 and Frisco Road, and under a 2025 purchase and sale agreement the authority agreed to sell the land to BLE for $85,000 per acre, amounting to $15.6 million. BLE is asking a federal judge to declare that the deal for 184.5 acres of city-owned land in Canadian County is binding and that the contract obligates the authority to provide \"reasonable assistance\" in securing permits. The plaintiffs also ask for data centers to be restored as a use permitted by right on the site and to shield the development from a recent ordinance, the paper reported. FOX 25 reported that the company argues its agreement allowed it to develop a data center without additional discretionary land-use approvals.",
+        "The suit was filed the same day the Yukon City Council and the authority voted unanimously to enact what The Oklahoman called an immediate six-month moratorium on data center applications and authorized the city to seek judicial interpretation of the agreement. The paper separately described the moratorium ordinance as halting data center permits through at least July 31, 2027. FOX 25 reported that the pause will end when new regulations take effect or July 31, 2027, whichever comes first. The Oklahoman reported that the council passed the moratorium after authorizing city legal counsel to seek interpretation of the agreement in Canadian County District Court.",
+        "City leaders say the pause gives them time to study how data centers could affect water, electricity, noise, traffic and other parts of the community before setting rules to regulate them, FOX 25 reported. The city of Yukon did not respond to The Oklahoman's request for comment on Monday, Dec. 21."
+      ],
+      tags: ["data center", "moratorium", "purchase and sale agreement", "declaratory judgment", "oklahoma"],
+      parties: [
+        { name: "BLE Landholdings LLC", role: "Plaintiff" },
+        { name: "City of Yukon", role: "Defendant" },
+        { name: "Yukon Municipal Authority", role: "Defendant" },
+        { name: "Beltline Energy", role: "Plaintiff's affiliate" }
+      ],
+      judge: null,
+      amountUsd: 15600000,
+      amountBasis: "purchase price",
+      timeline: [
+        { when: "August 2025", label: "Purchase and sale agreement between BLE and the Yukon Municipal Authority, per The Oklahoman" },
+        { when: "December 17, 2026", label: "BLE gives the authority a written notice of default over an ordinance requiring a special use permit for data centers, according to the filing as described by The Oklahoman" },
+        { when: "December 18, 2026", label: "City council and authority vote for a data center moratorium; BLE Landholdings files its federal suit the same day", current: true }
       ]
     }
   ],
