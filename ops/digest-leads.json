@@ -1,4 +1,15 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-23",
+      "title": "CubCloud AI v. City of Missoula: data center zoning fight prompts 2-year moratorium",
+      "urls": [
+        "https://www.lawcommentary.com/articles/missoula-approves-two-year-pause-on-data-center-development-amid-lawsuit",
+        "https://nbcmontana.com/news/local/frontier-institute-announces-lawsuit-against-missoulas-data-center-zoning-ordinance"
+      ],
+      "why": "CubCloud AI, LLC and its CEO Joshua Rhines sued the City of Missoula, Montana on Nov. 4, 2026 in the Fourth Judicial District Court, challenging an October 2026 zoning amendment that broadened the city's definition of 'data center' and effectively blocked CubCloud's planned facility; the complaint (filed with Goldwater Institute/Frontier Institute-affiliated counsel) argues the ordinance violates Montana's Right to Compute Act. On Dec. 14, 2026 the Missoula City Council unanimously approved a two-year moratorium on zoning changes that would allow new data-center development, which the city says targets a separate code gap but which the lawsuit's backers frame as the city digging in while litigation is pending -- a fresh procedural escalation (9 days old) in a live business-vs-government zoning dispute. Not previously tracked (checked 'CubCloud'/'Missoula' against js/data.js; the only existing MT entry is an unrelated EPA Superfund case). Same genre as the Monroe Township/Eagan/DeKalb data-center-moratorium matters already on the tracker, but a distinct city/plaintiff/ordinance -- fits zoning-land-use. No dollar figure or ruling yet; newsroom should confirm case number/docket and watch for the city's answer or a hearing date before publishing.",
+      "eventDate": "2026-12-14"
+    }
+  ]
 }
