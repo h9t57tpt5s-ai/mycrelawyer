@@ -3565,6 +3565,32 @@
         "date": "2026-12-22"
       },
       "checkAfter": "2026-12-23",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-23",
+        "value": "longTitle=1",
+        "note": "Re-ran site_audit.py --print: longTitle is still 1, and ops/metrics/audit.json's own findings confirm it is cre-distress-index.html (87 chars), the same pre-existing, genuine overlong title flagged by this entry itself on 2026-12-22 -- not a recurrence of the SVG-tooltip-text bug (none of the 4 dated cre-distress-index-2026-*.html variant pages reappeared). brokenLinks/orphanPages/missingTitle/missingFromSitemap/duplicateTitles all still 0."
+      }
+    },
+    {
+      "id": "imp-152",
+      "date": "2026-12-23",
+      "track": "calculator",
+      "title": "case-valuation-calibration.html: convert repeated inline style=\"...\" attributes to CSS classes to clear a new heavyPages audit finding",
+      "why": "Step 2: judged imp-151 above (helped). Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic, news] (calculator gap 0.483, conversion gap 0.385, traffic/news on track). Last 2 log entries (imp-150 conversion, imp-151 audit) excluded conversion from this run's pick per the last-2-runs tiebreak, leaving calculator (first in mostBehind order, not touched in the last 2 runs) as the pick. Calculator's own numeric levers were both blocked regardless (calculatorViews7 covered by imp-143's open watcher until 2027-01-01; finalRangeHitRate only moves through a Jeff-approved valuation-method change, still unreviewed per G15), so per the established pattern for this exact situation (imp-115/132/133/135/145, 'none directly' metric, judged by correctness) looked for in-scope, non-link page-quality work on the calculator's own pages instead of a sixth CTA/link experiment. site_audit.py --print surfaced a new finding, never seen before on this site (backlog item 9 confirmed heavyPages at 0 as recently as 2026-10-19): case-valuation-calibration.html at 872KB, 45% over the 600KB threshold. Root cause: scripts/build_calibration_page.ts (added 2026-12-20, per its own header comment, so the scorecard is visible to a crawler or a reader without JavaScript) bakes the page's own in-browser drawing script's output directly into the HTML, and that script repeats several long style=\"...\" attributes on every one of 320+ per-case cards spanning all seven published backtest generations (v1 through v4.4.2). Converted the most-repeated patterns (the case-card header row [320x], the three-column outcome grid [252x], the eyebrow labels [756x], the hit/miss badge colors [702x], and five other per-field text styles) into named classes added to css/case-valuation.css, editing both the page's own inline drawing script and (since deno is unavailable this session) the already-baked markup directly with the identical literal string substitutions -- verified byte-identical by replaying the updated script in Node against js/backtest-results-data.js and diffing its computed cal-host/cal-summary/cal-generated output against what's now baked in the page (all three matched exactly). Caught and fixed one real near-miss before finishing: my first pass appended a new class onto the same class=\"card reveal\" attribute the builder's own cal-host rewrite matches with a literal replaceAll('class=\"card reveal\"', 'class=\"card reveal in-view\"') -- that would have silently broken the exact-string match on every future prerender run and left every card invisible to a no-JS visitor again, which is exactly the regression build_calibration_page.ts exists to prevent. Fixed by moving that one rule's padding/margin into a `#cal-host > .card` selector instead, leaving the \"card reveal\" token untouched. 892,629 -> 704,186 bytes, a 21% reduction. HTML tag-balance check (Python html.parser, void-element-aware) clean; `node --check` on all three inline <script> blocks clean; check_case_fields.py clean (442 matters, no count regressed); site_audit.py --print re-run clean otherwise (no other count changed). git status --short showed exactly the two intended files; reverted this run's own incidental goal_scoreboard.py regeneration of ops/metrics/goals.json before committing; no upstream drift to rebase onto.",
+      "files": [
+        "case-valuation-calibration.html",
+        "css/case-valuation.css"
+      ],
+      "commit": "a24e9899ca96fb67145022b1d1245e4d1d605d78",
+      "metric": "site_audit.py --print's own heavyPages/findings.heavyPages[].kb for case-valuation-calibration.html (not a goals.json metric); calculatorViews7 is at most a weak, unlikely-to-move secondary proxy, flagged the same way imp-102/143 already did for this page's other non-link fixes",
+      "window": "next run, by direct inspection",
+      "baseline": {
+        "heavyPages": 1,
+        "kb": 872,
+        "note": "still above the 600KB threshold after this fix (704KB/688 rounded) -- roughly 150KB of the remainder is each case's own real, verified outcomeDescription text (321 descriptions, ~467 chars average), not markup, and this routine will not trim real content to clear an audit threshold; see the new backlog item for what would actually close this out"
+      },
+      "checkAfter": "2026-12-24",
       "status": "watching"
     }
   ]
