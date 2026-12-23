@@ -212,3 +212,23 @@
   .cv-narrative-section { padding-left: 14px; }
   .cv-narrative-heading { font-size: 1rem; }
 }
+
+/* Calibration scorecard (case-valuation-calibration.html) -- the per-case
+   cards used to repeat these same style="..." strings on every one of the
+   scored cases, which inflated the page's own prerendered HTML (baked in
+   2026-12-20 so a crawler sees it without JS) well past site_audit.py's
+   heavyPages threshold. Pulling the repeated declarations into classes
+   changes no visible layout, only how many bytes each card costs. */
+#cal-host > .card { padding: 24px; margin-bottom: 16px; }
+.cv-case-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.cv-case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cv-mb6 { margin-bottom: 6px; }
+.cv-h3 { font-size: 1.05rem; line-height: 1.35; }
+.cv-ml6 { margin-left: 6px; }
+.cv-meta { font-size: 12.5px; margin-bottom: 12px; }
+.cv-txt135 { font-size: 13.5px; margin: 0; }
+.cv-txt135b { font-size: 13.5px; }
+.cv-casenote { font-size: 12px; margin: 4px 0 0; }
+.cv-outcome { font-size: 13px; line-height: 1.65; margin-top: 12px; }
+.cv-hit { color: var(--ui-success); border-color: var(--ui-success); }
+.cv-miss { color: var(--status-pending); border-color: var(--status-pending); }
