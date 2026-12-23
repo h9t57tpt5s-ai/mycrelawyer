@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-22T22:10:46Z",
+ "updatedAt": "2026-12-23T22:08:28Z",
  "note": "Pending motions with an opposition filed and no order yet, in tracked federal cases (CourtListener RECAP). bothPdfs: the motion and opposition are free to read.",
  "docketsChecked": 240,
  "orders": {},
- "requestsUsed": 14,
+ "requestsUsed": 11,
  "errors": [
-  "stage1 75075399..: The read operation timed out",
-  "stage1 75110853..: CourtListener request budget used up (time limit)",
+  "stage1 74814818..: The read operation timed out",
+  "stage1 74862805..: CourtListener request budget used up (time limit)",
   "stage2 73580832: CourtListener request budget used up (time limit)"
  ],
  "motions": [
