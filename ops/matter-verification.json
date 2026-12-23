@@ -2097,6 +2097,38 @@
      "https://storage.courtlistener.com/html/2026/12/22/50_murray_st._acquisition_llc_v._ernst_klein_6th_ave._foods_inc..html"
     ]
    }
+  },
+  "live-535": {
+   "verifiedOn": "2026-12-23",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/judge-dismisses-adelaide-pointe-bankruptcy-145725536.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/judge-dismisses-adelaide-pointe-bankruptcy-145725536.html"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/judge-dismisses-adelaide-pointe-bankruptcy-145725536.html"
+    ]
+   }
+  },
+  "live-536": {
+   "verifiedOn": "2026-12-23",
+   "sourceUrl": "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/",
+   "urls": [
+    "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/"
+    ]
+   }
   }
  }
 }

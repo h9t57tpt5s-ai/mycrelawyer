@@ -18153,6 +18153,82 @@ const RELAW_DATA = {
         { when: "March 10, 2026", label: "Judgment entered in the total amount of $2,054,116.23 in favor of the landlord" },
         { when: "December 22, 2026", label: "First Department vacates the monetary aspect of the judgment and remits to Supreme Court on damages only", current: true }
       ]
+    },
+    {
+      id: "live-535",
+      seoTitle: "Adelaide Pointe Muskegon: Chapter 11 Cases Dismissed for Lender",
+      seoDescription: "Adelaide Pointe, Muskegon: a bankruptcy judge granted lender Independent Bank's request to dismiss the Chapter 11 cases, letting the receivership continue.",
+      property: {"name": "Adelaide Pointe", "address": null, "city": "Muskegon", "state": "MI"},
+      addedDate: "2026-12-23",
+      title: "Adelaide Pointe, Muskegon: Bankruptcy Judge Grants Independent Bank's Request to Dismiss Chapter 11 Cases, Allowing Receivership to Continue",
+      brief: "A bankruptcy judge granted lender Independent Bank's request to dismiss the Chapter 11 cases linked to Muskegon's Adelaide Pointe marina development at a Dec. 16 hearing, WOOD TV8 reports. The receivership can now continue.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-16",
+      jurisdiction: "U.S. Bankruptcy Court (Chapter 11 cases filed in Florida)",
+      state: "FL",
+      amount: "Amount not reported",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/judge-dismisses-adelaide-pointe-bankruptcy-145725536.html",
+      propertyType: "Mixed-Use",
+      summary: "At a Dec. 16, 2026 hearing, U.S. Bankruptcy Court Judge Caryl Delano granted Independent Bank's request to dismiss the bankruptcy cases linked to Adelaide Pointe, a marina development in Muskegon, Mich., WOOD TV8 reported, citing a court memo. The station reported that the dismissal allows the receivership, which had been paused for the bankruptcy proceedings, to continue. The developer had asked the judge to appoint a Chapter 11 trustee in lieu of dismissing the cases.",
+      significance: "The dismissal allows the receivership over the Adelaide Pointe properties to continue. According to WOOD TV8, a receiver was appointed after the lender sued in 2025 claiming a loan default, and the receivership had been paused for the bankruptcy proceedings. The lender had argued that the debtors and their creditors were best served by the receiver's administration in Michigan state court; the developer had asked for a Chapter 11 trustee in lieu of dismissal.",
+      body: [
+        "WOOD TV8, in a report republished by Yahoo News on Dec. 18, 2026, reported that the bankruptcy cases linked to Muskegon's Adelaide Pointe have been dismissed, citing court documents. At a Dec. 16 hearing, U.S. Bankruptcy Court Judge Caryl Delano granted Independent Bank's request for dismissal, a court memo shows, according to the station. WOOD reported that the dismissal allows the receivership, which had been paused for bankruptcy proceedings, to continue.",
+        "According to WOOD, lender Independent Bank filed a lawsuit in 2025 claiming Adelaide Pointe had defaulted on a loan, and a judge then appointed a receiver to take control of all Adelaide Pointe properties subject to mortgages with Independent Bank. In April, five LLCs owned by Adelaide Pointe's developer filed for Chapter 11 bankruptcy in Florida, the station reported.",
+        "WOOD reported that Independent Bank filed its motion to dismiss the bankruptcy cases in November, writing that the debtors had no reasonable likelihood of rehabilitation, and argued that dismissal would end the accrual of administrative expenses and allow creditors to pursue non-bankruptcy remedies. The developer then asked the judge to appoint a Chapter 11 trustee in lieu of dismissing the cases, writing in a Dec. 7 motion that a path to reorganization exists and that what is missing is an independent fiduciary. In a statement shared with the station, the receiver wrote that the dismissal \"does not mark the end of Adelaide Pointe.\" WOOD said it had also reached out to the developer seeking comment."
+      ],
+      tags: ["chapter 11 dismissal", "receivership", "marina", "lender", "michigan"],
+      parties: [
+        { name: "Independent Bank", role: "Lender / Movant" }
+      ],
+      judge: "Caryl Delano",
+      amountUsd: null,
+      timeline: [
+        { when: "2025", label: "Independent Bank files a lawsuit claiming Adelaide Pointe defaulted on a loan; a receiver is then appointed, per WOOD TV8" },
+        { when: "April 2026", label: "Five LLCs owned by the developer file for Chapter 11 in Florida, per WOOD TV8" },
+        { when: "November 2026", label: "Independent Bank files its motion to dismiss the bankruptcy cases" },
+        { when: "December 7, 2026", label: "Developer's motion asks for a Chapter 11 trustee in lieu of dismissal" },
+        { when: "December 16, 2026", label: "Judge Caryl Delano grants Independent Bank's request for dismissal; the receivership can continue", current: true }
+      ]
+    },
+    {
+      id: "live-536",
+      seoTitle: "Terminal Warehouse 261 11th Avenue: $244 Million Loan Foreclosure",
+      seoDescription: "Blackstone Mortgage Trust has initiated a foreclosure on a $244 million mezzanine loan on Terminal Warehouse, 261 11th Avenue; a note sale is set for March 4.",
+      property: {"name": "Terminal Warehouse", "address": "261 11th Avenue", "city": "New York", "state": "NY"},
+      addedDate: "2026-12-23",
+      title: "Terminal Warehouse, Manhattan: Blackstone Mortgage Trust Initiates Foreclosure on $244 Million Mezzanine Loan; Note Sale Auction Set for March 4",
+      brief: "Blackstone Mortgage Trust has initiated a foreclosure on a $244 million mezzanine loan tied to the Terminal Warehouse redevelopment at 261 11th Avenue, Commercial Observer reports, crediting Bloomberg. A note sale auction is set for March 4.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-21",
+      jurisdiction: "No court reported (mezzanine note sale auction), New York",
+      state: "NY",
+      amount: "$244 million mezzanine loan",
+      source: "live",
+      sourceUrl: "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/",
+      propertyType: "Office",
+      summary: "Commercial Observer reported on Dec. 21, 2026 that Blackstone Mortgage Trust has initiated a foreclosure on a $244 million mezzanine loan connected to the 1.3 million-square-foot redevelopment project at 261 11th Avenue in Manhattan, which it said Bloomberg first reported, citing a marketing notice distributed by Newmark. The note sale auction that Newmark is handling is scheduled for March 4. The report names no court and gives no date for the start of the foreclosure, so this entry is dated to the Commercial Observer report.",
+      significance: "The reported step is a sale of the mezzanine note at auction, on a loan that was part of $1.25 billion of construction financing for the project. A Blackstone spokesperson said the trust is a minority investor in the loan and that the loan has already been written down significantly.",
+      body: [
+        "Commercial Observer reported on Dec. 21, 2026 that Blackstone Mortgage Trust has initiated a foreclosure on a $244 million mezzanine loan connected to the 1.3 million-square-foot redevelopment project at 261 11th Avenue. The outlet said Bloomberg first reported the news, citing a marketing notice distributed by Newmark, and that the note sale auction Newmark is handling is scheduled for March 4. The Commercial Observer report names no court and does not say when the foreclosure was initiated.",
+        "According to Commercial Observer, L&L Holding Company and Normandy Real Estate Partners purchased the landmarked Terminal Warehouse building in 2018 for $880 million, and Columbia Property Trust later joined the deal when it acquired Normandy. The sponsorship secured $1.25 billion of construction financing in 2021, which included the $244 million senior mezzanine loan from Blackstone, the outlet reported. It described the office conversion as facing foreclosure risks as it struggles to find an anchor tenant.",
+        "A Blackstone spokesperson said in a statement quoted by Commercial Observer that the trust is a minority investor in the loan, which represents approximately 1 percent of its portfolio, and that the loan has already been written down significantly due to headwinds in the office sector. L&L Holding Company, Columbia Property Trust and Newmark declined to comment, the outlet reported."
+      ],
+      tags: ["mezzanine loan", "foreclosure", "note sale", "office", "manhattan"],
+      parties: [
+        { name: "Blackstone Mortgage Trust", role: "Lender" },
+        { name: "L&L Holding Company", role: "Owner / Sponsor" },
+        { name: "Columbia Property Trust", role: "Owner / Sponsor" }
+      ],
+      judge: null,
+      amountUsd: 244000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "December 21, 2026", label: "Commercial Observer, crediting Bloomberg, reports Blackstone Mortgage Trust has initiated a foreclosure on the $244 million mezzanine loan; the date the foreclosure began is not reported", current: true },
+        { when: "March 4, 2027", label: "Scheduled date of the note sale auction, per Commercial Observer" }
+      ]
     }
   ],
 
