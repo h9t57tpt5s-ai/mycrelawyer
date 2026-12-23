@@ -18,6 +18,27 @@
       ],
       "why": "NJ Superior Court, Appellate Division, decided today (Dec. 22, 2026; opinion key 11452748). Commercial marina owner Elco Fisherman's Marina, LLC appealed a Bayonne Zoning Board of Adjustment determination (upheld by the trial court) that a jet-ski rental operation run by a separate business, Fly Jet Ski, LLC, at the marina required further municipal zoning approval beyond what the marina's own use allows. The Appellate Division affirmed. Genuine commercial real estate zoning/land-use dispute (a commercial marina property, a municipal zoning board, a business-use determination), but modest in stakes/significance -- no dollar figure, a narrow procedural affirmance, not clearly flagship-worthy; queuing as a comprehensive-sweep-style lead for the newsroom to judge.",
       "eventDate": "2026-12-22"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "American Strategic Investment Co. loses two Upper East Side/UWS properties to receiver ($50M loan)",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1595527/000110465926140102/tm2632492d1_8k.htm",
+        "https://www.crowdfundedwealth.com/articles/american-strategic-investment-nyc-10-q-q3-2026-occupancy-debt"
+      ],
+      "why": "American Strategic Investment Co. (NYSE: NYC, the former New York City REIT) filed an 8-K dated Dec. 22, 2026 disclosing that a court granted appointment of a receiver for its 400 E. 67th Street and 200 Riverside Blvd. properties on Oct. 1, 2026, and the receiver took control on Oct. 21, 2026; the company says it expects to deconsolidate both properties and recognize a gain in Q4. A secondary summary of the company's Q3 2026 10-Q (crowdfundedwealth.com) adds that the lender demanded full repayment of a $50 million loan and sued to foreclose after the loan was accelerated in November 2025 -- this is the company's second receiver loss after 1140 Avenue of the Americas in 2025 (and distinct from the earlier-skipped 200 Riverside/Laurel condo-board dispute logged 2026-11-14, which involves a different counterparty). Multifamily/office owner's own financing dispute (a commercial party's business), not a residential tenant matter -- CRE under CLAUDE.md. Event itself (Oct. 1/21, 2026) is 2+ months old, but this is the first disclosure/report of it found; no independent press coverage (Real Deal/Bisnow) confirmed beyond the 8-K and the third-party filing summary -- newsroom should verify against the primary 10-Q/8-K and look for the foreclosure docket before publishing.",
+      "eventDate": "2026-10-21"
+    },
+    {
+      "found": "2026-12-23",
+      "title": "Common Man Roadside v. New Hampshire Liquor Commission (Hampton I-95 service-plaza land-lease bid)",
+      "urls": [
+        "https://www.nhpr.org/nh-news/2026-08-19/common-man-roadside-sues-over-hampton-i-95-liquor-store-land-redevelopment-bid",
+        "https://www.boston.com/news/business/2026/09/08/secrecy-a-canceled-bid-and-a-lawsuit-inside-nhs-troubled-i-95-service-plaza-project/",
+        "https://www.nhpr.org/nh-news/2026-11-24/anagnost-developer-chosen-hampton-i95-liquor-outlet-service-plaza-newhampshire"
+      ],
+      "why": "Step 1B geographic-diversity pick (New Hampshire, state count 2, not recently tried). Common Man Roadside, a losing bidder, sued the NH Liquor Commission in August 2026 to block the procurement for a 35-year land lease to redevelop the I-95 Hampton service plazas (liquor outlets plus a highway service plaza) after the Commission selected Anagnost-Global Hampton 95 Operator LLC; a court denied Common Man's bid for a preliminary injunction, and the Governor and Executive Council approved the 35-year lease on Dec. 2, 2026 over Common Man's continued objection -- the suit remains pending per NHPR. This is a commercial land-development/procurement dispute between businesses and a state agency, not a residential or consumer matter, but it is a close call on 'is this commercial real estate on its face' (liquor-store/highway-plaza land development, no court ruling or damages figure yet) -- flagging for the newsroom to judge scope and whether the Dec. 2 lease approval is enough of a fresh hook, rather than queuing this as a clear match.",
+      "eventDate": "2026-12-02"
     }
   ]
 }
