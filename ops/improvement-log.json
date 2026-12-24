@@ -3010,7 +3010,12 @@
         "date": "2026-12-10"
       },
       "checkAfter": "2026-12-24",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-24",
+        "value": "coverage.html's baked cov-outcomes/cov-outcomes-states still shows 10,532 total opinions and 'last generated 2026-12-17', which matches js/opinion-outcomes.json's own generated date and per-category counts exactly -- no drift. The client-side IIFE (fetches js/opinion-outcomes.json, calls row()/esc(), reads RELAW_DATA.categories) is still present and unmodified since it shipped.",
+        "note": "No drift to self-correct yet, but the mechanism is confirmed intact and matching; closing as helped, consistent with imp-094/099/106/124's own 'mechanism works, no current incident' verdicts."
+      }
     },
     {
       "id": "imp-126",
@@ -3352,7 +3357,12 @@
       "window": "7 days",
       "baseline": "follows7=1, multiPageRate7=0.0751 on 2026-12-17 (target follows7=3)",
       "checkAfter": "2026-12-24",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-24",
+        "value": "follows7 is 0 today (baseline 1), but last28Days.follows has sat flat at 1 every single day from 2026-12-10 through 2026-12-23 (checked 8 history snapshots) -- a single near-zero event moving by one is noise against a flat 28-day baseline, not a real decline. Consistent with G17's structural diagnosis (only ~17% of matters are follow-eligible at all, and the two-step magic-link gate is the real bottleneck).",
+        "note": "Not reverted -- the link is accurate and harmless, just not shown to move a metric this low-volume and structurally capped can realistically move. G17/G45 stand: no further placement/copy test on follows7 without a Jeff decision on eligibility or the magic-link gate."
+      }
     },
     {
       "id": "imp-142",
@@ -3591,7 +3601,12 @@
         "note": "still above the 600KB threshold after this fix (704KB/688 rounded) -- roughly 150KB of the remainder is each case's own real, verified outcomeDescription text (321 descriptions, ~467 chars average), not markup, and this routine will not trim real content to clear an audit threshold; see the new backlog item for what would actually close this out"
       },
       "checkAfter": "2026-12-24",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-24",
+        "value": "case-valuation-calibration.html is 704,391 bytes today (was 704,186 at ship, +205 bytes from one newly-scored case since) -- the fix held, not regrown. Grepped the live page: 'class=\"card reveal\"' still appears unmodified (3x, the template/source occurrences) and 'in-view' is applied 326 times, confirming the near-miss fix (moving the reveal-card padding/margin into a #cal-host > .card selector instead of appending to the exact-match string) is still working and no card went invisible. HTML tag balance re-checked clean.",
+        "note": "heavyPages is still 1, exactly as this entry's own note said it would stay (real per-case content, not markup, accounts for most of the remainder) -- not a failure condition for this entry. See G51 for what would actually close heavyPages out."
+      }
     },
     {
       "id": "imp-153",
@@ -3613,6 +3628,29 @@
         "note": "published Run 1 figure as of 2026-12-23; an unpublished Run 2 on the identical 173 cases scored 0.734"
       },
       "checkAfter": "2027-01-06",
+      "status": "watching"
+    },
+    {
+      "id": "imp-154",
+      "date": "2026-12-24",
+      "track": "news",
+      "title": "scripts/goal_scoreboard.py: surface how stale the leadsToMattersRatio7 signal itself is (leadsToMattersLastDate/leadsToMattersStaleDays)",
+      "why": "Step 2: judged imp-125 (helped), imp-141 (no clear effect) and imp-152 (helped) above. Step 3: goal_scoreboard.py mostBehind [conversion, calculator, traffic, news] (conversion gap 0.485, calculator gap 0.483, traffic/news on track). Last 2 log entries (imp-152, imp-153) were both calculator, excluding it from this run's pick per the last-2-runs rule, leaving conversion next in mostBehind order -- but conversion was fully blocked by metric: follows7 just closed above with no clear effect and G17/G45 already name it structurally exhausted without a Jeff decision; newsletterSignups7/signUps7 sit inside imp-144's open watcher until 2026-12-26; multiPageRate7 sits inside imp-150's open watcher until 2026-12-29 and is additionally unreadable right now regardless -- the /contact.html bot-contamination pattern (G19-shaped, never fully resolved) has sharply escalated the last two days (contact1d 345 on 2026-12-22, 190 on 2026-12-23, both already auto-flagged in botFlaggedDays7), confirming G19's own 'residual caution' note that this never fully stopped recurring. Calculator (excluded by last-2-runs) and traffic/news (on track, gap 0.0) left no mostBehind-ranked goal genuinely free. Checked news, which is on track but had no open watcher on its own three main metrics (sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded; imp-131/imp-140 cover only narrow dedup-text shapes) -- while reading goals.json for context, found leadsToMattersRatio7 reading a flat 0.0 (leadsToMattersWindow7=0 of 133 reviewed). Investigated rather than taking it at face value: grepped ops/leads-handled.json for every 'matter:'-prefixed action (the literal signal leads_window_ratio()/leadsToMattersTotal both read) and found the most recent one is dated 2026-12-09 -- 15 days of complete silence on this exact field, while sourcedMatters7 (30, target 10) and freshSourcedMatters7 (25, target 7) both stayed well above target the whole time, and js/data.js keeps growing (447 matters, newest added 2026-12-23). Root cause: since CLAUDE.md's 2026-11-16/17 verification-gate rule, a matter is published by a local session's scripts/add_matters.py, which never writes back to ops/leads-handled.json -- the 'matter:' action text this metric reads was still being written sporadically through 2026-12-09 (16 occurrences after 2026-11-17, presumably manual/local bookkeeping that has since lapsed) and then stopped outright. This means leadsToMattersRatio7 has been reading a false, structural zero for at least a week, not a real decline in lead quality -- exactly the kind of measurement problem the backlog's own fallback rule calls for working on when every scored goal's lever is blocked. Did not touch scripts/add_matters.py (off-limits in spirit -- it is the local newsroom's verification-gate script, not on this playbook's 'may change' list, and a cloud session cannot test a real end-to-end run against it) or attempt a lead-to-matter URL-matching reconciliation (too complex to get right without risking a false reading, which would be worse than the current honest gap). Instead added leads_to_matters_staleness() to scripts/goal_scoreboard.py (additive only, same pattern as bot_adjusted_week()/leads_window_ratio(): TARGETS/status/gap/mostBehind are all untouched) publishing leadsToMattersLastDate/leadsToMattersStaleDays in goals.json's news metrics, so a future run sees this gap immediately instead of re-deriving it by hand. python3 -I -m py_compile clean; check_case_fields.py and site_audit.py --print both re-run clean, no count regressed (447 matters, missingDescription 3/longTitle 1/heavyPages 1/staleFeeds 1 all pre-existing and already-explained). git status --short showed exactly the one intended file; reverted this run's own regeneration of ops/metrics/goals.json before committing, per the established rule (that file belongs to the metrics-snapshot.yml workflow). No upstream drift to rebase onto.",
+      "files": [
+        "scripts/goal_scoreboard.py"
+      ],
+      "commit": "21e54a48b8257c701311112363f97485cb1ebf6b",
+      "metric": "ops/metrics/goals.json goals.news.metrics.leadsToMattersLastDate / leadsToMattersStaleDays (a measurement-transparency fix, not expected to move leadsToMattersRatio7 itself -- that only recovers if the local newsroom resumes annotating ops/leads-handled.json, which this routine cannot do)",
+      "window": "14 days",
+      "baseline": {
+        "leadsToMattersLastDate": "2026-12-09",
+        "leadsToMattersStaleDays": 15,
+        "leadsToMattersRatio7": 0.0,
+        "sourcedMatters7": 30,
+        "freshSourcedMatters7": 25,
+        "date": "2026-12-24"
+      },
+      "checkAfter": "2027-01-07",
       "status": "watching"
     }
   ]
