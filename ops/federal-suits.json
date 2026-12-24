@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-23T18:21:59+00:00",
+ "updatedAt": "2026-12-24T02:55:40+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Immixtechnology, Inc. v. KPAUL PROPERTIES, LLC",
+   "court": "District Court, S.D. Indiana",
+   "courtId": "insd",
+   "docketNumber": "1:26-cv-02822",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570352/immixtechnology-inc-v-kpaul-properties-llc/",
+   "docketId": 75570352,
+   "suitNature": "",
+   "cause": "",
+   "slug": "immixtechnology-inc-v-kpaul-properties-llc-insd-1-26-cv-02822",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Florida Boys Properties, LLC v. State Farm Fire and Casualty Company",
+   "court": "District Court, S.D. West Virginia",
+   "courtId": "wvsd",
+   "docketNumber": "2:26-cv-00793",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75567731/florida-boys-properties-llc-v-state-farm-fire-and-casualty-company/",
+   "docketId": 75567731,
+   "suitNature": "",
+   "cause": "",
+   "slug": "florida-boys-properties-llc-v-state-farm-fire-and-casualty-company-wvsd-2-26-cv-00793",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Nationwide General Insurance Company v. D.D.D. Properties, Inc.",
    "court": "District Court, S.D. Texas",

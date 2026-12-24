@@ -1,7 +1,40 @@
 {
- "updatedAt": "2026-12-23T18:21:59+00:00",
+ "updatedAt": "2026-12-24T02:55:40+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "P&J Development, LLC",
+   "court": "United States Bankruptcy Court, D. New Hampshire",
+   "courtId": "nhb",
+   "docketNumber": "26-11146",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75567947/pj-development-llc/",
+   "docketId": 75567947,
+   "slug": "p-j-development-llc-nhb-26-11146",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "444 Melrose SME LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "1-26-45849",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570539/444-melrose-sme-llc/",
+   "docketId": 75570539,
+   "slug": "444-melrose-sme-llc-nyeb-1-26-45849",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "1819 News, LLC",
+   "court": "United States Bankruptcy Court, N.D. Alabama",
+   "courtId": "alnb",
+   "docketNumber": "26-04271",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75569838/1819-news-llc/",
+   "docketId": 75569838,
+   "slug": "1819-news-llc-alnb-26-04271",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "406 S 12th St, LLC",
    "court": "United States Bankruptcy Court, D. Nebraska",
