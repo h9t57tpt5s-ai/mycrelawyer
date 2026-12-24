@@ -33,8 +33,8 @@
   "jetall/croix properties": "/parties/jetall-croix-properties-lp.html",
   "zap realty": "/parties/zap-realty-corp.html",
   "lesam realty": "/parties/lesam-realty-llc.html",
-  "creative realty partners": "/parties/creative-realty-partners-inc.html",
   "state farm fire and casualty": "/parties/state-farm-fire-and-casualty-company.html",
+  "creative realty partners": "/parties/creative-realty-partners-inc.html",
   "aberdeen developers": "/parties/aberdeen-developers-llc.html",
   "byblos development": "/parties/byblos-development-inc.html",
   "cooperstown properties": "/parties/cooperstown-properties-llc.html",
@@ -364,6 +364,30 @@
     "page": "/parties/lesam-realty-llc.html"
    }
   ],
+  "/federal-cases/florida-boys-properties-llc-v-state-farm-fire-and-casualty-company-wvsd-2-26-cv-00793.html": [
+   {
+    "name": "State Farm Fire and Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
+  "/federal-cases/state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106.html": [
+   {
+    "name": "State Farm Fire and Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
+  "/federal-cases/state-farm-fire-and-casualty-company-v-762-properties-llc-mied-2-26-cv-14247.html": [
+   {
+    "name": "State Farm Fire and Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
+  "/federal-cases/b-b-realty-corp-v-state-farm-fire-and-casualty-company-njd-1-26-cv-14324.html": [
+   {
+    "name": "State Farm Fire and Casualty Company",
+    "page": "/parties/state-farm-fire-and-casualty-company.html"
+   }
+  ],
   "/federal-cases/creative-realty-partners-inc-v-michaelson-real-estate-group-llc-flmd-3-26-mc-00024.html": [
    {
     "name": "Creative Realty Partners Inc.",
@@ -374,24 +398,6 @@
    {
     "name": "Creative Realty Partners Inc.",
     "page": "/parties/creative-realty-partners-inc.html"
-   }
-  ],
-  "/federal-cases/state-farm-fire-casualty-company-v-cri-commercial-property-llc-moed-4-26-cv-02106.html": [
-   {
-    "name": "State Farm Fire & Casualty Company",
-    "page": "/parties/state-farm-fire-and-casualty-company.html"
-   }
-  ],
-  "/federal-cases/state-farm-fire-and-casualty-company-v-762-properties-llc-mied-2-26-cv-14247.html": [
-   {
-    "name": "State Farm Fire & Casualty Company",
-    "page": "/parties/state-farm-fire-and-casualty-company.html"
-   }
-  ],
-  "/federal-cases/b-b-realty-corp-v-state-farm-fire-and-casualty-company-njd-1-26-cv-14324.html": [
-   {
-    "name": "State Farm Fire & Casualty Company",
-    "page": "/parties/state-farm-fire-and-casualty-company.html"
    }
   ],
   "/federal-cases/aberdeen-developers-llc-v-principal-financial-group-inc-iasd-4-26-cv-00520.html": [
