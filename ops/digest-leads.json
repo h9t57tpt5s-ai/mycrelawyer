@@ -1,4 +1,46 @@
 {
   "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
-  "leads": []
+  "leads": [
+    {
+      "found": "2026-12-24T06:12:25+00:00",
+      "title": "US Income Partners, LLC v. Cypress Pointe FL Holdings, LLC (N.Y. App. Div., 4th Dept., Dec. 23, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11454653/us-income-partners-llc-v-cypress-pointe-fl-holdings-llc/",
+        "http://www.nycourts.gov/reporter/current/3dseries/2026/2026_07573.shtml"
+      ],
+      "why": "Primary-source appellate opinion (full text in ops/opinion-leads.json, key 11454653), decided today. Consolidated actions over a $10 million loan where loan-payoff funds were diverted by a hacking/wire-fraud scheme; lender US Income Partners, LLC and loan servicer Monroe Capital, Inc. v. borrower Cypress Pointe FL Holdings, LLC / its subsidiary Mystic Pointe FL LLC and guarantors, with cross-claims against the borrower's law firm (Phillips Lytle LLP), the lender's law firm (Silver & Feldman), and the title insurer (Stewart Title Guaranty Company). Defendants/cross-defendants also include Robert C. Morgan, Lacey Morgan, Todd Morgan, Robyn K. Morgan, the Robert Morgan Limited Partnership III and R. Morgan Management III LLC -- the Rochester multifamily owner Robert Morgan, whom a federal court separately ordered to pay $63M+ to defrauded investors (Bisnow, SEC case). The 4th Dept. modified the trial court's summary-judgment order (dismissing claims against Silver & Feldman entirely; reinstating a breach-of-contract cross-claim against Stewart Title; reinstating two causes of action against the Phillips Lytle parties) and otherwise affirmed. WebSearch found no secondary press coverage of this specific appeal yet -- flagging for the newsroom to verify directly against the opinion (primary source) and confirm property type/scope before publishing.",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "found": "2026-12-24T06:12:25+00:00",
+      "title": "Matter of Lord Simon, LLC v. City of Auburn (N.Y. App. Div., 4th Dept., Dec. 23, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11454700/matter-of-lord-simon-llc-v-city-of-auburn/",
+        "http://www.nycourts.gov/reporter/current/3dseries/2026/2026_07597.shtml"
+      ],
+      "why": "Primary-source appellate opinion, full text (not truncated), decided today. Lord Simon, LLC, d/b/a Prospect Point Apts (an Auburn, NY apartment complex owner) brought a hybrid CPLR article 78 proceeding/plenary action against the City of Auburn and its Planning Board challenging a SEQRA negative declaration and site-plan approval for a competing homeless-shelter redevelopment project (co-respondents Housing Visions Consultants, Inc., Chapel House, Inc. and Brian Hicks), arguing noncompliance with parking and stormwater drainage requirements and SEQRA procedure. Trial court dismissed the petition; 4th Dept. affirmed, holding the Board's site-plan approval and negative declaration had a rational basis and were supported by substantial evidence. WebSearch found no secondary coverage of this specific case (only unrelated same-named projects elsewhere) -- a multifamily owner's zoning/SEQRA challenge to a competing development, worth the newsroom's own verification.",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "found": "2026-12-24T06:12:25+00:00",
+      "title": "Commerce Street Venture v. DOJI, Inc. (Tenn. Ct. App., filed Dec. 23, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/",
+        "https://www.tncourts.gov/sites/default/files/OpinionsPDFVersion/Majority%20Opinion%20-%20M2024-01157-COA-R3-CV.pdf"
+      ],
+      "why": "Primary-source appellate opinion (87K+ char opinion; stored excerpt truncated at 12,000 chars -- only the summary/background is captured, not the court's full damages/termination-date holding). Landlord (Commerce Street Venture) sued tenant (DOJI, Inc.) in Davidson County Chancery Court (Nashville) for breach of a commercial lease; trial court ruled on summary judgment on the lease-termination date and struck the tenant's impossibility/impracticability/frustration-of-purpose defenses before a damages trial. WebSearch found no secondary coverage under these exact party names. Given the 12,000-char truncation, the newsroom should pull the full opinion (tncourts.gov PDF link above) before writing this one up -- the stored excerpt doesn't reach the court's disposition on appeal.",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "found": "2026-12-24T06:12:25+00:00",
+      "title": "Ranch Springs, LLC v. Commissioner of Internal Revenue (11th Cir., Dec. 23, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11454354/ranch-springs-llc-v-commissioner-of-internal-revenue/",
+        "https://www.law360.com/tax-authority/cases/689d023f7392bb84d585fd0c/articles",
+        "https://www.currentfederaltaxdevelopments.com/blog/2026/12/22/eleventh-circuit-rejects-discounted-cash-flow-valuations-in-two-conservation-easement-cases"
+      ],
+      "why": "Primary-source appellate opinion plus some trade coverage (Law360 case page; a tax-practitioner blog dated Dec. 22 on a closely related 11th Cir. conservation-easement valuation ruling -- confirm it's the same decision before relying on it). Ranch Springs, LLC bought a 110-acre parcel in Harpersville, Alabama for $715,000, placed a conservation easement on it valued at $25,814,000, and claimed a charitable deduction; the Tax Court found the easement substantially overvalued and the 11th Circuit affirmed. FLAGGING SCOPE UNCERTAINTY for the newsroom: this is syndicated-conservation-easement tax-shelter litigation (IRC 170 valuation dispute), not a typical owner/lender/tenant commercial-property dispute -- it may or may not fit CREdocket's 'commercial real estate on its face' scope test depending on how the newsroom reads it (the underlying asset is land, not an operating commercial property). Not queuing this as a confident match; passing it along given the dollar figure and precedential 11th Cir. ruling in case it's judged in-scope.",
+      "eventDate": "2026-12-23"
+    }
+  ]
 }
