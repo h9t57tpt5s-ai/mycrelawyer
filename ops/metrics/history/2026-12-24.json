@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T20:13:11+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 114,
+  "pageViews": 157,
+  "multiPageVisits": 11,
+  "multiPageRate": 0.0965,
+  "engagedVisits": 81,
+  "engagedRate": 0.7105,
+  "returningVisits": 18,
+  "newTabContinuations": 3,
+  "reachedPageEnd": 73,
+  "funnel": {
+   "viewedAMatter": 29,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 1,
+   "signedUpOrIn": 1,
+   "readFullWriteUp": 30,
+   "clickedWatchlist": 0,
+   "shared": 0
+  },
+  "signUps": 1,
+  "follows": 0,
+  "newsletterSignups": 0,
+  "contactSends": 0,
+  "sourceClicks": 1,
+  "searches": 0,
+  "byEvent": {
+   "page_view": 130,
+   "read_end": 76,
+   "full_read": 37,
+   "matter_page_view": 27,
+   "panel_open": 9,
+   "signin_open": 1,
+   "source_click": 1,
+   "signup": 1
+  },
+  "topPages": [
+   [
+    "/bank-cre-stress.html",
+    28
+   ],
+   [
+    "/contact.html",
+    18
+   ],
+   [
+    "/litigation.html",
+    8
+   ],
+   [
+    "/",
+    5
+   ],
+   [
+    "/updates.html",
+    4
+   ],
+   [
+    "/account.html",
+    4
+   ],
+   [
+    "/matters/live-489.html",
+    3
+   ],
+   [
+    "/distress-radar.html",
+    3
+   ],
+   [
+    "/matters/live-304.html",
+    2
+   ],
+   [
+    "/chapter-11/403-s-raymond-avenue-llc-cacb-8-26-bk-12720.html",
+    2
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 2,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 1,
+   "-tracker": 1
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    77
+   ],
+   [
+    "google.com",
+    25
+   ],
+   [
+    "internal",
+    3
+   ],
+   [
+    "utm:credocket",
+    1
+   ],
+   [
+    "bing.com",
+    1
+   ],
+   [
+    "utm:chatgpt.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-487",
+    5
+   ],
+   [
+    "live-489",
+    3
+   ],
+   [
+    "live-304",
+    2
+   ],
+   [
+    "live-536",
+    2
+   ],
+   [
+    "live-516",
+    1
+   ],
+   [
+    "live-453",
+    1
+   ],
+   [
+    "live-447",
+    1
+   ],
+   [
+    "live-307",
+    1
+   ],
+   [
+    "live-266",
+    1
+   ],
+   [
+    "live-414",
+    1
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 2168,
+  "pageViews": 2352,
+  "multiPageVisits": 57,
+  "multiPageRate": 0.0263,
+  "engagedVisits": 1497,
+  "engagedRate": 0.6905,
+  "returningVisits": 160,
+  "newTabContinuations": 5,
+  "reachedPageEnd": 1451,
+  "funnel": {
+   "viewedAMatter": 540,
+   "sawSignInPrompt": 2,
+   "openedSignIn": 13,
+   "signedUpOrIn": 8,
+   "readFullWriteUp": 536,
+   "clickedWatchlist": 6,
+   "shared": 0
+  },
+  "signUps": 4,
+  "follows": 0,
+  "newsletterSignups": 1,
+  "contactSends": 0,
+  "sourceClicks": 23,
+  "searches": 19,
+  "byEvent": {
+   "page_view": 1778,
+   "read_end": 1463,
+   "full_read": 606,
+   "matter_page_view": 574,
+   "panel_open": 45,
+   "source_click": 23,
+   "search": 19,
+   "signin_open": 14,
+   "gate_shown": 9,
+   "watchlist_cta": 8,
+   "signup": 4,
+   "signin": 3,
+   "magic_link_sent": 2,
+   "permalink": 1
+  },
+  "topPages": [
+   [
+    "/contact.html",
+    677
+   ],
+   [
+    "/litigation.html",
+    88
+   ],
+   [
+    "/bank-cre-stress.html",
+    55
+   ],
+   [
+    "/distress-radar.html",
+    35
+   ],
+   [
+    "/",
+    28
+   ],
+   [
+    "/bankruptcy-watch.html",
+    22
+   ],
+   [
+    "/compare-companies.html",
+    17
+   ],
+   [
+    "/matters/live-489.html",
+    15
+   ],
+   [
+    "/texas-foreclosures.html",
+    13
+   ],
+   [
+    "/office-foreclosure-tracker.html",
+    13
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 7,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 6,
+   "-tracker": 21
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    1839
+   ],
+   [
+    "google.com",
+    191
+   ],
+   [
+    "utm:chatgpt.com",
+    20
+   ],
+   [
+    "bing.com",
+    12
+   ],
+   [
+    "utm:credocket",
+    10
+   ],
+   [
+    "utm:defebdxfg",
+    6
+   ],
+   [
+    "duckduckgo.com",
+    6
+   ],
+   [
+    "internal",
+    5
+   ],
+   [
+    "m.facebook.com",
+    3
+   ],
+   [
+    "word-edit.gov.online.office365.us",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-489",
+    15
+   ],
+   [
+    "live-506",
+    10
+   ],
+   [
+    "live-266",
+    10
+   ],
+   [
+    "live-487",
+    9
+   ],
+   [
+    "live-424",
+    7
+   ],
+   [
+    "live-502",
+    7
+   ],
+   [
+    "live-312",
+    7
+   ],
+   [
+    "live-304",
+    7
+   ],
+   [
+    "live-511",
+    7
+   ],
+   [
+    "live-447",
+    7
+   ]
+  ]
+ },
+ "last28Days": null,
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 1,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 1,
+   "staleFeeds": 1
+  },
+  "freshness": {
+   "matters": 451,
+   "newestMatterAdded": "2026-12-24",
+   "daysSinceNewestMatter": 0,
+   "ch11Petitions": 278,
+   "newestCh11Petition": "2026-12-23",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 198,
+   "newestFederalSuit": "2026-12-24",
+   "daysSinceNewestSuit": 0
+  },
+  "pagesChecked": 1172
+ },
+ "pipelines": {
+  "chapter11Petitions": 278,
+  "federalSuits": 198,
+  "secLeads": 78,
+  "wireLeads": 10,
+  "leadsHandled": 1351
+ }
+}
