@@ -112,6 +112,27 @@ def leads_window_ratio(root, days=7):
     }
 
 
+# Since the 2026-11-16/17 verification-gate rule, a matter is published by a
+# local session's scripts/add_matters.py, not by the cloud digest -- and
+# add_matters.py never annotates ops/leads-handled.json. The "matter:"-prefixed
+# action text leads_window_ratio() looks for above was still being written
+# sporadically through 2026-12-09 (presumably by local/manual bookkeeping) and
+# then stopped, so leadsToMattersRatio7 has read a flat 0.0 since -- not
+# because leads stopped becoming matters (sourcedMatters7/freshSourcedMatters7
+# stayed well above target the whole time), but because nothing is writing the
+# one signal this metric reads. Surface how stale that signal itself is, so a
+# future run sees this for free instead of re-deriving it by hand (imp-154,
+# 2026-12-24).
+def leads_to_matters_staleness(root):
+    handled = (load(root / "ops" / "leads-handled.json").get("handled") or {}).values()
+    dates = [h.get("at") for h in handled if str(h.get("action", "")).startswith("matter") and h.get("at")]
+    if not dates:
+        return {"leadsToMattersLastDate": None, "leadsToMattersStaleDays": None}
+    last = max(dates)
+    stale_days = (TODAY - dt.date.fromisoformat(last)).days
+    return {"leadsToMattersLastDate": last, "leadsToMattersStaleDays": stale_days}
+
+
 def status(values, targets, lower_is_better=()):
     behind = []
     for k, t in targets.items():
@@ -167,7 +188,8 @@ def main():
             "leadsReviewedTotal": len(list(handled)),
             "leadsToMattersTotal": sum(1 for h in (load(ROOT / "ops" / "leads-handled.json").get("handled") or {}).values()
                                        if str(h.get("action", "")).startswith("matter")),
-            **leads_window_ratio(ROOT)}
+            **leads_window_ratio(ROOT),
+            **leads_to_matters_staleness(ROOT)}
 
     bt = {}
     raw = (ROOT / "js" / "backtest-results-data.js").read_text() if (ROOT / "js" / "backtest-results-data.js").exists() else ""
