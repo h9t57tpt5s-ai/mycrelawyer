@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:55:40+00:00",
+ "updatedAt": "2026-12-24T17:56:33+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -14,6 +14,39 @@
    "type": "Chapter 11 petition"
   },
   {
+   "caseName": "7150 Volta LP",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05471",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570710/7150-volta-lp/",
+   "docketId": 75570710,
+   "slug": "7150-volta-lp-casb-26-05471",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "4674 Firestone B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05475",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570775/4674-firestone-b-llc/",
+   "docketId": 75570775,
+   "slug": "4674-firestone-b-llc-casb-26-05475",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "4578 Jicarillo B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05470",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570696/4578-jicarillo-b-llc/",
+   "docketId": 75570696,
+   "slug": "4578-jicarillo-b-llc-casb-26-05470",
+   "type": "Chapter 11 petition"
+  },
+  {
    "caseName": "444 Melrose SME LLC",
    "court": "United States Bankruptcy Court, E.D. New York",
    "courtId": "nyeb",
@@ -22,6 +55,50 @@
    "docketUrl": "https://www.courtlistener.com/docket/75570539/444-melrose-sme-llc/",
    "docketId": 75570539,
    "slug": "444-melrose-sme-llc-nyeb-1-26-45849",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "4038-42 Normal St B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05468",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570689/4038-42-normal-st-b-llc/",
+   "docketId": 75570689,
+   "slug": "4038-42-normal-st-b-llc-casb-26-05468",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "3879 Boren B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05474",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570765/3879-boren-b-llc/",
+   "docketId": 75570765,
+   "slug": "3879-boren-b-llc-casb-26-05474",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "3827-29 Clairemont Dr B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05473",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570758/3827-29-clairemont-dr-b-llc/",
+   "docketId": 75570758,
+   "slug": "3827-29-clairemont-dr-b-llc-casb-26-05473",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "3450-60 Harding St B LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05465",
+   "dateFiled": "2026-12-23",
+   "docketUrl": "https://www.courtlistener.com/docket/75570692/3450-60-harding-st-b-llc/",
+   "docketId": 75570692,
+   "slug": "3450-60-harding-st-b-llc-casb-26-05465",
    "type": "Chapter 11 petition"
   },
   {
