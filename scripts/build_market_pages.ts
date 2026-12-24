@@ -112,6 +112,13 @@ for (const m of METROS) {
 const tpl = await Deno.readTextFile("distress-radar.html");
 const absolutize = (h: string) => h.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:|data:)([^"]+)"/g, '$1="/$2"');
 let head = absolutize(tpl.slice(0, tpl.indexOf('<main id="main-content"')));
+// The radar page's own structured-data block describes the radar page, not a
+// market page; each market page gets its own block in headFor(). Left in, it
+// shipped as an empty JSON-LD tag on every market page (Search Console,
+// 2026-12-23) that the radar page's inline script then filled with the radar
+// page's name and URL. With the tag gone that script finds nothing and stops.
+head = head.replace(/<script type="application\/ld\+json" id="ld-collectionpage">[\s\S]*?<\/script>\s*/, "");
+if (head.includes('id="ld-collectionpage"')) throw new Error("template head still carries the radar page's structured data");
 let tail = tpl.slice(tpl.indexOf("</main>") + "</main>".length);
 tail = tail.replace(/<script src="js\/data(?:-lite)?\.js"><\/script>\s*<script>[\s\S]*?<\/script>/, "")
   .replace(/<script src="js\/(glossary-tooltip|trending|search|distress-radar)\.js"><\/script>\s*/g, "");

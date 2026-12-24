@@ -115,6 +115,18 @@ function fill(html: string, id: string, inner: string, file: string): string {
   return html.slice(0, start) + marker + inner + endMarker + html.slice(end);
 }
 
+// Replace the whole content of a <script type="application/ld+json"> element.
+// fill() must not be used for these: its <!--prerender--> comment markers end
+// up inside the JSON, which makes the block invalid JSON. Google Search
+// Console reported exactly that for litigation.html on 2026-12-23
+// ("Unparsable structured data: Incorrect value type").
+function fillJsonLd(html: string, id: string, value: unknown, file: string): string {
+  const re = new RegExp(`(<script[^>]*\\bid="${id}"[^>]*>)[\\s\\S]*?(</script>)`);
+  if (!re.test(html)) throw new Error(`${file}: no script element with id="${id}"`);
+  const json = JSON.stringify(value).replace(/</g, "\\u003c");
+  return html.replace(re, (_m, open, close) => open + json + close);
+}
+
 function setText(html: string, id: string, text: string, file: string): string {
   const re = new RegExp(`(<(\\w+)[^>]*\\bid="${id}"[^>]*>)([^<]*)(</\\2>)`);
   if (!re.test(html)) throw new Error(`${file}: no simple text element with id="${id}"`);
@@ -236,7 +248,7 @@ async function azList(entries: { name: string; slug?: string }[], prefix: string
   const litigationLd = { "@context": "https://schema.org", "@type": "CollectionPage",
     name: "CRE Litigation Tracker", description: `Search ${data.cases.length} commercial real estate lawsuits, rulings and settlements.`,
     url: "https://credocket.com/litigation.html", dateModified: litigationUpdated };
-  h = fill(h, "ld-collectionpage", JSON.stringify(litigationLd), f);
+  h = fillJsonLd(h, "ld-collectionpage", litigationLd, f);
   await Deno.writeTextFile(f, h); written.push(f);
 }
 

@@ -397,7 +397,10 @@ ${METHOD}
   const ld = [
     { "@type": "Dataset", name: "CREdocket CRE Distress Index",
       description: "Monthly counts of U.S. commercial real estate distress from public filings: Chapter 11 petitions by commercial real estate businesses, CMBS loans newly reported in foreclosure, bank-owned (REO) or with the borrower in bankruptcy and their balances, and new federal lawsuits naming commercial real estate businesses.",
-      url: `${SITE}/cre-distress-index.html`, creator: publisher, publisher, isAccessibleForFree: true, dateModified: through,
+      // "license" is a field Google's Dataset report asks for (Search Console,
+      // 2026-12-23). It points at the site's own terms, which reserve the
+      // rights to the compilation; it does not grant an open license.
+      url: `${SITE}/cre-distress-index.html`, license: `${SITE}/terms.html`, creator: publisher, publisher, isAccessibleForFree: true, dateModified: through,
       temporalCoverage: `${INDEX_START}/${curYm}`, spatialCoverage: { "@type": "Place", name: "United States" },
       keywords: ["commercial real estate distress", "Chapter 11", "CMBS foreclosure", "commercial real estate bankruptcy", "commercial real estate lawsuits"],
       variableMeasured: ["Commercial real estate Chapter 11 petitions per month", "CMBS loans newly in foreclosure, REO or bankruptcy per month", "Balance of CMBS loans newly in distress per month", "New federal lawsuits naming commercial real estate businesses per month"] },
