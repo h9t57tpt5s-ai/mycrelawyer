@@ -1,52 +1,48 @@
 {
- "updatedAt": "2026-12-23T22:08:28Z",
+ "updatedAt": "2026-12-24T22:03:06Z",
  "note": "Pending motions with an opposition filed and no order yet, in tracked federal cases (CourtListener RECAP). bothPdfs: the motion and opposition are free to read.",
- "docketsChecked": 240,
+ "docketsChecked": 242,
  "orders": {},
- "requestsUsed": 11,
- "errors": [
-  "stage1 74814818..: The read operation timed out",
-  "stage1 74862805..: CourtListener request budget used up (time limit)",
-  "stage2 73580832: CourtListener request budget used up (time limit)"
- ],
+ "requestsUsed": 16,
+ "errors": [],
  "motions": [
   {
-   "kind": "injunction",
+   "kind": "dismiss",
    "motion": {
-    "entry": 117,
-    "date": "2026-10-15",
-    "text": "Seal",
+    "entry": 15,
+    "date": "2026-10-07",
+    "text": "Dismiss",
     "pdf": null,
     "pages": null,
-    "url": "https://www.courtlistener.com/docket/73673010/117/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/"
+    "url": "https://www.courtlistener.com/docket/73580832/15/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
    },
    "opposition": {
-    "entry": 130,
-    "date": "2026-10-21",
-    "text": "Leave to File Document",
+    "entry": 17,
+    "date": "2026-10-28",
+    "text": "Brief in Opposition to Motion",
     "pdf": null,
     "pages": null,
-    "url": "https://www.courtlistener.com/docket/73673010/130/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/"
+    "url": "https://www.courtlistener.com/docket/73580832/17/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
    },
    "reply": {
-    "entry": 122,
-    "date": "2026-10-19",
-    "text": "REPLY by Plaintiff Powerhouse Hillwood Holding LLC / PLAINTIFF'S REPLY IN FURTHER SUPPORT OF MOTION FOR PRELIMINARY INJUNCTION (Miller, Randall) (Entered: 10/19",
-    "pdf": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.504935/gov.uscourts.ilnd.504935.122.0.pdf",
-    "pages": 17,
-    "url": "https://www.courtlistener.com/docket/73673010/122/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/"
+    "entry": 20,
+    "date": "2026-11-11",
+    "text": "Reply Brief to Opposition to Motion",
+    "pdf": null,
+    "pages": null,
+    "url": "https://www.courtlistener.com/docket/73580832/20/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/"
    },
    "bothPdfs": false,
-   "docketId": "73673010",
+   "docketId": "73580832",
    "caseName": "",
-   "court": "N.D. Ill.",
-   "docketNumber": "1:26-cv-08860",
+   "court": "D.N.J.",
+   "docketNumber": "1:26-cv-08284",
    "caseIds": [
-    "live-365"
+    "live-257"
    ],
    "slug": null,
-   "url": "https://www.courtlistener.com/docket/73673010/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/",
-   "id": "73673010-117"
+   "url": "https://www.courtlistener.com/docket/73580832/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/",
+   "id": "73580832-15"
   }
  ]
 }
