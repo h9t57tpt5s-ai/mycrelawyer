@@ -2177,6 +2177,22 @@
      "https://fox23.com/news/local/tulsa-county-judge-allows-oklahoma-ag-to-intervene-in-sand-springs-annexation-lawsuit"
     ]
    }
+  },
+  "live-540": {
+   "verifiedOn": "2026-12-24",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52226.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52226.shtml"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 14,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52226.shtml"
+    ]
+   }
   }
  }
 }

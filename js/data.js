@@ -18344,6 +18344,46 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 22, 2026", label: "Judge grants the Oklahoma Attorney General's Office's request to intervene and addresses the city's motion to dismiss; one plaintiff party given 30 days to file an amended petition", current: true }
       ]
+    },
+    {
+      id: "live-540",
+      seoTitle: "82 Second Avenue Gas Line Lease Suit: Summary Judgment Denied",
+      seoDescription: "Kebabwala EV's suit over an allegedly undisclosed defective gas line at 82 Second Avenue: court denies landlords' summary judgment motions on Rule 19-a.",
+      property: {"name": null, "address": "82 Second Avenue", "city": "New York", "state": "NY"},
+      addedDate: "2026-12-24",
+      title: "Kebabwala EV, LLC v. Fawn Second Avenue LLC: Landlords' Summary Judgment Motions in 82 Second Avenue Gas Line Lease Suit Denied for Missing Rule 19-a Statements",
+      brief: "A court denied, without prejudice, summary judgment motions by a tenant's former and current landlords in its suit over an allegedly undisclosed defective gas line at 82 Second Avenue; neither filed a Rule 19-a statement of undisputed facts.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-17",
+      jurisdiction: "New York Supreme Court, New York County",
+      state: "NY",
+      amount: "Declaratory judgment, rescission and damages; no dollar figure stated",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52226.shtml",
+      summary: "Kebabwala EV, LLC sued its former landlords (the Fawn defendants) and its current landlords (the Mariposa defendants), alleging they failed to disclose a defective gas line at 82 Second Avenue. Both landlord groups moved for summary judgment, and the Mariposa defendants also sought judgment on two counterclaims against the tenant. On December 17, 2026, the court denied both motions without prejudice because neither group submitted the statement of undisputed material facts that Commercial Division Rule 19-a requires.",
+      significance: "The ruling turned only on procedure: the court declined to excuse the movants' failure to file Rule 19-a statements and did not reach the merits of the tenant's disclosure claims. The landlords may promptly re-submit compliant motions, but they must also show good cause for any untimely filing.",
+      body: [
+        "Kebabwala EV, LLC alleges that it did not know of a defective gas line at 82 Second Avenue, New York, NY 10003 until January 2025, when Con Edison cut through the sidewalk and revealed the defect more than three years after the tenant signed its lease. The tenant also contends that in September 2021 the former landlords received a Letter of No Objection that permitted eating and drinking at the premises but expressly prohibited cooking. The defendants are the former landlords, Fawn Second Avenue LLC, 1881 Second Avenue, LLC and SFP 1881 Holdings LLC, and the current landlords, 730 N Mariposa Venture LLC and 730 N. Mariposa Owner LLC (which the opinion's text calls 730 N Mariposa LLC).",
+        "The tenant's claims seek a declaratory judgment that the lease and guaranty are null and void, rescission, and relief for breach of contract, breach of the implied covenant of good faith and fair dealing, and unjust enrichment. The Mariposa defendants moved for summary judgment dismissing the claims against them and for judgment on their two counterclaims against the tenant, for breach of contract and for attorneys' fees and costs. The Fawn defendants moved for summary judgment dismissing the action against them in its entirety. The tenant opposed both motions. The opinion does not describe the landlords' arguments on the merits.",
+        "The court held that both motions were procedurally defective because neither landlord group submitted a statement of claimed undisputed material facts as Commercial Division Rule 19-a and the court's part rules require, and it declined to excuse that failure. It denied both motions without prejudice to prompt re-submission in compliance with those rules, together with affidavits or affirmations showing good cause for any untimely filing."
+      ],
+      tags: ["commercial lease", "gas line", "summary judgment", "commercial division", "manhattan"],
+      parties: [
+        { name: "Kebabwala EV, LLC", role: "Plaintiff (Tenant)" },
+        { name: "Fawn Second Avenue LLC", role: "Defendant (Former Landlord)" },
+        { name: "1881 Second Avenue, LLC", role: "Defendant (Former Landlord)" },
+        { name: "SFP 1881 Holdings LLC", role: "Defendant (Former Landlord)" },
+        { name: "730 N Mariposa Venture LLC", role: "Defendant (Current Landlord)" },
+        { name: "730 N. Mariposa Owner LLC", role: "Defendant (Current Landlord)" }
+      ],
+      judge: "Robert R. Reed",
+      amountUsd: null,
+      timeline: [
+        { when: "September 2021", label: "Former landlords received a Letter of No Objection permitting eating and drinking but prohibiting cooking at the premises, according to the tenant" },
+        { when: "January 2025", label: "Con Edison cut through the sidewalk and revealed the defective gas line, according to the tenant" },
+        { when: "December 17, 2026", label: "Court denied both landlord groups' summary judgment motions without prejudice for failure to submit Rule 19-a statements", current: true }
+      ]
     }
   ],
 
