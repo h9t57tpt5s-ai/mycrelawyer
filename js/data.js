@@ -18925,6 +18925,19 @@ const RELAW_DATA = {
       summary: "Bisnow reported on Dec. 18, 2026 that MSCI's November capital trends report counted $33.4 billion of U.S. commercial real estate sales, down 27% from a year earlier, with prices falling at an annualized pace of 2% from October. It was the second straight month behind 2025. Excluding entity-level deals such as Brookfield and Canada Pension Plan Investment Board's $5.2 billion take-private of LXP Industrial Trust, volume was down 38%. Industrial (+25%) and data centers (+17%) were the only sectors to grow; hotels fell 60%, development sites 57% and apartments 47%. Multifamily Dive, citing MSCI Real Assets, put apartment sales at $8.7 billion, with apartment prices down 6.7% over the past year and cap rates up 20 basis points. Year-to-date volume is still up 35% at $653.1 billion, and MSCI revised October up 25% to $44.1 billion.",
       significance: "Fewer sales at lower prices tend to produce disputes over pending purchase contracts, including price reductions, financing conditions, closing extensions and earnest money. Lower values also feed into new appraisals, which can affect loan-to-value tests, cash-management triggers and extension conditions on existing loans. Apartment executives quoted by Multifamily Dive said most current sales involve a loan maturity, so owners who cannot sell at a price that clears the debt face a choice among new equity, a modification or enforcement. Buyers and sellers with open contracts, apartment sponsors with 2027 maturities and their lenders and guarantors should review those provisions.",
       tags: ["transaction volume", "msci", "property prices", "multifamily", "cap rates"]
+    },
+    {
+      id: "trend-048",
+      title: "CoStar Repeat-Sale Indices: Apartment Prices Down 7.9% Through November as About 20% of Office and Almost 31% of Hotel Resales Lose Money",
+      category: "lending-foreclosure",
+      date: "2026-12-23",
+      scope: "U.S. commercial property repeat sales through November 2026 (CoStar repeat-sale indices, as reported by CRE Daily)",
+      metric: "Multifamily prices -7.9% January through November; value-weighted index 16.7% under its July 2022 peak; about 20% of office and almost 31% of hotel resales lost money",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/apartment-values-fall-7-9-as-other-cre-prices-recover/",
+      summary: "CRE Daily, reporting CoStar's latest repeat-sale indices, says multifamily prices dropped 7.9% from January through November while everything else rose 5%. CoStar's equal-weighted index, which reflects typical smaller deals, rose 3.5% over the year. Its value-weighted index, which gives more influence to expensive properties, is down 0.4% over the year and 16.7% under its July 2022 peak. Repeat sales totaled $163.6 billion in the 12 months through November, up 14.7%. About 20% of office resales lost money, as did almost 31% of hotel resales.",
+      significance: "A resale below the prior purchase price is the kind of evidence lenders, receivers and guarantors argue over in deficiency, loan-to-value and guaranty disputes. Repeat-sale indices measure only properties that have sold more than once, so they do not show the value of every building.",
+      tags: ["prices", "multifamily", "office", "hotel", "repeat sales"]
     }
   ],
 
