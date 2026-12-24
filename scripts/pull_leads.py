@@ -71,23 +71,38 @@ WIRE_FEEDS = [
     "https://www.globenewswire.com/RssFeed/keyword/securities%20fraud",
     "https://www.globenewswire.com/RssFeed/keyword/REIT",
     "https://www.globenewswire.com/RssFeed/keyword/real%20estate%20investment%20trust",
+    # Added 2026-12-24. GlobeNewswire began answering every request to its
+    # site, these feeds included, with 403 Access Denied on 2026-12-23. Its
+    # feeds stay listed so they resume on their own if that lifts. PR
+    # Newswire publishes these feeds for readers; each returns its newest 20
+    # releases, and it has no class-action feed (a made-up category name
+    # silently returns the all-news feed), so coverage is partial.
+    "https://www.prnewswire.com/rss/news-releases-list.rss",
+    "https://www.prnewswire.com/rss/policy-public-interest-latest-news/legal-issues-list.rss",
+    "https://www.prnewswire.com/rss/financial-services-latest-news/real-estate-list.rss",
 ]
 LAWSUIT_WORDS = re.compile(r"class action|securities fraud|lawsuit|investor alert|investigation|files suit|sued", re.I)
+# PR Newswire's feeds are not filtered to securities suits the way the
+# GlobeNewswire keyword feeds are, so a headline from them must also speak
+# to investors (a data-breach class action notice matched a company name on
+# the first dry run, 2026-12-24).
+INVESTOR_WORDS = re.compile(r"\b(?:investors?|shareholders?|stockholders?|securities)\b", re.I)
 
 
-def get(url, ua, accept="application/json", timeout=60):
+def get(url, ua, accept="application/json", timeout=60, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": accept})
-    for attempt in range(3):
+    for attempt in range(tries):
+        last = attempt == tries - 1
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as err:
-            if err.code in (429, 500, 502, 503) and attempt < 2:
-                time.sleep(5 * (attempt + 1))
+            if err.code in (429, 500, 502, 503, 504) and not last:
+                time.sleep(min(5 * 2 ** attempt, 40))
                 continue
             raise
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 2:
+            if last:
                 raise
             time.sleep(5)
 
@@ -159,12 +174,22 @@ def pull_sec(today, days, max_docs, prev):
     hits = {}
     # The search's own industry filter is ignored by the server (tested
     # 2026-10-07), so page through every hit and keep real estate SIC codes.
+    # The search answers some requests with a 500 at random and the same
+    # request works seconds later (2026-12-23/24: three scheduled runs lost
+    # every phrase to one such error). Each request is retried five times,
+    # and a phrase that still fails is skipped; the pull fails only when no
+    # phrase could be searched.
+    failed = []
     for phrase in PHRASES:
         offset = 0
         while True:
             q = urllib.parse.urlencode({"q": f'"{phrase}"', "forms": FORMS, "dateRange": "custom", "startdt": start,
                                         "enddt": today.isoformat(), "from": offset}, quote_via=urllib.parse.quote)
-            data = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?{q}", SEC_UA))
+            try:
+                data = json.loads(get(f"https://efts.sec.gov/LATEST/search-index?{q}", SEC_UA, tries=5))
+            except (urllib.error.URLError, TimeoutError, ValueError) as err:
+                failed.append(f'"{phrase}" ({err})')
+                break
             page = data.get("hits", {}).get("hits", [])
             for h in page:
                 src = h["_source"]
@@ -180,6 +205,10 @@ def pull_sec(today, days, max_docs, prev):
             offset += len(page)
             if not page or offset >= min(data.get("hits", {}).get("total", {}).get("value", 0), 1000):
                 break
+    if len(failed) == len(PHRASES):
+        raise ValueError(f"all {len(PHRASES)} phrases failed; first: {failed[0]}")
+    if failed:
+        print(f"::warning::SEC search: {len(failed)} of {len(PHRASES)} phrases skipped this run: {'; '.join(failed)}")
     known = {l["key"] for l in prev.get("leads", [])}
     # Companies repeat the same lawsuit in every quarterly report; once its
     # case names are on file for that company, later repeats are skipped.
@@ -225,18 +254,21 @@ def pull_sec(today, days, max_docs, prev):
 def pull_wires(today, companies):
     by_ticker = {c["ticker"].upper(): c for c in companies}
     names = [(re.sub(r"[^a-z0-9 ]", "", c["name"].lower()).replace(" inc", "").replace(" corp", "").strip(), c) for c in companies]
-    leads, seen = [], 0
+    leads, seen, down = [], 0, []
     for feed in WIRE_FEEDS:
         try:
             xml = get(feed, WIRE_UA, accept="application/rss+xml").decode("utf-8", "replace")
         except (urllib.error.URLError, TimeoutError) as err:
             print(f"  feed failed {feed}: {err}")
+            down.append(feed)
             continue
         for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
             seen += 1
             field = lambda tag: html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", (re.search(rf"<{tag}>(.*?)</{tag}>", item, re.S) or [None, ""])[1])).strip()
             title, link, pub = field("title"), field("link"), field("pubDate")
             if not LAWSUIT_WORDS.search(title):
+                continue
+            if "prnewswire.com" in feed and not INVESTOR_WORDS.search(title):
                 continue
             company = None
             for tok in re.findall(r"\b[A-Z]{1,5}\b", title):
@@ -264,7 +296,9 @@ def pull_wires(today, companies):
                           "source": urllib.parse.urlparse(feed).netloc, "firstSeen": today.isoformat()})
         time.sleep(1)
     print(f"Wires: {seen} items read, {len(leads)} about public real estate companies")
-    return leads
+    # The same release can sit in two of one wire's feeds.
+    leads = list({l["key"]: l for l in leads}.values())
+    return leads, down
 
 
 def merge(path, new, today, about):
@@ -293,14 +327,19 @@ def main():
     except (urllib.error.URLError, TimeoutError, ValueError) as err:
         companies = load(COMPANIES).get("companies", [])
         errors.append(f"company list: {err}")
+    sec_ok = True
     try:
         sec = pull_sec(today, args.days, args.max_docs, load(SEC_LEADS))
     except (urllib.error.URLError, TimeoutError, ValueError) as err:
-        sec = []
+        sec, sec_ok = [], False
         errors.append(f"SEC search: {err}")
-    wires = pull_wires(today, companies)
+    wires, down = pull_wires(today, companies)
+    wires_ok = len(down) < len(WIRE_FEEDS)
+    hosts_down = sorted({urllib.parse.urlparse(f).netloc for f in down})
+    if down:
+        errors.append(f"wire feeds: {len(down)} of {len(WIRE_FEEDS)} did not answer ({', '.join(hosts_down)})")
     sec_out, sec_added = merge(SEC_LEADS, sec, today, "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.")
-    wire_out, wire_added = merge(WIRE_LEADS, wires, today, "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.")
+    wire_out, wire_added = merge(WIRE_LEADS, wires, today, "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire and PR Newswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.")
     print(f"New leads: {sec_added} SEC, {wire_added} wire")
     for e in errors:
         print(f"::warning::{e}")
@@ -312,7 +351,9 @@ def main():
         return
     SEC_LEADS.write_text(json.dumps(sec_out, indent=1) + "\n")
     WIRE_LEADS.write_text(json.dumps(wire_out, indent=1) + "\n")
-    if errors and not sec and not wires:
+    # A quiet day with no new leads is not a failure; a run where neither
+    # source could be read at all is.
+    if not sec_ok and not wires_ok:
         sys.exit("Every lead source failed.")
 
 

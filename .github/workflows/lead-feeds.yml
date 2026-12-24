@@ -2,7 +2,7 @@ name: SEC litigation and class-action leads
 
 # Runs scripts/pull_leads.py: litigation that public real estate companies
 # disclose in SEC filings (EDGAR full-text search) and press-release
-# headlines announcing securities suits against them (GlobeNewswire feeds).
+# headlines announcing securities suits against them (GlobeNewswire and PR Newswire feeds).
 # Writes ops/sec-litigation-leads.json and ops/securities-suit-leads.json,
 # which the digest routine (STEP 1D) reads; nothing here is published as is.
 # Every 6 hours, because a wire feed only shows its latest 20 releases.
