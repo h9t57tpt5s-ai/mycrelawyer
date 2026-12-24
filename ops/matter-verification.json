@@ -2145,6 +2145,22 @@
      "https://www.kait8.com/2026/12/21/simmons-bank-sues-jonesboro-developer-over-2475-million-construction-loan/"
     ]
    }
+  },
+  "live-538": {
+   "verifiedOn": "2026-12-24",
+   "sourceUrl": "https://www.witn.com/2026/12/21/greenville-mall-property-sold-foreclosure-auction-higher-bids-accepted-through-december-29/",
+   "urls": [
+    "https://www.witn.com/2026/12/21/greenville-mall-property-sold-foreclosure-auction-higher-bids-accepted-through-december-29/"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.witn.com/2026/12/21/greenville-mall-property-sold-foreclosure-auction-higher-bids-accepted-through-december-29/"
+    ]
+   }
   }
  }
 }

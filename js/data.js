@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-23",
+  lastUpdatedDate: "2026-12-24",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -18268,6 +18268,44 @@ const RELAW_DATA = {
         { when: "July 25, 2022", label: "Reedmont signs a $24.75 million promissory note, according to the complaint" },
         { when: "December 4, 2026", label: "Simmons Bank files its complaint in Craighead County Circuit Court" },
         { when: "December 21, 2026", label: "KAIT reports the suit", current: true }
+      ]
+    },
+    {
+      id: "live-538",
+      seoTitle: "Greenville Mall, N.C.: $32.25M High Bid at Foreclosure Auction",
+      seoDescription: "WITN: U.S. Bank National Association, as trustee, submitted the reported $32.25 million high bid for the Greenville Mall property at a Dec. 16 foreclosure auction.",
+      property: {"name": "Greenville Mall", "address": null, "city": "Greenville", "state": "NC"},
+      addedDate: "2026-12-24",
+      title: "Greenville Mall, Greenville, N.C.: $32.25 Million High Bid by U.S. Bank as Trustee at Dec. 16 Foreclosure Auction; Upset Bids Open Through Dec. 29",
+      brief: "WITN reported that the Greenville Mall property was offered at a Dec. 16 foreclosure auction at the Pitt County Courthouse. The reported high bid was $32.25 million, from U.S. Bank National Association as trustee. Upset bids are due Dec. 29.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-16",
+      jurisdiction: "Pitt County, North Carolina (foreclosure proceeding; court not named in the report)",
+      state: "NC",
+      amount: "$32.25 million reported high bid",
+      source: "live",
+      sourceUrl: "https://www.witn.com/2026/12/21/greenville-mall-property-sold-foreclosure-auction-higher-bids-accepted-through-december-29/",
+      propertyType: "Retail",
+      summary: "WITN reported on Dec. 21 that, according to a foreclosure filing, the Greenville Mall property in Greenville, N.C. was offered at a public auction at the Pitt County Courthouse on Dec. 16. The reported high bid was $32.25 million, submitted by U.S. Bank National Association as trustee for a mortgage-backed securities trust; U.S. Bank is also the petitioner in the foreclosure case. The filing lists Dec. 29 as the deadline to submit an upset bid of at least $33,862,500.",
+      significance: "The filing WITN describes leaves the sale open to a higher bid through Dec. 29. WITN reported that the foreclosure proceedings do not necessarily mean the mall is closing and that the court documents it reviewed do not say it will close.",
+      body: [
+        "WITN reported on Dec. 21 that a foreclosure filing says the Greenville Mall property was offered at a public auction at the Pitt County Courthouse on Dec. 16. The reported high bid was $32.25 million, submitted by U.S. Bank National Association as trustee for a mortgage-backed securities trust. The station reported that U.S. Bank is also named as the petitioner in the foreclosure case.",
+        "According to WITN, an earlier foreclosure notice alleged that required loan payments had not been made and that the debt had matured and remained unpaid, and an Aug. 5 statement attached to that notice listed the loan's principal balance as over $36 million. WITN reported that county property records show RPI Greenville Mall, LP acquired the mall property in 2013 for $46.55 million.",
+        "Per WITN, the filing lists Dec. 29 as the deadline to submit an upset bid of at least $33,862,500, along with a $1,693,125 deposit. The station reported that the foreclosure proceedings do not necessarily mean the mall is closing, and that the court documents it reviewed do not say that it will close."
+      ],
+      tags: ["foreclosure auction", "mall", "upset bid", "securitization trustee", "north carolina"],
+      parties: [
+        { name: "U.S. Bank National Association", role: "Petitioner (as trustee); reported high bidder" },
+        { name: "RPI Greenville Mall, LP", role: "Owner of record (per county property records)" }
+      ],
+      judge: null,
+      amountUsd: 32250000,
+      amountBasis: "other",
+      timeline: [
+        { when: "December 16, 2026", label: "Property offered at public auction at the Pitt County Courthouse; reported high bid of $32.25 million by U.S. Bank National Association as trustee" },
+        { when: "December 21, 2026", label: "WITN reports the auction and the upset-bid deadline", current: true },
+        { when: "December 29, 2026", label: "Deadline listed in the filing for an upset bid of at least $33,862,500" }
       ]
     }
   ],
