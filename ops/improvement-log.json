@@ -3652,6 +3652,24 @@
       },
       "checkAfter": "2027-01-07",
       "status": "watching"
+    },
+    {
+      "id": "imp-155",
+      "date": "2026-12-24",
+      "track": "traffic",
+      "title": "ops/social-drafts/2026-12-24.md: draft LinkedIn posts for 5 of 20 new matters (G5)",
+      "why": "Every scored goal had an open watching experiment at the start of this run (conversion: imp-144/imp-150; calculator: imp-143/imp-149/imp-153; traffic: imp-142/imp-145/imp-146; news: imp-131/imp-140/imp-154), so per the backlog's \"One open experiment per goal\" rule this run does not ship a new metric-tied change for any of them. ops/social-drafts/2026-12-20.md (imp-147) was the last refresh, covering through addedDate 2026-12-20 (live-521). js/data.js now has 20 new matters since (live-522 through live-541, addedDate 2026-12-20 through 2026-12-24). Screened all 20 for an individual named as an actual, adjudicated case-caption party before picking: skipped live-531 (Cardone Capital Securities Class Action) because the court's order grants summary judgment to founder Grant Cardone personally as a named defendant, not merely mentioning him in prose about a company (the published matter page itself already omits him from its parties list for the same reason) -- no other matter in the batch names an individual as an actual party. Picked 5 of the remaining 19 for diversity across category/state/property-type/dollar-figure: New Mexico DOJ's suit against Lea County and Google over 30 billion in data-center bonds (zoning-land-use), Blackstone Mortgage Trust's 44M mezzanine foreclosure on Manhattan's Terminal Warehouse (lending-foreclosure), the Louisiana Fourth Circuit's 100%-fault flip against Coastal Cargo in the Port of New Orleans wharf dispute (lease-disputes), the Arbor Realty Trust shareholder derivative suit over non-performing-loan statements and a 00.9M buyback claim (reit-securities), and the Tennessee appeals court reviving a Nashville restaurant tenant's bombing defense and vacating a 66,846.82 lease judgment (lease-disputes). All facts copied verbatim from the published js/data.js write-ups, nothing added or embellished.",
+      "files": [
+        "ops/social-drafts/2026-12-24.md"
+      ],
+      "commit": "63dcd6ee88bfc73ccc16c4d3bb4ba50de9692555",
+      "metric": "none directly -- a draft for Jeff, not watched by any goals.json metric (same as every other G5 entry since imp-018)",
+      "window": "N/A",
+      "baseline": {
+        "note": "no goals.json metric watches this; it's a draft, not a shipped site change"
+      },
+      "checkAfter": "2026-12-25",
+      "status": "no-op"
     }
   ]
 }
