@@ -1,12 +1,8 @@
 {
- "updatedAt": "2026-12-22T17:15:40+00:00",
+ "updatedAt": "2026-12-24T16:41:01+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 13,
- "errors": [
-  "dockets 14669317..69929611: The read operation timed out",
-  "dockets 73457710..74860941: The read operation timed out",
-  "dockets 74914151..75308949: The read operation timed out"
- ],
+ "requestsUsed": 23,
+ "errors": [],
  "dockets": {
   "14669317": {
    "entries": [
@@ -26,6 +22,17 @@
    "dateTerminated": "2021-11-17",
    "url": "https://www.courtlistener.com/docket/14669317/ab-realty-llc-v-lane/",
    "lastEntryDate": "2026-12-02"
+  },
+  "18446228": {
+   "entries": [],
+   "caseIds": [
+    "live-531"
+   ],
+   "court": "C.D. Cal.",
+   "docketNumber": "2:20-cv-08499",
+   "dateTerminated": "2023-10-11",
+   "url": "https://www.courtlistener.com/docket/18446228/christine-pino-v-cardone-capital-llc/",
+   "lastEntryDate": null
   },
   "63107484": {
    "entries": [],
@@ -52,6 +59,48 @@
   "63600354": {
    "entries": [
     {
+     "date": "2026-12-23",
+     "number": 156,
+     "text": "Response to Motion for Summary Judgment",
+     "url": "https://www.courtlistener.com/docket/63600354/156/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-23",
+     "number": 155,
+     "text": "Response to Motion for Summary Judgment",
+     "url": "https://www.courtlistener.com/docket/63600354/155/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-23",
+     "number": 154,
+     "text": "Order on Motion for Leave to File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/154/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": 153,
+     "text": "File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/153/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": 151,
+     "text": "File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/151/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": null,
+     "text": "Order on Motion for Leave to File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-18",
      "number": 150,
      "text": "Transcript Request",
@@ -64,48 +113,6 @@
      "text": "Transcript Request",
      "url": "https://www.courtlistener.com/docket/63600354/148/industrial-park-center-llc-v-great-northern-insurance-company/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-18",
-     "number": null,
-     "text": "Notice of Deficiency re Transcript Request",
-     "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-17",
-     "number": 147,
-     "text": "Transcript",
-     "url": "https://www.courtlistener.com/docket/63600354/147/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-10",
-     "number": 145,
-     "text": "Stipulation",
-     "url": "https://www.courtlistener.com/docket/63600354/145/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-10",
-     "number": null,
-     "text": "Order on Stipulation",
-     "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-09",
-     "number": 144,
-     "text": "Summary Judgment",
-     "url": "https://www.courtlistener.com/docket/63600354/144/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": true
-    },
-    {
-     "date": "2026-12-09",
-     "number": 143,
-     "text": "Summary Judgment",
-     "url": "https://www.courtlistener.com/docket/63600354/143/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": true
     }
    ],
    "caseIds": [
@@ -115,10 +122,24 @@
    "docketNumber": "2:22-cv-01196",
    "dateTerminated": "2024-07-26",
    "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-   "lastEntryDate": "2026-12-18"
+   "lastEntryDate": "2026-12-23"
   },
   "66581116": {
    "entries": [
+    {
+     "date": "2026-12-23",
+     "number": 195,
+     "text": "Certificate of Service",
+     "url": "https://www.courtlistener.com/docket/66581116/195/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-23",
+     "number": 194,
+     "text": "Certificate of Service",
+     "url": "https://www.courtlistener.com/docket/66581116/194/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-17",
      "number": 193,
@@ -160,20 +181,6 @@
      "text": "Order AND ~Util - Set Hearings",
      "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-03",
-     "number": 187,
-     "text": "Status Conference",
-     "url": "https://www.courtlistener.com/docket/66581116/187/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-11-20",
-     "number": 186,
-     "text": "Memorandum Opinion and Order",
-     "url": "https://www.courtlistener.com/docket/66581116/186/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": true
     }
    ],
    "caseIds": [
@@ -183,7 +190,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-17"
+   "lastEntryDate": "2026-12-23"
   },
   "66730007": {
    "entries": [
@@ -1133,7 +1140,7 @@
    ],
    "court": "6th Cir.",
    "docketNumber": "25-4018",
-   "dateTerminated": null,
+   "dateTerminated": "2026-11-02",
    "url": "https://www.courtlistener.com/docket/72333986/sinmier-llc-v-everest-indemnity-insurance-company/",
    "lastEntryDate": null
   },
@@ -1785,6 +1792,13 @@
   "74638795": {
    "entries": [
     {
+     "date": "2026-12-22",
+     "number": 17,
+     "text": "Notice of Appearance",
+     "url": "https://www.courtlistener.com/docket/74638795/17/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-09",
      "number": null,
      "text": "QC - Improper Default Request",
@@ -1832,13 +1846,6 @@
      "text": "Certificate of Service",
      "url": "https://www.courtlistener.com/docket/74638795/13/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-17",
-     "number": null,
-     "text": "Motions No Longer Referred",
-     "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1848,7 +1855,7 @@
    "docketNumber": "3:26-cv-10200",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74638795/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
-   "lastEntryDate": "2026-12-09"
+   "lastEntryDate": "2026-12-22"
   },
   "74650685": {
    "entries": [
@@ -1977,6 +1984,13 @@
   "74794536": {
    "entries": [
     {
+     "date": "2026-12-22",
+     "number": null,
+     "text": "Order on Application for Admission Pro Hac Vice",
+     "url": "https://www.courtlistener.com/docket/74794536/proven-business-skills-inc-v-phoenix-american-hospitality-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-16",
      "number": null,
      "text": "Order",
@@ -1998,7 +2012,7 @@
    "docketNumber": "3:26-cv-03130",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74794536/proven-business-skills-inc-v-phoenix-american-hospitality-llc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-22"
   },
   "74810397": {
    "entries": [],
@@ -2025,59 +2039,59 @@
   "74914151": {
    "entries": [
     {
-     "date": "2026-12-16",
-     "number": 243,
-     "text": "Certificate of service",
-     "url": "https://www.courtlistener.com/docket/74914151/243/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 256,
+     "text": "Pay",
+     "url": "https://www.courtlistener.com/docket/74914151/256/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-13",
-     "number": 242,
-     "text": "BNC certificate of mailing - PDF document",
-     "url": "https://www.courtlistener.com/docket/74914151/242/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 255,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/74914151/255/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-13",
-     "number": 241,
-     "text": "BNC certificate of mailing - PDF document",
-     "url": "https://www.courtlistener.com/docket/74914151/241/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 254,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/74914151/254/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-13",
-     "number": 240,
-     "text": "BNC certificate of mailing - PDF document",
-     "url": "https://www.courtlistener.com/docket/74914151/240/american-hospitality-properties-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-11",
-     "number": 239,
+     "date": "2026-12-23",
+     "number": 253,
      "text": "Notice (generic)",
-     "url": "https://www.courtlistener.com/docket/74914151/239/american-hospitality-properties-reit-inc/",
+     "url": "https://www.courtlistener.com/docket/74914151/253/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-11",
-     "number": 238,
-     "text": "Employ",
-     "url": "https://www.courtlistener.com/docket/74914151/238/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 252,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/74914151/252/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-11",
-     "number": 237,
-     "text": "Employ",
-     "url": "https://www.courtlistener.com/docket/74914151/237/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 251,
+     "text": "Notice (generic)",
+     "url": "https://www.courtlistener.com/docket/74914151/251/american-hospitality-properties-reit-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-11",
-     "number": 236,
-     "text": "Employ",
-     "url": "https://www.courtlistener.com/docket/74914151/236/american-hospitality-properties-reit-inc/",
+     "date": "2026-12-23",
+     "number": 250,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/74914151/250/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-23",
+     "number": 249,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/74914151/249/american-hospitality-properties-reit-inc/",
      "ruling": false
     }
    ],
@@ -2088,7 +2102,7 @@
    "docketNumber": "26-80071",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74914151/american-hospitality-properties-reit-inc/",
-   "lastEntryDate": "2026-12-16"
+   "lastEntryDate": "2026-12-23"
   },
   "74922581": {
    "entries": [
@@ -2454,59 +2468,59 @@
   "75047315": {
    "entries": [
     {
-     "date": "2026-12-18",
-     "number": 142,
-     "text": "Motion to Appear pro hac vice (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/142/zom-holding-inc/",
+     "date": "2026-12-23",
+     "number": 152,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/75047315/152/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-18",
-     "number": 141,
-     "text": "Motion to Appear pro hac vice (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/141/zom-holding-inc/",
+     "date": "2026-12-23",
+     "number": 151,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/75047315/151/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-16",
-     "number": 140,
-     "text": "Order on Application to Employ/Retain",
-     "url": "https://www.courtlistener.com/docket/75047315/140/zom-holding-inc/",
+     "date": "2026-12-23",
+     "number": 150,
+     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
+     "url": "https://www.courtlistener.com/docket/75047315/150/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-15",
-     "number": 139,
-     "text": "Report (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/139/zom-holding-inc/",
+     "date": "2026-12-23",
+     "number": 149,
+     "text": "Compliance (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/149/zom-holding-inc/",
      "ruling": false
     },
     {
-     "date": "2026-12-14",
-     "number": 138,
+     "date": "2026-12-22",
+     "number": 148,
+     "text": "Appear pro hac vice",
+     "url": "https://www.courtlistener.com/docket/75047315/148/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": 147,
+     "text": "Appear pro hac vice",
+     "url": "https://www.courtlistener.com/docket/75047315/147/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": 146,
+     "text": "Appear pro hac vice",
+     "url": "https://www.courtlistener.com/docket/75047315/146/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-22",
+     "number": 145,
      "text": "Proof of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/138/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-12",
-     "number": 137,
-     "text": "BNC Certificate of Mailing - Order",
-     "url": "https://www.courtlistener.com/docket/75047315/137/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-10",
-     "number": 136,
-     "text": "Proof of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/136/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-10",
-     "number": 135,
-     "text": "BNC Certificate of Mailing - PDF Document",
-     "url": "https://www.courtlistener.com/docket/75047315/135/zom-holding-inc/",
+     "url": "https://www.courtlistener.com/docket/75047315/145/zom-holding-inc/",
      "ruling": false
     }
    ],
@@ -2517,7 +2531,7 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-18"
+   "lastEntryDate": "2026-12-23"
   },
   "75308949": {
    "entries": [
@@ -2554,6 +2568,32 @@
   }
  },
  "events": [
+  {
+   "key": "63600354:156:2026-12-23:response to motion for summary judgment",
+   "docketId": "63600354",
+   "caseIds": [
+    "live-333"
+   ],
+   "date": "2026-12-23",
+   "kind": "ruling",
+   "text": "Response to Motion for Summary Judgment",
+   "entry": 156,
+   "url": "https://www.courtlistener.com/docket/63600354/156/industrial-park-center-llc-v-great-northern-insurance-company/",
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "key": "63600354:155:2026-12-23:response to motion for summary judgment",
+   "docketId": "63600354",
+   "caseIds": [
+    "live-333"
+   ],
+   "date": "2026-12-23",
+   "kind": "ruling",
+   "text": "Response to Motion for Summary Judgment",
+   "entry": 155,
+   "url": "https://www.courtlistener.com/docket/63600354/155/industrial-park-center-llc-v-great-northern-insurance-company/",
+   "firstSeen": "2026-12-24"
+  },
   {
    "key": "69074245:237:2026-12-15:judgment",
    "docketId": "69074245",
@@ -2930,19 +2970,6 @@
    "entry": 52,
    "url": "https://www.courtlistener.com/docket/71964352/52/realpage-inc-v-james/",
    "firstSeen": "2026-09-30"
-  },
-  {
-   "key": "73480976:71:2026-09-24:order on motion to dismiss and order on motion to dismiss and order on motion to set a briefing schedule",
-   "docketId": "73480976",
-   "caseIds": [
-    "live-004"
-   ],
-   "date": "2026-09-24",
-   "kind": "ruling",
-   "text": "Order on Motion to Dismiss AND Order on Motion to Dismiss AND Order on Motion to Set a Briefing Schedule",
-   "entry": 71,
-   "url": "https://www.courtlistener.com/docket/73480976/71/fitfactaridc-llc-v-costar-group-inc/",
-   "firstSeen": "2026-09-29"
   }
  ]
 }
