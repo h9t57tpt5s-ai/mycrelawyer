@@ -18384,6 +18384,50 @@ const RELAW_DATA = {
         { when: "January 2025", label: "Con Edison cut through the sidewalk and revealed the defective gas line, according to the tenant" },
         { when: "December 17, 2026", label: "Court denied both landlord groups' summary judgment motions without prejudice for failure to submit Rule 19-a statements", current: true }
       ]
+    },
+    {
+      id: "live-541",
+      seoTitle: "300 Commerce Street Nashville: Restaurant Lease Judgment Vacated",
+      seoDescription: "Tennessee Court of Appeals vacates $266,846.82 judgment for Commerce Street Venture against restaurant tenant Doji, Inc. over 300 Commerce Street lease.",
+      property: {"name": null, "address": "300 Commerce Street", "city": "Nashville", "state": "TN"},
+      addedDate: "2026-12-24",
+      title: "Commerce Street Venture v. Doji, Inc.: Tennessee Appeals Court Vacates $266,846.82 Judgment in Downtown Nashville Restaurant Lease Suit",
+      brief: "The Tennessee Court of Appeals vacated a $266,846.82 judgment for a downtown Nashville restaurant landlord, finding a fact issue on whether the lease ended August 7, 2020, and reviving the tenant's defenses tied to the December 2020 bombing.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-23",
+      jurisdiction: "Tennessee Court of Appeals (appeal from the Chancery Court for Davidson County)",
+      state: "TN",
+      amount: "$266,846.82 judgment (vacated)",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/",
+      propertyType: "Retail",
+      summary: "Commerce Street Venture sued its restaurant tenant, Doji, Inc., for breach of a lease at 300 Commerce Street in downtown Nashville, and won a $266,846.82 judgment after the Davidson County Chancery Court held on summary judgment that the lease terminated on August 7, 2020 and struck the tenant's impossibility, impracticability and frustration-of-purpose defenses. On December 23, 2026, the Tennessee Court of Appeals affirmed the striking of those defenses as to the city's pandemic restrictions on bars and restaurants, but vacated it as to the December 25, 2020 bombing near the property. It also vacated the termination-date ruling, the ruling that the tenant's Section 21 termination defense was moot, and the final judgment, and remanded.",
+      significance: "On the city's pandemic restrictions, the court concluded that the landlord had shown the tenant could not establish frustration of purpose, noting that the lease did not prohibit takeout, curbside or delivery service and that those options stayed open under each version of the health department's orders. On termination, the court found a genuine fact issue based on the parties' conduct after the landlord's July 25, 2020 letter, including the landlord's August 19, 2020 letter saying the tenant had no right to end the lease before its July 31, 2022 expiration date. As additional support, it noted that the landlord never sought accelerated rent discounted to the alleged August 7, 2020 termination date.",
+      body: [
+        "Commerce Street Venture leased commercial space in downtown Nashville to Doji, Inc. for a restaurant, under a lease running through July 31, 2022. The opinion says the tenant admitted it had not paid rent since March 2020. The landlord sued for breach of contract in January 2021. The tenant raised defenses of impossibility, impracticability and frustration of commercial purpose. It also argued that the lease had ended under its Section 21 casualty provision: according to the opinion, the tenant contends the December 25, 2020 bombing near the property kept it from operating a restaurant there, and it relied on a January 21, 2021 letter cancelling the lease after repairs were not made.",
+        "After an April 19, 2021 hearing, the chancery court denied the tenant's motion for summary judgment and granted the landlord partial summary judgment. Relying on the landlord's July 25, 2020 default letter, it held that the lease terminated under Section 23(a) on August 7, 2020. That made the tenant's Section 21 defense moot, and the court also struck the impossibility, impracticability and frustration defenses. At the damages trial, the landlord argued that the lease continued in full force and effect beyond August 7, 2020, so Section 23(b) supplied the remedy. It claimed $195,405 in unpaid rent for April 2020 through July 2022, $13,189.84 in interest on that rent, $24,190.67 in electric bills, $1,325.10 in gas bills, $46,480 in water fees, $1,600 for cleaning, $3,040 for security and fire bills, and $1,165 for alarm security bills. The court entered judgment for $266,846.82, covering every request except water, where it awarded only the $26,931.21 actually billed. It added post-judgment interest at 6.75% a year and later credited the tenant $4,600 for its security deposit.",
+        "The Court of Appeals affirmed the denial of the tenant's summary judgment motion. It also affirmed the striking of the three defenses as they related to the health department's restrictions. On frustration of purpose, it pointed out that the lease did not prohibit takeout, curbside or delivery service. The landlord had argued that the tenant was never completely forced to stop operating, whether because of the dining restrictions or the bombing. The court did not accept that argument as to the bombing. It found genuine issues of material fact over whether the bombing prevented use of the premises as a bar and restaurant, vacated that part of the order, and remanded those defenses for consideration.",
+        "On termination, the landlord argued that it had ended the lease on August 7, 2020, so the tenant was no longer a tenant when the bomb went off. The court held that a genuine fact issue remained over whether the lease was terminated on that date or at any later point. It noted that the landlord's August 19, 2020 letter told the tenant it remained liable for rent through the July 31, 2022 expiration date, and that the landlord never sought accelerated rent discounted to August 7, 2020. The court vacated the termination ruling, the mootness ruling on the Section 21 defense and the final order, and remanded for further proceedings. Because of that result, it did not decide the remaining issues on appeal."
+      ],
+      tags: ["commercial lease", "covid-19", "frustration of purpose", "restaurant", "nashville"],
+      parties: [
+        { name: "Commerce Street Venture", role: "Landlord / Plaintiff / Appellee" },
+        { name: "Doji, Inc.", role: "Tenant / Defendant / Appellant" }
+      ],
+      judge: "Jeffrey Usman",
+      amountUsd: 266846.82,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "March 15, 2020", label: "City public health department order bars on-premises food and beverage consumption" },
+        { when: "July 25, 2020", label: "Landlord sends notice and demand for past-due rent" },
+        { when: "August 19, 2020", label: "Landlord writes that the tenant remains liable for rent through the July 31, 2022 expiration date" },
+        { when: "December 25, 2020", label: "Bomb detonates near the property, damaging the leased premises" },
+        { when: "January 2021", label: "Landlord sues tenant for breach of contract" },
+        { when: "January 21, 2021", label: "Tenant's letter invoking Section 21 to cancel the lease" },
+        { when: "April 19, 2021", label: "Hearing on cross-motions for summary judgment; trial court then grants landlord partial summary judgment" },
+        { when: "December 23, 2026", label: "Court of Appeals affirms in part, vacates the summary judgment order in part and the final judgment, and remands", current: true }
+      ]
     }
   ],
 

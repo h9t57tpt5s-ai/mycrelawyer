@@ -2193,6 +2193,22 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52226.shtml"
     ]
    }
+  },
+  "live-541": {
+   "verifiedOn": "2026-12-24",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/"
+   ],
+   "quotes": 44,
+   "confirmedByChecker": 44,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/"
+    ]
+   }
   }
  }
 }
