@@ -18307,6 +18307,43 @@ const RELAW_DATA = {
         { when: "December 21, 2026", label: "WITN reports the auction and the upset-bid deadline", current: true },
         { when: "December 29, 2026", label: "Deadline listed in the filing for an upset bid of at least $33,862,500" }
       ]
+    },
+    {
+      id: "live-539",
+      seoTitle: "Sand Springs Google Data Center Annexation Suit: AG Joins Case",
+      seoDescription: "FOX23: a Tulsa County judge let the Oklahoma Attorney General's Office intervene in the suit over Sand Springs' annexation of about 826 acres for Project Spring.",
+      property: {"name": "Project Spring", "address": null, "city": "Sand Springs", "state": "OK"},
+      addedDate: "2026-12-24",
+      title: "Sand Springs, Okla. Annexation Suit Over Proposed Google Data Center: Judge Lets Oklahoma Attorney General's Office Intervene",
+      brief: "A Tulsa County judge let the Oklahoma Attorney General's Office intervene in a suit challenging the City of Sand Springs' annexation of approximately 826 acres for Project Spring, a proposed Google data center, FOX23 reported.",
+      category: "zoning-land-use",
+      status: "pending",
+      date: "2026-12-22",
+      jurisdiction: "Oklahoma state court, Tulsa County",
+      state: "OK",
+      amount: "Annexation of approximately 826 acres",
+      source: "live",
+      sourceUrl: "https://fox23.com/news/local/tulsa-county-judge-allows-oklahoma-ag-to-intervene-in-sand-springs-annexation-lawsuit",
+      propertyType: "Data Center",
+      summary: "FOX23 reported that on Tuesday, Dec. 22, a Tulsa County judge granted the Oklahoma Attorney General's Office's request to intervene in a lawsuit challenging the City of Sand Springs' decision to annex approximately 826 acres for Project Spring, a proposed Google data center. The court also addressed the city's motion to dismiss, and one of the plaintiff parties was given 30 days to file an amended petition. The city has argued the plaintiffs lack legal standing.",
+      significance: "According to FOX23, the Attorney General's Office argued that the state has an interest in making sure municipalities follow Oklahoma law when annexing property. The Protect Sand Springs Alliance says the outcome could affect other Oklahoma communities facing disputes over municipal annexations and proposed data center developments, the station reported.",
+      body: [
+        "FOX23 reported on Dec. 22 that a judge that day granted the Oklahoma Attorney General's Office's request to intervene in a lawsuit challenging the City of Sand Springs' decision to annex land for a proposed Google data center. The station's headline identifies the judge as a Tulsa County judge; the article does not name the judge. In its request, the Attorney General's Office argued that municipal annexation authority comes from the state and must be exercised within the limits established by the Oklahoma Legislature, according to FOX23.",
+        "The lawsuit challenges the annexation of approximately 826 acres for Project Spring. FOX23 reported that the Protect Sand Springs Alliance argues the city did not follow state annexation laws, and that the group has raised concerns about a connecting strip of land used to reach the property, arguing it does not serve a municipal purpose and was used to establish the connection needed for annexation. The city has argued the plaintiffs do not have legal standing to challenge its annexation decision.",
+        "The court also addressed the city's motion to dismiss, FOX23 reported. A family that is one of the plaintiff parties was given 30 days to file an amended petition. The Alliance said that family survived the motions to dismiss and that headlines suggesting the case was dismissed do not mean the entire legal fight is over, and it said it plans to update and file an amended petition in the coming weeks.",
+        "The City of Sand Springs told FOX23 it appreciates the court's attention to the case and looks forward to a resolution."
+      ],
+      tags: ["data center", "annexation", "attorney general", "standing", "oklahoma"],
+      parties: [
+        { name: "Protect Sand Springs Alliance", role: "Plaintiff" },
+        { name: "City of Sand Springs", role: "Defendant" },
+        { name: "Oklahoma Attorney General's Office", role: "Intervenor" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 22, 2026", label: "Judge grants the Oklahoma Attorney General's Office's request to intervene and addresses the city's motion to dismiss; one plaintiff party given 30 days to file an amended petition", current: true }
+      ]
     }
   ],
 
