@@ -41,6 +41,35 @@
       ],
       "why": "Primary-source appellate opinion plus some trade coverage (Law360 case page; a tax-practitioner blog dated Dec. 22 on a closely related 11th Cir. conservation-easement valuation ruling -- confirm it's the same decision before relying on it). Ranch Springs, LLC bought a 110-acre parcel in Harpersville, Alabama for $715,000, placed a conservation easement on it valued at $25,814,000, and claimed a charitable deduction; the Tax Court found the easement substantially overvalued and the 11th Circuit affirmed. FLAGGING SCOPE UNCERTAINTY for the newsroom: this is syndicated-conservation-easement tax-shelter litigation (IRC 170 valuation dispute), not a typical owner/lender/tenant commercial-property dispute -- it may or may not fit CREdocket's 'commercial real estate on its face' scope test depending on how the newsroom reads it (the underlying asset is land, not an operating commercial property). Not queuing this as a confident match; passing it along given the dollar figure and precedential 11th Cir. ruling in case it's judged in-scope.",
       "eventDate": "2026-12-23"
+    },
+    {
+      "found": "2026-12-25T06:30:00+00:00",
+      "title": "Cross Creek Office Center, LLC v. 975 Building LLC (Ill. App. Ct., 1st Dist., Dec. 24, 2026, 2026 IL App (1st) 260606-U)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11456205/cross-creek-office-center-llc-v-975-building-llc/",
+        "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf"
+      ],
+      "why": "Primary-source appellate opinion (affirming a Cook County, IL foreclosure sale confirmation). Cross Creek Office Center, LLC foreclosed on a $2,892,000 mortgage on an office building at 975 E. Nerge Road, Roselle, IL after borrower 975 Building LLC defaulted; a court-appointed receiver's broker (Hilco Global) could not find a buyer near the $1,000,000-$1,400,000 opinion-of-value range, citing high Cook County real estate taxes and falling office demand from remote work, and the property ultimately sold at judicial sale for $350,000, with a deficiency judgment entered against the borrower and its guarantor, James Montesano. Defendants' appeal (sale price unconscionably low; notice-of-sale discrepancies) was rejected and the sale confirmed. A clean, well-documented office-foreclosure/receivership story illustrating the office-vacancy distress theme with real numbers from the opinion itself.",
+      "eventDate": "2026-12-24"
+    },
+    {
+      "found": "2026-12-25T06:30:00+00:00",
+      "title": "50 Division St., LLC v. The Law Office of Rajeh A. Saadeh, LLC (N.J. Super. Ct., App. Div., Dec. 24, 2026)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11455936/50-division-street-llc-v-the-law-office-of-rajeh-a-saadeh-llc/"
+      ],
+      "why": "Primary-source appellate opinion (stored text runs to the 12,000-char cap; textChars shows the full opinion is about 39,000 chars, so the newsroom should pull the full PDF before writing it up). Commercial landlord 50 Division Street, LLC/Somerville 50 Division Street, LLC leased office space in a Somerville, NJ building to tenant The Law Office of Rajeh A. Saadeh, LLC under a 5-year commercial lease ($50,715/year); a dispute arose over promised, but never specifically designated, parking spaces for the tenant's attorneys and staff. After a jury trial, the trial court entered judgment for the landlord of $100,798.32; the Appellate Division affirmed. A genuine, if modest-dollar, commercial-lease dispute with a real jury verdict and appellate affirmance -- useful as a cautionary tale on oral lease-negotiation promises not reduced to specific lease terms.",
+      "eventDate": "2026-12-24"
+    },
+    {
+      "found": "2026-12-25T06:30:00+00:00",
+      "title": "900 Southwest LLC v. Cafe La Trova LLC (Fla. 3d DCA, Dec. 17, 2026, No. 3D25-0981)",
+      "urls": [
+        "https://www.courtlistener.com/opinion/11448174/900-southwest-llc-v-cafe-la-trova-llc/",
+        "https://www.leagle.com/decision/inflco20261217157"
+      ],
+      "why": "Found via general WebSearch (laws.com summary of the ruling plus the CourtListener opinion itself); not surfaced by today's opinion-leads.json snapshot, which had already aged past this Dec. 17 opinion by the time of this run. Florida's Third District Court of Appeal affirmed, per curiam, a Miami-Dade Circuit Court (Judge Beatrice Butchko Sanchez) ruling for landlord 900 Southwest LLC against restaurant tenant Cafe La Trova LLC, applying Griffin Indus., LLC v. Dixie Southland Corp. on a landlord's acceptance of untimely rent payments without protest. A related federal ADA suit (Lakhani v. 900 Southwest, LLC, S.D. Fla.) against the same restaurant property was noted in search results but is a separate matter. Newsroom should pull the full per curiam opinion (not yet final; subject to a timely rehearing motion) before writing this up, and confirm there is no later rehearing disposition.",
+      "eventDate": "2026-12-17"
     }
   ]
 }
