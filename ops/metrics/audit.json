@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:13:11+00:00",
+ "generatedAt": "2026-12-25T20:04:41+00:00",
  "pagesChecked": 1172,
  "pagesByFolder": {
   "root": 247,
@@ -13,7 +13,7 @@
   "hiddenUpdatesButton": 0,
   "brokenLinks": 0,
   "missingTitle": 0,
-  "longTitle": 1,
+  "longTitle": 0,
   "missingDescription": 3,
   "weakDescription": 0,
   "missingCanonical": 0,
@@ -28,13 +28,13 @@
  "freshness": {
   "matters": 451,
   "newestMatterAdded": "2026-12-24",
-  "daysSinceNewestMatter": 0,
+  "daysSinceNewestMatter": 1,
   "ch11Petitions": 278,
   "newestCh11Petition": "2026-12-23",
-  "daysSinceNewestCh11": 1,
+  "daysSinceNewestCh11": 2,
   "federalSuits": 198,
   "newestFederalSuit": "2026-12-24",
-  "daysSinceNewestSuit": 0
+  "daysSinceNewestSuit": 1
  },
  "findings": {
   "zeroStatCounters": [],
@@ -42,13 +42,7 @@
   "hiddenUpdatesButton": [],
   "brokenLinks": [],
   "missingTitle": [],
-  "longTitle": [
-   {
-    "page": "cre-distress-index.html",
-    "chars": 87,
-    "title": "CRE Distress Index: Monthly Chapter 11, CMBS Foreclosure and Lawsuit Counts \u2014 CREdocket"
-   }
-  ],
+  "longTitle": [],
   "missingDescription": [
    "admin-settlement-review.html",
    "email-preview.html",
@@ -72,7 +66,7 @@
     "file": "ops/tx-foreclosures.json",
     "label": "Texas foreclosure-sale notices",
     "lastUpdated": "2026-11-12",
-    "daysStale": 42
+    "daysStale": 43
    }
   ]
  }

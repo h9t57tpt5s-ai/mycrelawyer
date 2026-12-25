@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T20:13:11+00:00",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T20:04:41+00:00",
  "mostBehind": [
   "conversion",
   "calculator",
@@ -13,12 +13,12 @@
    "behind": [
     "googleLandings7"
    ],
-   "gap": 0.023,
+   "gap": 0.065,
    "metrics": {
-    "visits7": 2168,
-    "googleLandings7": 191,
+    "visits7": 1750,
+    "googleLandings7": 174,
     "visits28": null,
-    "visits7Adjusted": 1744
+    "visits7Adjusted": 1347
    },
    "targets": {
     "visits7": 350,
@@ -28,19 +28,18 @@
   "conversion": {
    "status": "behind",
    "behind": [
-    "signUps7",
     "follows7",
     "newsletterSignups7",
     "multiPageRate7"
    ],
-   "gap": 0.634,
+   "gap": 0.57,
    "metrics": {
-    "signUps7": 4,
+    "signUps7": 7,
     "follows7": 0,
     "newsletterSignups7": 1,
-    "multiPageRate7": 0.0263,
+    "multiPageRate7": 0.0309,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0384,
+    "multiPageRate7Adjusted": 0.0527,
     "botFlaggedDays7": [
      "2026-12-22",
      "2026-12-23"
@@ -58,16 +57,16 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 34,
-    "freshSourcedMatters7": 28,
-    "medianDaysEventToAdded": 3.5,
-    "leadsReviewedTotal": 1351,
+    "sourcedMatters7": 28,
+    "freshSourcedMatters7": 23,
+    "medianDaysEventToAdded": 4.0,
+    "leadsReviewedTotal": 1374,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 161,
+    "leadsReviewedWindow7": 165,
     "leadsToMattersWindow7": 0,
     "leadsToMattersRatio7": 0.0,
     "leadsToMattersLastDate": "2026-12-09",
-    "leadsToMattersStaleDays": 15
+    "leadsToMattersStaleDays": 16
    },
    "targets": {
     "freshSourcedMatters7": 7,
@@ -81,14 +80,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.483,
+   "gap": 0.463,
    "metrics": {
     "version": "v4.4.2 (no-API run)",
     "finalRangeHitRate": 0.67,
     "casesScored": 127,
     "medianBestGuessError": -0.214,
     "resultsGeneratedAt": "2026-12-22T17:39:19+00:00",
-    "calculatorViews7": 7
+    "calculatorViews7": 9
    },
    "targets": {
     "finalRangeHitRate": 0.75,
