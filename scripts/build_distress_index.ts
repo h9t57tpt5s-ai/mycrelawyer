@@ -346,7 +346,7 @@ ${METHOD}
 {
   const s = latest, d = deltas(s);
   const name = "CRE Distress Index";
-  const title = "CRE Distress Index: Monthly Chapter 11, CMBS Foreclosure and Lawsuit Counts";
+  const title = "CRE Distress Index: Chapter 11, CMBS Foreclosures & Lawsuits";
   const cmbsPart = s.cmbs ? `, ${plural(s.cmbs.length, "CMBS loan")} newly in foreclosure, bank-owned or in bankruptcy with ${money(s.cmbsBalance || 0)} in balances${paren(d.cmbs ? d.cmbs + " by count" : "")}` : "";
   const lede = `${fmtMonth(s.ym)}: ${plural(s.ch11.length, "commercial real estate Chapter 11 petition")}${paren(d.ch11)}${cmbsPart} and ${plural(s.suits.length, "new federal lawsuit")} naming commercial real estate businesses${paren(d.suits)}.`;
   const desc = clip(`A monthly count of commercial real estate distress from public filings. ${lede}`, 300);
