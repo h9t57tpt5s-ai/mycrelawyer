@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:41:01+00:00",
+ "updatedAt": "2026-12-25T16:44:29+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 23,
  "errors": [],
@@ -2468,6 +2468,27 @@
   "75047315": {
    "entries": [
     {
+     "date": "2026-12-25",
+     "number": 155,
+     "text": "BNC Certificate of Mailing - Order",
+     "url": "https://www.courtlistener.com/docket/75047315/155/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-25",
+     "number": 154,
+     "text": "BNC Certificate of Mailing - Order",
+     "url": "https://www.courtlistener.com/docket/75047315/154/zom-holding-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-25",
+     "number": 153,
+     "text": "BNC Certificate of Mailing - Order",
+     "url": "https://www.courtlistener.com/docket/75047315/153/zom-holding-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-23",
      "number": 152,
      "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
@@ -2501,27 +2522,6 @@
      "text": "Appear pro hac vice",
      "url": "https://www.courtlistener.com/docket/75047315/148/zom-holding-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-22",
-     "number": 147,
-     "text": "Appear pro hac vice",
-     "url": "https://www.courtlistener.com/docket/75047315/147/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-22",
-     "number": 146,
-     "text": "Appear pro hac vice",
-     "url": "https://www.courtlistener.com/docket/75047315/146/zom-holding-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-22",
-     "number": 145,
-     "text": "Proof of Service (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/145/zom-holding-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2531,7 +2531,7 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-23"
+   "lastEntryDate": "2026-12-25"
   },
   "75308949": {
    "entries": [
