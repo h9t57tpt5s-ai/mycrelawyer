@@ -3670,6 +3670,26 @@
       },
       "checkAfter": "2026-12-25",
       "status": "no-op"
+    },
+    {
+      "id": "imp-156",
+      "date": "2026-12-25",
+      "track": "audit",
+      "title": "Shortened cre-distress-index.html's overlong <title> (G50)",
+      "why": "Every scored goal was gridlocked at the start of this run: conversion (follows7 is G17's structural dead end; newsletterSignups7/signUps7 inside imp-144's open watcher until 2026-12-26; multiPageRate7 inside imp-150's until 2026-12-29), calculator (calculatorViews7 inside imp-143 until 2027-01-01; finalRangeHitRate Jeff-gated, G15 still unreviewed), traffic (visits7/googleLandings7 inside imp-142/145/146, open until 2027-01-01 through 01-03), and news (already on track, gap 0.0). No goal had gone 7 days untouched (subscription longest-idle at 5 days, imp-148 2026-12-20). site_audit.py --print showed longTitle=1: cre-distress-index.html's <title> is 87 chars, 12 over the 75-char limit -- exactly the item G50 (added 2026-12-22, when imp-151's SVG-tooltip false-positive fix first uncovered it as a real, pre-existing overlong title) flagged as 'a good pick next time traffic/audit work is available and every goal's experiment slot is full.' Shortened the title to 72 chars, keeping every real content word (Chapter 11, CMBS, Foreclosures, Lawsuits) per G50's own warning not to just drop 'Monthly'. Fixed in both scripts/build_distress_index.ts (the source) and the already-published page (hand-baked identically, a literal string replace with no computation, safe per CLAUDE.md's deno-unavailable fallback). Checked the 4 dated monthly variant pages too -- all already well under 75 chars, no change needed.",
+      "files": [
+        "scripts/build_distress_index.ts",
+        "cre-distress-index.html"
+      ],
+      "commit": "6dddcc2ac615ffb6fbf336b6315f0a18d8f5fa50",
+      "metric": "ops/metrics/audit.json summary.longTitle (via site_audit.py --print)",
+      "window": "next-day audit re-run",
+      "baseline": {
+        "longTitle": 1,
+        "date": "2026-12-25"
+      },
+      "checkAfter": "2026-12-26",
+      "status": "watching"
     }
   ]
 }
