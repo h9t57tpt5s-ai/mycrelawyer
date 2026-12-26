@@ -331,6 +331,20 @@ ${radarStyle}
     <p class="radar-sources">Don't see your market? Every record is on the <a href="/distress-radar.html">Distress Radar</a>, filterable by state, and radar alerts cover every state.</p>
   </div>
 </header>
+<section class="radar-body">
+  <div class="container">
+    <div class="card matter-cta">
+      <div class="eyebrow">Free weekly email</div>
+      <h2 class="matter-h2">The CRE Distress Brief, every Monday</h2>
+      <form class="gate-form" data-newsletter-form data-newsletter-source="markets" novalidate>
+        <label class="sr-only" for="mk-nl-email">Email address</label>
+        <input type="email" id="mk-nl-email" autocomplete="email" placeholder="you@company.com" />
+        <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+      </form>
+      <p class="gate-form-status" data-newsletter-status role="status"></p>
+    </div>
+  </div>
+</section>
 </main>`;
 const idxLd = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Commercial real estate distress by market", url: idxUrl, description: idxDesc };
 await Deno.writeTextFile("markets.html", headFor(idxTitle, idxDesc, idxUrl, idxLd) + idxMain + tail);
