@@ -206,6 +206,48 @@ def check_ops_files(problems, notes):
             notes.append(f"{path} updated {age:.0f}h ago")
 
 
+# Per-source feed files behind the Distress Radar/alert-log freshness
+# table and site_audit.py's own staleFeeds check. None of these had their
+# own email alert before this: a step that fails without tripping the
+# workflow's overall conclusion (continue-on-error, as happened to the
+# Texas foreclosure-sale pull -- its "playwright install" step started
+# failing on 2026-11-13 when the hosted runner moved to an OS version
+# playwright==1.60.0 doesn't support, and kept failing silently every run
+# since, 44 days straight, because court-filings-ingest.yml's ingest step
+# is continue-on-error) stayed invisible to this script even though
+# check_workflows() above saw the run as a plain "success". Docket activity
+# already gets its own check in check_ops_files(); not repeated here. Same
+# >2-day threshold alert-log.html's own per-feed table and site_audit.py's
+# stale-feed check already use.
+FEED_FILES = {
+    "ops/ch11-petitions.json": "Chapter 11 petitions",
+    "ops/federal-suits.json": "Federal civil suits",
+    "ops/state-filings.json": "State court filings",
+    "ops/cmbs-distress.json": "CMBS distress events",
+    "ops/tx-foreclosures.json": "Texas foreclosure-sale notices",
+    "ops/opinion-leads.json": "Court opinion leads",
+    "ops/sec-litigation-leads.json": "SEC & wire litigation leads",
+}
+
+
+def check_feed_freshness(problems, notes):
+    for relpath, label in FEED_FILES.items():
+        path = ROOT / relpath
+        if not path.exists():
+            problems.append(f"{relpath} is missing")
+            continue
+        data = json.loads(path.read_text())
+        ts = data.get("updatedAt") or data.get("generated")
+        if not ts:
+            notes.append(f"{label}: no timestamp field to check")
+            continue
+        age_days = (now().date() - dt.date.fromisoformat(str(ts)[:10])).days
+        if age_days > 2:
+            problems.append(f"{label} ({relpath}) has not updated in {age_days} days (last: {str(ts)[:10]})")
+        else:
+            notes.append(f"{label} updated {age_days}d ago")
+
+
 def check_live_site(cases, problems, notes):
     """The newest matter must be in the deployed data.js (Vercel deploys on
     every push). A bot challenge is reported as unchecked, not as down."""
@@ -261,7 +303,7 @@ def main():
     ap.add_argument("--test-email", action="store_true", help="send the report even with no problems, marked as a test")
     args = ap.parse_args()
     problems, notes = [], []
-    for step in (check_workflows, check_sync_backlog, check_ops_files):
+    for step in (check_workflows, check_sync_backlog, check_ops_files, check_feed_freshness):
         try:
             step(problems, notes)
         except Exception as err:
