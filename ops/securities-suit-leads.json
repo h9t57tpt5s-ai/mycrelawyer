@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-26T14:09:07+00:00",
+ "updatedAt": "2026-12-26T22:46:09+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire and PR Newswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302974655.html",
+   "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
+   "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302974655.html",
+   "published": "Sat, 26 Dec 2026 15:27:00 +0000",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": null,
+   "source": "www.prnewswire.com",
+   "firstSeen": "2026-12-26"
+  },
   {
    "key": "https://www.globenewswire.com/news-release/2026/12/22/3425993/0/en/arbor-realty-trust-inc-nyse-abr-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-arbor-realty-trust-inc-securities-lawsuit-contact-portnoy-law-firm.html",
    "title": "Arbor Realty Trust, Inc. (NYSE:\u00a0ABR) SHAREHOLDER ALERT: Investors\u00a0With\u00a0Losses May Seek to Lead the Class Action in\u00a0Arbor Realty Trust, Inc.\u00a0Securities Lawsuit - Contact Portnoy Law Firm",
