@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generatedAt": "2026-12-25T20:04:41+00:00",
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T19:04:41+00:00",
  "mostBehind": [
   "conversion",
   "calculator",
@@ -13,12 +13,12 @@
    "behind": [
     "googleLandings7"
    ],
-   "gap": 0.065,
+   "gap": 0.093,
    "metrics": {
-    "visits7": 1750,
-    "googleLandings7": 174,
+    "visits7": 1540,
+    "googleLandings7": 163,
     "visits28": null,
-    "visits7Adjusted": 1347
+    "visits7Adjusted": 1103
    },
    "targets": {
     "visits7": 350,
@@ -32,14 +32,14 @@
     "newsletterSignups7",
     "multiPageRate7"
    ],
-   "gap": 0.57,
+   "gap": 0.561,
    "metrics": {
-    "signUps7": 7,
+    "signUps7": 6,
     "follows7": 0,
     "newsletterSignups7": 1,
-    "multiPageRate7": 0.0309,
+    "multiPageRate7": 0.0338,
     "contactSends7": 0,
-    "multiPageRate7Adjusted": 0.0527,
+    "multiPageRate7Adjusted": 0.0689,
     "botFlaggedDays7": [
      "2026-12-22",
      "2026-12-23"
@@ -57,16 +57,16 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 28,
-    "freshSourcedMatters7": 23,
+    "sourcedMatters7": 24,
+    "freshSourcedMatters7": 20,
     "medianDaysEventToAdded": 4.0,
-    "leadsReviewedTotal": 1374,
+    "leadsReviewedTotal": 1387,
     "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 165,
+    "leadsReviewedWindow7": 150,
     "leadsToMattersWindow7": 0,
     "leadsToMattersRatio7": 0.0,
     "leadsToMattersLastDate": "2026-12-09",
-    "leadsToMattersStaleDays": 16
+    "leadsToMattersStaleDays": 17
    },
    "targets": {
     "freshSourcedMatters7": 7,
@@ -80,14 +80,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.463,
+   "gap": 0.453,
    "metrics": {
     "version": "v4.4.2 (no-API run)",
     "finalRangeHitRate": 0.67,
     "casesScored": 127,
     "medianBestGuessError": -0.214,
     "resultsGeneratedAt": "2026-12-22T17:39:19+00:00",
-    "calculatorViews7": 9
+    "calculatorViews7": 10
    },
    "targets": {
     "finalRangeHitRate": 0.75,
