@@ -3440,7 +3440,15 @@
         "date": "2026-12-19"
       },
       "checkAfter": "2026-12-26",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-26",
+        "value": {
+          "newsletterSignups7": 1,
+          "signUps7": 7
+        },
+        "note": "newsletterSignups7 5->1 (-80%) and signUps7 10->7 (-30%) both clear the 25% threshold, but the 28-day trend cannot be checked to confirm -- ops/metrics/history/2026-12-24.json and 2026-12-25.json (and latest.json, still showing 2026-12-25 data since the daily snapshot job had not run yet at this routine's 03:30 UTC slot) all have last28Days as a bare null, a new gap in the metrics-snapshot job (scripts/metrics_snapshot.py, not editable by this routine) that was not present through 2026-12-23. Separately, /contact.html hit 594 hits in the latest snapshot (worse than the 345/2026-12-22 and 190/2026-12-23 readings G19 already flagged as the worst since the original October incident), so even if the 28-day data existed, this window would need the same bot-contamination caution every recent verdict on this metric has applied. Reading this as confounded and unconfirmable rather than a real decline; not reverted."
+      }
     },
     {
       "id": "imp-145",
@@ -3689,7 +3697,14 @@
         "date": "2026-12-25"
       },
       "checkAfter": "2026-12-26",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-26",
+        "value": {
+          "longTitle": 0
+        },
+        "note": "Live site_audit.py --print confirms longTitle is 0 (was 1 at baseline) -- cre-distress-index.html's shortened title held and nothing else regressed to a long title."
+      }
     },
     {
       "id": "imp-157",
@@ -3710,6 +3725,25 @@
       "window": "7 days",
       "baseline": "multiPageRate7=0.0263, multiPageRate7Adjusted=0.0384 on 2026-12-25 (target multiPageRate7=0.08); botFlaggedDays7=[2026-12-22, 2026-12-23]",
       "checkAfter": "2027-01-01",
+      "status": "watching"
+    },
+    {
+      "id": "imp-158",
+      "date": "2026-12-26",
+      "track": "subscription",
+      "title": "scripts/health_check.py: alert on a stale per-source feed file (ops/tx-foreclosures.json, 44 days dead) instead of only the workflow's own conclusion",
+      "why": "Step 2: judged the two entries due today. imp-156 (audit, cre-distress-index.html's shortened title): helped -- longTitle 1->0 confirmed live. imp-144 (conversion, newsletter-form-above-fold on bankruptcy-watch.html/lawsuit-watch.html): no clear effect -- newsletterSignups7/signUps7 both dropped more than 25% but the 28-day trend could not be checked (ops/metrics/history/2026-12-24.json and 2026-12-25.json both have last28Days=null, a new gap in the metrics-snapshot job itself, not editable by this routine) and /contact.html hit a new high of 594 hits in the same window -- worse than the 345/190 readings G19 already flagged as the worst since October. Neither verdict required a revert. Step 3: goal_scoreboard.py mostBehind [conversion, calculator, traffic, news] (conversion gap 0.57, calculator gap 0.463, traffic gap 0.065, news on track). Re-checked \"one open experiment per goal\" by metric after the two closures above: conversion still has imp-150 open on multiPageRate7 until 2026-12-29 and imp-157 open on the same metric until 2027-01-01 (follows7 itself has no open watcher but is G17/G45's diagnosed structural dead end, not a copy/placement problem); calculator still has imp-143/149/153 open (calculatorViews7 until 2027-01-01; finalRangeHitRate Jeff-gated, G15 still unreviewed); traffic still has imp-142/145/146 open (visits7/googleLandings7 through 2027-01-01/02/03); news is on track with no open watcher, subscription has imp-133/148 open. Full gridlock -- every goal already has an open watching entry, the same recurring G20 shape. Subscription is also the goal least recently touched by track label (imp-148, 2026-12-20, 6 days ago; not yet the 7-day override). site_audit.py --print was otherwise clean (missingDescription 3, heavyPages 1 -- both pre-existing, already-explained, G51/NEEDS-JEFF) except for one real, previously-unflagged-as-an-active-incident item: staleFeeds=1, ops/tx-foreclosures.json last updated 2026-11-12, 44 days stale. Investigated rather than just logging the count: gh run list/gh run view --log on court-filings-ingest.yml showed every run since 2026-11-13 reports overall success (continue-on-error at the ingest step), but the Texas-foreclosure step itself has failed on every single run in that window with the identical error -- playwright install --with-deps chromium fails with \"Cannot install dependencies for ubuntu26.04-x64 with Playwright 1.60.0!\", because the workflow runs on the floating ubuntu-latest tag (now Ubuntu 26.04) with playwright pinned to 1.60.0, which does not support installing system deps on that OS version -- so pull_tx_foreclosures.py never even executes. The real fix (bump the pinned playwright version, or pin runs-on to ubuntu-24.04) lives in .github/workflows/court-filings-ingest.yml, off-limits to this routine (CLAUDE.md); flagged to Jeff below and in this run's report rather than attempted. Checked whether this is already surfaced anywhere: site_audit.py's own staleFeeds check and alert-log.html's live al-ingest-freshness table (added after a past incident with this exact feed, per its own code comment) both already show it correctly -- the gap is that nothing emails Jeff about it. scripts/health_check.py's check_workflows() only looks at whether the workflow run concluded \"success\", which it does (masked); check_ops_files() only checks ops/fresh-filings.json and ops/docket-activity.json by name, not any of the other 7 feed files site_audit.py's own FEED_FILES dict already tracks. Added check_feed_freshness() to scripts/health_check.py (imp-158), reusing that same FEED_FILES list and the site's existing >2-day staleness threshold, so a feed that goes stale while its workflow still reports green now triggers the same ops-alert email every other health_check.py problem already does. Tested in isolation with no network/email (python3 -I, calling check_feed_freshness() directly against the real ops/ files): correctly flags only ops/tx-foreclosures.json at 44 days; every other feed (ch11-petitions, federal-suits, state-filings, cmbs-distress, opinion-leads, sec-litigation-leads) reports fresh. python3 -I -m py_compile clean. check_case_fields.py (451 matters) and site_audit.py --print both re-run clean after the change, no count regressed; reverted this run's own incidental regeneration of ops/metrics/goals.json and ops/metrics/audit.json before committing (both belong to the metrics-snapshot job, not this routine). git status --short showed exactly the one intended file; no upstream drift to rebase onto.",
+      "files": [
+        "scripts/health_check.py"
+      ],
+      "commit": "86d131eec08ff408af934fcdaa12fecb2be52f1c",
+      "metric": "Direct inspection, not a goals.json number (same shape as imp-085/086/091) -- confirm check_feed_freshness() keeps correctly flagging ops/tx-foreclosures.json until the .github/ fix lands, and stops flagging it once it does.",
+      "window": "n/a",
+      "baseline": {
+        "txForeclosuresDaysStale": 44,
+        "date": "2026-12-26"
+      },
+      "checkAfter": "2027-01-09",
       "status": "watching"
     }
   ]
