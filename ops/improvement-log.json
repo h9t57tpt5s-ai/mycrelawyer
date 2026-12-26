@@ -3745,6 +3745,28 @@
       },
       "checkAfter": "2027-01-09",
       "status": "watching"
+    },
+    {
+      "id": "imp-159",
+      "date": "2026-12-26",
+      "track": "conversion",
+      "title": "markets.html and ruling-predictions.html: add the missing newsletter capture form (G36/G40/G48 follow-through)",
+      "why": "Nothing due to judge this run (earliest open checkAfter is imp-131's 2026-12-27). goal_scoreboard.py mostBehind [conversion, calculator, traffic, news] (gaps 0.57/0.463/0.065/0.0), same as this morning's imp-158. Checked every goal's open-experiment status by metric, not just by track label (last 2 log entries were imp-157 conversion and imp-158 subscription): calculator's calculatorViews7 sits inside imp-143's open watcher (until 2027-01-01), finalRangeHitRate is Jeff-gated and ops/calculator-proposals.md still carries no Jeff annotation since the 2026-12-02 approvals (re-confirmed by grep), so no new G15 finding was added per imp-083's own standing rule. Traffic's visits7/googleLandings7 sit inside three open watchers at once (imp-142/145/146, through 2027-01-03) -- adding a fourth would only deepen the pile-up G2/G12's own notes already warn against. Conversion was touched by the last run (imp-157), but only on multiPageRate7 (the build_trackers.ts/litigation-index returning-visitor banner) -- newsletterSignups7/signUps7 have had no open watcher since imp-144 was judged earlier today (no clear effect, unreadable per the last28Days=null gap and a new contact.html high), so conversion's real lever was genuinely free, not just recently touched, per the standing 2026-10-25 by-metric-not-label instruction. Extended G36/G40/G48's own check (grep every root .html for js/newsletter-form.js with zero [data-newsletter-form] elements) and found two real pages that check had missed: markets.html (the 26-market Distress Radar index, built by scripts/build_market_pages.ts) had only the per-market sub-pages' own 'Set up alerts' link-out -- the index page itself had a dead, unused .radar-hero-cta CSS rule and genuinely zero capture surface; ruling-predictions.html (hand-authored) had no capture surface of any kind. (distress-radar.html and the 8 cre-distress-report/build_market_pages.ts-adjacent pages were already correctly left alone by earlier sweeps -- they have their own real alert forms.) Added the proven, unmodified nl-inline/matter-cta form (identical markup to bank-cre-stress.html's own, imp-127) to both. markets.html is in prerender.yml's trigger-path list and the workflow runs scripts/build_market_pages.ts directly, so fixed the builder (idxMain's template) and hand-baked the already-published page to match -- verified the appended block is character-for-character identical between the builder's new template literal and the live HTML (static-block comparison in Python, with the dynamic metro/state grids placeholdered out). deno unavailable this session; type-checked scripts/build_market_pages.ts clean with `tsc --noEmit --target ES2022 --module ESNext --moduleDetection force --lib ES2022,DOM --skipLibCheck` against a Deno ambient shim (same fallback imp-009/019/025/033/082/132 etc. established). HTML tag-balance check (Python html.parser, void-element-aware) clean on both touched HTML files; check_case_fields.py (451 matters) and site_audit.py --print both re-run clean, no count regressed (missingDescription 3/heavyPages 1/staleFeeds 1 all the same pre-existing, already-explained items). git status --short showed exactly the three intended files; git fetch showed no upstream drift to rebase onto.",
+      "files": [
+        "markets.html",
+        "ruling-predictions.html",
+        "scripts/build_market_pages.ts"
+      ],
+      "commit": "648f9f93022b44076e2c3f0f9683d12dc5194a2d",
+      "metric": "ops/metrics/goals.json conversion.metrics.newsletterSignups7 (baseline 1, target 3) -- flagged as a joint effect with every other open newsletter-form watcher on this same sitewide metric (imp-150/157's banner work, imp-144's above-fold move, G29/G36/G40/G44/G48's own prior extensions), the same caution those entries gave each other; signUps7 (baseline 7, already above its target of 5) is a secondary check only.",
+      "window": "7 days",
+      "baseline": {
+        "newsletterSignups7": 1,
+        "signUps7": 7,
+        "date": "2026-12-26"
+      },
+      "checkAfter": "2027-01-02",
+      "status": "watching"
     }
   ]
 }
