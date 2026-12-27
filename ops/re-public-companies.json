@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:09:30+00:00",
+ "updatedAt": "2026-12-27T07:07:40+00:00",
  "about": "Listed companies filing under real estate SIC codes 6798, 6500, 6510, 6512, 6513, 6519, 6531, 6552, 7011 (EDGAR). Used to pick real estate companies out of press-release feeds.",
  "companies": [
   {
@@ -1377,12 +1377,6 @@
    "sic": "6798"
   },
   {
-   "cik": 1437476,
-   "ticker": "GSFI",
-   "name": "Green Stream Holdings Inc.",
-   "sic": "6500"
-  },
-  {
    "cik": 1052752,
    "ticker": "GTY",
    "name": "GETTY REALTY CORP /MD/",
@@ -1899,6 +1893,18 @@
    "sic": "6798"
   },
   {
+   "cik": 1514281,
+   "ticker": "MITT-PD",
+   "name": "TPG Mortgage Investment Trust, Inc.",
+   "sic": "6798"
+  },
+  {
+   "cik": 1514281,
+   "ticker": "MITT-PE",
+   "name": "TPG Mortgage Investment Trust, Inc.",
+   "sic": "6798"
+  },
+  {
    "cik": 1550913,
    "ticker": "MKZR",
    "name": "MacKenzie Realty Capital, Inc.",
@@ -2113,12 +2119,6 @@
    "ticker": "OLP",
    "name": "ONE LIBERTY PROPERTIES INC",
    "sic": "6798"
-  },
-  {
-   "cik": 1944902,
-   "ticker": "OMH",
-   "name": "Ohmyswift Ltd",
-   "sic": "6531"
   },
   {
    "cik": 1944902,
@@ -2881,12 +2881,6 @@
    "ticker": "STLY",
    "name": "HG Holdings, Inc.",
    "sic": "6798"
-  },
-  {
-   "cik": 2089160,
-   "ticker": "STNF",
-   "name": "Santa Ana Global Enterprises, S.A.",
-   "sic": "6500"
   },
   {
    "cik": 885508,
