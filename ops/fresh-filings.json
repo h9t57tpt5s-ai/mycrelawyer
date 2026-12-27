@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:59:27+00:00",
+ "updatedAt": "2026-12-27T01:50:23+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
   {
@@ -110,17 +110,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75569838/1819-news-llc/",
    "docketId": 75569838,
    "slug": "1819-news-llc-alnb-26-04271",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "406 S 12th St, LLC",
-   "court": "United States Bankruptcy Court, D. Nebraska",
-   "courtId": "nebraskab",
-   "docketNumber": "26-81506",
-   "dateFiled": "2026-12-22",
-   "docketUrl": "https://www.courtlistener.com/docket/75562348/406-s-12th-st-llc/",
-   "docketId": 75562348,
-   "slug": "406-s-12th-st-llc-nebraskab-26-81506",
    "type": "Chapter 11 petition"
   }
  ]
