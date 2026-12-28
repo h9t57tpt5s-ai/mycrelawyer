@@ -200,6 +200,43 @@ def main():
         if age is not None and age > 2:
             stale_feeds.append({"file": relpath, "label": label, "lastUpdated": str(ts)[:10], "daysStale": age})
 
+    # State/category guide-page staleness check (2026-12-28): these
+    # hand-built pages (improvement-log G12) state a "N matter(s) currently
+    # tracked" count in their lede, computed once when the page was built,
+    # then never updated as new matters are added -- found 13 of 16 live
+    # pages reading a stale number (e.g. new-york-lending-foreclosure.html
+    # said "2 matters" against an actual 27) while the page's own
+    # JS-rendered case grid below it correctly shows every current match.
+    # Recomputes each guide page's real count from live case data so this
+    # drift shows up here instead of staying silently wrong on the page.
+    STATE_ABBR = {
+        "alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR", "california": "CA",
+        "colorado": "CO", "connecticut": "CT", "delaware": "DE", "florida": "FL", "georgia": "GA",
+        "hawaii": "HI", "idaho": "ID", "illinois": "IL", "indiana": "IN", "iowa": "IA", "kansas": "KS",
+        "kentucky": "KY", "louisiana": "LA", "maine": "ME", "maryland": "MD", "massachusetts": "MA",
+        "michigan": "MI", "minnesota": "MN", "mississippi": "MS", "missouri": "MO", "montana": "MT",
+        "nebraska": "NE", "nevada": "NV", "new-hampshire": "NH", "new-jersey": "NJ", "new-mexico": "NM",
+        "new-york": "NY", "north-carolina": "NC", "north-dakota": "ND", "ohio": "OH", "oklahoma": "OK",
+        "oregon": "OR", "pennsylvania": "PA", "rhode-island": "RI", "south-carolina": "SC",
+        "south-dakota": "SD", "tennessee": "TN", "texas": "TX", "utah": "UT", "vermont": "VT",
+        "virginia": "VA", "washington": "WA", "west-virginia": "WV", "wisconsin": "WI", "wyoming": "WY",
+    }
+    GUIDE_CATEGORIES = ["zoning-land-use", "lending-foreclosure", "lease-disputes", "reit-securities",
+                        "construction-defect", "environmental", "eminent-domain", "premises-liability"]
+    state_cat_counts = Counter((c.get("state"), c.get("category")) for c in cases)
+    stale_guides = []
+    for f in sorted(ROOT.glob("*.html")):
+        for cat in GUIDE_CATEGORIES:
+            suffix = "-" + cat
+            if f.stem.endswith(suffix):
+                abbr = STATE_ABBR.get(f.stem[: -len(suffix)])
+                if not abbr:
+                    break
+                m = re.search(r"(\d+) matters? currently tracked", f.read_text(errors="ignore"))
+                if m and int(m.group(1)) != state_cat_counts.get((abbr, cat), 0):
+                    stale_guides.append({"page": f.name, "stated": int(m.group(1)), "actual": state_cat_counts.get((abbr, cat), 0)})
+                break
+
     # Visible regressions (2026-10-14: litigation.html showed "0 Tracked
     # Matters" as unstyled text for a month after a redesign removed the
     # .hero-stats styles). Stat counters must not ship as "0" when there are
@@ -228,6 +265,7 @@ def main():
         "weakDescription": weak_desc, "missingCanonical": no_canon, "duplicateTitles": dup_titles,
         "orphanPages": orphans, "missingFromSitemap": missing_from_sitemap, "sitemapUrlsWithoutFile": sitemap_without_file,
         "imagesWithoutAlt": no_alt, "heavyPages": heavy, "staleFeeds": stale_feeds,
+        "staleGuideCounts": stale_guides,
     }
     summary = {k: len(v) for k, v in findings.items()}
     out = {
