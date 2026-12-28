@@ -9,8 +9,278 @@
    "subject": "Equistone Development Sues Four Ten Properties Over 19.99 Percent Stake in Fort Lauderdale Jewelry Store Project",
    "kind": "Corrected: category, date",
    "was": "Category shown as Construction Defect | date beside the Filed status shown as December 14, 2026, the date of The Real Deal's report; the write-up said the filing day was not reported",
-   "now": "No category is shown: the case is a contract dispute and none of the tracker's nine categories describes it | filing date shown as December 7, 2026",
-   "basis": "The complaint was filed in Broward County Circuit Court on December 7, 2026, and its civil cover sheet lists the case type as contracts and indebtedness, with the construction defect box unchecked (court filing provided to CREdocket on Dec. 28, 2026). The Real Deal's Dec. 14, 2026 report describes claims of breach of contract, unpaid developer fees and fraudulent inducement and says the complaint was filed earlier that month. For about two hours on Dec. 28 the entry was listed under Zoning & Land Use, which also does not describe the case; that label was removed the same day."
+   "now": "Category shown as Real Estate–Related Business Disputes, a category added to the tracker on Dec. 28, 2026 | filing date shown as December 7, 2026",
+   "basis": "The complaint was filed in Broward County Circuit Court on December 7, 2026, and its civil cover sheet lists the case type as contracts and indebtedness, with the construction defect box unchecked (court filing provided to CREdocket on Dec. 28, 2026). The Real Deal's Dec. 14, 2026 report describes claims of breach of contract, unpaid developer fees and fraudulent inducement and says the complaint was filed earlier that month. For part of Dec. 28 the entry was listed under Zoning & Land Use, which also does not describe the case, and then with no category until the new category was added."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-035",
+   "caseId": "live-035",
+   "subject": "9 New York Ave LLC v. Jones Lang LaSalle Americas, Inc. (Pinnacle Apartments, Washington, D.C., NOI Projection Fraud Suit)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Lending & Foreclosure",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an adviser fraud suit, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-081",
+   "caseId": "live-081",
+   "subject": "Vesta Realty Partner's Fraud Suit Against CEO Marc Kulick (Kansas)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a partnership dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-083",
+   "caseId": "live-083",
+   "subject": "Copper Property CTL Pass Through Trust v. Onyx Partners (Suit Over Stalled $947M JCPenney Portfolio Sale)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a purchase contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-127",
+   "caseId": "live-127",
+   "subject": "Anchorage Community Development Authority v. Hughes Family LLC and Anchorage Innovation District LLC (Downtown Nordstrom Site Partition Action)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Eminent Domain",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a partition action, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-134",
+   "caseId": "live-134",
+   "subject": "Palm Beach Marriott Singer Island Condominium Association v. Urgo Hotels (Hotel-Condo Shared-Facility Fee Dispute)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a condo shared-fee dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-154",
+   "caseId": "live-154",
+   "subject": "Herb Simon v. David Simon's Family (SFG Co. Restructuring Suit)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a partnership dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-158",
+   "caseId": "live-158",
+   "subject": "Eagle Nest Investments, LLC v. Spencer (Pavilion Park Below-Market Land Sale & Breach of Fiduciary Duty Trial)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a partnership dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-214",
+   "caseId": "live-214",
+   "subject": "Grand 1401 Owner v. City of Fresno (Downtown Parking Dispute)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a contract dispute with city, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-264",
+   "caseId": "live-264",
+   "subject": "Microsoft v. JLL: Tenant Sues Project Manager for Defense and Insurance Coverage Over Forklift Injury During 122 Fifth Avenue Office Build-Out",
+   "kind": "Corrected: category",
+   "was": "Category shown as Premises Liability",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an indemnity and insurance dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-284",
+   "caseId": "live-284",
+   "subject": "Conroe WM LLC v. HREF Senior Worthington LLC: Delaware Supreme Court Affirms Preferred-Equity Lender's Takeover of Texas Assisted-Living Project",
+   "kind": "Corrected: category",
+   "was": "Category shown as Lending & Foreclosure",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a preferred equity control dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-304",
+   "caseId": "live-304",
+   "subject": "Straus Group v. Antheus Capital (Lake Meadows Investor Buyout Dispute)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a joint venture dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-323",
+   "caseId": "live-323",
+   "subject": "Crocker Park, L.L.C. v. City of Westlake, Ohio (Right of First Refusal Waived for One Sale, Kept for Future Offers)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a right of first refusal dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-344",
+   "caseId": "live-344",
+   "subject": "Copper Mill Sues Joint-Venture Partners POB Capital and Pactolus Over Collapsed Dorchester Development Deal",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a joint venture dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-345",
+   "caseId": "live-345",
+   "subject": "111 West 57th Investment LLC v. ACREFI Mortgage LLC (No-Consideration Fund Transfer Claim)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Lending & Foreclosure",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a fraudulent transfer claim, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-365",
+   "caseId": "live-365",
+   "subject": "PowerHouse Hillwood Holding LLC v. Commonwealth Edison Co. ($1 Letter of Credit Dispute Puts $20B Joliet Data Center on Hold)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an utility service contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-372",
+   "caseId": "live-372",
+   "subject": "JZ Investments, Inc. v. Belpointe PREP, LLC (Mansfield, Conn. Development Stake Dispute)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a joint venture dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-377",
+   "caseId": "live-377",
+   "subject": "Fountain Place, LLC v. City of Logan Development Authority (Tax-Rebate Development Agreement Dismissal Affirmed)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a development agreement dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-398",
+   "caseId": "live-398",
+   "subject": "Deutsche Finance America LLC v. Bayerische Versorgungskammer (Delaware Contract and Defamation Suit Over $2B US CRE Portfolio)",
+   "kind": "Corrected: category",
+   "was": "Category shown as REIT & Securities",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an investment management dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-416",
+   "caseId": "live-416",
+   "subject": "SH Nashville, LLC v. FWREF Nashville Airport, LLC: Tennessee Supreme Court Enforces $18,917,500 Earnest-Money Forfeiture on Sale of Hilton-Branded Hotel Near Nashville Airport",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a purchase contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-429",
+   "caseId": "live-429",
+   "subject": "City of Jarrell, Texas v. BE Theon East Partnership No. 3, Ltd.: Austin Appeals Court Affirms Order That City Perform 2008 Development Agreement's Water and Wastewater Promise",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a development agreement dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-462",
+   "caseId": "live-462",
+   "subject": "Bearcreek Farms, Inc. v. S.L.S. Partnership: Ohio Appeals Court Revives Buyer's Suit Over Bar, Freezer and Kitchen Hood in Germantown Building Sale",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a purchase contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-469",
+   "caseId": "live-469",
+   "subject": "4040 Park Boulevard, San Diego: California Court of Appeal Keeps E&N, Inc.'s Suit Over Stalled 60-Unit Apartment Joint Venture Out of Arbitration",
+   "kind": "Corrected: category",
+   "was": "Category shown as Construction Defect",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a joint venture dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-486",
+   "caseId": "live-486",
+   "subject": "Nassar Companies Management LLC v. Tenneco Automotive Operating Company Inc: Michigan Court of Appeals Upholds Lost-Profits Bar on Property Manager's Fee Claim",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a property management contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-499",
+   "caseId": "live-499",
+   "subject": "Logistic Realty, LLC v. Tree Realty, LLC: New Jersey Appeals Court Rejects Broker's Commission Claim on Warehouse Lease Expansion",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a broker commission dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-501",
+   "caseId": "live-501",
+   "subject": "Bally's and Tropicana Las Vegas Sue Athletics Holdings in Delaware Over Ballpark Construction at Former Tropicana Site",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a development rights dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-533",
+   "caseId": "live-533",
+   "subject": "Beltline Energy Affiliate BLE Landholdings Sues Yukon, Okla., in Federal Court the Day the City Enacts a Data Center Moratorium",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a purchase contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-544",
+   "caseId": "live-544",
+   "subject": "Georgetown Co., LLC v. IAC/Interactive Corp.: Court Upholds Jury Verdict Over 50% of a $35 Million Payment in Development Rights Dispute",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Real Estate–Related Business Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a development rights contract dispute, was not described by its label. The tracker had no category for business disputes relating to real estate until that day."
   },
   {
    "date": "2026-12-27",

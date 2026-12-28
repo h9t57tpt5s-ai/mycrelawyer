@@ -34,7 +34,8 @@ BG_TOP, BG_BOTTOM = (15, 23, 42), (10, 14, 24)  # site's dark navy
 TEXT, MUTED, FAINT, ACCENT = (241, 245, 249), (160, 170, 190), (100, 112, 135), (108, 132, 255)
 CAT_COLORS = {"landlord-tenant": "#00a0bc", "zoning-land-use": "#59a050", "reit-securities": "#bf7b0f",
               "construction-defect": "#d16a52", "lending-foreclosure": "#897dd9", "environmental": "#00a68a",
-              "eminent-domain": "#cc668a", "lease-disputes": "#989006", "premises-liability": "#b36ebb"}
+              "eminent-domain": "#cc668a", "lease-disputes": "#989006", "premises-liability": "#b36ebb",
+              "business-disputes": "#5b8bd0"}
 
 FONT_CANDIDATES = {
     "serif": ["/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf", "/usr/share/fonts/truetype/noto/NotoSerifDisplay-Bold.ttf",

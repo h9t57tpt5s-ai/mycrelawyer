@@ -411,7 +411,7 @@ function mainFor(c: Case): string {
         </form>
         <p class="gate-form-status" data-alert-status role="status"></p>
       </details>
-      <p class="matter-cta-foot">Facing a dispute like this one? <a href="/case-valuation.html${c.category ? `?category=${esc(c.category === "landlord-tenant" ? "lease-disputes" : c.category)}` : ""}#cv-form">Estimate its value with the free Case Value Calculator</a>${VALUE_PAGE[c.category] ? ` or read <a href="/${VALUE_PAGE[c.category][0]}.html">what a ${esc(VALUE_PAGE[c.category][1])} is worth</a>` : ""}.</p>
+      <p class="matter-cta-foot">Facing a dispute like this one? <a href="/case-valuation.html${c.category && CALC_LABEL[c.category] ? `?category=${esc(c.category === "landlord-tenant" ? "lease-disputes" : c.category)}` : ""}#cv-form">Estimate its value with the free Case Value Calculator</a>${VALUE_PAGE[c.category] ? ` or read <a href="/${VALUE_PAGE[c.category][0]}.html">what a ${esc(VALUE_PAGE[c.category][1])} is worth</a>` : ""}.</p>
     </div>
 
     <!-- Related matters follow the sign-up box (2026-12-17): 96 in 100 visitors who landed on a matter page left without a second page, and these lists sat below the share row and a search form. Jeff: the sign-up box stays first, never under related cases. -->
