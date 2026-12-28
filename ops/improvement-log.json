@@ -3824,12 +3824,13 @@
         "new-york-lending-foreclosure.html",
         "pennsylvania-zoning-land-use.html",
         "texas-lending-foreclosure.html",
-        "scripts/site_audit.py"
+        "scripts/site_audit.py",
+        "california-lease-disputes.html (second touch, same commit as the log entry: a new matter landed mid-run and the new check caught it immediately)"
       ],
       "commit": "946e632dabf6d9664bf36a3418c85811253e4529",
       "metric": "ops/metrics/audit.json summary.staleGuideCounts (new check; confirm it stays 0, and that any future nonzero reading gets fixed by correcting the page's lede, not by weakening the check)",
       "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/imp-156's longTitle fix)",
-      "baseline": "staleGuideCounts 0 immediately after this fix (both before and after fast-forwarding past 3 new matters another session added during this run)",
+      "baseline": "staleGuideCounts 0 immediately after the fix; a live-550 matter another session pushed during this run's second rebase flipped california-lease-disputes.html stale again within minutes (7 -> actual 8) -- the new check caught it exactly as designed, fixed before this entry was committed, back to 0.",
       "checkAfter": "2026-12-29",
       "status": "watching"
     }
