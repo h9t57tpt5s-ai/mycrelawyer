@@ -38,6 +38,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Always the newest main, not the commit from when the run was
+          # queued: a run that waits behind another one (the concurrency
+          # group above) would otherwise start from data the earlier run has
+          # since replaced, redo its work, and fail to commit on a conflict
+          # (2026-12-28, 02:18 and 03:49 UTC runs).
+          ref: main
           fetch-depth: 1
       - name: Pull new federal filings and match portfolios
         env:
