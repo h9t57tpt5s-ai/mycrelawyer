@@ -16861,16 +16861,16 @@ const RELAW_DATA = {
       addedDate: "2026-12-16",
       title: "Equistone Development Sues Four Ten Properties Over 19.99 Percent Stake in Fort Lauderdale Jewelry Store Project",
       brief: "A Boca Raton developer seeks $2.77 million and recognition of a 19.99 percent stake in the company that owns a planned five-story jewelry store site on Las Olas Boulevard. The owner says it was hired as a consultant, not a partner.",
-      category: "construction-defect",
+      category: "zoning-land-use",
       status: "filed",
-      date: "2026-12-14",
+      date: "2026-12-07",
       jurisdiction: "Broward County Circuit Court",
       state: "FL",
       amount: "$2.77 million in damages sought, plus a claimed 19.99 percent ownership stake",
       source: "live",
       sourceUrl: "https://therealdeal.com/miami/2026/12/14/equistone-development-sues-weston-jewelers-over-ownership/",
       propertyType: "Retail",
-      summary: "Equistone Development sued Four Ten Properties LLC, Tred Holdings LLC and the chief executive of Weston Jewelers in Broward County Circuit Court over a planned jewelry store in Fort Lauderdale, The Real Deal reported on December 14, 2026. Equistone says it deferred roughly $1.2 million in developer fees in exchange for a 19.99 percent ownership stake in Four Ten. It seeks $2.77 million in damages and recognition of the stake. The chief executive, through counsel, denied the claims. The report says the suit was filed in December 2026 and does not give the day.",
+      summary: "Equistone Development sued Four Ten Properties LLC, Tred Holdings LLC and the chief executive of Weston Jewelers in Broward County Circuit Court over a planned jewelry store in Fort Lauderdale, The Real Deal reported on December 14, 2026. Equistone says it deferred roughly $1.2 million in developer fees in exchange for a 19.99 percent ownership stake in Four Ten. It seeks $2.77 million in damages and recognition of the stake. The chief executive, through counsel, denied the claims. The complaint was filed on December 7, 2026, according to Equistone's counsel; the report says only that it was filed earlier that month.",
       significance: "The case is a dispute over whether a developer that says it deferred fees for equity holds a stake when the other side says no document granting one was finalized or executed. Each side has also accused the other of breaching or defaulting under the consulting agreement.",
       body: [
         "Four Ten owns the property at 1117 East Las Olas Boulevard and 221 Southeast 12th Avenue, where Weston Jewelers plans a five-story store, The Real Deal reported, citing records. The project received unanimous site plan approval in June. Equistone says in its complaint that it negotiated a deal to provide development and consulting services, and cites an amended operating agreement circulated in June that allegedly lists it as a member of Four Ten with the 19.99 percent interest.",
@@ -16890,7 +16890,8 @@ const RELAW_DATA = {
       timeline: [
         { when: "September 15, 2026", label: "Date Equistone says it sent Four Ten a formal notice claiming violations of the consulting agreement" },
         { when: "September 25, 2026", label: "Four Ten sends its own notice of default (the report says ten days later)" },
-        { when: "December 2026", label: "Equistone files suit in Broward County Circuit Court (day not reported); The Real Deal reports the suit on December 14", current: true }
+        { when: "December 7, 2026", label: "Equistone files suit in Broward County Circuit Court (filing date per Equistone's counsel)" },
+        { when: "December 14, 2026", label: "The Real Deal reports the suit", current: true }
       ]
     },
     {
