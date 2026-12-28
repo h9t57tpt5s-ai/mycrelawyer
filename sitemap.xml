@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://credocket.com/bankruptcy-watch.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -462,27 +462,27 @@
   </url>
   <url>
     <loc>https://credocket.com/cre-distress-index-2026-09.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/cre-distress-index-2026-10.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/cre-distress-index-2026-11.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/cre-distress-index-2026-12.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://credocket.com/cre-distress-index.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -507,7 +507,7 @@
   </url>
   <url>
     <loc>https://credocket.com/distress-radar.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1172,7 +1172,7 @@
   </url>
   <url>
     <loc>https://credocket.com/texas-foreclosures.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3469,6 +3469,11 @@
     <loc>https://credocket.com/matters/live-544.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/chapter-11/20-billingsgate-llc-mab-26-30837.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://credocket.com/chapter-11/p-j-development-llc-nhb-26-11146.html</loc>
@@ -6942,7 +6947,12 @@
   </url>
   <url>
     <loc>https://credocket.com/properties/12403-mellow-meadows-dr-austin-tx.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/2005-lakeline-blvd-n-cedar-park-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -6976,8 +6986,13 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://credocket.com/properties/2518-culebra-rd-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/properties/3300-renner-richardson-tx.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -7051,6 +7066,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://credocket.com/properties/aristo-at-medical-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/barrows-clinic-of-chiropractic-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/properties/boston-woods-san-antonio-tx.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.6</priority>
@@ -7063,6 +7088,11 @@
   <url>
     <loc>https://credocket.com/properties/hiedgen-house-office-bldg-san-antonio-tx.html</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/highland-ridge-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -7086,6 +7116,36 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://credocket.com/properties/mila-apartments-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/nc-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/ranch-motel-26-rooms-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/residences-at-medical-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/rio-grande-taqueria-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/river-city-medical-clinic-sano-welleness-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/properties/san-jacinto-place-dallas-tx.html</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.6</priority>
@@ -7096,8 +7156,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://credocket.com/properties/texas-personnel-service-and-income-tax-san-antonio-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/properties/the-marion-dallas-tx.html</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/properties/timberhill-commons-leon-valley-tx.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -7207,6 +7277,11 @@
   </url>
   <url>
     <loc>https://credocket.com/markets/pennsylvania.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/markets/san-antonio.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>

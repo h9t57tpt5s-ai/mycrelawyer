@@ -16,6 +16,10 @@
   "lon": -87.65229
  },
  "10300 shady lane, houston, tx 77093": null,
+ "104 porter st, san antonio, tx 78210": {
+  "lat": 29.40585,
+  "lon": -98.47008
+ },
  "10440 south dr, houston, tx 77099": {
   "lat": 29.6672,
   "lon": -95.56233
@@ -28,6 +32,10 @@
   "lat": 47.6173,
   "lon": -122.19152
  },
+ "1121 w hildebrand ave, san antonio, tx 78201": {
+  "lat": 29.46651,
+  "lon": -98.51209
+ },
  "11281 summerlin square drive, fort myers beach, fl 33931": {
   "lat": 26.49295,
   "lon": -81.9389
@@ -35,6 +43,10 @@
  "11313 kingsley rd, dallas, tx 75041": {
   "lat": 32.87884,
   "lon": -96.6849
+ },
+ "11726 west ave, san antonio, tx 78216": {
+  "lat": 29.5468,
+  "lon": -98.50822
  },
  "11909 tidwell rd, houston, tx 77044": {
   "lat": 29.84951,
@@ -81,7 +93,15 @@
   "lat": 30.22202,
   "lon": -97.6896
  },
+ "1611 commercial ave, san antonio, tx 78221": {
+  "lat": 29.36281,
+  "lon": -98.5166
+ },
  "16818 city view place, houston, tx 77060": null,
+ "1700 jackson keller rd, san antonio, tx 78213": {
+  "lat": 29.51163,
+  "lon": -98.52104
+ },
  "180 1st avenue, new york, ny 10009": {
   "lat": 40.7293,
   "lon": -73.98398
@@ -97,6 +117,10 @@
  "200 marina boulevard, berkeley, ca 94710": {
   "lat": 37.8679,
   "lon": -122.3133
+ },
+ "2005 lakeline blvd n, cedar park, tx 78613": {
+  "lat": 30.52718,
+  "lon": -97.85559
  },
  "2010 emancipation ave, houston, tx 77003": null,
  "2040 fm 1092 rd, missouri city, tx 77459": null,
@@ -126,6 +150,14 @@
   "lat": 41.23769,
   "lon": -75.85462
  },
+ "2502 babcock rd, san antonio, tx 78240": {
+  "lat": 29.50703,
+  "lon": -98.58735
+ },
+ "2518 culebra rd, san antonio, tx 78228": {
+  "lat": 29.44737,
+  "lon": -98.54826
+ },
  "260 midway drive, union, sc 29379": {
   "lat": 34.7086,
   "lon": -81.6621
@@ -149,6 +181,10 @@
  "301 w 8th st, dallas, tx 75208": {
   "lat": 32.7481,
   "lon": -96.82658
+ },
+ "3101 broadway st, san antonio, tx 78209": {
+  "lat": 29.45522,
+  "lon": -98.47097
  },
  "33-53 82nd street, jackson heights, ny 11372": {
   "lat": 40.7546,
@@ -195,6 +231,10 @@
   "lat": 34.13889,
   "lon": -118.14889
  },
+ "4100 parkdale st, san antonio, tx 78229": {
+  "lat": 29.52654,
+  "lon": -98.56484
+ },
  "4101 n corrington ave, kansas city, mo 64117": {
   "lat": 39.1656,
   "lon": -94.49788
@@ -231,6 +271,14 @@
  "4925 steffani ln, houston, tx 77041": {
   "lat": 29.84179,
   "lon": -95.54627
+ },
+ "5072 timberhill, leon valley, tx 78238": {
+  "lat": 29.48223,
+  "lon": -98.62885
+ },
+ "515 camden st, san antonio, tx 78215": {
+  "lat": 29.43574,
+  "lon": -98.49024
  },
  "5177 spring grove avenue, cincinnati, oh 45217": {
   "lat": 39.17269,
@@ -350,6 +398,10 @@
  "911 w wheatland rd, dallas, tx 75232": {
   "lat": 32.64788,
   "lon": -96.83722
+ },
+ "918 mccullough ave, san antonio, tx 78215": {
+  "lat": 29.43641,
+  "lon": -98.48946
  },
  "9540 kempwood drive, houston, tx 77080": {
   "lat": 29.82199,
