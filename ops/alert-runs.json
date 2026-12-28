@@ -1,5 +1,26 @@
 [
  {
+  "at": "2026-12-28T21:40:02+00:00",
+  "window": [
+   "2026-12-25",
+   "2026-12-28"
+  ],
+  "sources": {
+   "courtlistener": 14,
+   "sec_edgar": 7,
+   "Hillsborough FL": 0,
+   "Harris County TX justice courts": 0
+  },
+  "stored": 21,
+  "newMatches": 0,
+  "emailsSent": 0,
+  "emailsFailed": 0,
+  "slackSent": 0,
+  "slackFailed": 0,
+  "errors": [],
+  "ok": true
+ },
+ {
   "at": "2026-12-28T06:05:00+00:00",
   "window": [
    "2026-12-25",
@@ -1893,26 +1914,5 @@
    "Harris County TX justice courts pull failed: HTTP Error 524: <none>"
   ],
   "ok": false
- },
- {
-  "at": "2026-11-15T17:56:44+00:00",
-  "window": [
-   "2026-11-12",
-   "2026-11-15"
-  ],
-  "sources": {
-   "courtlistener": 49,
-   "sec_edgar": 21,
-   "Hillsborough FL": 12,
-   "Harris County TX justice courts": 0
-  },
-  "stored": 82,
-  "newMatches": 0,
-  "emailsSent": 0,
-  "emailsFailed": 0,
-  "slackSent": 0,
-  "slackFailed": 0,
-  "errors": [],
-  "ok": true
  }
 ]

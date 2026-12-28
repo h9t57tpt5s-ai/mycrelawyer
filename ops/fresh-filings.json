@@ -1,7 +1,40 @@
 {
- "updatedAt": "2026-12-28T06:06:12+00:00",
+ "updatedAt": "2026-12-28T21:41:19+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Kendall Family Properties, LLC",
+   "court": "United States Bankruptcy Court, E.D. Tennessee",
+   "courtId": "tneb",
+   "docketNumber": "1:26-bk-13670",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75574350/kendall-family-properties-llc/",
+   "docketId": 75574350,
+   "slug": "kendall-family-properties-llc-tneb-1-26-bk-13670",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "925 Walker, LLC",
+   "court": "United States Bankruptcy Court, M.D. North Carolina",
+   "courtId": "ncmb",
+   "docketNumber": "26-10991",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75573796/925-walker-llc/",
+   "docketId": 75573796,
+   "slug": "925-walker-llc-ncmb-26-10991",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "3700 KEATING SPE LLC",
+   "court": "United States Bankruptcy Court, S.D. California",
+   "courtId": "casb",
+   "docketNumber": "26-05490",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75576114/3700-keating-spe-llc/",
+   "docketId": 75576114,
+   "slug": "3700-keating-spe-llc-casb-26-05490",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "20 Billingsgate LLC",
    "court": "United States Bankruptcy Court, D. Massachusetts",

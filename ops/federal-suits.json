@@ -1,7 +1,33 @@
 {
- "updatedAt": "2026-12-28T06:06:12+00:00",
+ "updatedAt": "2026-12-28T21:41:19+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Lindale Plaza, LLC v. National Fire & Marine Insurance Company",
+   "court": "District Court, D. Nebraska",
+   "courtId": "ned",
+   "docketNumber": "8:26-cv-00830",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75576503/lindale-plaza-llc-v-national-fire-marine-insurance-company/",
+   "docketId": 75576503,
+   "suitNature": "",
+   "cause": "",
+   "slug": "lindale-plaza-llc-v-national-fire-marine-insurance-company-ned-8-26-cv-00830",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Kaczur Property I, LLC v. Pekin Insurance Company",
+   "court": "District Court, N.D. Ohio",
+   "courtId": "ohnd",
+   "docketNumber": "1:26-cv-03367",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75573830/kaczur-property-i-llc-v-pekin-insurance-company/",
+   "docketId": 75573830,
+   "suitNature": "",
+   "cause": "",
+   "slug": "kaczur-property-i-llc-v-pekin-insurance-company-ohnd-1-26-cv-03367",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Venable Real Estate Holdings, Inc. v. Western World Insurance Company",
    "court": "District Court, N.D. Texas",

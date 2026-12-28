@@ -1,29 +1,29 @@
 {
  "ok": true,
- "generatedAt": "2026-12-28T06:06:13.838Z",
+ "generatedAt": "2026-12-28T21:41:22.101Z",
  "days": 30,
  "portfolios": 2,
  "entitiesWatched": 2,
  "sources": {
   "courtlistener": {
-   "stored": 700,
+   "stored": 709,
    "liveSince": "2026-09-19",
-   "lagSample": 700,
+   "lagSample": 709,
+   "medianLagDays": 1,
+   "p90LagDays": 2
+  },
+  "sec_edgar": {
+   "stored": 178,
+   "liveSince": "2026-09-19",
+   "lagSample": 178,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
   "hillsborough_fl": {
-   "stored": 53,
+   "stored": 52,
    "liveSince": "2026-09-20",
-   "lagSample": 53,
+   "lagSample": 52,
    "medianLagDays": 2,
-   "p90LagDays": 2
-  },
-  "sec_edgar": {
-   "stored": 181,
-   "liveSince": "2026-09-19",
-   "lagSample": 181,
-   "medianLagDays": 1,
    "p90LagDays": 2
   },
   "harris_jp_tx": {
@@ -35,11 +35,6 @@
   }
  },
  "byDay": {
-  "2026-11-28": {
-   "stored": 14,
-   "alerts": 0,
-   "emailed": 0
-  },
   "2026-11-29": {
    "stored": 5,
    "alerts": 0,
@@ -176,7 +171,7 @@
    "emailed": 0
   },
   "2026-12-28": {
-   "stored": 2,
+   "stored": 21,
    "alerts": 0,
    "emailed": 0
   }
