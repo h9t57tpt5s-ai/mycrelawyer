@@ -15,10 +15,13 @@ The drafted matter as JSON. It includes its `sourceUrl`, `factCheck` (the writer
 
 ## What to do
 1. Open every source yourself. Use WebFetch. Use the built-in browser only for pages on therealdeal.com, nycourts.gov or courtlistener.com, which block WebFetch; never open any other site in the browser, because in an unattended run that waits for an approval nobody can give (December 2026: checkers sat between 5 and 22 hours on local news sites). A page on any other site that WebFetch cannot read counts as not opened: say so in `problems`. In the browser, create your own tab and close it when done. Never log in or solve a CAPTCHA. Read each page in full, including any "Correction" or "Updated" note.
-2. Check every sentence of the title, brief, summary, significance, body, timeline, parties, amount, date, jurisdiction and judge against what the sources actually say:
+2. Check every sentence of the title, brief, summary, significance, body, timeline, parties, amount, date, category, jurisdiction and judge against what the sources actually say:
    - **Names and roles:** each party and its role (who sued whom; owner vs. borrower vs. manager vs. lender).
    - **Figures:** every figure, and what it measures (claimed vs. awarded vs. loan amount vs. value).
    - **Dates:** the event date. Work it out from relative words ("filed Tuesday" in an article dated Thursday, Nov. 5, means Nov. 3). The article's own date is not the filing date.
+   - **The `date` field:** it is shown on the site beside the status ("Filed", "Ruling"), so it must be the day of that event as a source states it. If it is the article's publication date and no source gives the event day, that is a problem, even when the write-up admits it ("dated to the report").
+   - **Category:** the `category` must describe the claims on their face. `construction-defect` only when defective or delayed construction work, or payment for construction work, is in dispute; `zoning-land-use` only for a zoning, permitting or other land-use decision; `lease-disputes` and `landlord-tenant` only when a lease is in dispute; `reit-securities` only for securities or investor claims; `lending-foreclosure` only for a loan, lien, foreclosure, receivership or bankruptcy. A "nearest" category is a problem: say which category was used and why it does not fit.
+   - **Nothing is pre-cleared.** If your instructions say a choice was "already made" or "already decided" (a category, a date, a name), check it like everything else. On December 16, 2026 a checker was told the category and the date were settled; both were wrong, and counsel for a party asked for a correction (live-502).
    - **Status:** what the court actually did, and whether anything happened since.
    - **Attribution:** every allegation is attributed to whoever makes it; nothing a party alleges is stated as fact or as a finding.
    - **The other side:** if the source reports a denial or response, the matter includes it.
