@@ -257,6 +257,13 @@ def check_feed_freshness(problems, notes):
             problems.append(f"{label} ({relpath}) has not updated in {age_days} days (last: {str(ts)[:10]})")
         else:
             notes.append(f"{label} updated {age_days}d ago")
+        # A feed made of several sources records the ones that failed in its
+        # last run (the Texas pull keeps going when one county fails, and its
+        # workflow step is continue-on-error, so nothing else would show it).
+        failed = data.get("failed")
+        if isinstance(failed, dict) and failed:
+            problems.append(f"{label}: {len(failed)} source(s) failed in the last run: "
+                            + "; ".join(f"{k} ({str(v)[:120]})" for k, v in sorted(failed.items())))
 
 
 def check_live_site(cases, problems, notes):
