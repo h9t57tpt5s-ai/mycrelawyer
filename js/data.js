@@ -18820,6 +18820,90 @@ const RELAW_DATA = {
         { when: "December 21, 2026", label: "Foreclosure notice filed in D.C. deed records; paperwork appointing three substitute trustees filed the same day, per Bisnow", current: true },
         { when: "January 29, 2027", label: "Foreclosure auction scheduled at Alex Cooper Auctioneers" }
       ]
+    },
+    {
+      id: "live-552",
+      seoTitle: "Sortis Income Fund Suit Sent to Arbitration; Thornburgh Deal Pending",
+      seoDescription: "A judge sent Stillwater Portfolio's suit against Paul Brenneke and Sortis companies to arbitration; the $65 million Thornburgh Ranch loan question waits.",
+      property: {"name": "Thornburgh Ranch", "address": null, "city": null, "state": "OR"},
+      addedDate: "2026-12-28",
+      title: "Sortis Income Fund Investor Suit: Judge Sends Stillwater Portfolio's Dispute to Arbitration, Holds Thornburgh Ranch Loan Question Until Jan. 4",
+      brief: "A judge sent Stillwater Portfolio's $5 million suit against Paul Brenneke and Sortis companies to arbitration. Whether to stop the Sortis Income Fund's planned Thornburgh Ranch transaction was held over until Jan. 4.",
+      category: "reit-securities",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "Multnomah County Circuit Court, Oregon",
+      state: "OR",
+      amount: "$5 million lawsuit",
+      source: "live",
+      sourceUrl: "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/",
+      propertyType: "Land/Development",
+      summary: "Willamette Week reported that at a hearing on Friday, Dec. 18, Judge Katharine von Ter Stegge ruled in Paul Brenneke's favor on one issue, sending Stillwater Portfolio's dispute with Brenneke and Sortis companies to arbitration. The other question, whether to prevent Brenneke from moving ahead with a transaction involving the Thornburgh Ranch development near Bend, was held over until Jan. 4, when the judge will hear further arguments.",
+      significance: "The ruling sends the Stillwater dispute to arbitration, while the court has not yet decided whether to stop a plan under which the Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest. Stillwater's attorney told the court the transaction is an unauthorized shift from a real estate lending fund to a real estate developer.",
+      body: [
+        "Willamette Week reported that a $5 million lawsuit against Portland businessman Paul Brenneke and several of his companies was before Judge Katharine von Ter Stegge at a hearing on Friday, Dec. 18. The judge ruled in Brenneke's favor on one issue, opting to send the Stillwater dispute to arbitration. The other question, whether to prevent Brenneke from moving ahead with what the outlet says interested parties are calling the Thornburgh deal, was held over until Jan. 4, when the judge will hear further arguments.",
+        "According to an earlier Willamette Week report, the lawsuit was filed Oct. 2 in Multnomah County Circuit Court by Texas-based Stillwater Portfolio and an individual Texas investor, and names Brenneke and three companies as defendants: Sortis Income Fund LLC, Sortis Holdings Inc. and Sortis Fund Manager LLC. The outlet reports that Sortis Holdings is now SoHi Brands. The suit alleges Brenneke defrauded investors and made risky and self-dealing loans, and the complaint alleges he diverted $21 million from Sortis Income Fund, which the outlet describes as a real estate-backed investment fund. In a statement the outlet reported earlier, Brenneke's attorney said Sortis disputes the allegations in full and would move to enforce an arbitration agreement. Neither Brenneke nor his attorneys responded to the outlet's requests for comment for its later report.",
+        "On Dec. 18, attorneys for Stillwater Portfolio LLC presented the declarations of 148 fellow investors opposed to the Thornburgh deal. The outlet reported that those investors hope to stop Brenneke from completing a $65 million bridge loan to the Thornburgh Ranch development near Bend. Under the plan, which Brenneke describes in court filings, Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest.",
+        "Stillwater's attorney told the court the transaction represents an unauthorized shift from an unlevered real estate lending fund to a real estate developer. Brenneke's attorney noted that the investors who signed declarations are not parties to the Stillwater case. Brenneke wrote in a court filing that the conversion is \"a customary way to resolve a loan on a property of this size and complexity.\""
+      ],
+      tags: ["real estate fund", "arbitration", "investor suit", "resort development", "bridge loan"],
+      parties: [
+        { name: "Stillwater Portfolio LLC", role: "Plaintiff" },
+        { name: "Sortis Income Fund LLC", role: "Defendant" },
+        { name: "Sortis Holdings Inc.", role: "Defendant" },
+        { name: "Sortis Fund Manager LLC", role: "Defendant" }
+      ],
+      judge: "Katharine von Ter Stegge",
+      amountUsd: 5000000,
+      amountBasis: "claim",
+      timeline: [
+        { when: "October 2, 2026", label: "Lawsuit filed in Multnomah County Circuit Court" },
+        { when: "December 18, 2026", label: "Judge sends the Stillwater dispute to arbitration; declarations of 148 investors presented", current: true },
+        { when: "January 4, 2027", label: "Further arguments on whether to prevent the Thornburgh deal" }
+      ]
+    },
+    {
+      id: "live-553",
+      seoTitle: "Elements on Third St. Petersburg: Lender Takes 431 Units in Bankruptcy",
+      seoDescription: "Elements on Third, a 431-unit St. Petersburg complex owned by a Lurin affiliate, went to lender Bridge in a bankruptcy sale on a $119.2 million credit bid.",
+      property: {"name": "Elements on Third", "address": "3201 Third Avenue N.", "city": "St. Petersburg", "state": "FL"},
+      addedDate: "2026-12-28",
+      title: "Elements on Third, St. Petersburg: Bankruptcy Judge Approves Sale of 431-Unit Apartment Complex to Its Lender on a $119.2 Million Credit Bid",
+      brief: "A federal bankruptcy judge in Texas approved the sale of Elements on Third, a 431-unit St. Petersburg apartment complex owned by a Lurin affiliate, to its lender on a $119.2 million credit bid, St Pete Catalyst reported.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-15",
+      jurisdiction: "U.S. Bankruptcy Court in Texas (district not named in the report)",
+      state: "FL",
+      amount: "$119.2 million credit bid",
+      source: "live",
+      sourceUrl: "https://stpetecatalyst.com/bankruptcy-claims-another-major-st-pete-apartment-complex/",
+      propertyType: "Multifamily",
+      summary: "St Pete Catalyst reported that a federal bankruptcy judge in Texas approved the sale of Elements on Third and the ownership company's liquidation plan on Dec. 15. The 431-unit St. Petersburg apartment complex changed hands Dec. 16 through a bankruptcy sale involving a $119.2 million credit bid by its lender. A deed recorded in Pinellas County Dec. 22 identifies BDS IV FL Elements on Third LLC as the new owner.",
+      significance: "The lender, identified in court records as Bridge, acquired the property by applying $119.2 million of the debt it was owed, after a planned auction was canceled when Bridge emerged as the only qualified bidder. The report says Bridge held a court-recognized claim of at least $125.4 million against the ownership company by December.",
+      body: [
+        "St Pete Catalyst reported that Elements on Third, a 431-unit apartment complex at 3201 Third Avenue N. in St. Petersburg, now belongs to its lender. A federal bankruptcy judge in Texas approved the sale and the ownership company's liquidation plan on Dec. 15, and the property changed hands Dec. 16 through a court-approved bankruptcy sale involving a $119.2 million credit bid, meaning the lender used money it was owed toward the purchase. A deed recorded in Pinellas County Dec. 22 identifies BDS IV FL Elements on Third LLC as the property's new owner.",
+        "The outlet describes the complex as owned by an affiliate of Dallas-based real estate investment firm Lurin. In January 2025, the company that owned Elements on Third entered into a $110 million loan agreement with BDS IV Mortgage Capital J LLC, a lender identified in court records as Bridge. Bridge filed a foreclosure lawsuit in February 2026, alleging Lurin had stopped making monthly mortgage payments in August 2025. Lurin disputed the allegations and accused Bridge of withholding money set aside for repairs, maintenance and loan payments. In May, a Pinellas County judge denied Bridge's request for an expedited foreclosure judgment without ruling on the merits of Lurin's allegations.",
+        "The ownership company filed for bankruptcy Aug. 3, when it owed Bridge approximately $124.8 million in principal, interest, fees and other expenses, according to the report. A planned auction was canceled Nov. 25 after Bridge emerged as the only qualified bidder. By December, Bridge held a court-recognized claim of at least $125.4 million and agreed to apply $119.2 million of that debt toward acquiring the property. The outlet said messages to an attorney representing the former ownership company were not returned."
+      ],
+      tags: ["bankruptcy sale", "credit bid", "multifamily", "foreclosure", "st. petersburg"],
+      parties: [
+        { name: "BDS IV Mortgage Capital J LLC", role: "Lender" },
+        { name: "BDS IV FL Elements on Third LLC", role: "New owner" },
+        { name: "Lurin", role: "Affiliate of the former owner" }
+      ],
+      judge: null,
+      amountUsd: 119200000,
+      amountBasis: "other",
+      timeline: [
+        { when: "January 2025", label: "Ownership company enters a $110 million loan agreement with BDS IV Mortgage Capital J LLC" },
+        { when: "February 2026", label: "Lender files a foreclosure lawsuit" },
+        { when: "August 3, 2026", label: "Ownership company files for bankruptcy" },
+        { when: "November 25, 2026", label: "Planned auction canceled; lender is the only qualified bidder" },
+        { when: "December 15, 2026", label: "Bankruptcy judge approves the sale and the liquidation plan" },
+        { when: "December 16, 2026", label: "Property changes hands on a $119.2 million credit bid" },
+        { when: "December 22, 2026", label: "Deed recorded in Pinellas County naming BDS IV FL Elements on Third LLC as owner", current: true }
+      ]
     }
   ],
 

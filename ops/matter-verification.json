@@ -2372,6 +2372,41 @@
      "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction"
     ]
    }
+  },
+  "live-552": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/",
+   "urls": [
+    "https://www.wweek.com/news/2026/11/04/a-lawsuit-alleges-paul-brenneke-and-sortis-companies-defrauded-investors-and-engaged-in-self-dealing-loans/",
+    "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/"
+   ],
+   "quotes": 21,
+   "confirmedByChecker": 21,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/",
+     "https://www.wweek.com/news/2026/11/04/a-lawsuit-alleges-paul-brenneke-and-sortis-companies-defrauded-investors-and-engaged-in-self-dealing-loans/"
+    ]
+   }
+  },
+  "live-553": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://stpetecatalyst.com/bankruptcy-claims-another-major-st-pete-apartment-complex/",
+   "urls": [
+    "https://stpetecatalyst.com/bankruptcy-claims-another-major-st-pete-apartment-complex/"
+   ],
+   "quotes": 15,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://stpetecatalyst.com/bankruptcy-claims-another-major-st-pete-apartment-complex/",
+     "https://elevenflo.com/blog/lurin-real-estate-holdings"
+    ]
+   }
   }
  }
 }
