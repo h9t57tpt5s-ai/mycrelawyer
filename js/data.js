@@ -16890,8 +16890,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "September 15, 2026", label: "Date Equistone says it sent Four Ten a formal notice claiming violations of the consulting agreement" },
         { when: "September 25, 2026", label: "Four Ten sends its own notice of default (the report says ten days later)" },
-        { when: "December 7, 2026", label: "Equistone files suit in Broward County Circuit Court" },
-        { when: "December 14, 2026", label: "The Real Deal reports the suit", current: true }
+        { when: "December 7, 2026", label: "Equistone files suit in Broward County Circuit Court", current: true }
       ]
     },
     {
