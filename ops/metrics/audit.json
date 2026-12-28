@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-27T19:06:54+00:00",
- "pagesChecked": 1172,
+ "generatedAt": "2026-12-28T23:56:35+00:00",
+ "pagesChecked": 1191,
  "pagesByFolder": {
-  "root": 247,
-  "matters": 451,
-  "chapter-11": 278,
-  "federal-cases": 196
+  "root": 248,
+  "matters": 463,
+  "chapter-11": 282,
+  "federal-cases": 198
  },
  "summary": {
   "zeroStatCounters": 0,
@@ -23,18 +23,19 @@
   "sitemapUrlsWithoutFile": 0,
   "imagesWithoutAlt": 0,
   "heavyPages": 1,
-  "staleFeeds": 1
+  "staleFeeds": 0,
+  "staleGuideCounts": 5
  },
  "freshness": {
-  "matters": 451,
-  "newestMatterAdded": "2026-12-24",
-  "daysSinceNewestMatter": 3,
-  "ch11Petitions": 278,
-  "newestCh11Petition": "2026-12-23",
-  "daysSinceNewestCh11": 4,
-  "federalSuits": 198,
-  "newestFederalSuit": "2026-12-24",
-  "daysSinceNewestSuit": 3
+  "matters": 463,
+  "newestMatterAdded": "2026-12-28",
+  "daysSinceNewestMatter": 0,
+  "ch11Petitions": 282,
+  "newestCh11Petition": "2026-12-28",
+  "daysSinceNewestCh11": 0,
+  "federalSuits": 200,
+  "newestFederalSuit": "2026-12-28",
+  "daysSinceNewestSuit": 0
  },
  "findings": {
   "zeroStatCounters": [],
@@ -61,12 +62,32 @@
     "kb": 688
    }
   ],
-  "staleFeeds": [
+  "staleFeeds": [],
+  "staleGuideCounts": [
    {
-    "file": "ops/tx-foreclosures.json",
-    "label": "Texas foreclosure-sale notices",
-    "lastUpdated": "2026-11-12",
-    "daysStale": 45
+    "page": "california-zoning-land-use.html",
+    "stated": 3,
+    "actual": 2
+   },
+   {
+    "page": "florida-lending-foreclosure.html",
+    "stated": 9,
+    "actual": 10
+   },
+   {
+    "page": "illinois-lending-foreclosure.html",
+    "stated": 19,
+    "actual": 18
+   },
+   {
+    "page": "massachusetts-zoning-land-use.html",
+    "stated": 5,
+    "actual": 4
+   },
+   {
+    "page": "new-york-lending-foreclosure.html",
+    "stated": 27,
+    "actual": 26
    }
   ]
  }
