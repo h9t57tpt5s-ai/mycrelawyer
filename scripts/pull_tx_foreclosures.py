@@ -55,6 +55,7 @@ OUT = ROOT / "ops" / "tx-foreclosures.json"
 CACHE = pathlib.Path.home() / ".cache" / "credocket-cad"
 UA = "CREdocket Texas foreclosure sales admin@credocket.com"
 KEEP_DAYS = 400
+MONTH_NAMES = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"}
 CAD_MAX_AGE_DAYS = 7
 
 # Appraisal-roll uses that are commercial real estate, mapped to the site's
@@ -1143,12 +1144,23 @@ def fort_bend_roll() -> Roll:
                 "outFields": "objectid,quickrefid,propnumber,ownername,situs,situssno,situsprdir,situssnm,situsstp,situspodir,"
                              "legal,land_state_code,building_sptb_code,impvalue,landsizeac",
                 "returnGeometry": "false", "resultRecordCount": 2000, "f": "json"})
-            feats = json.loads(get(f"{FBCAD}?{q}", timeout=300)).get("features", [])
+            resp = json.loads(get(f"{FBCAD}?{q}", timeout=300))
+            if "error" in resp:
+                # 2026-12-27: the service began answering {"code": 499,
+                # "message": "Token Required"}. That is the appraisal
+                # district closing public access, so this source stops here;
+                # do not work around it.
+                raise RuntimeError(f"Fort Bend CAD parcel service refused the query: {resp['error'].get('message') or resp['error']}")
+            feats = resp.get("features", [])
             if not feats:
                 break
             rows.extend(f["attributes"] for f in feats)
             last = feats[-1]["attributes"]["objectid"]
             time.sleep(0.5)
+        if not rows:
+            # An empty roll would mark every notice "not commercial" and the
+            # month's list as read; fail instead so it is retried.
+            raise RuntimeError("Fort Bend CAD returned no commercial parcels")
         path.write_text(json.dumps(rows))
     roll = Roll()
     for r in rows:
@@ -1187,9 +1199,13 @@ def fort_bend_source(today: dt.date, processed: set) -> list[dict]:
     month before the sale."""
     page = get(FORT_BEND_LIST).decode("utf-8", "replace")
     posts = []
-    for href in sorted(set(re.findall(r'href="(https://www\.fortbendcountytx\.gov/sites/default/files/[^"]*/research-foreclosures/[^"]+\.pdf)"', page))):
-        m = re.search(r"/([A-Za-z]+)-(\d{4})(?:_\d+)?\.pdf$", href)
-        if not m:
+    # The clerk has posted the list in two places: under /research-foreclosures/
+    # on the county site ("December-2026.pdf") and, from the January 2027 list,
+    # on its file host ("fbcfiles.../County_Clerk/2026/January_2027.pdf"). The
+    # second form was missed until 2026-12-27.
+    for href in sorted(set(re.findall(r'href="(https://(?:www\.fortbendcountytx\.gov/sites/default/files/[^"]*/research-foreclosures|fbcfiles\.fortbendcountytx\.gov/County_Clerk/[^"]*)/[^"/]+\.pdf)"', page))):
+        m = re.search(r"/([A-Za-z]+)[-_](\d{4})(?:_\d+)?\.pdf$", href)
+        if not m or m.group(1).lower() not in MONTH_NAMES:
             continue
         try:
             month = dt.datetime.strptime(m.group(1)[:3], "%b").month
@@ -1451,7 +1467,7 @@ def main() -> None:
     sources = {"dallas": lambda: dallas_source(today, processed, args.pdf_dir), "bexar": lambda: bexar_source(today, processed),
                "harris": lambda: harris_source(today, processed, args.limit), "collin": lambda: collin_source(today, processed),
                "fortbend": lambda: fort_bend_source(today, processed), "williamson": lambda: williamson_source(today, processed)}
-    rows, failed = [], []
+    rows, failed = [], {}
     for name, fn in sources.items():
         if args.only and name != args.only:
             continue
@@ -1459,7 +1475,10 @@ def main() -> None:
             rows.extend(fn())
         except Exception as e:  # one county's outage never stops the others
             print(f"{name}: FAILED {e}", flush=True)
-            failed.append(name)
+            # The workflow step is continue-on-error, so say it where it shows:
+            # a warning on the run, and "failed" in the file for the health check.
+            print(f"::warning::Texas foreclosures: {name} failed: {str(e)[:200]}", flush=True)
+            failed[name] = str(e)[:200]
     # Merge with earlier runs: one row per parcel and sale date.
     by_key = {(r["parcel"], r["saleDate"]): r for r in prev.get("properties", [])}
     for r in rows:
@@ -1471,7 +1490,9 @@ def main() -> None:
     if args.pdf_dir:
         print(json.dumps(props, indent=1))
         return
-    OUT.write_text(json.dumps({"generated": today.isoformat(), "properties": props, "processed": sorted(processed)[-8000:]}, indent=1) + "\n")
+    if args.only:  # a one-county run says nothing about the other counties' last result
+        failed = {**{k: v for k, v in prev.get("failed", {}).items() if k != args.only}, **failed}
+    OUT.write_text(json.dumps({"generated": today.isoformat(), "failed": failed, "properties": props, "processed": sorted(processed)[-8000:]}, indent=1) + "\n")
     print(f"wrote {OUT.name}: {len(props)} properties", flush=True)
     if failed:
         sys.exit(f"failed: {', '.join(failed)}")
