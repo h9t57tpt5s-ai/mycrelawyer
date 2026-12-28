@@ -2308,6 +2308,22 @@
      "https://www.illinoiscourts.gov/resources/f9593133-682e-484c-8fe1-b480d56c0b0d/file"
     ]
    }
+  },
+  "live-548": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/",
+   "urls": [
+    "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/"
+   ],
+   "quotes": 6,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/"
+    ]
+   }
   }
  }
 }

@@ -18670,6 +18670,41 @@ const RELAW_DATA = {
         { when: "February 27, 2024", label: "Husky files a complaint seeking an injunction and a declaration that the village could not annex the parcel" },
         { when: "December 24, 2026", label: "Supreme Court of Illinois reverses the appellate court and affirms the trial court’s summary judgment and permanent injunction", current: true }
       ]
+    },
+    {
+      id: "live-548",
+      seoTitle: "Wawayanda Amazon Distribution Center: TRO Bars Site Preparation",
+      seoDescription: "Opponents of a proposed 3.25 million square foot Amazon distribution center in the Town of Wawayanda, N.Y. secured a temporary restraining order.",
+      property: {"name": null, "address": null, "city": "Wawayanda", "state": "NY"},
+      addedDate: "2026-12-28",
+      title: "Wawayanda, N.Y. Amazon Distribution Center: Opponents Obtain Temporary Restraining Order Against Site Preparation for 3.25 Million Square Foot Project",
+      brief: "Opponents of a five-story Amazon distribution center proposed in the Town of Wawayanda, N.Y. secured a temporary restraining order against site preparation for the 3.25 million square foot project, Mid Hudson News reported.",
+      category: "zoning-land-use",
+      status: "pending",
+      date: "2026-12-23",
+      jurisdiction: "New York appellate court (so described in the report's headline; the court is not otherwise named)",
+      state: "NY",
+      amount: "Injunctive relief",
+      source: "live",
+      sourceUrl: "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/",
+      propertyType: "Industrial",
+      summary: "Mid Hudson News reported on December 23, 2026 that opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda secured a temporary restraining order against any site preparation for the 3.25 million square foot project, pending a court hearing and final decision. The report's headline says an appellate court issued the order; the report does not give the date of the order. This entry is dated to the report.",
+      significance: "According to Mid Hudson News, the order bars any site preparation pending a court hearing and final decision. The attorney for the group Protect Orange County called the project \"highly unlawful\" because the Wawayanda Town Planning Board approved it after the Zoning Board of Appeals turned it down.",
+      body: [
+        "Opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda have secured a temporary restraining order against any site preparation for the 3.25 million square foot project pending a court hearing and final decision, Mid Hudson News reported on December 23, 2026. The headline of the report says an appellate court issued the order. The report does not name the court further or say when the order was issued.",
+        "According to the report, the attorney for the group Protect Orange County called the project \"highly unlawful\" because the Wawayanda Town Planning Board approved it after the Zoning Board of Appeals, which the report says has the final legal say concerning height variances, turned it down.",
+        "The report says the case was heard in court on Monday. It relays the opponents' attorney's account that the lawyer for Scannell-Amazon told the judge the opponents were premature in their request because his client was not intending to begin the process of development until March 2027. The report includes no other response from the project's side."
+      ],
+      tags: ["warehouse", "amazon", "temporary restraining order", "zoning", "hudson valley"],
+      parties: [
+        { name: "Protect Orange County", role: "Project opponent" },
+        { name: "Wawayanda Town Planning Board", role: "Board that approved the project" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 23, 2026", label: "Mid Hudson News reports a temporary restraining order against site preparation; the date of the order is not reported", current: true }
+      ]
     }
   ],
 
