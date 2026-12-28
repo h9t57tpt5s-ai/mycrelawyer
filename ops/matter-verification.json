@@ -2324,6 +2324,22 @@
      "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/"
     ]
    }
+  },
+  "live-549": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.lawcommentary.com/articles/worldwide-stages-chapter-11-bankruptcy-foreclosure",
+   "urls": [
+    "https://www.lawcommentary.com/articles/worldwide-stages-chapter-11-bankruptcy-foreclosure"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.lawcommentary.com/articles/worldwide-stages-chapter-11-bankruptcy-foreclosure"
+    ]
+   }
   }
  }
 }

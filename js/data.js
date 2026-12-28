@@ -18705,6 +18705,43 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 23, 2026", label: "Mid Hudson News reports a temporary restraining order against site preparation; the date of the order is not reported", current: true }
       ]
+    },
+    {
+      id: "live-549",
+      seoTitle: "Worldwide Stages, Spring Hill, Tenn.: Chapter 11 Before Auction",
+      seoDescription: "Worldwide Stages filed Chapter 11 in the Middle District of Tennessee on December 21, 2026, one day before its Spring Hill property was to be auctioned.",
+      property: {"name": "Worldwide Stages", "address": null, "city": "Spring Hill", "state": "TN"},
+      addedDate: "2026-12-28",
+      title: "Worldwide Stages Files Chapter 11 One Day Before Scheduled Auction of Its 56-Acre Spring Hill, Tenn. Production Campus",
+      brief: "Worldwide Stages filed Chapter 11 on December 21, 2026, one day before its 56-acre Spring Hill, Tenn. property was scheduled to be auctioned, Law Commentary reported. It had secured $14 million in financing from JGB Capital and affiliates.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-21",
+      jurisdiction: "U.S. Bankruptcy Court, Middle District of Tennessee",
+      state: "TN",
+      amount: "$14 million financing",
+      source: "live",
+      sourceUrl: "https://www.lawcommentary.com/articles/worldwide-stages-chapter-11-bankruptcy-foreclosure",
+      summary: "Worldwide Stages, a Spring Hill, Tennessee entertainment production campus, filed a Chapter 11 petition in the U.S. Bankruptcy Court for the Middle District of Tennessee on December 21, 2026, one day before its property was scheduled to be auctioned, Law Commentary reported. According to the outlet, the company secured $14 million in financing from JGB Capital and its affiliates in September 2024, secured against its real estate and other assets. A hearing is scheduled for December 30.",
+      significance: "Law Commentary reported that the bankruptcy proceedings have temporarily halted the foreclosure, allowing Worldwide Stages to pursue refinancing, new investment or a potential sale of the property. The outlet reported that no binding purchase agreement has been announced.",
+      body: [
+        "Worldwide Stages filed its petition in the U.S. Bankruptcy Court for the Middle District of Tennessee on December 21, 2026, one day before the property was scheduled to be auctioned, according to Law Commentary. The outlet reported that the company filed to prevent the foreclosure of its 56-acre property and that it reported estimated assets and liabilities of between $10 million and $50 million each.",
+        "According to Law Commentary, Worldwide Stages secured $14 million in financing from JGB Capital and its affiliates in September 2024. The outlet reported that the loan was secured against the company's real estate and other assets, and that the campus was put at risk of foreclosure after Worldwide Stages defaulted on its obligations.",
+        "U.S. Bankruptcy Judge Nancy B. King has scheduled a hearing for December 30 to consider the company's requests to pay outstanding employee wages, maintain utility services and use cash collateral, Law Commentary reported. The report includes no statement from JGB Capital."
+      ],
+      tags: ["chapter 11", "foreclosure auction", "production campus", "tennessee"],
+      parties: [
+        { name: "Worldwide Stages", role: "Debtor" },
+        { name: "JGB Capital", role: "Lender" }
+      ],
+      judge: "Nancy B. King",
+      amountUsd: 14000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "September 2024", label: "Worldwide Stages secures $14 million in financing from JGB Capital and its affiliates, according to Law Commentary" },
+        { when: "December 21, 2026", label: "Chapter 11 petition filed, one day before the property was scheduled to be auctioned", current: true },
+        { when: "December 30, 2026", label: "Hearing scheduled on the company's requests to pay wages, maintain utility services and use cash collateral" }
+      ]
     }
   ],
 
