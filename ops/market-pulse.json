@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:48:31Z",
+  "generated": "2026-12-28T21:33:56Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -188,26 +188,26 @@
       "id": "fred-smpacbw027sbog",
       "seriesId": "SMPACBW027SBOG",
       "label": "Loans secured by multifamily properties held by U.S. commercial banks",
-      "value": 647.9751,
+      "value": 649.0788,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-16",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-02",
-          "value": 647.481,
-          "change": 0.4941,
+          "date": "2026-12-09",
+          "value": 648.1877,
+          "change": 0.8911,
           "changeUnit": "billions of USD",
-          "changePct": 0.08
+          "changePct": 0.14
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-10",
-          "value": 625.5239,
-          "change": 22.4512,
+          "date": "2025-12-17",
+          "value": 625.1374,
+          "change": 23.9414,
           "changeUnit": "billions of USD",
-          "changePct": 3.59
+          "changePct": 3.83
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -217,26 +217,26 @@
       "id": "fred-snfacbw027sbog",
       "seriesId": "SNFACBW027SBOG",
       "label": "Loans secured by nonfarm nonresidential properties held by U.S. commercial banks",
-      "value": 1935.3625,
+      "value": 1934.6235,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-16",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-02",
-          "value": 1937.1045,
-          "change": -1.742,
+          "date": "2026-12-09",
+          "value": 1935.4255,
+          "change": -0.802,
           "changeUnit": "billions of USD",
-          "changePct": -0.09
+          "changePct": -0.04
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-10",
-          "value": 1862.5876,
-          "change": 72.7749,
+          "date": "2025-12-17",
+          "value": 1860.6792,
+          "change": 73.9443,
           "changeUnit": "billions of USD",
-          "changePct": 3.91
+          "changePct": 3.97
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -339,30 +339,30 @@
       "id": "fred-dgs10",
       "seriesId": "DGS10",
       "label": "10-year U.S. Treasury yield (constant maturity)",
-      "value": 5.02,
+      "value": 5.04,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-24",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-12-21",
-          "value": 5.02,
-          "change": 0.0,
+          "date": "2026-12-23",
+          "value": 5.03,
+          "change": 0.01,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-12-15",
-          "value": 4.84,
-          "change": 0.18,
+          "date": "2026-12-17",
+          "value": 4.99,
+          "change": 0.05,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-22",
-          "value": 4.17,
-          "change": 0.85,
+          "date": "2025-12-24",
+          "value": 4.15,
+          "change": 0.89,
           "changeUnit": "percentage points"
         }
       ],
