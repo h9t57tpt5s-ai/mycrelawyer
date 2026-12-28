@@ -3183,7 +3183,12 @@
       "window": "n/a (preventive, not reacting to a current incident)",
       "baseline": "n/a",
       "checkAfter": "2026-12-28",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-28",
+        "value": "cov-corrections card: 364 corrections, most recent 2026-12-27",
+        "note": "Live coverage.html's baked cov-corrections card still reads 364 corrections, most recent 2026-12-27, byte-matching js/corrections.json's own entries (364, most recent 2026-12-27) exactly -- no drift. The client-side fetch-and-rebuild fallback (corrEl) is present and correct, confirmed by reading the code directly rather than waiting for a real staleness incident to test it. coverage.html is also now explicitly listed in prerender.yml's 'Commit prerendered pages' git-add step (line 133), so the G22-class ordering/omission bug this fix guards against looks resolved for this page specifically, though alert-log.html's own instance of the same bug (noted 2026-12-27, imp-160) shows G22 itself is not fully closed sitewide."
+      }
     },
     {
       "id": "imp-134",
@@ -3797,6 +3802,35 @@
         "calculatorViews7": 10
       },
       "checkAfter": "2027-01-03",
+      "status": "watching"
+    },
+    {
+      "id": "imp-162",
+      "date": "2026-12-28",
+      "track": "audit",
+      "title": "Fix stale \"matters currently tracked\" counts on 13 state/category guide pages; add staleGuideCounts check to site_audit.py",
+      "why": "Judged imp-133 first (helped, see verdict). goal_scoreboard.py mostBehind [conversion, calculator, traffic, news] (gaps 0.562/0.453/0.1/0.0); last 2 log entries (imp-160 conversion, imp-161 calculator) excluded both under the last-2-runs rule, leaving traffic next -- no goal had gone 7 days untouched. Checked traffic by metric before picking work: visits7 (1551) is far above target, but that is /contact.html bot contamination (556 of 1710 7-day pageviews on latest.json's topPages, the same G19 pattern, now worse than the 345/190 readings that pattern was already flagged at) -- the real behind metric, googleLandings7, already carries three open structured-data watchers (imp-142/145/146, through 2027-01-01/02/03), all on the same lever. Rather than stack a fourth experiment on that metric, looked for a different, not-yet-tried traffic angle: checked whether js/radar-data.json had grown a new metro/state combo for scripts/build_market_pages.ts's METROS list (G25's own suggested next radar angle) -- found none (759 radar records, concentrations all in cities the 9 existing metros already cover) -- then re-checked G12's own next-largest state/category guide-page gap and, while reading the Pennsylvania template page to confirm the current count, noticed its lede said \"10 matters currently tracked\" against an actual, independently recounted 13. Checked every one of the 16 live state/category guide pages (imp-038/053/068/074/088 built them, plus 2 more since) the same way via check_case_fields.load_cases(): 13 of 16 had drifted from their true current count, by as much as 25 matters (new-york-lending-foreclosure.html said \"2\", actual 27) -- a real, sitewide accuracy violation of CLAUDE.md's \"every count ... shown on the site must be literally true,\" affecting every guide page this routine has ever built, not a traffic experiment, so it came first per Step 3.1's priority on real breakage. Fixed all 13 (the other 3 were already correct). Added a staleGuideCounts check to scripts/site_audit.py (reusing the same load_cases() helper check_case_fields.py already provides) so a future run's audit catches this automatically instead of needing another manual spot-check across 16 pages.",
+      "files": [
+        "california-lease-disputes.html",
+        "california-lending-foreclosure.html",
+        "california-zoning-land-use.html",
+        "florida-lending-foreclosure.html",
+        "illinois-lease-disputes.html",
+        "illinois-lending-foreclosure.html",
+        "massachusetts-zoning-land-use.html",
+        "minnesota-lending-foreclosure.html",
+        "new-jersey-eminent-domain.html",
+        "new-york-lease-disputes.html",
+        "new-york-lending-foreclosure.html",
+        "pennsylvania-zoning-land-use.html",
+        "texas-lending-foreclosure.html",
+        "scripts/site_audit.py"
+      ],
+      "commit": "946e632dabf6d9664bf36a3418c85811253e4529",
+      "metric": "ops/metrics/audit.json summary.staleGuideCounts (new check; confirm it stays 0, and that any future nonzero reading gets fixed by correcting the page's lede, not by weakening the check)",
+      "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/imp-156's longTitle fix)",
+      "baseline": "staleGuideCounts 0 immediately after this fix (both before and after fast-forwarding past 3 new matters another session added during this run)",
+      "checkAfter": "2026-12-29",
       "status": "watching"
     }
   ]
