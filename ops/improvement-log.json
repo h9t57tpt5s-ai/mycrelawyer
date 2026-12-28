@@ -3833,6 +3833,24 @@
       "baseline": "staleGuideCounts 0 immediately after the fix; a live-550 matter another session pushed during this run's second rebase flipped california-lease-disputes.html stale again within minutes (7 -> actual 8) -- the new check caught it exactly as designed, fixed before this entry was committed, back to 0.",
       "checkAfter": "2026-12-29",
       "status": "watching"
+    },
+    {
+      "id": "imp-163",
+      "date": "2026-12-28",
+      "track": "news",
+      "title": "Draft LinkedIn posts (G5) for 10 new matters since imp-155 (live-542 through live-551)",
+      "why": "Step 2: nothing due to judge this run (checked all 15 watching entries against today's date; earliest open checkAfter is imp-150/imp-162's 2026-12-29). Step 3: goal_scoreboard.py mostBehind [conversion, calculator, traffic, news] (gaps 0.562/0.453/0.1/0.0), matching imp-162's own morning read. Last 2 log entries (imp-161 calculator, imp-162 audit) excluded calculator under the last-2-runs rule; conversion (next in order) was checked by metric first and found fully covered: follows7 is G17's confirmed structural dead end (js/auth.js off-limits), newsletterSignups7 sits inside imp-159's open watcher until 2027-01-02, and multiPageRate7 already carries two open watchers (imp-150 until 2026-12-29, imp-157 until 2027-01-01). Traffic's one behind metric (googleLandings7) already carries three open structured-data watchers (imp-142/145/146, through 2027-01-01/02/03); checked for a genuinely new traffic lever first (js/radar-data.json's METROs unchanged since imp-162's check this morning; G12's guide-page staleness bug already fixed by imp-162) and found none, so did not stack a fourth experiment on the same metric. News reads on track (gap 0.0); sampled the last 87 ops/leads-handled.json entries (since 2026-12-24) for a new skip-reason pattern and found the 2026-11-30 securities-suit-wire guidance already working as designed -- every recurring Arbor Realty Trust deadline-reminder wire (at least 7 in this window, from Robbins LLP, Holzer & Holzer, Frank R. Cruz, Portnoy Law and SBS Law) is logged as a quick, correctly-cited duplicate skip, not a wasteful full re-derivation -- nothing to fix there. Picked up G5's own standing fallback: ops/social-drafts/2026-12-24.md (imp-155) was 4 days stale against js/data.js's newest addedDate; 10 new matters (live-542 through live-551, all addedDate 2026-12-28) had piled up. Screened all 10 for an individual named as an actual sued/adjudicated party first: skipped live-542 (Philadelphia v. Bart Blatstein) -- the write-up's own body text says \"the city sued him and the corporate entities associated with the building,\" naming him personally as a defendant, the same shape as the already-skipped Grant Cardone matter (live-531), not the allowed Prager/Reschke in-prose-only precedent. Picked 5 of the remaining 9 for diversity across category/state/property-type/dollar-figure (a $35M New York jury verdict surviving post-trial challenge; Oceanwide Plaza's bankruptcy sale-deadline extension; a TRO against a 3.25M-sq-ft Amazon distribution center; a $13.7M Raising Cane's lease suit; a $230.3M D.C. foreclosure notice). Doc-only change, no code/HTML touched; check_case_fields.py (461 matters) and site_audit.py --print both re-run clean before and after (missingDescription 3, heavyPages 1, staleFeeds 0, staleGuideCounts 0, none regressed); git status --short showed exactly the one intended file; nothing under case_valuation_project/data/ touched; no upstream drift to rebase onto.",
+      "files": [
+        "ops/social-drafts/2026-12-28.md"
+      ],
+      "commit": "e61b068e9c8f63779d067044e842fc360cf12c8a",
+      "metric": "none directly -- a draft for Jeff, not watched by any goals.json metric (same as every other G5 entry since imp-018)",
+      "window": null,
+      "baseline": {
+        "note": "no goals.json metric watches this; it is a draft, not a shipped site change"
+      },
+      "checkAfter": "2026-12-29",
+      "status": "watching"
     }
   ]
 }
