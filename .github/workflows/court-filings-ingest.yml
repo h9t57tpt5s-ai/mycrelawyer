@@ -19,6 +19,9 @@ on:
       window_days:
         description: "Days back to pull (default 3; use 30 for a one-time backfill)"
         default: "3"
+      tx_limit:
+        description: "Most new Harris County foreclosure notices to read (default 60; they are scanned images, about 20 seconds each)"
+        default: "60"
 
 permissions:
   contents: write # commits the public alert log after every run
@@ -67,13 +70,26 @@ jobs:
         # Harris and Williamson notices are scanned images (Tesseract OCR);
         # Collin's list renders only in a browser (Playwright Chromium);
         # Dallas and Fort Bend post PDFs with a text layer (pypdf).
+        #
+        # The browser install is allowed to fail: without it the script loses
+        # only Collin and still pulls the other five counties. From 2026-11-13
+        # to 12-27 it was not: ubuntu-latest moved to Ubuntu 26.04, Playwright
+        # 1.60.0 has no dependency list for it (1.61.0 and later do), the
+        # install ended the step before the script started, and
+        # continue-on-error hid it for six weeks.
         continue-on-error: true
         timeout-minutes: 55
+        env:
+          TX_LIMIT: ${{ inputs.tx_limit || '60' }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null
-          pip install --quiet playwright==1.60.0 pypdf==6.16.1
-          python3 -m playwright install --with-deps chromium >/dev/null
-          python3 scripts/pull_tx_foreclosures.py --limit 60
+          pip install --quiet pypdf==6.16.1
+          if pip install --quiet playwright==1.66.1 && python3 -m playwright install --with-deps chromium >/dev/null; then
+            echo "Playwright Chromium installed."
+          else
+            echo "::warning::Texas foreclosures: the Playwright Chromium install failed, so Collin County is skipped this run. Check that the pinned Playwright version supports this runner's Ubuntu release."
+          fi
+          python3 scripts/pull_tx_foreclosures.py --limit "$TX_LIMIT"
       - name: Commit the alert log
         # Runs even when the ingest step failed: a failed run belongs in
         # the public log too.
