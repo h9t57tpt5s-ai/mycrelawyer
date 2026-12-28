@@ -2209,6 +2209,22 @@
      "https://www.courtlistener.com/opinion/11454606/commerce-street-venture-v-doji-inc/"
     ]
    }
+  },
+  "live-542": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.inquirer.com/news/philadelphia/bart-blatstein-inquirer-building-broad-street-sale-lawsuit-20261222.html",
+   "urls": [
+    "https://www.inquirer.com/news/philadelphia/bart-blatstein-inquirer-building-broad-street-sale-lawsuit-20261222.html"
+   ],
+   "quotes": 15,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.inquirer.com/news/philadelphia/bart-blatstein-inquirer-building-broad-street-sale-lawsuit-20261222.html"
+    ]
+   }
   }
  }
 }

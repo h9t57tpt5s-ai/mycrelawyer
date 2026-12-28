@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-24",
+  lastUpdatedDate: "2026-12-28",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -18428,6 +18428,45 @@ const RELAW_DATA = {
         { when: "January 21, 2021", label: "Tenant's letter invoking Section 21 to cancel the lease" },
         { when: "April 19, 2021", label: "Hearing on cross-motions for summary judgment; trial court then grants landlord partial summary judgment" },
         { when: "December 23, 2026", label: "Court of Appeals affirms in part, vacates the summary judgment order in part and the final judgment, and remands", current: true }
+      ]
+    },
+    {
+      id: "live-542",
+      seoTitle: "400 N. Broad St.: Philadelphia Sues Blatstein to Enforce Sale",
+      seoDescription: "Philadelphia and the Philadelphia Authority for Industrial Development sued Bart Blatstein to enforce the sale of 400 N. Broad St., the police headquarters.",
+      property: {"name": "Former Inquirer building", "address": "400 N. Broad St.", "city": "Philadelphia", "state": "PA"},
+      addedDate: "2026-12-28",
+      title: "Philadelphia Sues Developer Bart Blatstein to Enforce Its Purchase of 400 N. Broad St., the Former Inquirer Building That Houses Police Headquarters",
+      brief: "The city and the Philadelphia Authority for Industrial Development accuse developer Bart Blatstein of breach of contract and ask a judge to enforce the sale of the leased tower at 400 N. Broad St., The Philadelphia Inquirer reported.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-18",
+      jurisdiction: "Philadelphia Court of Common Pleas",
+      state: "PA",
+      amount: "Enforcement of a lease purchase option",
+      source: "live",
+      sourceUrl: "https://www.inquirer.com/news/philadelphia/bart-blatstein-inquirer-building-broad-street-sale-lawsuit-20261222.html",
+      propertyType: "Office",
+      summary: "The city of Philadelphia and the Philadelphia Authority for Industrial Development sued developer Bart Blatstein in Common Pleas Court on Friday, Dec. 18, The Philadelphia Inquirer reported. The suit accuses him of breach of contract and asks a judge to enforce the sale provision for the tower at 400 N. Broad St., which houses the Police Department's headquarters. Blatstein attributed the delays to \"technical snafus\" and said closing would happen that week, according to the Inquirer.",
+      significance: "According to the Inquirer, the suit says that if the sale does not go through by Dec. 27, Blatstein could claim the lease automatically renews and attempt to force the city to stay in the building for an additional decade at roughly double the rent. The suit also says issuing the bonds now would cost taxpayers $12 million more in interest over their life.",
+      body: [
+        "The Philadelphia Inquirer reported on Dec. 22 that the city and the Philadelphia Authority for Industrial Development filed suit in Common Pleas Court on the preceding Friday, Dec. 18. The suit accuses developer Bart Blatstein of breach of contract and asks a judge to enforce the sale provision. The Inquirer reported that Blatstein owns the building through corporate entities and that the city sued him and the corporate entities associated with the building; the article does not name those entities.",
+        "City Council approved a deal in 2017 that included an annual base rent of $15 million and a 2026 purchase option, the Inquirer reported; under it, the authority leased the property and subleased it to the city. According to the suit as the Inquirer describes it, the authority told Blatstein in June that the city was exercising the option and proposed Sept. 18 as the closing date, the developer later asked to push closing to Dec. 18, and on the evening of Dec. 17 he told the city the sale would not go through as planned. The lawsuit also says Blatstein asked the city to lend him $1.8 million and the city declined.",
+        "The suit says it would cost taxpayers $12 million more in interest over the life of the bonds if they were issued today, and that a short-term line of credit the city took out to facilitate the closing has already added an estimated $1 million in interest payments, according to the Inquirer. The newspaper reported that the city had been authorized to borrow $200 million.",
+        "Blatstein attributed the delays to \"technical snafus\" in a complicated deal and said closing would happen that week, the Inquirer reported. As of that Dec. 22 report, the newspaper said the sale could still go through by Dec. 27."
+      ],
+      tags: ["purchase option", "lease", "philadelphia", "office", "municipal tenant"],
+      parties: [
+        { name: "Philadelphia", role: "Plaintiff (the city)" },
+        { name: "Philadelphia Authority for Industrial Development", role: "Plaintiff" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "2017", label: "City Council approves a deal with a $15 million annual base rent and a 2026 purchase option" },
+        { when: "June 2026", label: "The authority tells Blatstein the city is exercising its purchase option, according to the suit" },
+        { when: "December 17, 2026", label: "Blatstein tells the city the sale will not go through as planned, according to the Inquirer" },
+        { when: "December 18, 2026", label: "The city and the authority file suit in Common Pleas Court", current: true }
       ]
     }
   ],
