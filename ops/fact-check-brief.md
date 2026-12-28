@@ -14,7 +14,7 @@ Your verdict decides whether the matter is published.
 The drafted matter as JSON. It includes its `sourceUrl`, `factCheck` (the writer's claimed quotes) and `sourcesOpened`.
 
 ## What to do
-1. Open every source yourself. Use WebFetch, or the built-in browser for sites that block it (The Real Deal, nycourts.gov, CourtListener). In the browser, create your own tab and close it when done. Never log in or solve a CAPTCHA. Read each page in full, including any "Correction" or "Updated" note.
+1. Open every source yourself. Use WebFetch. Use the built-in browser only for pages on therealdeal.com, nycourts.gov or courtlistener.com, which block WebFetch; never open any other site in the browser, because in an unattended run that waits for an approval nobody can give (December 2026: checkers sat between 5 and 22 hours on local news sites). A page on any other site that WebFetch cannot read counts as not opened: say so in `problems`. In the browser, create your own tab and close it when done. Never log in or solve a CAPTCHA. Read each page in full, including any "Correction" or "Updated" note.
 2. Check every sentence of the title, brief, summary, significance, body, timeline, parties, amount, date, jurisdiction and judge against what the sources actually say:
    - **Names and roles:** each party and its role (who sued whom; owner vs. borrower vs. manager vs. lender).
    - **Figures:** every figure, and what it measures (claimed vs. awarded vs. loan amount vs. value).
