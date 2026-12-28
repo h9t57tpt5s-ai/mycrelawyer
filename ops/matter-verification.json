@@ -2356,6 +2356,22 @@
      "https://therealdeal.com/la/2026/12/26/la-rent-suits/"
     ]
    }
+  },
+  "live-551": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction",
+   "urls": [
+    "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction"
+    ]
+   }
   }
  }
 }

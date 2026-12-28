@@ -18778,6 +18778,47 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 26, 2026", label: "The Real Deal reports the suit, which it says was filed in December; the filing day and court are not reported", current: true }
       ]
+    },
+    {
+      id: "live-551",
+      seoTitle: "Woodies Building D.C. Foreclosure: $230.3M Loan, Jan. 29 Auction",
+      seoDescription: "Bisnow reports a foreclosure notice was filed on Douglas Development's Woodies Building in Washington, D.C.; the notice puts the loan balance at $230.3M.",
+      property: {"name": "Woodies Building", "address": "1001 and 1025 F St. NW", "city": "Washington", "state": "DC"},
+      addedDate: "2026-12-28",
+      title: "Woodies Building, Washington, D.C.: Lender Files Foreclosure Notice on $230.3M Loan Balance, Auction Scheduled for Jan. 29",
+      brief: "Bisnow reports the lender on Douglas Development's Woodies Building in Washington, D.C., filed a foreclosure notice in D.C. deed records. The notice puts the balance at $230.3M, and an auction is scheduled for Jan. 29.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-21",
+      jurisdiction: "District of Columbia (foreclosure notice filed in D.C. deed records; no court named in the report)",
+      state: "DC",
+      amount: "$230.3M loan balance, per the foreclosure notice",
+      source: "live",
+      sourceUrl: "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction",
+      propertyType: "Office",
+      summary: "Bisnow reported on Dec. 21, 2026 that the lender on Douglas Development's Woodies Building, an investment trust under IGIS Asset Management, filed a foreclosure notice for adjoining properties at 1001 and 1025 F St. NW in D.C. deed records that Monday. The building is scheduled for a foreclosure auction at Alex Cooper Auctioneers on Jan. 29. According to the notice, as Bisnow describes it, the balance on a $204.1M loan made in January 2017 stands at $230.3M.",
+      significance: "A half-million-square-foot office and retail building atop Metro Center is scheduled for a foreclosure auction, Bisnow reports. Bisnow's article also says a court-appointed receiver took control of the building's management and operations in September.",
+      body: [
+        "The lender on the Woodies Building in Washington, D.C., filed a foreclosure notice in D.C. deed records on Monday, Dec. 21, 2026, Bisnow reported in an article published the same day. The notice covers adjoining properties at 1001 and 1025 F St. NW. Bisnow describes the lender as an investment trust under IGIS Asset Management and says paperwork appointing three substitute trustees to the loan was filed the same day. The article names no court.",
+        "Bisnow describes the Woodies Building as Douglas Development's half-million-square-foot office and retail building atop Metro Center and says it is scheduled for a foreclosure auction at Alex Cooper Auctioneers on Jan. 29. The foreclosure action stems from a $204.1M loan that IGIS provided in January 2017 to two Douglas entities, Jemal's Cayre Woodies LLC and Jemal's Rich LLC, and the balance on the note stands at $230.3M, according to the foreclosure notice as Bisnow reports it.",
+        "Bisnow's article says that in September a court-appointed receiver took control of management and operations of the building after Douglas failed to pay its mortgage for nine months. Representatives for Douglas Development and IGIS Asset Management did not respond to Bisnow's requests for comment."
+      ],
+      tags: ["foreclosure", "office", "washington dc", "foreclosure auction", "receiver"],
+      parties: [
+        { name: "IGIS Asset Management", role: "Lender (through an investment trust, per Bisnow)" },
+        { name: "Jemal's Cayre Woodies LLC", role: "Borrower" },
+        { name: "Jemal's Rich LLC", role: "Borrower" },
+        { name: "Douglas Development", role: "Owner" }
+      ],
+      judge: null,
+      amountUsd: 230300000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "January 2017", label: "IGIS provides a $204.1M loan to two Douglas entities, per Bisnow" },
+        { when: "September 2026", label: "A court-appointed receiver takes control of the building's management and operations, per Bisnow" },
+        { when: "December 21, 2026", label: "Foreclosure notice filed in D.C. deed records; paperwork appointing three substitute trustees filed the same day, per Bisnow", current: true },
+        { when: "January 29, 2027", label: "Foreclosure auction scheduled at Alex Cooper Auctioneers" }
+      ]
     }
   ],
 
