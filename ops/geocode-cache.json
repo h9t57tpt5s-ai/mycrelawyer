@@ -81,6 +81,10 @@
   "lat": 32.93071,
   "lon": -96.81797
  },
+ "13660 breton ridge st, houston, tx 77070": {
+  "lat": 29.97092,
+  "lon": -95.54424
+ },
  "14200 shady grove road, rockville, md 20850": {
   "lat": 39.09228,
   "lon": -77.20666
@@ -92,6 +96,10 @@
  "14400 59 north, humble, tx 77396": {
   "lat": 29.92591,
   "lon": -95.30127
+ },
+ "15830 east fwy, channelview, tx 77530": {
+  "lat": 29.77797,
+  "lon": -95.12329
  },
  "1600, 1650 and 1700 west 82nd street, bloomington, mn 55431": {
   "lat": 44.85533,
@@ -129,6 +137,10 @@
  "2005 lakeline blvd n, cedar park, tx 78613": {
   "lat": 30.52718,
   "lon": -97.85559
+ },
+ "201 eastwood st, houston, tx 77011": {
+  "lat": 29.7468,
+  "lon": -95.3305
  },
  "2010 emancipation ave, houston, tx 77003": null,
  "2040 fm 1092 rd, missouri city, tx 77459": null,
@@ -248,6 +260,10 @@
   "lon": -94.49788
  },
  "4101 shaver street, pasadena, tx 77504": null,
+ "4200 lockfield st, houston, tx 77092": {
+  "lat": 29.83032,
+  "lon": -95.48554
+ },
  "4220-4224 maple road 4258 maple road, amherst, ny 14226": {
   "lat": 42.99084,
   "lon": -78.80855
@@ -280,6 +296,10 @@
   "lat": 29.84179,
   "lon": -95.54627
  },
+ "500 n shepherd dr, houston, tx 77007": {
+  "lat": 29.78051,
+  "lon": -95.40922
+ },
  "5072 timberhill, leon valley, tx 78238": {
   "lat": 29.48223,
   "lon": -98.62885
@@ -291,6 +311,10 @@
  "5177 spring grove avenue, cincinnati, oh 45217": {
   "lat": 39.17269,
   "lon": -84.50285
+ },
+ "5302 la branch st, houston, tx 77004": {
+  "lat": 29.7252,
+  "lon": -95.38382
  },
  "5600 mt. solo road, longview, wa 98632": {
   "lat": 46.16846,
