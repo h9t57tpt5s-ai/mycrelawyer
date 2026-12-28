@@ -2257,6 +2257,23 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52245.shtml"
     ]
    }
+  },
+  "live-545": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://inbusinessphx.com/in-business/nine-figure-foreclosure-reshapes-ownership-of-prominent-downtown-phoenix-high-rise",
+   "urls": [
+    "https://inbusinessphx.com/in-business/nine-figure-foreclosure-reshapes-ownership-of-prominent-downtown-phoenix-high-rise"
+   ],
+   "quotes": 7,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://inbusinessphx.com/in-business/nine-figure-foreclosure-reshapes-ownership-of-prominent-downtown-phoenix-high-rise",
+     "https://www.abc15.com/news/business/unpaid-128m-loan-sends-downtown-apartment-community-x-phoenix-to-trustee-sale"
+    ]
+   }
   }
  }
 }

@@ -18552,6 +18552,43 @@ const RELAW_DATA = {
         { when: "2014", label: "Defendants enter an agreement with The Related Companies, consenting to a zoning lot merger" },
         { when: "December 18, 2026", label: "Court denies the defendants' motion to set aside the jury verdict and enter judgment in their favor", current: true }
       ]
+    },
+    {
+      id: "live-545",
+      seoTitle: "X Phoenix Tower: $100.9M Foreclosure Auction, Mack Entity Acquires",
+      seoDescription: "X Phoenix, 200 W. Monroe St.: Clarius Monroe Owner LLC, tied to Mack Real Estate Credit Strategies, acquired the tower after a $100.9 million auction.",
+      property: {"name": "X Phoenix", "address": "200 W. Monroe St.", "city": "Phoenix", "state": "AZ"},
+      addedDate: "2026-12-28",
+      title: "X Phoenix, 200 W. Monroe St.: Mack-Associated Entity Acquires Downtown Phoenix Tower After $100.9 Million Foreclosure Auction",
+      brief: "In Business reported that Clarius Monroe Owner LLC, an entity associated with Mack Real Estate Credit Strategies, acquired the first phase of X Phoenix on Dec. 17 after a $100.9 million foreclosure auction.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-17",
+      jurisdiction: "Maricopa County, Arizona (trustee's sale; no court proceeding reported)",
+      state: "AZ",
+      amount: "$100.9 million foreclosure auction",
+      source: "live",
+      sourceUrl: "https://inbusinessphx.com/in-business/nine-figure-foreclosure-reshapes-ownership-of-prominent-downtown-phoenix-high-rise",
+      propertyType: "Multifamily",
+      summary: "The completed first phase of X Phoenix, a 20-story residential tower at 200 W. Monroe St. in downtown Phoenix, changed hands after a $100.9 million foreclosure auction, In Business reported. Clarius Monroe Owner LLC, an entity the magazine describes as associated with Mack Real Estate Credit Strategies, acquired the property on Dec. 17, according to a trustee's deed filed with Maricopa County.",
+      significance: "In Business reported that outstanding debt and foreclosure costs had reached approximately $156.7 million, nearly $56 million more than the winning bid. The magazine said plans for the property under its new ownership have not been publicly disclosed.",
+      body: [
+        "In Business, a Phoenix business magazine, reported that Clarius Monroe Owner LLC acquired the completed first phase of X Phoenix on Dec. 17, citing a trustee's deed filed with Maricopa County. The magazine describes the buyer as an entity associated with New York-based Mack Real Estate Credit Strategies and says the property changed hands following a $100.9 million foreclosure auction.",
+        "According to the report, the foreclosing beneficiary acquired the property after outstanding debt and associated foreclosure costs reached approximately $156.7 million, nearly $56 million more than the winning bid. The original deed of trust was recorded in September 2022 under borrower XSC Phoenix Investment LLC.",
+        "The tower is at 200 W. Monroe St. and was completed in 2022 with 506 beds, the magazine reported. It said plans for the property under its new ownership have not been publicly disclosed. The report does not include a statement from the borrower or from Mack."
+      ],
+      tags: ["foreclosure", "trustee's sale", "multifamily", "phoenix"],
+      parties: [
+        { name: "Clarius Monroe Owner LLC", role: "Purchaser at foreclosure" },
+        { name: "XSC Phoenix Investment LLC", role: "Borrower" },
+        { name: "Mack Real Estate Credit Strategies", role: "Firm associated with the purchaser" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "September 2022", label: "Original deed of trust recorded under borrower XSC Phoenix Investment LLC" },
+        { when: "December 17, 2026", label: "Clarius Monroe Owner LLC acquires the property, per a trustee's deed filed with Maricopa County", current: true }
+      ]
     }
   ],
 
