@@ -112,8 +112,8 @@ def check_content(problems, notes):
         problems.append(f"Tracker is stale: newest event is dated {newest_event} ({lag} weekdays ago)")
     else:
         notes.append(f"Newest event {newest_event} ({lag} weekdays ago)")
-    # Market Signals get new items at least weekly (digest routine,
-    # Mondays and Thursdays; verified by verify-signals.yml).
+    # Market Signals get new items at least weekly (drafted by the newsroom
+    # task's lending beat; published only by verify-signals.yml).
     trends = load_trends()
     newest_trend = max((t.get("date") or "" for t in trends), default="")
     if not newest_trend or (today - dt.date.fromisoformat(newest_trend)).days > 10:
@@ -146,8 +146,19 @@ def check_content(problems, notes):
             notes.append(f"Accuracy audit {a.get('month')}: {len(failed)} of {a.get('checked')} failed; all corrected and re-checked")
         else:
             notes.append(f"Accuracy audit {a.get('month')}: all {a.get('checked')} matters passed")
+    # Matters are published only by the newsroom task on Jeff's Mac. Since
+    # 2026-11-17 the cloud digest routine only queues leads for it, so a gap
+    # here means the newsroom stopped, whatever the digest is doing. The
+    # usual cause is a run waiting for an approval nobody is there to give
+    # (2026-12-24 to 12-27), which also blocks every later run.
     if (today - dt.date.fromisoformat(newest_added)).days > 1:
-        problems.append(f"Digest routine has not added a matter since {newest_added}")
+        try:
+            waiting = len(json.loads((ROOT / "ops/digest-leads.json").read_text()).get("leads", []))
+        except (OSError, ValueError):
+            waiting = None
+        queue = f"; {waiting} lead(s) waiting in ops/digest-leads.json" if waiting is not None else ""
+        problems.append(f"Newsroom (the scheduled task on Jeff's Mac) has not published a matter since {newest_added}{queue}. "
+                        "Check the task's runs for one waiting for approval, or a Mac that was asleep")
     else:
         notes.append(f"Newest matter added {newest_added}")
     return cases
