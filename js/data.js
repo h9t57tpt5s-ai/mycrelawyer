@@ -18468,6 +18468,49 @@ const RELAW_DATA = {
         { when: "December 17, 2026", label: "Blatstein tells the city the sale will not go through as planned, according to the Inquirer" },
         { when: "December 18, 2026", label: "The city and the authority file suit in Common Pleas Court", current: true }
       ]
+    },
+    {
+      id: "live-543",
+      seoTitle: "975 E. Nerge Road, Roselle: $350,000 Foreclosure Sale Upheld",
+      seoDescription: "Illinois appellate court affirms confirmation of the $350,000 judicial sale of a Roselle office building to Cross Creek Office Center, LLC.",
+      property: {"name": null, "address": "975 E. Nerge Road", "city": "Roselle", "state": "IL"},
+      addedDate: "2026-12-28",
+      title: "Cross Creek Office Center, LLC v. 975 Building LLC: Illinois Appellate Court Affirms $350,000 Foreclosure Sale of Roselle Office Building",
+      brief: "The Illinois Appellate Court affirmed confirmation of a judicial sale in which Cross Creek, the only bidder, bought the office building at 975 E. Nerge Road for $350,000. The deficiency judgment was $3,370,186.86 plus $9,026.50 in attorney fees.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-24",
+      jurisdiction: "Illinois Appellate Court, First District",
+      state: "IL",
+      amount: "$3,370,186.86 deficiency judgment",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf",
+      propertyType: "Office",
+      summary: "On December 24, 2026, the Illinois Appellate Court, First District, affirmed the Circuit Court of Cook County’s confirmation of a judicial sale of an office building at 975 E. Nerge Road in Roselle, Illinois. Cross Creek Office Center, LLC, the foreclosing plaintiff, was the only bidder, at $350,000. The appellate court held that the price, although low, was not unconscionable under the circumstances, and that differences in how the sale notices described the location did not warrant reversal.",
+      significance: "The order states that Illinois law does not set a fixed percentage of fair market value that makes a sale price unconscionable. The appellate court held that the bidder was entitled to take the property’s tax delinquency into account when bidding, because real estate taxes are a superior lien and any purchaser would have to bear the cost of redeeming them. It also gave weight to the fact that the defendants relied on a broker opinion of value and did not submit an appraisal. The order says it is not precedential except in limited circumstances.",
+      body: [
+        "Cross Creek’s predecessor made a $2,892,000 loan to 975 Building LLC on May 25, 2022, secured by a mortgage on the office building. According to the order, 975 Building missed an interest payment in March 2024, which caused the loan to mature on June 1. The predecessor filed the foreclosure action in May 2024, and the court appointed a receiver, whose reports documented maintenance issues including roof leaks and heating and air conditioning issues. 975 Building had been delinquent on the property’s real estate taxes since 2021, and the arrearage was estimated at over $736,000 through the second installment of 2024 taxes.",
+        "The receiver engaged Hilco Global Services to list and market the property. On December 5, 2024, Hilco issued a broker opinion of value with an estimated pricing range of $1,000,000 to $1,400,000. The only $1 million offer was withdrawn after due diligence, and Hilco could not find a buyer. The circuit court entered a judgment of foreclosure and sale on May 16, 2025. At the judicial sale, held on August 16, Cross Creek was the only bidder, at $350,000. Over the defendants’ objection, the circuit court approved the sale and entered a deficiency judgment against 975 Building and the guarantor of $3,370,186.86 plus $9,026.50 in attorney fees.",
+        "On appeal, the defendants argued that the price was unconscionably low, that justice was not done, that the circuit court should have held an evidentiary hearing, and that inconsistent notice of the sale location may have chilled bidders. The sale price was 25% to 35% of the pricing range in the Hilco report. In an order delivered by Presiding Justice Gamrath, the appellate court held that the price was low but, absent a mistake, fraud or other irregularity in the sale, was not unconscionable considering the property’s tax delinquency and condition, the market for office space, and Hilco’s inability to secure a buyer at a higher price. It said the argument that justice was not done merely repackaged the challenge to the price.",
+        "The appellate court held that the defendants forfeited the request for an evidentiary hearing by first raising it in their motion to reconsider and that, forfeiture aside, no hearing was required. It noted that the Hilco report disclaimed being an appraisal and lacked supporting affidavits. On notice, it found that the mailed and published notices referred to the same lower-level room at the Daley Center. It declined to speculate that a prospective bidder might have missed the sale because it was conducted outside that room."
+      ],
+      tags: ["foreclosure sale", "deficiency judgment", "office", "sale confirmation", "illinois"],
+      parties: [
+        { name: "Cross Creek Office Center, LLC", role: "Plaintiff-Appellee" },
+        { name: "975 Building LLC", role: "Defendant-Appellant (property owner and mortgagor)" },
+        { name: "BLC Prime Fund II, LLC", role: "Assignor to Cross Creek, per the caption" }
+      ],
+      judge: null,
+      amountUsd: 3370186.86,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "May 25, 2022", label: "Cross Creek’s predecessor makes a $2,892,000 loan to 975 Building, secured by a mortgage on the property" },
+        { when: "March 2024", label: "975 Building misses an interest payment" },
+        { when: "May 2024", label: "Cross Creek’s predecessor files the foreclosure action" },
+        { when: "December 5, 2024", label: "Hilco issues a broker opinion of value with an estimated pricing range of $1,000,000 to $1,400,000" },
+        { when: "May 16, 2025", label: "The circuit court enters a judgment of foreclosure and sale" },
+        { when: "December 24, 2026", label: "The Illinois Appellate Court, First District, affirms the confirmation of the $350,000 judicial sale", current: true }
+      ]
     }
   ],
 

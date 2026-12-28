@@ -2225,6 +2225,22 @@
      "https://www.inquirer.com/news/philadelphia/bart-blatstein-inquirer-building-broad-street-sale-lawsuit-20261222.html"
     ]
    }
+  },
+  "live-543": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf"
+   ],
+   "quotes": 27,
+   "confirmedByChecker": 27,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf"
+    ]
+   }
   }
  }
 }
