@@ -2274,6 +2274,40 @@
      "https://www.abc15.com/news/business/unpaid-128m-loan-sends-downtown-apartment-community-x-phoenix-to-trustee-sale"
     ]
    }
+  },
+  "live-546": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://labusinessjournal.com/featured/group-aiming-to-buy-graffiti-towers-seeks-extension/",
+   "urls": [
+    "https://elevenflo.com/blog/oceanwide-plaza-bankruptcy",
+    "https://labusinessjournal.com/featured/group-aiming-to-buy-graffiti-towers-seeks-extension/"
+   ],
+   "quotes": 16,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://labusinessjournal.com/featured/group-aiming-to-buy-graffiti-towers-seeks-extension/",
+     "https://elevenflo.com/blog/oceanwide-plaza-bankruptcy"
+    ]
+   }
+  },
+  "live-547": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.illinoiscourts.gov/resources/f9593133-682e-484c-8fe1-b480d56c0b0d/file",
+   "urls": [
+    "https://www.illinoiscourts.gov/resources/f9593133-682e-484c-8fe1-b480d56c0b0d/file"
+   ],
+   "quotes": 29,
+   "confirmedByChecker": 29,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.illinoiscourts.gov/resources/f9593133-682e-484c-8fe1-b480d56c0b0d/file"
+    ]
+   }
   }
  }
 }

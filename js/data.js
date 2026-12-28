@@ -18589,6 +18589,87 @@ const RELAW_DATA = {
         { when: "September 2022", label: "Original deed of trust recorded under borrower XSC Phoenix Investment LLC" },
         { when: "December 17, 2026", label: "Clarius Monroe Owner LLC acquires the property, per a trustee's deed filed with Maricopa County", current: true }
       ]
+    },
+    {
+      id: "live-546",
+      seoTitle: "Oceanwide Plaza Los Angeles: KPC Sale Closing May Move to May 31",
+      seoDescription: "Oceanwide Plaza LLC asked the bankruptcy court to extend the closing of its sale to KPC Square, LLC to May 31, 2027. A hearing is set for Jan. 14.",
+      property: {"name": "Oceanwide Plaza", "address": "1101 S. Flower St.", "city": "Los Angeles", "state": "CA"},
+      addedDate: "2026-12-28",
+      title: "Oceanwide Plaza, Los Angeles: Debtor Asks Bankruptcy Court to Move the KPC Square Sale Closing From Jan. 22 to May 31, 2027",
+      brief: "Oceanwide Plaza LLC moved on Dec. 18 to extend the closing of its sale of the unfinished downtown Los Angeles towers to KPC Square, LLC from Jan. 22 to May 31, 2027. A hearing is set for Jan. 14.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-18",
+      jurisdiction: "U.S. Bankruptcy Court, Central District of California",
+      state: "CA",
+      amount: "Sale closing deadline; about $400 million credit bid reported",
+      source: "live",
+      sourceUrl: "https://labusinessjournal.com/featured/group-aiming-to-buy-graffiti-towers-seeks-extension/",
+      propertyType: "Mixed-Use",
+      summary: "The debtor of Oceanwide Plaza asked a bankruptcy judge to push the deadline to sell the unfinished downtown Los Angeles towers to May 31, more than four months past the current Jan. 22 closing date, the Los Angeles Business Journal reported. The buyer is KPC Square, a joint venture of KPC Group and Lendlease. Judge Deborah J. Saltzman set a hearing for Jan. 14, and objections are due Dec. 31.",
+      significance: "The Business Journal reported that the extension request also hinges on expanding the $27.5 million credit facility that has funded security and administrative costs during the bankruptcy; that loan matures Jan. 31 and, as of the Dec. 21 report, no motion to extend it had been filed. The paper also reported that the confirmation order lets the buyer walk away if it decides the project is \"not economically viable as entitled,\" in which case Oceanwide would turn to a backup buyer.",
+      body: [
+        "The Los Angeles Business Journal reported on Dec. 21 that the debtor of Oceanwide Plaza asked a bankruptcy judge to move the deadline for selling the unfinished towers at 1101 S. Flower St. to May 31, citing Dec. 17 and 18 filings in U.S. Bankruptcy Court. ElevenFlo, which summarizes the docket, says Oceanwide Plaza LLC filed a motion to extend the closing date of its sale to KPC Square, LLC to May 31, 2027, and that Judge Deborah J. Saltzman will hear it on January 14, 2027. The Business Journal reported that objections are due Dec. 31.",
+        "The Business Journal describes KPC Square as a joint venture between KPC Group and the general contractor Lendlease, and the project as a stalled $1.2 billion mixed-use development where construction stopped in 2019. It reported that a lien claim taken over by KPC's principal, combined with Lendlease's $169 million claim against the property, allowed the joint venture to bid some $400 million of credit on the towers.",
+        "To close, KPC needs a construction loan, a signed construction contract and city entitlements, according to the purchase agreement as the Business Journal describes it. The paper reported that the debtor's supporting declaration states the city will not oppose the request. A spokesperson for the joint venture said in a statement that the extension would give its team more time to work with the City of Los Angeles on approvals.",
+        "The Business Journal also reported that the request hinges on expanding the $27.5 million credit facility funding costs at the towers during the case; that loan matures Jan. 31, and no motion to extend it had been filed as of the report."
+      ],
+      tags: ["chapter 11", "bankruptcy sale", "los angeles", "mixed-use", "stalled project"],
+      parties: [
+        { name: "Oceanwide Plaza LLC", role: "Debtor" },
+        { name: "KPC Square, LLC", role: "Buyer" },
+        { name: "KPC Group", role: "Member of the buyer joint venture" },
+        { name: "Lendlease", role: "Member of the buyer joint venture" }
+      ],
+      judge: "Deborah J. Saltzman",
+      amountUsd: null,
+      timeline: [
+        { when: "December 18, 2026", label: "Oceanwide Plaza LLC moves to extend the sale closing date to May 31, 2027", current: true },
+        { when: "December 31, 2026", label: "Deadline to oppose the extension, per the Los Angeles Business Journal" },
+        { when: "January 14, 2027", label: "Hearing on the extension motion" },
+        { when: "January 22, 2027", label: "Current closing date for the sale" }
+      ]
+    },
+    {
+      id: "live-547",
+      seoTitle: "Barrington Hills Forced Annexation Barred by Illinois High Court",
+      seoDescription: "The Illinois Supreme Court upheld an injunction barring Barrington Hills from annexing a 44.52-acre Cook County parcel that includes two Husky parcels.",
+      addedDate: "2026-12-28",
+      title: "Husky Trans, Inc. v. Village of Barrington Hills: Illinois Supreme Court Rejects De Minimis Exception, Bars Forced Annexation of 44.52-Acre Parcel",
+      brief: "The Illinois Supreme Court affirmed a permanent injunction against Barrington Hills’ ordinance annexing 44.52 acres that include two Husky parcels, holding there is no de minimis exception to the statute’s “wholly bounded” requirement.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-24",
+      jurisdiction: "Supreme Court of Illinois",
+      state: "IL",
+      amount: "Injunctive relief",
+      source: "live",
+      sourceUrl: "https://www.illinoiscourts.gov/resources/f9593133-682e-484c-8fe1-b480d56c0b0d/file",
+      propertyType: "Land/Development",
+      summary: "The Supreme Court of Illinois held on December 24, 2026, that there is no de minimis exception to the “wholly bounded” requirement in the state’s forcible annexation statute. It reversed the appellate court and affirmed the trial court’s summary judgment for Husky Trans, Inc., and Husky Truck Repair, Inc. (together, Husky). It also affirmed the trial court’s permanent injunction against the Village of Barrington Hills’ ordinance annexing a 44.52-acre parcel that includes Husky’s two parcels in unincorporated Cook County.",
+      significance: "The court said that whether to recognize a de minimis exception to the forcible annexation statute was an issue of first impression for it. It held that an ordinance annexing territory that is not wholly bounded on all sides as the statute requires is null and lacks legal effect. The parties agreed that the 44.52-acre parcel did not meet the requirement.",
+      body: [
+        "Husky owns two parcels in unincorporated Cook County that were included in a 44.52-acre parcel the Village of Barrington Hills sought to annex. The larger parcel was bounded by unincorporated land at two railroad rights-of-way, one of 111 feet in the northeastern boundary and the other of 140 feet in the southern boundary. Husky offered to consent to the annexation if the village would rezone the property to allow a potential purchaser to build and operate a recreational paintball facility. Husky had a contract to sell the property for $2.5 million, contingent on the village allowing that use.",
+        "Barrington Hills enacted the annexation ordinance on February 26, 2024, with an effective date of March 8, 2024. Husky filed its complaint on February 27, 2024. On cross-motions for summary judgment, the trial court ruled for Husky, declared the ordinance “null and void” and permanently enjoined the village from enforcing it. The trial court rejected Husky’s separate argument about notice. The appellate court reversed, finding that the gaps at the railroad rights-of-way were de minimis and did not invalidate the annexation. Husky did not challenge notice in its petition to the Supreme Court.",
+        "Justice O’Brien delivered the Supreme Court’s judgment. The court said it requires strict compliance with the statute, found the statute unambiguous and said its interpretation is dictated by its plain language. The court also found the annexation contrary to the intent of the statute because it would incorporate 44.52 acres but leave another 84.48 acres as an island of unincorporated land.",
+        "Barrington Hills argued that a de minimis exception applied and excused its noncompliance, and that the doctrine of legislative acquiescence supported its reading. The court declined to recognize the exception and declined to apply that doctrine. It also found the village’s reliance on the recommendations of a task force misplaced."
+      ],
+      tags: ["annexation", "zoning", "municipal law", "cook county", "illinois supreme court"],
+      parties: [
+        { name: "Husky Trans, Inc.", role: "Plaintiff/Appellant" },
+        { name: "Husky Truck Repair, Inc.", role: "Plaintiff/Appellant" },
+        { name: "Village of Barrington Hills", role: "Defendant/Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 2023", label: "Members of the Barrington Hills board of trustees discuss the potential annexation of 129 acres of unincorporated Cook County land" },
+        { when: "February 15, 2024", label: "Husky receives notice that the village might vote on the 44.52-acre annexation" },
+        { when: "February 26, 2024", label: "Barrington Hills enacts the ordinance annexing the 44.52-acre parcel" },
+        { when: "February 27, 2024", label: "Husky files a complaint seeking an injunction and a declaration that the village could not annex the parcel" },
+        { when: "December 24, 2026", label: "Supreme Court of Illinois reverses the appellate court and affirms the trial court’s summary judgment and permanent injunction", current: true }
+      ]
     }
   ],
 
