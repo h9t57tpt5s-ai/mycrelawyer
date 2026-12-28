@@ -19414,6 +19414,19 @@ const RELAW_DATA = {
       summary: "CRE Daily, reporting CoStar's latest repeat-sale indices, says multifamily prices dropped 7.9% from January through November while everything else rose 5%. CoStar's equal-weighted index, which reflects typical smaller deals, rose 3.5% over the year. Its value-weighted index, which gives more influence to expensive properties, is down 0.4% over the year and 16.7% under its July 2022 peak. Repeat sales totaled $163.6 billion in the 12 months through November, up 14.7%. About 20% of office resales lost money, as did almost 31% of hotel resales.",
       significance: "A resale below the prior purchase price is the kind of evidence lenders, receivers and guarantors argue over in deficiency, loan-to-value and guaranty disputes. Repeat-sale indices measure only properties that have sold more than once, so they do not show the value of every building.",
       tags: ["prices", "multifamily", "office", "hotel", "repeat sales"]
+    },
+    {
+      id: "trend-049",
+      title: "Servicers Cite Immigration Enforcement as a Possible Source of Distress on at Least 53 Apartment Loans in 12 Months, Mostly in Texas and Colorado",
+      category: "lending-foreclosure",
+      date: "2026-12-24",
+      scope: "U.S. apartment loans whose servicers cited immigration enforcement, past 12 months (Atrium Data servicer records reported by The Wall Street Journal, as reported by CRE Daily)",
+      metric: "At least 53 apartment loans flagged over 12 months, mostly in Texas and Colorado; one 300-unit San Antonio complex went from above 90% occupancy to about 20% vacancy",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/immigration-enforcement-adds-to-apartment-loan-distress/",
+      summary: "CRE Daily, citing The Wall Street Journal, reported on Dec. 24, 2026 that loan servicers have linked immigration enforcement to possible distress on at least 53 apartment loans in the past 12 months. Most of the properties are in Texas and Colorado, based on servicer records gathered by Atrium Data. At one 300-unit San Antonio complex bought for roughly $30 million, with $8 million put into renovations, occupancy had topped 90%; after federal agents arrested three residents, vacancy sits near 20% and a unit that rented for $1,000 a month goes for $700. Lion Real Estate Group cut rents 20% at a 260-unit community outside Atlanta that saw several raids in 2025, and one in 10 apartments there is still vacant. Investors and lenders in Houston, Dallas, Minneapolis, Denver and Los Angeles also reported sharp occupancy drops after raids.",
+      significance: "The count is of loans on which a servicer named enforcement as a possible cause, not a finding that it caused any default. A sudden occupancy loss at an older, lower-rent property cuts the income used to test debt service coverage, which can trigger cash-management provisions, fail extension conditions and make a refinancing harder; CRE Daily, citing Newmark, says loans maturing in the third quarter reset from an average 4.04% to 5.69%. That combination tends to produce modification requests, receivership motions, foreclosure postings and guaranty claims. Owners, lenders and guarantors of older apartments in the affected metros should review coverage tests and maturity dates.",
+      tags: ["multifamily", "servicer commentary", "occupancy", "texas", "loan distress"]
     }
   ],
 
