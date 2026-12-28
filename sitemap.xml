@@ -922,7 +922,7 @@
   </url>
   <url>
     <loc>https://credocket.com/lawsuit-watch.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3521,6 +3521,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://credocket.com/chapter-11/kendall-family-properties-llc-tneb-1-26-bk-13670.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/chapter-11/925-walker-llc-ncmb-26-10991.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/chapter-11/3700-keating-spe-llc-casb-26-05490.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://credocket.com/chapter-11/20-billingsgate-llc-mab-26-30837.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
@@ -4913,6 +4928,16 @@
   <url>
     <loc>https://credocket.com/chapter-11/111-lawton-llc-mab-26-11996.html</loc>
     <lastmod>2026-08-20</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/federal-cases/lindale-plaza-llc-v-national-fire-marine-insurance-company-ned-8-26-cv-00830.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/federal-cases/kaczur-property-i-llc-v-pekin-insurance-company-ohnd-1-26-cv-03367.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -6883,6 +6908,11 @@
   <url>
     <loc>https://credocket.com/parties/mesa-underwriters-specialty-insurance-company.html</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/parties/national-fire-and-marine-insurance-company.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
