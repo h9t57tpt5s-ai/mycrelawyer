@@ -257,12 +257,13 @@
     }
 
     feedList.innerHTML = recent.map((c) => {
-      const cat = catMap[c.category];
+      // A matter may have no category (category: null).
+      const cat = catMap[c.category] || { label: "", color: "var(--text-muted)" };
       const status = statusMap[c.status];
       return `
         <div class="hero-feed-row" data-case-id="${c.id}">
           <span class="hero-feed-row-no"><span class="dot" style="background:${status.color}"></span></span>
-          <span class="hero-feed-row-title">${featuredCase && c.id === featuredCase.id ? `<span class="badge badge-live" style="margin-right:8px;">${addedToday ? "Today's Top Story" : "Top Story"}</span>` : ""}${c.title}<span>${cat.label} · ${status.label}</span></span>
+          <span class="hero-feed-row-title">${featuredCase && c.id === featuredCase.id ? `<span class="badge badge-live" style="margin-right:8px;">${addedToday ? "Today's Top Story" : "Top Story"}</span>` : ""}${c.title}<span>${[cat.label, status.label].filter(Boolean).join(" · ")}</span></span>
           <span class="hero-feed-row-date">${formatDate(c.date)}</span>
         </div>`;
     }).join("");
@@ -355,9 +356,9 @@
     return `
       <article class="card case-card reveal" data-case-id="${c.id}">
         <div class="case-card-top">
-          <span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
+          ${cat ? `<span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
             <span class="badge-dot" style="background:${cat.color}"></span>${cat.label}
-          </span>
+          </span>` : ""}
           ${isLive ? `<span class="badge badge-live">Verified Update</span>` : ""}
           <span class="status-pill" style="color:${status.color}">
             <span class="dot" style="background:${status.color}"></span>${status.label}
@@ -493,7 +494,7 @@
       const status = statusById(c.status);
       const stateName = (c.state && RELAW_DATA.states && RELAW_DATA.states[c.state]) || c.state || "";
       return [
-        c.id, c.title, cat ? cat.label : c.category, status ? status.label : c.status,
+        c.id, c.title, cat ? cat.label : (c.category || ""), status ? status.label : c.status,
         c.date || "", c.jurisdiction, stateName,
         (c.parties || []).map((p) => (p.role ? p.role + ": " : "") + p.name).join("; "),
         c.judge || "", typeof c.amountUsd === "number" ? c.amountUsd : "", c.amountUsd ? (c.amountBasis || "") : "",
@@ -768,7 +769,7 @@
     const stateName = c.state && RELAW_DATA.states ? RELAW_DATA.states[c.state] : "";
     return {
       label: `${cat ? cat.label : "these"} matters${stateName ? ` in ${stateName}` : ""}`,
-      watchlist: { name: `${cat ? cat.label : c.category}${stateName ? ` — ${stateName}` : ""}`, categories: [c.category], states: c.state ? [c.state] : [] },
+      watchlist: { name: [cat ? cat.label : c.category, stateName].filter(Boolean).join(" — ") || "All matters", categories: c.category ? [c.category] : [], states: c.state ? [c.state] : [] },
     };
   }
   // Matters with a CourtListener docket can be followed (same box as the
@@ -1029,7 +1030,7 @@
       function calculatorEndHtml() {
         const cat = c.category === "landlord-tenant" ? "lease-disputes" : c.category;
         return `
-          <p class="body-text" style="margin-top:20px;"><strong>Facing a dispute like this one?</strong> <a href="/case-valuation.html?category=${cat}#cv-form">Get a free damages range for your own facts &rarr;</a></p>`;
+          <p class="body-text" style="margin-top:20px;"><strong>Facing a dispute like this one?</strong> <a href="/case-valuation.html${cat ? `?category=${cat}` : ""}#cv-form">Get a free damages range for your own facts &rarr;</a></p>`;
       }
 
       function newsletterEndHtml() {
@@ -1090,9 +1091,9 @@
             <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
           </button>
         </div>
-        <span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
+        ${cat ? `<span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
           <span class="badge-dot" style="background:${cat.color}"></span>${cat.label}
-        </span>
+        </span>` : ""}
         <h2>${c.title}</h2>
         <a class="detail-permalink" href="/matters/${c.id}.html">Matter page and share link &#8599;</a>
         <!-- Visible byline intentionally not rendered yet — the invisible

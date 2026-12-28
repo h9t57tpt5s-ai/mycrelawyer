@@ -234,7 +234,7 @@ function pageFor(m: Market, all: Market[]) {
     <section class="mk-sec" id="litigation">
       <h2>Other commercial real estate litigation in ${esc(where)}</h2>
       <ul class="mk-matters">${mattersShown.map((c) => `
-        <li><a href="/matters/${esc(c.id)}.html">${esc(c.title)}</a><span>${esc(catLabel[c.category] || c.category)} · ${esc(c.jurisdiction || "")} · ${fmt(c.date)}</span></li>`).join("")}
+        <li><a href="/matters/${esc(c.id)}.html">${esc(c.title)}</a><span>${[esc(catLabel[c.category] || c.category || ""), esc(c.jurisdiction || ""), fmt(c.date)].filter(Boolean).join(" · ")}</span></li>`).join("")}
       </ul>
       <p class="mk-intro"><a href="/litigation.html?state=${m.state}">All ${esc(stateName)} matters on the tracker</a></p>
     </section>` : "";

@@ -28,7 +28,10 @@ const data: Data = new Function(src + "; return RELAW_DATA;")();
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 const fmtDate = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 const byDateDesc = (a: Case, b: Case) => new Date(b.date).getTime() - new Date(a.date).getTime();
-const cat = (id: string) => data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
+// A matter may have no category (category: null) when none of the tracker's
+// categories describes it; every template below leaves the label out then.
+const cat = (id: string | null | undefined) => !id ? { id: "", label: "", color: "var(--text-muted)" }
+  : data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
 const status = (id: string) => data.statuses.find((s) => s.id === id) ?? { id, label: id, color: "var(--text-muted)" };
 
 // Same markup as caseCardHtml in js/main.js, with in-view set so the card
@@ -39,9 +42,9 @@ function caseCard(c: Case): string {
   return `
       <article class="card case-card reveal in-view" data-case-id="${esc(c.id)}">
         <div class="case-card-top">
-          <span class="badge" style="background:color-mix(in srgb, ${k.color} 16%, transparent); color:${k.color}; border:1px solid color-mix(in srgb, ${k.color} 35%, transparent);">
+          ${k.label ? `<span class="badge" style="background:color-mix(in srgb, ${k.color} 16%, transparent); color:${k.color}; border:1px solid color-mix(in srgb, ${k.color} 35%, transparent);">
             <span class="badge-dot" style="background:${k.color}"></span>${esc(k.label)}
-          </span>
+          </span>` : ""}
           ${c.source === "live" ? `<span class="badge badge-live">Verified Update</span>` : ""}
           <span class="status-pill" style="color:${s.color}">
             <span class="dot" style="background:${s.color}"></span>${esc(s.label)}
@@ -209,7 +212,7 @@ async function azList(entries: { name: string; slug?: string }[], prefix: string
       <a class="this-week-item" href="/matters/${esc(c.id)}.html">
         <span class="this-week-title">${c.title}</span>
         ${c.brief ? `<span class="this-week-brief">${esc(c.brief)}</span>` : ""}
-        <span class="this-week-meta">${esc(catLabel(c.category))} · ${fmtDate(c.date)}</span>
+        <span class="this-week-meta">${[c.category ? esc(catLabel(c.category)) : "", fmtDate(c.date)].filter(Boolean).join(" · ")}</span>
       </a>`).join(""), f);
   }
   const words: Record<number, string> = { 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten", 11: "Eleven", 12: "Twelve" };
@@ -284,7 +287,7 @@ for await (const entry of Deno.readDir(".")) {
   const term = termM[1] === "null" ? name : JSON.parse(termM[1]);
   const q = term.toLowerCase();
   const matches = data.cases.filter((c) => [c.title, c.summary, (c.tags ?? []).join(" "), c.jurisdiction].join(" ").toLowerCase().includes(q)).sort(byDateDesc);
-  const cats = [...new Set(matches.map((c) => c.category))];
+  const cats = [...new Set(matches.map((c) => c.category).filter(Boolean))];
   const sts = [...new Set(matches.map((c) => c.state).filter(Boolean))];
   const dates = matches.map((c) => c.date).sort();
   const monthYear = (iso: string) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });

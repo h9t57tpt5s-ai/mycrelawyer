@@ -46,7 +46,10 @@ const plain = (s: unknown) => String(s ?? "").replace(/<[^>]+>/g, "").replace(/&
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…");
 const fmtDate = (iso?: string) => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
 const fmtMonth = (ym: string) => new Date(ym + "-01T00:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
-const cat = (id: string) => data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
+// A matter may have no category (category: null) when none of the tracker's
+// categories describes it; every template below leaves the label out then.
+const cat = (id: string | null | undefined) => !id ? { id: "", label: "", color: "var(--text-muted)" }
+  : data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
 const status = (id: string) => data.statuses.find((s) => s.id === id) ?? { id, label: id, color: "var(--text-muted)" };
 const stateName = (c: Case) => (c.state && data.states[c.state]) || c.state || "";
 const where = (c: Case) => [c.property?.city, c.state].filter(Boolean).join(", ") || stateName(c);
@@ -253,7 +256,7 @@ for (const s of stats) {
   const name = `CRE Litigation Index: ${label}`;
   const lede = `${plural(s.matters.length, "tracker matter")} with an event in ${fmtMonth(s.ym)}, ${plural(s.ch11.length, "commercial real estate Chapter 11 petition")} and ${plural(s.suits.length, "new federal commercial real estate lawsuit")}.${throughNote}`;
   const desc = clip(`${lede} Office lending actions, data center fights, the month's rulings and the largest amounts, from CREdocket's trackers.`, 300);
-  const cats = countBy(s.matters, (c) => cat(c.category).label);
+  const cats = countBy(s.matters.filter((c) => c.category), (c) => cat(c.category).label);
   const st = countBy(s.matters, stateName).slice(0, 10);
   const ch11States = countBy(s.ch11, (r) => courtState(r.court)).slice(0, 8);
   const courts = countBy([...s.ch11, ...s.suits], (r) => r.court.replace("United States Bankruptcy Court", "U.S. Bankruptcy Court").replace("United States District Court", "U.S. District Court")).slice(0, 8);

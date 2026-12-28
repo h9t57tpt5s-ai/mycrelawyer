@@ -74,7 +74,10 @@ const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&
 const plain = (s: unknown) => String(s ?? "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…");
 const fmtDate = (iso?: string) => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
-const cat = (id: string) => data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
+// A matter may have no category (category: null) when none of the tracker's
+// categories describes it; every template below leaves the label out then.
+const cat = (id: string | null | undefined) => !id ? { id: "", label: "", color: "var(--text-muted)" }
+  : data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
 const status = (id: string) => data.statuses.find((s) => s.id === id) ?? { id, label: id, color: "var(--text-muted)" };
 const url = (c: Case) => `${SITE}/matters/${c.id}.html`;
 const lastChanged = (c: Case) => {
@@ -175,7 +178,7 @@ function headFor(c: Case): string {
         dateModified: lastChanged(c),
         mainEntityOfPage: url(c),
         image: [ogImage(c)],
-        articleSection: cat(c.category).label,
+        articleSection: cat(c.category).label || undefined,
         keywords: (c.tags || []).join(", "),
         author: { "@type": "Organization", name: "CREdocket", url: SITE },
         publisher: { "@type": "Organization", name: "CREdocket", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/img/favicon.svg` } },
@@ -188,9 +191,11 @@ function headFor(c: Case): string {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Litigation Tracker", item: `${SITE}/litigation.html` },
-          { "@type": "ListItem", position: 2, name: cat(c.category).label, item: `${SITE}/litigation.html?category=${c.category}` },
-          { "@type": "ListItem", position: 3, name: clip(plain(c.title), 110), item: url(c) },
+          ...[
+            { name: "Litigation Tracker", item: `${SITE}/litigation.html` },
+            ...(c.category ? [{ name: cat(c.category).label, item: `${SITE}/litigation.html?category=${c.category}` }] : []),
+            { name: clip(plain(c.title), 110), item: url(c) },
+          ].map((e, i) => ({ "@type": "ListItem", position: i + 1, ...e })),
         ],
       },
     ],
@@ -284,7 +289,7 @@ function mainFor(c: Case): string {
   ].filter(Boolean).join("");
   const hasMore = (c.body && c.body.length) || (c.timeline && c.timeline.length);
   const shared = sharedParties(c);
-  const sameCat = related(c, (x) => x.category === c.category, 5);
+  const sameCat = c.category ? related(c, (x) => x.category === c.category, 5) : [];
   const sameState = c.state ? related(c, (x) => x.state === c.state && !sameCat.includes(x), 5) : [];
   const recent = data.cases.filter((x) => x.id !== c.id)
     .sort((a, b) => ((b.addedDate || b.date) > (a.addedDate || a.date) ? 1 : -1)).slice(0, 5);
@@ -294,11 +299,11 @@ function mainFor(c: Case): string {
   // Three related matters with their one-line briefs now follow the
   // write-up directly: same parties first, then same practice area in the
   // same state, then same practice area.
-  const sameCatState = c.state ? related(c, (x) => x.category === c.category && x.state === c.state, 3) : [];
+  const sameCatState = c.state && c.category ? related(c, (x) => x.category === c.category && x.state === c.state, 3) : [];
   const readNext = [...new Map([...shared.flatMap((p) => p.others), ...sameCatState, ...sameCat]
     .map((x) => [x.id, x] as [string, Case])).values()].slice(0, 3);
   const tl = (c.timeline || []) as { when: string; label: string; current?: boolean }[];
-  const watch = { name: `${k.label}${stateName ? ` — ${stateName}` : ""}`, categories: [c.category], states: c.state ? [c.state] : [] };
+  const watch = { name: [k.label, stateName].filter(Boolean).join(" — ") || "All matters", categories: c.category ? [c.category] : [], states: c.state ? [c.state] : [] };
   const share = encodeURIComponent(url(c));
   // Matters with a CourtListener docket can be followed: the daily docket
   // job emails followers each new ruling or closing.
@@ -312,10 +317,10 @@ function mainFor(c: Case): string {
 
 <header class="page-header matter-header">
   <div class="container" style="max-width:860px;">
-    <nav class="matter-crumbs" aria-label="Breadcrumb"><a href="/litigation.html">Litigation Tracker</a><span aria-hidden="true">/</span><a href="/litigation.html?category=${esc(c.category)}">${esc(k.label)}</a></nav>
+    <nav class="matter-crumbs" aria-label="Breadcrumb"><a href="/litigation.html">Litigation Tracker</a>${k.label ? `<span aria-hidden="true">/</span><a href="/litigation.html?category=${esc(c.category)}">${esc(k.label)}</a>` : ""}</nav>
     <h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">${c.title}</h1>
     <div class="matter-badges">
-      <span class="badge" style="background:color-mix(in srgb, ${k.color} 16%, transparent); color:${k.color}; border:1px solid color-mix(in srgb, ${k.color} 35%, transparent);"><span class="badge-dot" style="background:${k.color}"></span>${esc(k.label)}</span>
+      ${k.label ? `<span class="badge" style="background:color-mix(in srgb, ${k.color} 16%, transparent); color:${k.color}; border:1px solid color-mix(in srgb, ${k.color} 35%, transparent);"><span class="badge-dot" style="background:${k.color}"></span>${esc(k.label)}</span>` : ""}
       <span class="status-pill" style="color:${s.color}"><span class="dot" style="background:${s.color}"></span>${esc(s.label)}</span>
       ${follow ? `<a href="#follow-case" class="btn btn-ghost btn-sm">Follow this case</a>` : ""}
     </div>
@@ -344,7 +349,7 @@ function mainFor(c: Case): string {
       ${readNext.map((x) => `<a class="read-next-item" href="/matters/${esc(x.id)}.html">
         <span class="read-next-title">${esc(plain(x.title))}</span>
         ${x.brief ? `<span class="read-next-brief">${esc(x.brief)}</span>` : ""}
-        <span class="read-next-meta">${esc(cat(x.category).label)} · ${esc(fmtDate(x.date))}</span>
+        <span class="read-next-meta">${[cat(x.category).label, fmtDate(x.date)].filter(Boolean).map(esc).join(" · ")}</span>
       </a>`).join("")}
     </div>` : ""}
 
@@ -398,7 +403,7 @@ function mainFor(c: Case): string {
         </form>
         <p class="gate-form-status" data-newsletter-status role="status"></p>`}
       <details class="matter-more-options alert-box" data-alert-box data-watchlist="${esc(JSON.stringify(watch))}">
-        <summary>Get an email when new ${esc(k.label.toLowerCase())} matters${stateName ? ` in ${esc(stateName)}` : ""} are filed</summary>
+        <summary>Get an email when new ${k.label ? esc(k.label.toLowerCase()) + " " : ""}matters${stateName ? ` in ${esc(stateName)}` : ""} are filed</summary>
         <form class="gate-form" data-alert-form novalidate>
           <label class="sr-only" for="matter-alert-email">Email address</label>
           <input type="email" id="matter-alert-email" autocomplete="email" placeholder="you@company.com" />
@@ -406,7 +411,7 @@ function mainFor(c: Case): string {
         </form>
         <p class="gate-form-status" data-alert-status role="status"></p>
       </details>
-      <p class="matter-cta-foot">Facing a dispute like this one? <a href="/case-valuation.html?category=${esc(c.category === "landlord-tenant" ? "lease-disputes" : c.category)}#cv-form">Estimate its value with the free Case Value Calculator</a>${VALUE_PAGE[c.category] ? ` or read <a href="/${VALUE_PAGE[c.category][0]}.html">what a ${esc(VALUE_PAGE[c.category][1])} is worth</a>` : ""}.</p>
+      <p class="matter-cta-foot">Facing a dispute like this one? <a href="/case-valuation.html${c.category ? `?category=${esc(c.category === "landlord-tenant" ? "lease-disputes" : c.category)}` : ""}#cv-form">Estimate its value with the free Case Value Calculator</a>${VALUE_PAGE[c.category] ? ` or read <a href="/${VALUE_PAGE[c.category][0]}.html">what a ${esc(VALUE_PAGE[c.category][1])} is worth</a>` : ""}.</p>
     </div>
 
     <!-- Related matters follow the sign-up box (2026-12-17): 96 in 100 visitors who landed on a matter page left without a second page, and these lists sat below the share row and a search form. Jeff: the sign-up box stays first, never under related cases. -->

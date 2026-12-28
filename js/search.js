@@ -138,11 +138,11 @@
       else if (f.body.toLowerCase().includes(q)) snippetField = "body";
       else if (f.tags.toLowerCase().includes(q)) snippetField = "tags";
       else snippetField = "jurisdiction";
-      const cat = catMap[c.category];
+      const cat = catMap[c.category] || { label: "", color: "var(--text-muted)" };
       results.push({
         type: "case", caseId: c.id, sortDate: c.date, score: matchesAll(norm(c.title), toks) ? 2 : 1,
         title: c.title, snippet: f[snippetField] || f.summary,
-        meta: `${cat.label} · ${c.jurisdiction}`, color: cat.color,
+        meta: [cat.label, c.jurisdiction].filter(Boolean).join(" · "), color: cat.color,
       });
     });
     return results;

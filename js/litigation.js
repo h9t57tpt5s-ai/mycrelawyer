@@ -136,7 +136,7 @@
       // (RELAW_DATA.categories), newest-first within each group.
       const categoryIndex = Object.fromEntries(RELAW_DATA.categories.map((cat, i) => [cat.id, i]));
       list.sort((a, b) => {
-        const catDiff = categoryIndex[a.category] - categoryIndex[b.category];
+        const catDiff = (categoryIndex[a.category] ?? 99) - (categoryIndex[b.category] ?? 99);
         return catDiff !== 0 ? catDiff : sortDate(b) - sortDate(a);
       });
     } else {

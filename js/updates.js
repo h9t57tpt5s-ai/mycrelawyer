@@ -30,7 +30,8 @@
   let sortMode = "added";
 
   function rowHtml(c) {
-    const cat = catMap[c.category];
+    // A matter may have no category (category: null).
+    const cat = catMap[c.category] || { label: "", color: "var(--text-muted)" };
     const status = statusMap[c.status];
     const isLive = c.source === "live";
     const stateName = c.state ? RELAW_DATA.states[c.state] : null;
@@ -58,9 +59,9 @@
           ${c.brief ? `<p class="case-brief">${c.brief}</p>` : ""}
           <p class="summary${c.brief ? " summary-sub" : ""}">${c.summary}</p>
           <div class="update-meta-row">
-            <span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
+            ${cat.label ? `<span class="badge" style="background:color-mix(in srgb, ${cat.color} 16%, transparent); color:${cat.color}; border:1px solid color-mix(in srgb, ${cat.color} 35%, transparent);">
               <span class="badge-dot" style="background:${cat.color}"></span>${cat.label}
-            </span>
+            </span>` : ""}
             <span class="status-pill" style="color:${status.color}"><span class="dot" style="background:${status.color}"></span>${status.label}</span>
             ${isLive ? `<span class="badge badge-live">Verified Update</span>` : ""}
             ${stateName ? `<span>${stateName}</span>` : ""}

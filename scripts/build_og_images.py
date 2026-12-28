@@ -115,14 +115,19 @@ def matter_card(c, cats, statuses):
     im = background()
     d = ImageDraw.Draw(im)
     brand(d)
-    color = hex_rgb(CAT_COLORS.get(c["category"], "#6c84ff"))
-    label = cats.get(c["category"], c["category"]).upper()
+    color = hex_rgb(CAT_COLORS.get(c.get("category"), "#6c84ff"))
+    # A matter may have no category (category: null): the card then shows the status alone.
+    label = (cats.get(c.get("category")) or c.get("category") or "").upper()
     y = 150
-    d.rounded_rectangle([PAD, y, PAD + 10, y + 10], radius=5, fill=color)
     mono = font("mono", 18)
-    d.text((PAD + 22, y - 6), label, font=mono, fill=color)
-    sx = PAD + 22 + d.textlength(label, font=mono) + 26
-    d.text((sx, y - 6), "·  " + statuses.get(c["status"], c["status"]).upper(), font=mono, fill=MUTED)
+    status_text = statuses.get(c["status"], c["status"]).upper()
+    if label:
+        d.rounded_rectangle([PAD, y, PAD + 10, y + 10], radius=5, fill=color)
+        d.text((PAD + 22, y - 6), label, font=mono, fill=color)
+        sx = PAD + 22 + d.textlength(label, font=mono) + 26
+        d.text((sx, y - 6), "·  " + status_text, font=mono, fill=MUTED)
+    else:
+        d.text((PAD, y - 6), status_text, font=mono, fill=MUTED)
     title = c.get("seoTitle") or c["title"]
     f, lines, size = fit_title(d, title, W - 2 * PAD)
     ty = 200

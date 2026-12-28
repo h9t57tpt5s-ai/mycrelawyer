@@ -48,7 +48,7 @@ for (let start = FIRST_AUTO_WEEK, n = 2; addDays(start, 7) <= today; start = add
 const range = (i: Issue) => `${fmt(i.start, { month: "long", day: "numeric" })} – ${fmt(i.end)}`;
 function teaser(i: Issue): string {
   const byCat: Record<string, number> = {};
-  for (const m of i.matters) byCat[m.category] = (byCat[m.category] || 0) + 1;
+  for (const m of i.matters) if (m.category) byCat[m.category] = (byCat[m.category] || 0) + 1;
   const top = Object.entries(byCat).sort((a, b) => b[1] - a[1]).slice(0, 3)
     .map(([c, k]) => `${k} ${(cats[c] || c).toLowerCase()}`).join(", ");
   const parts = [`${i.matters.length} new matter${i.matters.length === 1 ? "" : "s"}${top ? ` (${top})` : ""}`];
@@ -65,10 +65,11 @@ function page(i: Issue, prev: { file: string; label: string } | null, next: { fi
   const title = `Briefs Issue ${i.n}: Week of ${fmt(i.start)} — CREdocket`;
   const desc = `CREdocket Briefs, Issue ${i.n} (${range(i)}): ${teaser(i)} Commercial real estate lawsuits, rulings and settlements added to the tracker that week, each with a one-line brief.`;
   const groups: Record<string, Case[]> = {};
-  for (const m of i.matters) (groups[m.category] ||= []).push(m);
-  const order = D.categories.map((c: { id: string }) => c.id).filter((id: string) => groups[id]);
+  // A matter with no category (category: null) is listed last, under "Other matters".
+  for (const m of i.matters) (groups[m.category || ""] ||= []).push(m);
+  const order = D.categories.map((c: { id: string }) => c.id).filter((id: string) => groups[id]).concat(groups[""] ? [""] : []);
   const body = order.map((cid: string) => `
-    <h2 style="font-size:1.25rem; margin:36px 0 6px;">${esc(cats[cid] || cid)} <span class="text-muted" style="font-weight:400; font-size:0.95rem;">(${groups[cid].length})</span></h2>
+    <h2 style="font-size:1.25rem; margin:36px 0 6px;">${esc(cats[cid] || cid || "Other matters")} <span class="text-muted" style="font-weight:400; font-size:0.95rem;">(${groups[cid].length})</span></h2>
     ${groups[cid].map((m) => `
     <div style="padding:16px 0; border-bottom:1px solid var(--border-soft);">
       <h3 style="font-size:1.05rem; line-height:1.4; margin:0 0 6px;"><a class="case-link" href="/matters/${esc(m.id)}.html">${plain(m.title)}</a></h3>

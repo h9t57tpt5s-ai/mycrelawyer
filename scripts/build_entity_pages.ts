@@ -39,7 +39,10 @@ const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&
 const plain = (s: unknown) => String(s ?? "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…");
 const fmtDate = (iso?: string) => iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
-const cat = (id: string) => data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
+// A matter may have no category (category: null) when none of the tracker's
+// categories describes it; every template below leaves the label out then.
+const cat = (id: string | null | undefined) => !id ? { id: "", label: "", color: "var(--text-muted)" }
+  : data.categories.find((c) => c.id === id) ?? { id, label: id, color: "var(--accent)" };
 const status = (id: string) => data.statuses.find((s) => s.id === id) ?? { id, label: id, color: "var(--text-muted)" };
 const slugify = (s: string) => s.toLowerCase().replace(/&/g, " and ").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 
@@ -322,7 +325,7 @@ function sharedBlocks(g: Group) {
     const s = status(c.status), k = cat(c.category);
     return `
       <li class="card entity-matter">
-        <div class="entity-matter-meta" style="display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--text-muted); margin-bottom:8px;"><span>${esc(fmtDate(c.date))}</span><span>${esc(k.label)}</span><span style="color:${s.color}">${esc(s.label)}</span>${c.state ? `<span>${esc(c.state)}</span>` : ""}</div>
+        <div class="entity-matter-meta" style="display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--text-muted); margin-bottom:8px;"><span>${esc(fmtDate(c.date))}</span>${k.label ? `<span>${esc(k.label)}</span>` : ""}<span style="color:${s.color}">${esc(s.label)}</span>${c.state ? `<span>${esc(c.state)}</span>` : ""}</div>
         <h2 class="matter-h2"><a href="/matters/${esc(c.id)}.html">${esc(plain(c.title))}</a></h2>
         <p class="text-secondary">${esc(clip(plain(c.summary), 420))}</p>
       </li>`;
@@ -504,7 +507,7 @@ function mainFor(g: Group, plainParty = false): { title: string; desc: string; h
   if (g.tx?.length || g.cmbs?.length) return signalMain(g);
   const first = g.cases[n - 1].date, last = g.cases[0].date;
   const st = states(g);
-  const cats = [...new Set(g.cases.map((c) => cat(c.category).label.toLowerCase()))];
+  const cats = [...new Set(g.cases.map((c) => cat(c.category).label.toLowerCase()).filter(Boolean))];
   const where = g.where;
   const title = g.kind === "party" ? `${g.name}: Commercial Real Estate Litigation` : `${g.name}${where && !g.name.includes(where) ? ` (${where})` : ""}: Litigation`;
   const roles = [...g.roles.entries()].sort((a, b) => b[1] - a[1]).map(([r, k]) => `${r.toLowerCase()} in ${k}`).join(", ");
