@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-27T22:51:02+00:00",
+ "updatedAt": "2026-12-28T08:02:07+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire and PR Newswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.prnewswire.com/news-releases/abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-with-sbs-law-302975101.html",
+   "title": "ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit with SBS Law",
+   "url": "https://www.prnewswire.com/news-releases/abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-with-sbs-law-302975101.html",
+   "published": "Mon, 28 Dec 2026 07:19:00 +0000",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": null,
+   "source": "www.prnewswire.com",
+   "firstSeen": "2026-12-28"
+  },
   {
    "key": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302974655.html",
    "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
