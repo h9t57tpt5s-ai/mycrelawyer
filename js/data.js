@@ -18742,6 +18742,42 @@ const RELAW_DATA = {
         { when: "December 21, 2026", label: "Chapter 11 petition filed, one day before the property was scheduled to be auctioned", current: true },
         { when: "December 30, 2026", label: "Hearing scheduled on the company's requests to pay wages, maintain utility services and use cash collateral" }
       ]
+    },
+    {
+      id: "live-550",
+      seoTitle: "10321 Sepulveda Blvd.: Landlord Sues Raising Cane’s for $13.7M",
+      seoDescription: "Balboa Retail Partners is after $13.7 million from Raising Cane’s over a ground-lease deal at 10321 Sepulveda Boulevard, Mission Hills, The Real Deal reported.",
+      property: {"name": null, "address": "10321 Sepulveda Boulevard", "city": "Mission Hills", "state": "CA"},
+      addedDate: "2026-12-28",
+      title: "Balboa Retail Partners Sues Raising Cane’s for $13.7 Million After Chain Backs Out of Planned Restaurant at Mission Hills Shopping Center",
+      brief: "Balboa Retail Partners sued Raising Cane’s over a deal to build a restaurant at its shopping center at 10321 Sepulveda Boulevard in Mission Hills. The landlord is after $13.7 million and wants the court to force the chain to open, The Real Deal reported.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-26",
+      jurisdiction: "California (court not named in the report)",
+      state: "CA",
+      amount: "$13.7 million sought",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/la/2026/12/26/la-rent-suits/",
+      propertyType: "Retail",
+      summary: "The Real Deal reported on December 26, 2026 that Balboa Retail Partners sued Raising Cane’s over a deal for the chain to build a new restaurant at the landlord’s shopping center at 10321 Sepulveda Boulevard in Mission Hills. The outlet says the suit was filed in December; it does not give the day or name the court, so this entry is dated to the report. According to The Real Deal, the landlord is after $13.7 million and is urging the court to force Cane’s to open.",
+      significance: "According to The Real Deal, the landlord seeks both money and an order forcing the chain to open. The outlet reported the landlord’s claim that Cane’s not opening leaves a piece of land empty and makes the mall harder to sell or refinance.",
+      body: [
+        "Balboa Retail Partners owns a shopping center in Mission Hills at 10321 Sepulveda Boulevard, where it made a deal with Raising Cane’s to build a new restaurant and open for business, The Real Deal reported on December 26, 2026. The outlet says Balboa filed its suit in December. The report does not give the filing day or name the court.",
+        "According to The Real Deal, the lease agreement, which was included in the suit, sets ground rent that starts at $330,000 a year and ends at $399,300. The outlet reported that Cane’s was supposed to develop the location on an empty surface lot, that the landlord says it spent $2.6 million to prepare, per the complaint, and that Cane’s told the landlord the deal was off. The landlord sent a notice of default and intent to sue, the outlet reported.",
+        "The landlord is now after $13.7 million and is urging the court to force Cane’s to open, The Real Deal reported. Neither Balboa Retail Partners nor Raising Cane’s returned the outlet’s request for comment."
+      ],
+      tags: ["ground lease", "retail", "restaurant tenant", "shopping center", "san fernando valley"],
+      parties: [
+        { name: "Balboa Retail Partners", role: "Plaintiff (landlord)" },
+        { name: "Raising Cane’s", role: "Defendant (tenant)" }
+      ],
+      judge: null,
+      amountUsd: 13700000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "December 26, 2026", label: "The Real Deal reports the suit, which it says was filed in December; the filing day and court are not reported", current: true }
+      ]
     }
   ],
 
