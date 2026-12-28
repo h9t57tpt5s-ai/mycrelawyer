@@ -18511,6 +18511,47 @@ const RELAW_DATA = {
         { when: "May 16, 2025", label: "The circuit court enters a judgment of foreclosure and sale" },
         { when: "December 24, 2026", label: "The Illinois Appellate Court, First District, affirms the confirmation of the $350,000 judicial sale", current: true }
       ]
+    },
+    {
+      id: "live-544",
+      seoTitle: "Georgetown v. IAC: Verdict Over $35 Million Payment Stands",
+      seoDescription: "A judge refused to set aside a jury verdict that Georgetown is entitled to 50% of a $35 million payment IAC received in a development rights case.",
+      addedDate: "2026-12-28",
+      title: "Georgetown Co., LLC v. IAC/Interactive Corp.: Court Upholds Jury Verdict Over 50% of a $35 Million Payment in Development Rights Dispute",
+      brief: "A New York County judge denied IAC's bid to overturn a unanimous jury verdict that Georgetown was entitled to 50% of a $35 million payment IAC received, in a dispute over development rights in vacant lots.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-18",
+      jurisdiction: "New York Supreme Court, New York County",
+      state: "NY",
+      amount: "50% of a $35 million payment",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52245.shtml",
+      propertyType: "Land/Development",
+      summary: "On December 18, 2026, the New York Supreme Court, New York County, denied in its entirety a motion by IAC/Interactive Corp. and two other defendants to set aside a jury verdict and enter judgment in their favor. The jury had unanimously found that the Georgetown plaintiffs were entitled to 50% of a $35 million payment IAC received from a nonparty. The case concerns rights to purchase development rights in vacant lots in New York County and a letter agreement between the parties.",
+      significance: "The letter agreement gave each side a right to participate if the other obtained a right or option to purchase or lease other property, or an interest in it, within the same square block. The court found that the jury's verdict for the plaintiffs was reached on permissible inferences and valid reasoning from the trial evidence, and it left the verdict in place.",
+      body: [
+        "The plaintiffs, referred to together as Georgetown, claimed a share of a $35 million payment that IAC received from a nonparty. Under the letter agreement, if either IAC or Georgetown obtained a right or option to purchase or lease any other property, or an interest in it, within the same square block, the other had a right to participate on an equal economic and control basis. Earlier rulings on summary judgment and appeal found questions of fact about the parties' intent and whether the agreement reached a transaction with The Related Companies.",
+        "The jury was presented with evidence that New York City adopted a zoning resolution in the West Chelsea District in 2005 that allowed parties to create a zoning lot. In 2014, the defendants agreed with The Related Companies to consent to a zoning lot merger so that Related could obtain the additional construction benefits offered under the High Line Improvement Bonus.",
+        "The defendants argued that the evidence before the jury established that the $205 million Related transaction required them to surrender all expansion rights. The court denied the motion in its entirety, stating its view that the jury's award in the plaintiffs' favor was reached by reasonable and rational persons based on permissible inferences and valid reasoning at trial."
+      ],
+      tags: ["development rights", "zoning lot merger", "letter agreement", "jury verdict", "high line improvement bonus"],
+      parties: [
+        { name: "Georgetown Company LLC", role: "Plaintiff" },
+        { name: "Georgetown 19th Street Phase I LLC", role: "Plaintiff" },
+        { name: "Georgetown 19th Street Development LLC", role: "Plaintiff" },
+        { name: "IAC/Georgetown 19th Street LLC", role: "Plaintiff" },
+        { name: "IAC/Interactive Corp.", role: "Defendant" },
+        { name: "HTRF Ventures LLC", role: "Defendant" },
+        { name: "IAC 19th Street Holdings LLC", role: "Defendant" }
+      ],
+      judge: "Robert R. Reed",
+      amountUsd: null,
+      timeline: [
+        { when: "2005", label: "New York City adopts a zoning resolution in the West Chelsea District, according to evidence presented to the jury" },
+        { when: "2014", label: "Defendants enter an agreement with The Related Companies, consenting to a zoning lot merger" },
+        { when: "December 18, 2026", label: "Court denies the defendants' motion to set aside the jury verdict and enter judgment in their favor", current: true }
+      ]
     }
   ],
 

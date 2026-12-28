@@ -2241,6 +2241,22 @@
      "https://storage.courtlistener.com/pdf/2026/12/24/cross_creek_office_center_llc_v._975_building_llc.pdf"
     ]
    }
+  },
+  "live-544": {
+   "verifiedOn": "2026-12-28",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52245.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52245.shtml"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 14,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_52245.shtml"
+    ]
+   }
   }
  }
 }
