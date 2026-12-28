@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:52:10+00:00",
+ "updatedAt": "2026-12-28T20:55:41+00:00",
  "about": "Court opinions filed in the last few days that discuss commercial real estate issues, with the opinion's text (public domain) so the digest routine can write from the primary source. Leads, not publications: the routine decides what is a commercial real estate dispute between businesses or governments.",
  "leads": [
   {
@@ -733,6 +733,8 @@
   "11456171": "2026-12-25",
   "11456213": "2026-12-25",
   "11456228": "2026-12-25",
-  "11456247": "2026-12-25"
+  "11456247": "2026-12-25",
+  "11456549": "2026-12-28",
+  "11456567": "2026-12-28"
  }
 }
