@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-555.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Ada Real Estate Joint Venture, Ltd. v. Staples the Office Superstore East, Inc.: Tenth Circuit Dismisses Landlord's Roof-Repair Appeal for Lack of Jurisdiction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-554.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Rialto Capital Takes Tribune Tower and Two Other Downtown Oakland Office Buildings in Foreclosure Valuing Them at $21.5 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-553.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
