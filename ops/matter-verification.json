@@ -2407,6 +2407,40 @@
      "https://elevenflo.com/blog/lurin-real-estate-holdings"
     ]
    }
+  },
+  "live-554": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://therealdeal.com/san-francisco/2026/12/28/rialto-capital-seizes-three-oakland-office-buildings/",
+   "urls": [
+    "https://therealdeal.com/san-francisco/2026/12/28/rialto-capital-seizes-three-oakland-office-buildings/"
+   ],
+   "quotes": 6,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/san-francisco/2026/12/28/rialto-capital-seizes-three-oakland-office-buildings/",
+     "https://therealdeal.com/san-francisco/2026/01/30/rialto-sues-to-foreclose-at-distressed-oakland-offices/",
+     "https://therealdeal.com/san-francisco/2025/09/18/highbridge-equitys-oakland-offices-fall-into-default/"
+    ]
+   }
+  },
+  "live-555": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf"
+   ],
+   "quotes": 27,
+   "confirmedByChecker": 27,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf"
+    ]
+   }
   }
  }
 }

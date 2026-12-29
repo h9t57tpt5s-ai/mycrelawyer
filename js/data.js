@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-28",
+  lastUpdatedDate: "2026-12-29",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -18904,6 +18904,79 @@ const RELAW_DATA = {
         { when: "December 15, 2026", label: "Bankruptcy judge approves the sale and the liquidation plan" },
         { when: "December 16, 2026", label: "Property changes hands on a $119.2 million credit bid" },
         { when: "December 22, 2026", label: "Deed recorded in Pinellas County naming BDS IV FL Elements on Third LLC as owner", current: true }
+      ]
+    },
+    {
+      id: "live-554",
+      seoTitle: "Tribune Tower Oakland: Rialto Capital Forecloses on 3 Offices",
+      seoDescription: "Rialto Capital took Oakland's Tribune Tower and two other downtown office buildings at Dec. 22 foreclosure auctions tied to a $111 million loan.",
+      property: {"name": "Tribune Tower", "address": "409 13th Street", "city": "Oakland", "state": "CA"},
+      addedDate: "2026-12-29",
+      title: "Rialto Capital Takes Tribune Tower and Two Other Downtown Oakland Office Buildings in Foreclosure Valuing Them at $21.5 Million",
+      brief: "Lender Rialto Capital took the Tribune Tower and two other downtown Oakland office buildings at Dec. 22 foreclosure auctions that valued them at a combined $21.5 million, against a $111 million loan, The Real Deal reported.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-22",
+      jurisdiction: "Oakland, California (foreclosure auctions; receiver appointed by Alameda County Superior Court)",
+      state: "CA",
+      amount: "$111 million loan; properties valued at a combined $21.5 million in the foreclosure",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/san-francisco/2026/12/28/rialto-capital-seizes-three-oakland-office-buildings/",
+      propertyType: "Office",
+      summary: "The Real Deal, citing the Mercury News, reported that Dec. 22 foreclosure auctions transferred ownership of three downtown Oakland office buildings, including the Tribune Tower, to lender Rialto Capital. The foreclosure valued the properties at a combined $21.5 million, which the report put at nearly 81 percent below the $111 million loan tied to the portfolio. Rialto Capital originated the loan in 2022 for affiliates controlled by Highbridge Equity Partners, and an Alameda County Superior Court judge appointed a receiver in 2025.",
+      significance: "The foreclosure put three downtown Oakland office buildings in the lender's hands at a value the report puts nearly 81 percent below the $111 million loan tied to them. It followed a receivership that an Alameda County Superior Court judge ordered in 2025.",
+      body: [
+        "Three downtown Oakland office buildings, including the Tribune Tower, were taken by their lender in a foreclosure that valued them at a combined $21.5 million, The Real Deal reported, citing the Mercury News. According to the report, the Dec. 22 foreclosure auctions transferred ownership to lender Rialto Capital at a price over 75 percent below the properties' combined January 2026 assessed value and nearly 81 percent below the $111 million loan tied to the portfolio.",
+        "The properties are the Tribune Tower at 409 13th Street, the Financial Center Building at 405 14th Street and 1500 Broadway, The Real Deal reported.",
+        "The Real Deal reported that Rialto Capital originated the $111 million loan in 2022 for affiliates controlled by Highbridge Equity Partners, which previously owned the buildings, and that an Alameda County Superior Court judge appointed a receiver in 2025 after the borrowers defaulted on the loan. A January 2026 report described widespread vacancies, deferred maintenance and serious health and safety problems across the portfolio, according to The Real Deal."
+      ],
+      tags: ["foreclosure", "office", "oakland", "receivership", "rialto capital"],
+      parties: [
+        { name: "Rialto Capital", role: "Lender" },
+        { name: "Highbridge Equity Partners", role: "Controlled the borrower affiliates" }
+      ],
+      judge: null,
+      amountUsd: 111000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "2022", label: "Rialto Capital originated the $111 million loan for affiliates controlled by Highbridge Equity Partners" },
+        { when: "2025", label: "An Alameda County Superior Court judge appointed a receiver after the borrowers defaulted on the loan" },
+        { when: "December 22, 2026", label: "Foreclosure auctions transferred ownership of the three buildings to Rialto Capital", current: true }
+      ]
+    },
+    {
+      id: "live-555",
+      seoTitle: "Staples Lease Dispute: 10th Circuit Dismisses Roof Repair Appeal",
+      seoDescription: "The Tenth Circuit dismissed Ada Real Estate Joint Venture's appeal against Staples over who pays for roof repairs, citing a lack of jurisdiction.",
+      addedDate: "2026-12-29",
+      title: "Ada Real Estate Joint Venture, Ltd. v. Staples the Office Superstore East, Inc.: Tenth Circuit Dismisses Landlord's Roof-Repair Appeal for Lack of Jurisdiction",
+      brief: "The Tenth Circuit dismissed a landlord's appeal against Staples over who pays for roof repairs after a hailstorm, holding that a related Staples counterclaim remains unresolved and is not separable from the landlord's claim.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-28",
+      jurisdiction: "U.S. Court of Appeals, Tenth Circuit",
+      state: "OK",
+      amount: "Responsibility for roof repair costs under a lease",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf",
+      summary: "The Tenth Circuit dismissed Ada Real Estate Joint Venture, Ltd.'s appeal of a partial summary judgment for its tenant, Staples, in a lease dispute over who must fund roof repairs after a hailstorm. The panel held that it lacked appellate jurisdiction because a Staples counterclaim on the same legal issue had been dismissed without prejudice and so remained unresolved. The dismissal is not a ruling on who must pay for the roof.",
+      significance: "The decision ends this appeal on jurisdictional grounds, without appellate review of the summary judgment Staples won on Ada's breach-of-contract claim. The obstacle was Staples' counterclaim for a declaratory judgment, which the panel found was not separable from Ada's claim even though the district court had certified that claim for appeal. The order and judgment states that it is not binding precedent, except under the doctrines of law of the case, res judicata and collateral estoppel.",
+      body: [
+        "Ada Real Estate Joint Venture, Ltd. leases a building to Staples. After a hailstorm damaged the roof, Staples declined to pursue an insurance claim and asked Ada to replace the roof, according to the Tenth Circuit's opinion. Ada sued in state court, asserting four claims, including breach of contract based on Staples' failure to file an insurance claim for the roof damage or otherwise pay for the repairs. Staples asserted four counterclaims, one of them seeking a declaratory judgment that the lease obligated Ada to restore the roof at its sole expense.",
+        "After Staples removed the case to federal court, the district court granted Staples summary judgment on Ada's breach-of-contract claim. Staples then voluntarily dismissed its counterclaims without prejudice. Ada appealed after a failed motion for reconsideration. The Tenth Circuit questioned its jurisdiction and paused the appeal, then lifted the pause once Ada obtained a partial-final-judgment certification from the district court. After oral argument, it ordered supplemental briefing on jurisdiction.",
+        "On December 28, 2026, the panel dismissed the appeal for lack of appellate jurisdiction. It reasoned that Ada's claim and Staples' declaratory-judgment counterclaim both ask who must pay for the roof, so the two are not separable, and that the district court erred in concluding that its adjudication of Ada's claim was final for purposes of the certification. Ada argued that the summary-judgment ruling had functionally resolved the counterclaim. The panel said the district court's ruling apparently held that Ada is obligated to pay for the roof repairs, but it rejected Ada's argument because the district court never issued the declaratory judgment.",
+        "Ada also argued that if Staples never refiles the counterclaim, it would forever remain unresolved and preclude appellate jurisdiction, and that a dismissal would be inefficient. The panel answered that the order dismissing the counterclaims can be reopened, through a procedure available to a party trying to reopen a claim brought against it, and that dismissal serves the purposes of the certification rule."
+      ],
+      tags: ["commercial lease", "roof repairs", "property insurance", "appellate jurisdiction", "staples"],
+      parties: [
+        { name: "Ada Real Estate Joint Venture, Ltd.", role: "Plaintiff-Appellant (Landlord)" },
+        { name: "Staples the Office Superstore East, Inc.", role: "Defendant-Appellee" },
+        { name: "Staples Inc.", role: "Defendant-Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 28, 2026", label: "Tenth Circuit dismisses Ada's appeal for lack of appellate jurisdiction", current: true }
       ]
     }
   ],
