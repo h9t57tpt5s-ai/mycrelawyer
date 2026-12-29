@@ -130,8 +130,8 @@ antitrust). Skip residential tenant-rights, habitability, eviction or rent-overc
 disputes; homeowner and consumer matters; residential landlords' rent-control or
 eviction-moratorium claims; 1-4 unit residential lending; and anything not about real
 estate. If a candidate is borderline, leave it out.
-## Accuracy rules from the November 16, 2026 audit (Jeff; read before writing)
-An audit of 48 published write-ups sourced to The Real Deal found errors in nearly every one: owners and plaintiffs wrongly named, articles' publication dates used as filing dates, background the source does not contain, and almost no credit to the outlet. Every new entry must meet these rules; scripts/check_case_fields.py (Step 6) refuses the mechanical ones.
+## Accuracy rules (Jeff, November 16, 2026; read before writing)
+These rules guard against four errors: owners and plaintiffs wrongly named, an article's publication date used as a filing date, background the source does not contain, and no credit to the outlet. Every new entry must meet these rules; scripts/check_case_fields.py (Step 6) refuses the mechanical ones.
 - Only what your sources say, and no longer than they support. No background, history, motives, market color or "context" that is not in a source you opened. There is no word or paragraph target: a short source makes a short entry (two short paragraphs is fine), and the body never runs past 4 paragraphs. Never pad or exaggerate any description, summary, title or significance (Jeff, 2026-11-16: "under no circumstances should descriptions be padded or exaggerated").
 - Credit the reporting in the text. When a fact comes from an article and not a court record, say so ("The Real Deal reported", "according to Crain's Chicago Business"). If the article credits another outlet, name that one too. Never credit an outlet you did not read.
 - Check the article for a "Correction" or "Updated" note before writing, and follow the corrected version. Two of the worst errors (wrong owners of 10 East 34th Street and 1440 Broadway) were already corrected in the source.

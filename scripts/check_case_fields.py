@@ -109,10 +109,8 @@ def check(cases):
     return problems
 
 
-# Writing rules learned from the 2026-11-16 audit of 48 write-ups sourced to
-# The Real Deal (Jeff asked after one of its reporters signed up): most
-# carried at least one error, padded the source with detail it does not
-# contain, and almost none credited the outlet. Checked mechanically on
+# Writing rules (Jeff, 2026-11-16): no padding the source with detail it
+# does not contain, and credit the outlet. Checked mechanically on
 # matters added from STYLE_FROM on (older ones were reviewed by hand).
 STYLE_FROM = "2026-11-17"
 LOADED = re.compile(r"\b(troubled|embattled|beleaguered|struggling|notorious|walked away|undercapitali[sz]ed)\b", re.I)

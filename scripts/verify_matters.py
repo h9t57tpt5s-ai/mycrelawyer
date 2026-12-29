@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Verification gate for new tracker matters (2026-11-16).
 
-An audit of about 250 published write-ups found errors in nearly every
-one: wrong owners and parties, publication dates used as filing dates,
-figures and claims no source contains. Jeff: "These write-ups need to be
+The gate guards against wrong owners and parties, publication dates
+used as filing dates, and figures and claims no source contains. Jeff: "These write-ups need to be
 vetted." From GATE_FROM on, a matter is published only if it passes
 both checks below; scripts/add_matters.py calls check() and refuses a
 matter that fails.
