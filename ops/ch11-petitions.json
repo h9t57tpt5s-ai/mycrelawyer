@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T21:41:19+00:00",
+ "updatedAt": "2026-12-29T04:24:08+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last year, from federal court records via CourtListener; is_cre_debtor in scripts/ingest_court_filings.py decides which. Business debtors only. Builds bankruptcy-watch.html and chapter-11/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
   {
@@ -33,6 +33,28 @@
    "docketUrl": "https://www.courtlistener.com/docket/75576114/3700-keating-spe-llc/",
    "docketId": 75576114,
    "slug": "3700-keating-spe-llc-casb-26-05490",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "345 7th Avenue Realty Mezz LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "8-26-74945",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75577743/345-7th-avenue-realty-mezz-llc/",
+   "docketId": 75577743,
+   "slug": "345-7th-avenue-realty-mezz-llc-nyeb-8-26-74945",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "2201 OP I, LLC",
+   "court": "United States Bankruptcy Court, E.D. New York",
+   "courtId": "nyeb",
+   "docketNumber": "8-26-74947",
+   "dateFiled": "2026-12-28",
+   "docketUrl": "https://www.courtlistener.com/docket/75578259/2201-op-i-llc/",
+   "docketId": 75578259,
+   "slug": "2201-op-i-llc-nyeb-8-26-74947",
    "type": "Chapter 11 petition"
   },
   {
