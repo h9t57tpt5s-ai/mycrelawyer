@@ -1759,7 +1759,7 @@ h3, .h3 {
 .docket-activity-flag { display: inline-block; font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; padding: 1px 7px; margin-right: 7px; border-radius: var(--radius-full); border: 1px solid var(--status-ruling); color: var(--status-ruling); vertical-align: 1px; }
 @media (max-width: 480px) { .docket-activity-list li { grid-template-columns: 1fr; gap: 2px; } }
 
-/* Corrections log (corrections.html, scripts/render_corrections.py) */
+/* Corrections log styles (the page was taken down 2026-12-28; .detail-correction is still used for notes on a matter) */
 .corr-summary { font-size: 13.5px; margin-bottom: 20px; }
 .corr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .corr-entry { padding: 22px 0; border-top: 1px solid var(--border-soft); }

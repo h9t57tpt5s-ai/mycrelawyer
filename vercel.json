@@ -419,6 +419,16 @@
       "source": "/matters/live-014.html",
       "destination": "/litigation.html",
       "permanent": true
+    },
+    {
+      "source": "/corrections.html",
+      "destination": "/methodology.html",
+      "permanent": false
+    },
+    {
+      "source": "/corrections",
+      "destination": "/methodology.html",
+      "permanent": false
     }
   ]
 }

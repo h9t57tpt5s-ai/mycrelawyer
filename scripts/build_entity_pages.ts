@@ -347,7 +347,7 @@ function sharedBlocks(g: Group) {
       </form>
       <p class="gate-form-status" data-newsletter-status role="status"></p>
     </div>`;
-  const foot = `<p class="text-muted matter-foot">CREdocket summarizes public ${g.tx?.length || g.cmbs?.length ? "court, county and SEC records" : "court records"} and reporting; see our <a href="/methodology.html#standards">sourcing standards</a> and <a href="/corrections.html">corrections log</a>. Not legal advice.</p>`;
+  const foot = `<p class="text-muted matter-foot">CREdocket summarizes public ${g.tx?.length || g.cmbs?.length ? "court, county and SEC records" : "court records"} and reporting; see our <a href="/methodology.html#standards">sourcing standards</a>. Not legal advice.</p>`;
   return { items, recList, cta, foot };
 }
 

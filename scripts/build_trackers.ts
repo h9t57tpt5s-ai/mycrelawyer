@@ -215,7 +215,7 @@ ${TABLE_CSS}
     ${chips(statuses)}
     ${chips(states.map(([k, n]) => [k, n]))}
     ${table(cs)}
-    <p class="tracker-note">Updated ${esc(fmtDate(lastUpdated))}. Counts are the matters in CREdocket's tracker, not every case filed; we add matters as they are reported or decided. See our <a href="/methodology.html#standards">sourcing standards</a> and <a href="/corrections.html">corrections log</a>.</p>
+    <p class="tracker-note">Updated ${esc(fmtDate(lastUpdated))}. Counts are the matters in CREdocket's tracker, not every case filed; we add matters as they are reported or decided. See our <a href="/methodology.html#standards">sourcing standards</a>.</p>
     ${newsletter("tracker:" + t.slug)}
     ${calcPromo(t.calc.heading, t.calc.blurb, t.calc.category)}`;
   const ld = [

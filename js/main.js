@@ -898,12 +898,12 @@
   };
 
   /* ---------- Corrections on a matter ----------
-     js/corrections.json is the public corrections log (corrections.html).
-     A corrected matter shows what changed, under its summary. */
+     js/correction-notes.json holds a note for each matter where a party,
+     figure, date or outcome was corrected. It shows under the summary. */
   let correctionsPromise = null;
   function renderCorrections(c) {
     if (!correctionsPromise) {
-      correctionsPromise = fetch("js/corrections.json", { cache: "no-cache" })
+      correctionsPromise = fetch("js/correction-notes.json", { cache: "no-cache" })
         .then((r) => (r.ok ? r.json() : null))
         .catch(() => null);
     }
@@ -914,7 +914,7 @@
       const panelEl = document.getElementById("detail-panel");
       if (!slot || !mine.length || !panelEl || panelEl.dataset.caseId !== c.id) return;
       slot.innerHTML = mine.map((e) => `
-        <p class="detail-correction"><strong>Corrected ${formatDate(e.date)}.</strong> ${escapeHtml(e.now)} <a href="corrections.html">Corrections log</a></p>`).join("");
+        <p class="detail-correction"><strong>Corrected ${formatDate(e.date)}.</strong> ${escapeHtml(e.now)}</p>`).join("");
     });
   }
 

@@ -1,0 +1,960 @@
+{
+ "note": "Correction notes shown on a matter when a party, figure, date or outcome was wrong. Written by scripts/log_correction.py; the full record is kept outside this repository.",
+ "entries": [
+  {
+   "date": "2026-12-28",
+   "caseId": "live-502",
+   "now": "Category shown as Real Estate–Related Business Disputes, a category added to the tracker on Dec. 28, 2026 | filing date shown as December 7, 2026"
+  },
+  {
+   "date": "2026-12-07",
+   "caseId": "live-410",
+   "now": "approved September 28 | first filed November 10; solicitation version November 13 | loans repaid Corebridge's prepetition loan and B.H. Capital's earlier DIP loan | deleted, not in any source | sale described as separate, of four other El Paso County properties; speculation deleted | EFS Lender, LLC, a Farallon affiliate | re-sourced to the court's orders and the first-day declaration"
+  },
+  {
+   "date": "2026-12-07",
+   "caseId": "live-376",
+   "now": "Circuit Court of Cook County, Illinois | the complaint treats the bankruptcy case against the guarantor as a default, a case that also keeps him out of the suit for now | Prager personally guaranteed the loan but is not a defendant in the foreclosure | defaults attributed to the complaint | $220M loan with $236M claimed due; borrower 'missed its July loan payment and every one since'"
+  },
+  {
+   "date": "2026-12-07",
+   "caseId": "live-366",
+   "now": "Two RG&E payments totaling $2.356M, the first curing a delinquency that led to a shutoff, the second preventing further shutoffs; motion's filing date not reported (RBJ report of Oct. 22, 2026); 'mounting interest fees'; headline title"
+  },
+  {
+   "date": "2026-12-07",
+   "caseId": "live-055",
+   "now": "TYTA's ownership and the nine-building count attributed to its manager; Fulton County records (per Urbanize Atlanta) list Eleven15 Apartments as owner and a city permit lists 20 buildings; Bisnow could not find the owner's contact information"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-002",
+   "now": "July 20, 2026 | affirmed the Appellate Division's reversal of the orders authorizing the takings and remanded for the trial court to determine relief, since the swap had already occurred | deleted as uncredited; the court itself distinguished Kelo, Midkiff and Berman"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-370",
+   "now": "the motion and ruling cover tax year 2026 | deleted; the opinion gives only the $1,653,960,000 judgment figure | deleted; not in the opinion and not verified elsewhere | US Bank appeared as amicus curiae with the court's permission"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-311",
+   "now": "the court found the guaranties ambiguous and internally inconsistent and construed them against the landlord, whose counsel drafted them; it cited 1995 CAM for a comparable surrender on similar facts | September 30, 2020 | order entered on or about October 15, 2024 | the court resolved the conflict by construing the ambiguity against the drafting landlord"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-010",
+   "now": "4-3 decision; Judge Garcia, joined by Judges Singas and Cannataro, dissented in part; Judge Halligan took no part | Apollo's models showed about $600 million in cash flow to equity through strict foreclosure | the majority said the decision 'in no way changes New York law'; the dissent argued it unsettles loan agreements | the court assumed without deciding that Apollo had sole discretion"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-019",
+   "now": "CFAC will perform cleanup work EPA estimates at $57,634,528 and reimburse $1.8 million in past response costs | complaint and proposed decree filed July 2, 2026; EPA announced July 6, 2026 | William W. Mercer (case reassigned Sept. 3, 2026) | United States and the State of Montana are co-plaintiffs | deleted; neither figure appears in the sources opened | the complaint describes CFAC as an owner of the facility or successor to its past owner/operator"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-041",
+   "now": "reversed the Appellate Division and remanded for the Appellate Division to decide the tenant's remaining arguments | first case was involuntarily dismissed at trial because the landlord did not prove it sent the notice of termination the lease required | the court did not decide the claim-preclusion elements; it held G. L. c. 239, § 7 authorized the second case regardless of whether the dismissal said it was without prejudice | G. L. c. 239, § 7, which provides that a summary process judgment is not a bar to a later action to recover the premises | Appellate Division of the Boston Municipal Court | February 26, 2024 was the second complaint; the first was filed in October 2023 | deleted; the opinion does not say the landlord has collected anything"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-382",
+   "now": "remanded for the circuit court to consider the tenant's other dismissal arguments (conditions precedent, conclusory pleading) | holds claims for past-due rent are assignable; the validity of this assignment and the pleading challenges were left for remand | deleted; the court departed from an 1872 Supreme Court decision and a 2018 First District statement it called dictum | assigned to two individuals, one of them the LLC's managing member"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-395",
+   "now": "The receivable and accrued interest total about $1.094 million, fully reserved, as of September 30, 2026 | NHC's pending arbitration claims KLMC caused delays and cost increases and seeks to void or reform the agreement"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-259",
+   "now": "The company says the class action is without merit and not expected to be material; the derivative suit is also disputed and has been stayed | May 8, 2026 derivative filing is the latest event"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-283",
+   "now": "$1,346,579.31 plus interest ($155,267.15 on summary judgment, $1,064,674.64 in rent and charges and $126,637.52 in broker fees at final judgment)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-386",
+   "now": "a 20-acre parcel | Removed; neither opinion states these amounts | Tenant license applications were pending from 2019 until licenses issued in May and June 2021 | The alleged retaliation, by the mayor against the managing member's design firm, followed Rubicon's own 2021 state-court suit over this project"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-005",
+   "now": "Docket entry 21 is the SEC's unopposed motion to approve a consent judgment as to the REIT; no order granting it appears on the docket as of Nov. 3, 2026 | about $54 million was diverted to The Seminar Solution; the founders allegedly misappropriated millions for personal expenses, nearly $5 million combined"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-237",
+   "now": "Whitestone Uptown Tower, LLC (a Pillarstone subsidiary) is the appellant; Whitestone REIT Operating Partnership, L.P. is the appellee | About $33.4 million remaining in the Pillarstone OP estate was distributed to Whitestone OP under a bankruptcy-court-approved settlement in the jointly administered cases; Uptown Tower was not a party | Whitestone Uptown Tower, LLC filed its own Chapter 11 case on December 1, 2023; the March 4, 2024 filings were the other Pillarstone entities | the bankruptcy court's ruling that Whitestone OP was statutorily subrogated to the lender's secured claim for its $13.6 million mistaken payment"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-356",
+   "now": "Lien amount not disclosed in the source; figure removed | The court entered a net judgment of $74,627,657 for PCL (PCL awarded $74,772,551, Monarch $144,894); Monarch has appealed | Stayed Oct. 18, 2021 on a joint motion by PCL and most subcontractor defendants pending the outcome of the First Denver Lawsuit"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-345",
+   "now": "The Court of Appeals reinstated the plaintiff's claim for breach of the Pledge Agreement against the Apollo lenders and remitted the case | Removed; the 10-Q gives no loan amount, sale price, valuation or two-day interval | Apollo lending entities, including ACREFI Mortgage Lending, LLC, have been defendants in the Lender Action since the 2021 second amended complaint"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-371",
+   "now": "Wells Fargo Bank, National Association, as trustee for GS Mortgage Securities Trust 2019-GC40 | Removed; the 10-Q gives only combined City of New York lease shares for both Livingston Street buildings (e.g., 20% of revenue for the first nine months of 2025) | Wells Fargo, as trustee, sued over 141 Livingston Street in March 2025; the case was settled by a loan modification effective Dec. 30, 2025, with the lender agreeing to dismiss with prejudice"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-354",
+   "now": "Mid-America Apartments, L.P., the entity named in the consent judgment"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-130",
+   "now": "The SJC reviewed a single Superior Court judgment on direct appellate review; there was no Appeals Court ruling in this case | Superior Court judgment dismissing the town's petition entered May 12, 2025, after cross motions for summary judgment"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-080",
+   "now": "The Fifth Circuit affirmed in part, vacated the order lifting the stay as to the domestic insurers, and remanded for the district court to decide whether to stay that litigation pending arbitration | two foreign insurers (the opinion does not say both are Lloyd's underwriters)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-124",
+   "now": "2026-07-07, the date Judge Mendez signed the consent decree and the order approving it | The consent decree states the settling defendants do not admit any liability; the complaint was filed together with the proposed decree"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-179",
+   "now": "The opinion gives no date for the default judgment and describes the suit against MHM as filed after the December 2019 payment | The payment was made in December 2019, about a year after the sale closed on December 31, 2018 | The opinion is unpublished and not binding precedent"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-396",
+   "now": "$1,237,191.92 judgment, entered on the jury's damages award plus costs | The expectations were grounded in the lease and addendum: the limited term and the renewal and termination provisions"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-385",
+   "now": "$3.85 million is the loan amount; the judgment amount is subject to a pending motion to reassess damages after the bank conceded its figures were incorrect | The complaint adequately averred a default under Rule 2952(a)(6); the bank conceded the amount it claimed was miscalculated"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-380",
+   "now": "The warrant application cited complaints about 84 of the complex's 100 units | The court noted factual errors, including a false statement that entry was refused; the police-call and explosion statements are AB Realty's allegations | Suit filed March 11, 2019; the complex reopened in spring 2021 | No per se taking because AB Realty still owns the property; no regulatory taking because none was argued under Penn Central"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-298",
+   "now": "On appeal Zecorra argued the tribunal should have deducted its full renovation costs (about $797,783) and given more weight to the $200,000 sale price; the court rejected both. | The property was listed at $525,000 in June 2021."
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-362",
+   "now": "The Fifth Circuit affirmed summary judgment for the insurer, Third Coast, against the apartment owner, NFI. | About $1 million, the amount NFI demanded in its pre-suit notice"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-355",
+   "now": "The prior owners applied in 2020 and obtained the variance relief in 2021. | The 2021 approval was for a first-floor marketplace and a second-floor hotel."
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-299",
+   "now": "The amendments raised the inner wetland buffer from 50 to 150 feet and the buffer between buildings and wetlands from 100 to 150 feet; only the first was tripled."
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-323",
+   "now": "The court said reasonable time was a fact question; the waiver rested on Crocker Park's conditional offer being a counteroffer, and it applies only to the E&C offer, not future offers | The July 30 decision had already held the right waived; reconsideration narrowed that ruling, keeping Crocker Park's right for future offers | The opinion states E&C's offer and later purchase price of $2.6 million"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-319",
+   "now": "The judgment reversed was $1,004,426.20, a seven-figure claim"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-317",
+   "now": "Introduced April 22, 2020; passed May 13, 2020; signed May 26, 2020 | Supreme Court denied the motions to dismiss filed by the guarantor and the City | The decision was 4-1; Justice David Friedman dissented"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-316",
+   "now": "The opinion says the council repealed the ban before its December 3, 2025 effective date and gives no repeal date | The council passed the extension on June 15, 2026 | The court held the case was not moot; it denied the writ because Bristolville had no vested right and the moratorium leaves no clear legal duty"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-314",
+   "now": "The arbitrator awarded the Tucker defendants approximately $2.2 million in attorneys' fees and costs | The notice of breach was sent March 19, 2018; The Waffle rejected the Schier as final on April 6, 2018 | Justice Feuer wrote the appellate opinion; Mark H. Epstein was the trial judge | The court held the fee objection was a claim of legal error that is not subject to judicial review"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-302",
+   "now": "The landlord's partial summary-judgment motion sought a declaration that $65,827.50 in rent was owed; the motion was granted, but the opinion says the determination of damages owed to the landlord remains pending | The response was filed one day late: due Thursday, April 17, 2025, filed Friday, April 18"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-363",
+   "now": "Vintro and its owner agreed to pay $627,375, secured by a consent judgment; the court said Sinmier apparently has not fully recovered that amount"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-364",
+   "now": "The Bartow County Commissioner approved the permit on September 4, 2024, after the Planning Commission recommended approval | Rice Commercial Investments, Inc. — Respondent-Appellee (permit holder); it was named in the appeal and moved to dismiss it"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-350",
+   "now": "The court affirmed the judgment as to the $3.9 million punitive damages on the misrepresentation claim; that was the only issue on remand | The court held the clause lacked a specific waiver of damages for fraud or misrepresentation and addressed contract remedies rather than tort | a bonus of $8,597 for each day, up to 45 days, of early completion | Liberty Mutual Insurance Company — Appellee (represented with Commercial Painting)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-349",
+   "now": "The property was owned by Argos 316, LLC when the suit was filed and was then bought by Portage Township, a local government unit; the opinion describes neither as a developer | The buyer was Portage Township of St. Joseph County, a township | Portage Township had contracted to buy the property before the City filed, and completed the purchase shortly after | Portage Township, the lead appellant, is added; Argos 316 is listed as owner when the complaint was filed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-068",
+   "now": "Letter sent August 29, 2023 | RCA sued on October 25, 2023 | Order granting dismissal May 20, 2024; final judgment May 21, 2024 | The $7,883,000 loan was a USDA-guaranteed loan from lender North Avenue Capital, which put a hold on draws after the USDA asked about the letter | The letter went to RCA, its counsel and ten government entities; the project is 96 acres in 32 units"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-145",
+   "now": "Jane J. Boyle; Judge Fitzwater was initially assigned and removed the same day | 2026-09-15, the docket filing date (the press release went out Sept. 16) | The SEC made allegations in a settled action; the defendants did not admit them and no findings were made"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-064",
+   "now": "Urban Milwaukee: 31 stories, 353 units; ENR: 32 stories, 378 units | $13.67 million was the work performed; about $11.3 million was unpaid, and the judgment is $11,301,704.63 | C.D. Smith Construction, Inc. v. The Edison Project LLC, et al.; judgment runs against The Edison Project LLC and The Edison SPE, LLC | The judgment advances the foreclosure; a written foreclosure order is still required before a sale"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-023",
+   "now": "Morningstar Credit listed the loan at $230.1 million, as reported by Connect CRE; no source read cites Trepp | The quoted language is the complaint's own; it refers to the Loan Documents"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-135",
+   "now": "$158.7 million was the foreclosure judgment; no auction price was reported | June 2023 was the repayment deadline after two extensions | The lender, Soros Fund Management, took the building; the tenant is the separate Open Society Foundations"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-178",
+   "now": "June 25, 2026, the date of Cohen's letter to the court | The $204 million lawsuit was filed about a year earlier; the June 2026 news was a letter saying he would keep pursuing it | An appellate court ruled for Fortress in February 2025 and a lower court entered the $187 million judgment a month later | Removed; the Decoration & Design Building is a separate property in a separate foreclosure by Deutsche Bank as trustee | Removed; no source names it as a party to Cohen's damages suit"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-188",
+   "now": "Powerhouse Hillwood Holding, HW Technology Park Development and American Real Estate Partners | Judge Breslan ruled for the defendants on all four counts on Oct. 19, 2026 | the cross-examination claim was a due process claim about the March 16 meeting; the Open Meetings Act claim concerned the March 19 meeting | removed; not in the source"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-239",
+   "now": "the defendants are Cedar's former directors; Cedar and Wheeler are settling parties | claims that the directors breached duties to preferred holders through the Wheeler merger | a putative class"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-148",
+   "now": "removed; the Review-Journal names no movant | nearly 1.4 million sq ft of office space plus about 98,000 sq ft of retail; acreage not reported | the price was redacted and Logic moved to seal; no ruling on the seal request is reported | $325 million loan on which the landlord reportedly stopped payments by 2023 | removed from timeline; text notes the motion's expected September closing"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-117",
+   "now": "February 2026; Feb. 24 is the press release date and the verdict date is not reported | employees had previously cleaned liquid in the same area | Publix filed the motion in March 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-132",
+   "now": "the complaint alleges councilors sought to shield other venues from competition | a lot at Cumberland Avenue and Myrtle Street that the Press Herald says is used for parking | removed; the distances are not in the source | docket lists a 42 U.S.C. § 1983 civil-rights claim; council voted on the moratorium and buffer, with the buffer vote in April 2026 | pending; city's motion to dismiss argued Sept. 30, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-101",
+   "now": "the docket shows a motion hearing and an order on Sept. 1, 2026; no joint motion for a new trial date appears | defendants are Winrock Partners LLC and Integrated Property Services Company"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-144",
+   "now": "The Ruins, LLC Chapter 7 sale is its own case; the $22M note suit against Generations on 1st is a separate Codington County case | removed; not found in any source opened | they are defendants in the separate state-court note suit, not parties to the bankruptcy sale"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-114",
+   "now": "SCU is seeking a different chapter of federal bankruptcy for the unfinished campus; no foreclosure is reported | removed; the article reports no attachment motion | removed; the article gives no stall date"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-122",
+   "now": "December 4, 2023: trial court signs judgment; December 29, 2023: notice of appeal filed | Fact issue because expert evidence showed structural moisture damage and mold beyond the subject matter of the CBRE contract | CBRE did not show the leaks found during construction, or those reported in 2017 and 2018, were related to the damage in the 2020 report"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-400",
+   "now": "McCormick County (the only defendant named in reporting) | Court not identified in reporting | The complaint alleges procedural, evaluation and comprehensive-plan failures and lack of required public notice and opportunity to comment"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-318",
+   "now": "The suit seeks a declaration that the approval is void and an injunction barring the county from executing, recording or funding the deal until it is reconsidered at a properly noticed meeting | Both added as defendants | Removed; WPTV reports earlier resident opposition (including a June 16, 2026 planning board hearing) but not these details"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-327",
+   "now": "roughly 670 acres | Removed; WPR quotes a DNR statement welcoming the settlement and reports no such Vantage statement | Emails showed the agency first told Vantage officials an impact statement would be required (no date given)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-111",
+   "now": "Removed; no count of prior State losses is reported | The landowner's family challenged the boundary in 1998 | The family once ran the Fisherman's Wharf restaurant there; the land was later leased for the Lady Luck Casino (1992-1998) | 2022"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-049",
+   "now": "plaintiffs lacked standing only on their charitable-trust claims; the Article 97 parkland claim was rejected on the merits | The SJC transferred the case from the Appeals Court on its own initiative | Date removed; the opinion says judgment entered after a three-day bench trial without a date in the passages reviewed, and WBUR says the Superior Court ruled in 2024 | Mayor Wu said construction is on track for a planned summer 2027 opening; the Pawtucket claim is not in the sources"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-312",
+   "now": "cut the property's value by $200 million | Removed; not in the sources reviewed | The suit cites more than $30 million spent; Shadowbox's counsel told the zoning board $37 million; the $100 million figure is not in the sources"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-017",
+   "now": "Washington Shoppes has owned the site since 1998; The Indiana Lawyer describes Broadbent as owning the retail area Washington Shoppes operates | argues that, even if Washington Shoppes qualifies as an insured, coverage may be barred if it knew of contamination before acquiring the site or before the policies were issued"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-170",
+   "now": "asks the court to declare St. George was never lawfully incorporated because no court entered an order declaring its incorporation date | a preliminary-injunction hearing was set for July 28; outcome not reported | Removed; not in any source reviewed. The city said its position had not changed and the council deferred the rezoning"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-151",
+   "now": "Verdict amount not stated; removed | Removed; not in the opinion or the article"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-200",
+   "now": "Removed; the opponents' suit is reported as brought by the Missouri Coalition for the Environment and several other plaintiffs | opponents argue the board erred in denying the appeals and granting the permit and acted arbitrarily and contrary to law | Removed; not in any source reviewed | Board voted July 29, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-226",
+   "now": "2025-12-02 (complaint filed; Dec. 3 is the News 9 article date) | No court has ruled; Simon's first motion to dismiss was mooted when the plaintiffs filed a second amended complaint, and its motion to dismiss that complaint is pending | On June 2, 2026, Simon moved to dismiss the second amended complaint | Defendants are Simon Property Group, Inc., Simon Property Group, L.P. and Penn Square Mall, LLC; David Simon was dismissed in April 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-224",
+   "now": "Defendants are Reserve Apartments, Ltd., Reserve Square Apartments, Ltd. and the Cuyahoga County Fiscal Officer; News 5 describes the owner as an affiliate of K&D Group | September 28, 2026 | 975 apartments in two towers, a garage of nearly 1,000 spaces and about 220,000 square feet of commercial space | 19 open violation notices covering dozens of issues | The court entered a consent foreclosure judgment on April 14, 2026; the receivership continues and the property is listed for sale"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-058",
+   "now": "ruling: summary judgment against the principal (Oct. 30, 2024), default judgment against RC Nashville (Jan. 7, 2025), case dismissed Aug. 4, 2025 | 2023-10-28 (complaint filed) | the same price the site sold for in March 2020 (the Tennessean does not name the 2020 buyer)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-150",
+   "now": "2026-09-02 | The Court decided the case on ownership alone (fee title) and expressly did not reach the State's other arguments | G&B Redi-Mix is the trade name of intervenor Americrete Ready Mix Concrete, Inc., whose plant sits on Americrete Land Holding's adjoining land"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-196",
+   "now": "Coverage says the suit names the mall and security company Allied Universal; it does not name CBL or any owner entity | Victims of a Feb. 14, 2021 parking-lot shooting sued in 2023 alleging inadequate security; the argument attributed to their counsel was not found"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-105",
+   "now": "Fundamental Data obtained the permit in 2025; the board's February 5 order upheld it | The second appeal challenged the board's handling of a draft permit and confidentiality claims; it was moot because the final permit had been issued and appealed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-078",
+   "now": "Filed July 7, 2026 in Cherokee County Superior Court | Motion to remand filed August 31, 2026 | A resident told commissioners it reached about 65 dB in her yard; a county commissioner compared it to a commercial jet at take-off | An April 2022 county noise-ordinance amendment failed; the county adopted a moratorium on new crypto mines in October 2023"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-129",
+   "now": "Verdict returned Tuesday, August 25, 2026 | Trial began August 10, 2026 | Settlement announced in December 2025 (exact agreement date not found) | $36.3 million (an eight-figure verdict) | The 2017 denial was by Louisville Metro Council; Prospect opposed the project"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-035",
+   "now": "The Pinnacle, 7 New York Ave. NE (NoMa); 9 New York Ave LLC is the owner entity's name | A Maryland-based developer; the suit was filed in Cook County because JLL is headquartered there | Projections allegedly rose to $2.04 million (January 2022) and then $2.07 million in the model given to the lender's appraiser, implying a $51 million value | More than $20 million below JLL's projected stabilized value | About $12.4 million sought"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-207",
+   "now": "Letter order dated September 29, 2026 | The March 31 opinion found the conspiracy pleaded against RealPage and the other landlords; only the antitrust claims (and some consumer-fraud claims) against AvalonBay were dismissed | Plaintiffs are now Attorney General Jennifer Davenport and the Acting Director of the Division of Consumer Affairs, substituted under Rule 25(d)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-022",
+   "now": "2026-09-29, the date of the preliminary-injunction ruling | Judge Caproni ruled on both motions on September 29, 2026 | Injunction covers only Section 3; the court held Section 2 regulates conduct, not protected speech | It reaches only software performing a defined \"coordinating function\" (pooling data from two or more unaffiliated landlords)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-199",
+   "now": "Dismissal order entered September 25, 2026 (Law360 reported it Sept. 28) | ASVRF and Paterson Plank RD J-C, LLC brought the motion to dismiss | Former manager and Class A member of the LLC that owns The Cliffs Lofts, an existing 120-unit rental building in Jersey City"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-212",
+   "now": "Order entered September 30, 2026 | Amended complaint filed August 29, 2025 | Statement of interest filed Sept. 15, 2026; its content is not described (quote removed as unverified) | Claims survive as to building-wide energy-use reductions; the court held Regulation 28's greenhouse-gas intensity cap is not preempted and dismissed consumer-appliance claims with prejudice"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-165",
+   "now": "The judge granted the TRO on Sept. 8, 2026 and extended it on Sept. 21; the land purchase closed Sept. 9 | 2026-09-08 (TRO granted)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-369",
+   "now": "WBR seeks more than $54 million in lost property value | The ruling came earlier in October 2026; Oct. 28 is the date KJZZ reported it | Removed; KJZZ reports no other claims"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-360",
+   "now": "$46.24 million judgment for loan default and unpaid property taxes, on a $26 million loan | The request was filed on Monday, Oct. 26, 2026 | 17-acre tract | 2023 (exact date not in sources reviewed)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-205",
+   "now": "Feb. 2, 2026 is the date Bitdeer's subsidiary received notice of the complaint; the filing date is not stated | Bitdeer had signed an advance waiver allowing the firm to take on certain future matters against it"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-107",
+   "now": "transferred title by a 2014 deed, about five years before the February 2019 lease | Hembree brought the second appeal, and the Court affirmed the trial court without opinion; the order does not describe the judgment"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-133",
+   "now": "the suit concerns the Bourse only; KKR says 400 Market is not part of the lawsuit | defendants are LAK Bourse Owner, LLC and LAK Bourse Master HTC Landlord, LLC | Keystone sued for breach of contract alleging Adler failed to provide promised funding; in a March ruling a judge rejected Adler's attempt to oust Keystone | removed; not in the Inquirer article or the docket reviewed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-155",
+   "now": "the September 16 appeals were filed against the Board of Supervisors; the earlier August suit also named the township and planning commission | five data centers on five properties (no source reviewed uses that name; PhillyVoice mentions properties along Renaissance Boulevard)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-125",
+   "now": "state legislators passed SB 158 in October 2025 | alleging the law illegally singles out its project and that the city lacks a compliant housing element | removed; the Independent gives no parcel size and does not mention a fault line"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-095",
+   "now": "Indiana's tallest building until 1982 (no source reviewed ranks it third) | acting as trustee, with KeyBank as debt servicer and Morgan Stanley Mortgage Capital Holdings LLC as the loan's owner | removed; the quote is not in the IBJ or WISH-TV articles"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-096",
+   "now": "the developers withdrew the plan in mid-2022 amid opposition from nearby residents | the lawsuit was expected to be dismissed with prejudice the next day (not confirmed)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-304",
+   "now": "Englewood, New Jersey-based Antheus Capital | Two affiliates of The Straus Group, a Fort Lee, New Jersey-based private investment office"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-158",
+   "now": "the alleged gaps total about $7.33 million ($6.94 million on the commercial parcel and $390,000 on the residential parcel) | figure removed (the $11.4 million price is about 38% below the alleged $18.34 million value)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-066",
+   "now": "Sitc filed suit May 20, 2026 | 540-unit apartment project | The Aug. 25 hearing and March 29, 2027 trial date are in the New Pope Holdco III case; Sitc's case had a Sept. 3 motions hearing and a trial set for Aug. 23, 2027 | Sitc alleges the county's five-step Live Local process violates the state law barring moratoriums and burdensome regulations in hurricane-affected areas; the lack-of-public-notice claim is in the Yeshua's Love and Curco suit"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-184",
+   "now": "1.1 million square feet"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-051",
+   "now": "2.2-million-square-foot two-tower complex | CBRE appointed receiver April 14, 2023 | CSC Coliving withdrew its challenge; the court denied Universal Group's motion to intervene, and Universal has appealed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-050",
+   "now": "sued to foreclose in February 2026 (exact day not confirmed)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-100",
+   "now": "removed; in the Connect CRE roundup that Morningstar comment concerns a different property (Plaza America in Reston, Va.) | removed; not in the sources | the tower's owner (entity name not given in the sources) | suit reported April 2026; matter date is the August 25, 2026 ruling | August 25, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-036",
+   "now": "June 7, 2024 and August 12, 2024 | Judge Lisa Allen appointed the receiver July 30, 2024 | foreclosure cases over both towers resolved; towers listed for a June 17, 2026 sheriff's auction | the Plum Street suit was filed December 30, 2024, about six months after the Elm Street suit | $16.2 million on an $18.4 million loan | removed; not in the sources"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-143",
+   "now": "November 2017 | removed; the plaintiff's firm said the stairs were too narrow and steep, had no grip tape and had inadequate handrails | verdict reported March 12, 2026; the verdict date was not given | Soho WP and BE-1 Concept Holdings owned and operated the bar; the source does not identify a landlord | removed; not in the source | the second story of a building built in 1926"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-321",
+   "now": "ordered to pay $11,508,950 plus legal fees (Crain's headline: $10 million) | Alecko Lending | breach-of-contract suit alleging Conlon failed to repay an $8.3 million bridge loan; no guaranty is mentioned | a separate Alecko foreclosure suit over the property is still pending | removed; his reported comments (Nov. 2025) were that the foreclosure suit was premature and he planned to repay from a refinancing | plans dropped after lawsuits sought to block the dispensary and the tenant backed out amid neighborhood opposition; site was too close to other dispensaries under state law | 2015 for more than $13 million (Sun-Times, property records); The Real Deal reports $13.7 million in 2013"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-398",
+   "now": "filed August 31, 2026 (Monday before Bisnow's Tuesday, Sept. 1 article; Superior Court number N26C-08-455) | BVK invested nearly $1.9 billion and wrote down about €163 million for fiscal 2024, with total losses possibly reaching €853 million | BVK said the probe involves two former employees; one had left and the other's employment had been terminated"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-045",
+   "now": "Morningstar values the collateral at $1.24 billion against an unpaid balance of about $1.23 billion | Workspace obtained a two-year loan extension in July 2023 | Foreclosure suits in multiple states this month; Bisnow names only the Minnesota filing"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-175",
+   "now": "The lead plaintiffs are Menora Mivtachim insurance and pension entities; the suit was originally filed by an individual shareholder | $323 million in Q3 2025 impairments plus $1.7 billion in Q4 2025 | Dismissed with leave to amend Sept. 10, 2026; amended complaint filed Oct. 15, 2026; case pending"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-383",
+   "now": "Lineage estimates the fire will cost it more than $1 billion in all; the amount sought in the suit is not reported | A Los Palos Street Operating spokesperson called Lineage's statement \"riddled with misinformation\" and an attempt to deflect blame | Residents have filed putative class actions and individual suits against Lineage and the solar companies; the LAFD and ammonia-line claims were not in the sources and were removed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-306",
+   "now": "The Nord affiliate 514 That Way LLC sued Freddie Mac in March 2026; Freddie Mac claims rent theft in that case | Huntington Glen has filed in Delaware, New York and Texas; its last active case was dismissed in May | The Austin property, Park at Crestview, was foreclosed on in May; the CMBS claim was not in the source and was removed | Hearing May 26, 2026; Edgewater's purchase date is not reported"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-344",
+   "now": "filed October 15, 2026 (Thursday before Bisnow's Monday, Oct. 19 article) | One suit in Suffolk County Superior Court, with nine counts including fraud, civil conspiracy and tortious interference, seeking unspecified damages"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-006",
+   "now": "Silver Star's 2023 suit against founder Allen Hartman, who left in October 2022, is still ongoing | Four loans are in default (no total reported); the $259M CMBS figure was removed as unsupported | June 2, 2026 foreclosure is the latest event"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-055",
+   "now": "August 18, 2025 (the council voted Monday; Bisnow's article is dated Tuesday, Aug. 19) | A TYTA manager told Bisnow the company plans to ask the city to hold off | A TYTA manager told Bisnow the property had negative cash flow for at least five years"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-213",
+   "now": "Decision signed September 24, 2026; the hearing Namdar missed was September 23 | Namdar failed to respond to multiple letters and did not appear at the hearing; the judge signed the decision"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-374",
+   "now": "Dollar figures and tax year removed; the source says only that the assessor doubled the prior valuation | Removed: no oral argument is reported in the source | The court rejected RCDC's argument based on a two-step analysis; further reasoning not available | Source places the property in Beaver Creek; city field removed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-257",
+   "now": "The Andover suit was filed July 10, 2026 by National Land Developers LLC, not Hexa | Officials reversed a 2025 ordinance that had allowed data centers; the approval, two-ordinance and application details are not in the source | Municipal Land Use Law, the township's own application procedures, and the First Amendment (no equal-protection claim reported) | Suit filed June 5, 2026; July 6 is the removal date | Site address removed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-104",
+   "now": "The Examiner describes six seed companies in the response group; the lead-case docket lists Pioneer, Corteva Agriscience, AgReliant, Beck's and Winfield as plaintiffs | Removed: no cost figure in the sources | A preliminary injunction was entered Feb. 8, 2023 (its terms not reviewed) | Individuals removed from the text; one of the two does not appear in the lead-case docket | Removed from parties: not listed in the lead-case docket"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-339",
+   "now": "The ruling came the week before Sept. 22; the Carolina Journal dates it Thursday, Sept. 17, 2026 | Damages were reserved for further proceedings; attorney's fees were awarded | Sued in April 2026; permit issued in late October 2025 | The order as reported does not state its legal basis"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-093",
+   "now": "The order was issued June 17, 2026; July 13 is the article date | On Sept. 22, 2026 the court stayed the entire case, including claims against Tegethoff, pending the bankruptcy | The court faulted the plaintiffs for not responding to the dismissal arguments, granted leave under Rule 15, and allowed the motion to be refiled; no denial by Tegethoff is reported | The amended pleading dropped the federal securities fraud claim | Removed: the source says only that the development companies filed for Chapter 11"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-109",
+   "now": "The Nov. 3 hearing was continued to Dec. 4, 2026 | The 'not turned over rents' language is the lender's allegation in court papers; tenant complaints come from KFOR interviews | Ready Capital Mortgage Financing 2023-FL 12, LLC (no CMBS characterization) | Unit count removed | The docket marks the claim against YSA disposed on July 30, 2026 after a suggestion of bankruptcy"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-189",
+   "now": "Removed: the source does not report any fee or expense award | The source reports only that the judge found the suit violated the Kansas Public Speech Protection Act | Whether the measure would reach the November ballot was undecided and the subject of a separate suit | The city sued on August 4, 2026 | a petition for an ordinance to stop data centers from being built in the city"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-115",
+   "now": "The complaint alleges it was unknown which cameras were working; no understaffing allegation is reported | Simon's attorney raised Indiana's open-carry law; Justice Goff asked about recognizing a potential shooter | filed in 2024; amended complaint January 30, 2024"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-250",
+   "now": "about $300 million in debt (West Virginia Watch); more than $387 million owed per court documents (The Intermountain) | The Justice family's state suit named TRT Holdings and others (later Carter Bank), not WSSH | The amended state complaint alleges TRT and Carter Bank violated antitrust laws and conspired to sabotage refinancing and force a default; TRT denies it | State suit filed days after April 9; motion to stay the federal case filed April 16, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-260",
+   "now": "Complaint filed February 20, 2026; PQ's answer and counterclaim filed March 26, 2026 | more than $8 million incurred so far (including a $7.3 million interim action), plus future costs | the Port terminated the 2016 interim cost-sharing agreement on April 15, 2025 after PQ refused to reimburse costs for a several-month period (as the Port alleges)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-110",
+   "now": "Thompson Thrift filed its third-party complaint on August 14, 2019 | The opinion does not date the award; May 2022 is the date of a declaratory judgment on arbitration with four subcontractors, after which the award followed | The court reversed the dismissal of Thompson Thrift's refiled claims against Modus"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-007",
+   "now": "Via Mizner Lender 1 LLC, administrative agent for a group of lenders (the source names no Apollo tie) | removed; the source reports only the June 2024 interest stoppage and the September 2025 payoff failure"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-119",
+   "now": "The Court ruled 6-3: Justice Bland wrote for six justices, and Justice Hawkins dissented, joined by Justice Sullivan and in part by Chief Justice Blacklock. | December 28, 2023 (693 S.W.3d 679)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-121",
+   "now": "MM CCM 48M, LLC bought the mall and assumed the lease; MM CCM 48M Leasing sent the termination letter, and whether it is a proper party is a remaining fact issue. | remanded ATC's attorney's fees claim and its claims against MM CCM 48M Leasing, LLC | Trial court judgment signed June 24, 2024"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-274",
+   "now": "The landlord sent a termination notice in May; in June the tenant signed an amendment raising rent to $160,000 a month through September and eliminating the month-to-month option. The suit followed the September lease end. | The landlord agreed to waive the alleged unauthorized expansion and is seeking the company's immediate departure. | the original lease was $60,000/month; the June amendment set $160,000/month for an expanded footprint through September"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-090",
+   "now": "The opinion and order was issued Sept. 21, 2026; Oct. 21 is the BizSense publication date | Largely denied, but the demurrer was sustained on certain counts against Purcell Construction, and Purcell was later dropped from the breach of contract claim | sued Reynolds South Tower LLC and Purcell Construction Corp. | $47.5 million"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-094",
+   "now": "Three businesses and the owners of the building Feather-Craft leases (8307 Manchester, LLC) | Reason: the court found an $80 million flood mitigation project completed in 2022; plaintiffs' counsel describes a $120 million street and flood project"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-366",
+   "now": "$96.9 million in principal, plus mounting interest and fees | the first payment cured a delinquency that had already led to a power shutoff; the second prevented further shutoffs | October 2026 (Oct. 22 is the RBJ publication date; the filing date is not given)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-315",
+   "now": "The auction is on hold after the appeal was filed (no automatic stay is reported) | the parties twice agreed to extend the loan's maturity before the September 2025 foreclosure filing | removed; RBJ names The Hungerford Building LLC, its owner and unnamed affiliated entities"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-201",
+   "now": "A letter sent Sept. 25 to the town supervisor and the town | removed; the RBJ article was published before the hearing and reports no outcome | The letter disputes Wilmorite's funding claims ($9.4M disbursed, ~$6M taxes/PILOT paid) and says eminent domain is not a mechanism for borrower relief | 2026-09-08, the foreclosure filing date (Sept. 25 was a letter, not a court filing)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-173",
+   "now": "$48.5 million loan | a $401,768.99 state tax lien is alleged | removed; Lee-Way's judgment was for electrical work on parts of the Showboat complex and its garage, not the waterpark | a ruling on summary judgment was scheduled for Nov. 6, 2026; outcome not reported"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-081",
+   "now": "the suit alleges at least $37 million in personal credit card payments from company funds (KJRH); Oklahoma Watch describes the alleged diversions as hundreds of thousands of dollars | removed; no source reviewed reports a heter iska, beis din or motion to dismiss | removed; Bisnow reports Vesta-affiliated entities filed for bankruptcy and Kulick filed a case against YSA in a Texas bankruptcy court, and Oklahoma Watch refers to competing bankruptcy proceedings between Vesta and YSA"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-219",
+   "now": "The Attorney General's office sent the notice on July 29, 2026 | $10,000 per unit means at least $6.65 million (KQED); the up-to-$33 million figure is The Registry's | The suit alleges the city violated state housing laws by not processing the project under AB 2011 and denying it Builder's Remedy protections; the city says it followed state law | Mayor Betsy Nash: 'We are not rejecting the project'; the city's Oct. 1 letter says it processed the application under state law"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-186",
+   "now": "2026-09-11, the special-servicing transfer date"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-372",
+   "now": "Not listed; Belpointe's 10-Q names Belpointe PREP, LLC, BPOZ Storrs Holding, LLC, CMC Storrs SPV and the former partner as defendants | individually and derivatively as an equity holder of CMC QOF I, LLC"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-214",
+   "now": "Arias was dismissed from the suit in 2022 on an anti-SLAPP motion; the claims against the city were set for trial | The developer alleged Arias obstructed the project and sought a campaign donation; Arias denies it, and the judge dismissed him from the case in 2022 for lack of evidence"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-410",
+   "now": "Five Star Development Properties, LLC (Debtor)"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-272",
+   "now": "5300 S. 76th St. is the address of the separately owned former Boston Store property, not the mall core being sold | Square footage removed; Connect CRE describes the loan collateral as a 571,000-square-foot portion | Judge William Pocan"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-138",
+   "now": "The district court also granted Forward Cody summary judgment; the Supreme Court reversed that ruling too | Gunwerks sued Forward Cody in 2021 and added the architect and contractor in 2022"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-276",
+   "now": "CBS12 describes it as a $25 million project | CBS12 reports the director approved the plat on September 17 | The council fired the village manager 3-2 on September 1; the village attorney had resigned August 18"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-099",
+   "now": "Removed; the sources describe only 'a local turnaround company' | Adds Hightower Initiatives, which Fortress named as 601W's partner | No auction date had been set; Axios did not say whether 601W would appeal"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-231",
+   "now": "DCB Nashville, LLC, a subsidiary of DC BLOX Parent LLC | The memorandum opinion and order are dated October 6, 2026 | Closed on about 23.49 acres for about $23 million on July 16, 2026 | The court declined jurisdiction over the state-law declaratory counts (including vested rights) and dismissed them without prejudice | DCB Nashville filed an amended complaint on Oct. 27, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-097",
+   "now": "Lender not named in the source; parties list reduced to the owner, Kohan Retail Investment Group | Removed claims not in the source; ownership history limited to Taubman, Starwood (2014), Centennial (2022) and Kohan (April 2023) | Removed; the July 9 article does not name the lender"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-127",
+   "now": "Removed; the Daily News does not say when or how ACDA acquired its lots | In February 2026 the administration announced plans for an \"iconic development that would anchor downtown\" | Owned and managed by entities tied to developer Mark Pfeffer | Owned by four individuals"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-223",
+   "now": "Filed in D.C. Superior Court (2026-CAB-004696), removed by WWDC to D.D.C. on Aug. 17, 2026, transferred to the District of Maryland on Sept. 14 (No. 8:26-cv-03821) | The Baby Pantry's distributed value fell from about $930,000 in 2024 to $313,000 in 2025 | Removed; 7News reports tarps and moved inventory, not an inventory-loss figure | Removed; occupancy start date not in the source | Claims for breach of contract, breach of the implied covenant of quiet enjoyment, constructive eviction and promissory estoppel | Motions were filed in D.D.C. before the case was transferred to the District of Maryland"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-326",
+   "now": "He denied a preliminary injunction and let the vote proceed, calling it \"protected speech\" | Commercial Real Estate Development Association of Wisconsin (NAIOP Wisconsin) | Removed; the reported holdings are no imminent injury, consistent with state law, and not too vague"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-146",
+   "now": "Blue Sky Towers III LLC sued the Town of Nobleboro's Appeals Board in February 2026; the case closed in May 2026 (no detail on the underlying proposal) | Adds the Board of Appeals and Planning Board as defendants and Verizon (Cellco Partnership) as the carrier for whose benefit the suit is brought"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-236",
+   "now": "54 acres | a three-building, 519,400-square-foot campus | In July the City Council rejected a proposed waiver from the moratorium (no vote count or reasons reported) | Removed; not in the source"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-222",
+   "now": "The Proven Business Skills suit was filed September 15, 2026 (N.D. Tex. No. 3:26-cv-03130) | The SEC alleged investors were told REIT I had acquired about 11 hotels when it held one hotel until January 2024 | Removed; the SEC allegation as reported is that neither fund was profitable despite claimed distributions of up to 12% | Petition lists estimated liabilities of $1,000,001-$10 million; SEC alleged about $86M raised"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-091",
+   "now": "Filed Thursday, September 3, 2026 | 455 units per Bisnow and BusinessDen's subheadline (BusinessDen's text says 450) | A receiver; no source describes the request as emergency or ex parte | Removed; Bisnow says only that Trigild is also Republic Plaza's receiver | 3000 and 3100 Inca St. | Mack Real Estate Group named as lender; the CMTG entity is not in the sources reviewed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-187",
+   "now": "Developer Makers Line; Q Factor is not mentioned in the source | ACORE conveyed the parcels to Marwood Investment Trust by a deed signed March 9 and recorded June 1, 2026 | Removed; only the $97.3 million loan figure is in the source"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-277",
+   "now": "The dismissal and bar order was entered October 9, 2025 (ECF 36); the Oct. 8 entry is a letter | Removed; the docket shows a Sept. 8 statement and the Oct. 9 dismissal-and-bar order, but the consent and the 180-day length could not be verified | The docket lists a motion to dismiss case; the grounds could not be verified | Street address removed from text; Bondoro gives only 'a mixed-use building in Jamaica, NY'"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-102",
+   "now": "Toledo Dairy I LLC and Toledo Land Holdings LLC are owned by the dairy companies' owner; the farmer is a separate petitioner | Removed; no source reports the project is on hold | Removed; investment figure not in the sources reviewed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-073",
+   "now": "The second suit, also filed in June, challenges the annexation for lack of written consent from a cemetery owner within the tract | Joint City-County Planning Commission of Barren County | Removed; the sources say only that the city calls the application paperwork incomplete"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-039",
+   "now": "2026-05-11, the date of Judge Krupp's ruling | The legal foundation says data the city voluntarily provided shows 150 properties and 182 instances of post-appeal increases | The foundation sent its fourth request to the DOR commissioner; a DOR spokesperson did not respond | Removed; not in any source reviewed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-193",
+   "now": "MCB had not responded to a request for comment; the city said it would reserve comment for court | The enabling City Council bills (23-0444, 23-0446, 23-0448) were passed in 2023 | Mayor and City Council of Baltimore, the City Council of Baltimore City and the Board of Estimates of Baltimore City | Removed; the source describes two apartment towers with 900 or more residences, offices, shops, restaurants and public space"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-116",
+   "now": "the victim's father is the victim's father | Videos posted to social media appear to show the men being removed by security | Removed; ABC13 refers only to 'the security companies responsible for the property' and the mall's parent company without naming the entities | The suit alleges negligence in failing to enforce safety policies; the specific counts were not reported"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-401",
+   "now": "Owned by StepStone since a 2023 loan modification; CIM Group and QSuper are former owners, and the reports do not name the defendants | CIM Group and QSuper, the previous owners, did not immediately respond"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-376",
+   "now": "filed November 3, 2026 | says it will separately ask the court to appoint a receiver | Unify originated the 35 West Wacker loan; the Deerfield leasehold was taken by GreenState Credit Union | Added Liberty 35 Wacker Member LLC, which the suit names as a guarantor"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-375",
+   "now": "Wells Fargo, as trustee, won the hotel at a July 2022 foreclosure auction while Rialto Capital was special servicer; Torchlight became special servicer in September 2025 | about 167 apartments on floors 13 through 16, plus roughly 70 hotel rooms on floor 17 | on a sold-out day, starting about 9:15 a.m. on October 27"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-365",
+   "now": "Hillwood's plans for the roughly 800-acre campus are on hold, and it has not yet bought the site | November 2, 2026 is the date The Real Deal reported the ruling. The docket shows an order on the preliminary-injunction motion on October 26, 2026."
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-361",
+   "now": "Lakewood, New Jersey-based investor Chaim Bialostozky | back-to-back sales with an intermediary, with the lower first purchase, made days or hours earlier, allegedly hidden from lenders | Walker & Dunlop, acting for Freddie Mac; Fannie Mae sues in its own name | Fannie Mae's latest suit does not allege fraud; the fraud claims come from Walker & Dunlop for Freddie Mac | no appearance or response in any of the foreclosure proceedings"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-154",
+   "now": "Removed; Bren Simon is identified as Mel Simon's widow | Eli Simon succeeded his father as CEO of Simon Property Group and heads SFG Manager | said he remains focused on leading the Indianapolis-based company and delivering long-term value for shareholders | 17 defendants"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-140",
+   "now": "Helaba's default notices cited unpaid real estate taxes; the $12.2 million figure is what the receiver's separate January 2026 suit seeks from Sutton personally | Docket link removed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-134",
+   "now": "the hotel's owner, Urgo Hotels | Hotel-Condo Shared-Facility Fee Dispute; shared-facility and administrative fees | Urgo argued in court filings that the settled 2010 case barred this lawsuit"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-131",
+   "now": "its primary tenant | more than three dozen open code violations since 2024"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-229",
+   "now": "An $11 million allowance; $32 million was KSG's CMBS loan from Ocean First Bank, part of which funded the allowance | The attorney is the lawyer KSG hired to negotiate the lease, sued for allegedly leaving out a way to recover the allowance; his lawyer says the claims have no merit"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-221",
+   "now": "September 30, 2026 | the bank accelerated the loan after missed July and August 2026 payments and missed tax reserve deposits starting in April"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-210",
+   "now": "July 2026: trustee's deed recorded; Rialto took the property for $5 million | $17.5 million in unpaid debt, up from the $15.7 million loan | next to the Montgomery BART station"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-208",
+   "now": "One suit, filed Sept. 29, 2026 against The Davis Companies, which also sets out the investors' fraud allegations against Kohan | The fraud allegations are aimed at Mike Kohan; The Davis Companies is the defendant the article names | Davis used a credit bid to acquire an equity stake, which its attorney said puts it on a path to control the property"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-202",
+   "now": "Owned by Dundon Capital Partners, Thomas Dundon's firm; Pacific Elm Properties manages the building"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-357",
+   "now": "a 1.1 million-square-foot office tower | The 2016 financing was a $325 million loan plus a $75 million mezzanine loan, $400 million in total, or roughly 68% of the $591 million appraisal | the 2016 refinancing | Third Millennium Group paid $350 million for the building in 2012"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-340",
+   "now": "The petition cites $33.7 million in judgments from six creditors; the three lenders' judgments total about $30.8 million | Silver Point's $22.7 million judgment is for breach of a promissory note; Vista's and NexPoint's rest on his personal guaranties | The docket lists six petitioning creditors: Vista Bank, a division of NBH Bank; NREF Center Point, LLC; SCF II Group Holdings; Really High Places LLC; Sespe Investment Group Fund I, LP; and Red Elephant Design + Architectural Signage"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-334",
+   "now": "A March 2026 appraisal valued the complex at $66.5 million"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-309",
+   "now": "eBay's lease allowed it to stop rent payments in March, according to a 2023 Morningstar report; the year is not given | the $132.5 million purchase price in 2018"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-029",
+   "now": "August 13, 2026: developer sues; August 17: Justice Borrok temporarily blocks the auction | Buyers, contractors and subcontractors have also sued the developer in separate cases over the years"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-024",
+   "now": "Fitch downgraded the rail operator's bonds in July 2026 | U.S. Bank represented two lender groups; XYQ Cayman holds the $65M senior piece and four EB-5 funds hold the $63M junior piece | Tenants include AT&T, Starbucks, Chick-fil-A, Rosetta Bakery, Joe & The Juice and Wolf of Tacos"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-076",
+   "now": "nearly 19,000-square-foot retail property | filed March 31, 2026"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-053",
+   "now": "The $163M figure has been removed from this matter | a partnership of brothers Meyer and Joseph Chetrit, Joseph Moinian and Edward Minskoff | the Chetrit Group's failure to pay rent on its own offices in the building, more than $1 million in back rent according to the lender | Lender not named; only the borrower is listed"
+  },
+  {
+   "date": "2026-11-16",
+   "caseId": "live-037",
+   "now": "The borrower is 10East34th, LLC; Caerus Group sold the building before the 2018 loan and is not a party. The plaintiff is BNK 2018-BNK13 LLC 10 East 34th Street LLC. Filed August 14, 2026"
+  },
+  {
+   "date": "2026-10-14",
+   "caseId": "live-098",
+   "now": "The headline says $6.57M, the loan amount the write-up and its source give; about $6.2 million is owed ($5.9 million principal)."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-047",
+   "now": "The judgment is $3,954,244.04, the deficiency left on a $56.33 million loan after foreclosure sales, and the Eleventh Circuit rested on the borrower's bankruptcy filing alone."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-071",
+   "now": "The plaintiff is Wells Fargo Bank, N.A., as trustee of the CMBS trust, acting through special servicer Situs Holdings, LLC; the suit was filed March 27, 2026."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-023",
+   "now": "The borrower is BOP Republic Plaza I LLC, a Brookfield Properties affiliate."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-115",
+   "now": "The security contractor is Universal Protection Service, LLC, d/b/a Allied Universal Security Services."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-149",
+   "now": "The insurer is National Fire & Marine Insurance Company."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-163",
+   "now": "The plaintiffs were the Town of Marshfield and its select board only. The claims were unfunded-mandate, Home Rule Amendment, Zoning Act and voters' constitutional rights, and the court held the town lacked standing to assert its town meeting voters' rights."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-062",
+   "now": "Two judgments: the Justice Department's on May 19, 2026 and the nine states' consent judgment on June 26, 2026. The states' filed judgment is now linked."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-109",
+   "now": "The source link reports the May 20, 2026 receivership ruling the entry describes."
+  },
+  {
+   "date": "2026-09-24",
+   "caseId": "live-088",
+   "now": "The duplicate is removed, its timeline and property type are merged here, and the filing date is August 27, 2026."
+  },
+  {
+   "date": "2026-09-15",
+   "caseId": "live-083",
+   "now": "The countersuit was filed in the Superior Court of Massachusetts, Suffolk County (Business Litigation Session, No. 2684CV02549-BLS1). The filed complaint is now linked."
+  }
+ ]
+}

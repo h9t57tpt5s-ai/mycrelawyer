@@ -51,7 +51,7 @@ def main():
         urls.append((loc, git_date(f), priority.get(loc, default)))
 
     fixed = {}
-    for e in json.loads((ROOT / "js" / "corrections.json").read_text())["entries"]:
+    for e in json.loads((ROOT / "js" / "correction-notes.json").read_text())["entries"]:
         if e.get("caseId"):
             fixed[e["caseId"]] = max(fixed.get(e["caseId"], ""), e["date"])
     for c in sorted(load_cases(), key=lambda c: c["id"]):

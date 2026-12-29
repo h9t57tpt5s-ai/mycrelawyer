@@ -92,7 +92,9 @@ already in the repo.
   1. Monitor and alerts explained with a sample alert email and a sample
      portfolio report on the product pages.
   2. A plain data-sources and accuracy page buyers' compliance teams can read
-     (what is covered, how often, known gaps, corrections log).
+     (what is covered, how often, known gaps). The corrections log and its
+     card on coverage.html were taken down at Jeff's direction on 2026-12-28;
+     do not rebuild them or add a corrections count anywhere.
   3. Procurement terms: security and privacy summary, data retention, how to
      cancel; no prices.
   4. Monitoring reliability shown publicly (the alert log, uptime of the daily
@@ -119,7 +121,7 @@ already in the repo.
 - CLAUDE.md, anything under .github/, supabase/, case_valuation_project/data/.
 - js/auth.js, js/supabase-client.js, js/track.js, js/case-valuation*.js,
   js/lease-clause-redline.js, anything about pricing, Stripe, plans or FREE_MODE.
-- js/data.js matter content and js/corrections.json (the digest routine owns
+- js/data.js matter content and js/correction-notes.json (the digest routine owns
   published facts; corrections follow CLAUDE.md).
 - ops/ data files written by other jobs.
 - No public or self-serve API, no auto-valuation of tracker matters, nothing

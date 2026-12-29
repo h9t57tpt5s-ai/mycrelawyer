@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Mark a failed audit result as corrected (2026-12-07).
 
-A matter that failed the monthly accuracy audit is fixed, logged in
-js/corrections.json, and re-checked by an independent fact-checker that did
+A matter that failed the monthly accuracy audit is fixed, recorded with
+scripts/log_correction.py, and re-checked by an independent fact-checker that did
 not write the fix. Once that re-check passes, run this to record it; the
 health check then stops reporting the matter.
 

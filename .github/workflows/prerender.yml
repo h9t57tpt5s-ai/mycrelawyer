@@ -10,9 +10,8 @@ on:
     branches: [main]
     paths:
       - "js/data.js"
-      - "js/corrections.json"
+      - "js/correction-notes.json"
       - "scripts/prerender.ts"
-      - "scripts/render_corrections.py"
       - "scripts/build_matter_pages.ts"
       - "scripts/build_weekly_issues.ts"
       - "scripts/build_entity_pages.ts"
@@ -81,7 +80,6 @@ jobs:
       # The slim dataset pages load (write-ups and timelines split out).
       - run: deno run --allow-read --allow-write scripts/build_data_lite.ts
       - run: deno run --allow-read --allow-write --allow-net scripts/prerender.ts
-      - run: python3 scripts/render_corrections.py
       # Company, agency and property pages (2+ matters each), then one
       # indexable page per matter (which links to them), then the sitemap.
       # Share image per matter (and the site default), drawn with Ubuntu's
@@ -130,7 +128,7 @@ jobs:
           git add bankruptcy-watch.html lawsuit-watch.html state-court-watch.html state-cases cmbs-watch.html cmbs texas-foreclosures.html
           git add js/search-index.json js/radar-data.json js/radar-geo.json ops/geocode-cache.json ops/radar-seen.json email-preview.html markets markets.html distress-radar.html
           git add brief-*.html briefs.html cre-distress-index*.html
-          git add index.html litigation.html coverage.html companies.html judges.html company-*.html corrections.html sitemap.xml news-sitemap.xml js/data-lite.js js/matter-text.json
+          git add index.html litigation.html coverage.html companies.html judges.html company-*.html sitemap.xml news-sitemap.xml js/data-lite.js js/matter-text.json
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git config user.name "credocket-prerender-bot"
           git config user.email "actions@users.noreply.github.com"

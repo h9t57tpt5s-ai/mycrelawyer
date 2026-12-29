@@ -36,7 +36,7 @@ const SITE = "https://credocket.com";
 const src = await Deno.readTextFile("js/data.js");
 const data: Data = new Function(src + "; return RELAW_DATA;")();
 const corrections: { entries: { date: string; caseId: string | null }[] } =
-  JSON.parse(await Deno.readTextFile("js/corrections.json"));
+  JSON.parse(await Deno.readTextFile("js/correction-notes.json"));
 // Company, agency and property landing pages (scripts/build_entity_pages.ts,
 // which runs first).
 // Topic trackers each matter belongs to (scripts/build_trackers.ts, which runs first).
@@ -449,7 +449,7 @@ function mainFor(c: Case): string {
     <h2 class="matter-h2" style="margin-top:32px;">Recently added</h2>
     <ul class="matter-related">${relatedList(recent)}
     </ul>
-    <p class="text-muted matter-foot">CREdocket summarizes public court records and reporting; see our <a href="/methodology.html#standards">sourcing standards</a> and <a href="/corrections.html">corrections log</a>. Not legal advice. Facing something similar? <a href="/contact.html?matter=${encodeURIComponent(plain(c.title))}">Contact us</a>.</p>
+    <p class="text-muted matter-foot">CREdocket summarizes public court records and reporting; see our <a href="/methodology.html#standards">sourcing standards</a>. Not legal advice. Facing something similar? <a href="/contact.html?matter=${encodeURIComponent(plain(c.title))}">Contact us</a>.</p>
   </div>
 </section>
 

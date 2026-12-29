@@ -1,6 +1,6 @@
 /* Matter pages (matters/<id>.html, built by scripts/build_matter_pages.ts).
    These pages do not load js/data.js; this adds the parts that change
-   between builds: corrections (js/corrections.json) and the latest
+   between builds: correction notes (js/correction-notes.json) and the latest
    federal docket entries (ops/docket-activity.json), plus the copy-link
    button. Same rendering as the tracker panel in js/main.js. */
 (function () {
@@ -10,10 +10,10 @@
 
   const corr = document.getElementById("matter-corrections");
   if (corr) {
-    getJson("/js/corrections.json").then((log) => {
+    getJson("/js/correction-notes.json").then((log) => {
       const mine = ((log && log.entries) || []).filter((e) => e.caseId === corr.dataset.matterId);
       corr.innerHTML = mine.map((e) => `
-        <p class="detail-correction"><strong>Corrected ${fmt(e.date)}.</strong> ${esc(e.now)} <a href="/corrections.html">Corrections log</a></p>`).join("");
+        <p class="detail-correction"><strong>Corrected ${fmt(e.date)}.</strong> ${esc(e.now)}</p>`).join("");
     });
   }
 
