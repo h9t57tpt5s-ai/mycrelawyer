@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-29T08:16:33+00:00",
+ "updatedAt": "2026-12-29T20:46:09+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire and PR Newswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.prnewswire.com/news-releases/what-does-arbor-realty-trust-incs-29-14-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975962.html",
+   "title": "What Does Arbor Realty Trust, Inc.'s 29.14% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "url": "https://www.prnewswire.com/news-releases/what-does-arbor-realty-trust-incs-29-14-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975962.html",
+   "published": "Tue, 29 Dec 2026 19:30:00 +0000",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": null,
+   "source": "www.prnewswire.com",
+   "firstSeen": "2026-12-29"
+  },
   {
    "key": "https://www.prnewswire.com/news-releases/abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-with-sbs-law-302975101.html",
    "title": "ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit with SBS Law",
