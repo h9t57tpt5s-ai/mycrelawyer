@@ -3876,6 +3876,29 @@
         },
         "note": "No goals.json metric watches this (a draft for Jeff, same as every other G5 entry). ops/social-drafts/2026-12-28.md confirmed present and intact (72 lines, 5 posts), unmodified since imp-163 shipped it."
       }
+    },
+    {
+      "id": "imp-164",
+      "date": "2026-12-29",
+      "track": "audit",
+      "title": "Fix 5 drifted state/category guide-page counts (staleGuideCounts regression after imp-162)",
+      "why": "Step 1: ran site_audit.py --print before anything else and found staleGuideCounts (added by imp-162 on 2026-12-28 specifically to catch this) back at 5, one day after imp-162 fixed it to 0 -- ordinary drift from new/updated matters in these 16 states/categories, not a bug in the check itself. Per Step 3.1 ('If the audit shows real breakage ... fix that first') and CLAUDE.md's accuracy rule ('every count ... shown on the site must be literally true'), fixed this before judging older entries or picking goal work. Recounted each page's real figure via the same check_case_fields.load_cases()-backed audit and corrected the lede text on all 5: california-zoning-land-use.html (3 -> 2), florida-lending-foreclosure.html (9 -> 10), illinois-lending-foreclosure.html (19 -> 17), massachusetts-zoning-land-use.html (5 -> 4), new-york-lending-foreclosure.html (27 -> 26). Confirmed staleGuideCounts back to 0 and no other audit count regressed. This evidence was also used to judge imp-162 itself (see imp-162's own verdict, logged this run) -- the check performed exactly as designed.",
+      "files": [
+        "california-zoning-land-use.html",
+        "florida-lending-foreclosure.html",
+        "illinois-lending-foreclosure.html",
+        "massachusetts-zoning-land-use.html",
+        "new-york-lending-foreclosure.html"
+      ],
+      "commit": "3fa2d0126b83d11a792defdfc14bc0551759445e",
+      "metric": "ops/metrics/audit.json summary.staleGuideCounts",
+      "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/imp-156/imp-162)",
+      "baseline": {
+        "staleGuideCounts_before_fix": 5,
+        "staleGuideCounts_after_fix": 0
+      },
+      "checkAfter": "2026-12-30",
+      "status": "watching"
     }
   ]
 }
