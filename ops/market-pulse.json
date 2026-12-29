@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T21:33:56Z",
+  "generated": "2026-12-29T18:55:27Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -130,26 +130,26 @@
       "id": "fred-creacbw027sbog",
       "seriesId": "CREACBW027SBOG",
       "label": "Commercial real estate loans held by U.S. commercial banks",
-      "value": 3175.5452,
+      "value": 3176.6977,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-16",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-02",
-          "value": 3177.157,
-          "change": -1.6118,
+          "date": "2026-12-09",
+          "value": 3175.9115,
+          "change": 0.7862,
           "changeUnit": "billions of USD",
-          "changePct": -0.05
+          "changePct": 0.02
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-10",
-          "value": 3062.0447,
-          "change": 113.5005,
+          "date": "2025-12-17",
+          "value": 3059.6856,
+          "change": 117.0121,
           "changeUnit": "billions of USD",
-          "changePct": 3.71
+          "changePct": 3.82
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -159,26 +159,26 @@
       "id": "fred-cldacbw027sbog",
       "seriesId": "CLDACBW027SBOG",
       "label": "Construction and land development loans held by U.S. commercial banks",
-      "value": 466.2302,
+      "value": 466.9752,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-16",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-02",
-          "value": 466.6115,
-          "change": -0.3813,
+          "date": "2026-12-09",
+          "value": 466.278,
+          "change": 0.6972,
           "changeUnit": "billions of USD",
-          "changePct": -0.08
+          "changePct": 0.15
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-10",
-          "value": 453.757,
-          "change": 12.4732,
+          "date": "2025-12-17",
+          "value": 453.6523,
+          "change": 13.3229,
           "changeUnit": "billions of USD",
-          "changePct": 2.75
+          "changePct": 2.94
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
