@@ -1,4 +1,29 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": []
+ "leads": [
+  {
+   "found": "2026-12-29",
+   "title": "345 7th Avenue Realty Mezz LLC Chapter 11 (E.D.N.Y., filed 2026-12-28) -- Manhattan retail mezz-loan default",
+   "urls": [
+    "https://www.courtlistener.com/docket/75577743/345-7th-avenue-realty-mezz-llc/",
+    "https://www.dailydac.com/public-notice-of-ucc-article-9-sale-345-7th-avenue-realty-mezz-llc/",
+    "https://www.dailydac.com/public-notice-of-ucc-article-9-sale-345-7th-avenue-realty-owner-llc/",
+    "https://kohanretail.com/news/345-7th-avenue-new-york-ny"
+   ],
+   "why": "ops/fresh-filings.json flags this as a commercial real estate Ch. 11 petition filed 2026-12-28 in E.D.N.Y. WebSearch found a related UCC Article 9 public sale notice (DailyDAC): the secured party (BSPODF TRS Holdco LLC / 345 7th Mezz Lender LLC) was moving to sell 100% of the membership interests in 345 7th Avenue Realty Owner LLC under a mezzanine loan agreement dated Jan. 8, 2025, after a default. The property is a Manhattan retail building at 341/343/345 Seventh Avenue and 167 W. 29th Street, which Kohan Retail Investment Group's Mike Kohan confirmed acquiring (Aug. 2025 press release). This Ch. 11 filing by the Mezz entity -- the same day a related '2201 OP I, LLC' debtor also filed in the same court (docket 75578259, no coverage found) -- looks like it may be an attempt to halt that UCC foreclosure sale, but this environment cannot open the bankruptcy docket itself to confirm the petition's own stated reason or read the schedules. Needs a local-newsroom session with real docket access to verify the Ch.11 filing's actual contents against this secondary UCC-sale coverage before writing it up.",
+   "eventDate": "2026-12-28"
+  },
+  {
+   "found": "2026-12-29",
+   "title": "Chipotle Mexican Grill of Colorado LLC v. Union Station Investco, LLC (D.D.C., filed 2026-12-28)",
+   "urls": [
+    "https://www.courtlistener.com/docket/75578174/",
+    "https://www.bizjournals.com/washington/news/2025/09/15/chipotle-rent-overpayment-union-station-claims.html",
+    "https://wjla.com/news/local/union-station-washington-dc-landlord-rent-chipotle-restaurant-new-york-investco-rexmark-amtrak-property-food-chain-utilities-refund",
+    "https://commercialobserver.com/2022/10/union-station-ashkenazy-rexmark-amtrak/"
+   ],
+   "why": "ops/federal-suits.json shows a new federal suit filed 2026-12-28 naming Union Station Investco, LLC as defendant. WebSearch found reporting from September 2025 on a related-sounding dispute: Chipotle sued over a $443,400 rent payment mistakenly sent to its former Union Station (Washington, DC) landlord entities (Union Station Investco / Rexmark) instead of Amtrak, after Amtrak's 2022 eminent-domain takeover of the station's commercial leasehold and a 2022 UCC mezzanine-lender foreclosure (Rexmark) reported by Commercial Observer. It is unclear from search snippets alone whether this new Dec. 28, 2026 docket is the same 2025 dispute continuing/refiled, a new related claim, or an unrelated matter -- this environment has no access to open the actual D.D.C. docket to check the complaint. Needs a local-newsroom session with real docket/PACER access to confirm what this new filing actually alleges before any write-up.",
+   "eventDate": "2026-12-28"
+  }
+ ]
 }
