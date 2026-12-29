@@ -1,4 +1,8 @@
 {
+ "1 memorial drive, st louis, mo 63102": {
+  "lat": 38.62482,
+  "lon": -90.18773
+ },
  "1 sugar creek center blvd, sugar land, tx 77478": {
   "lat": 29.6149,
   "lon": -95.6056
@@ -39,6 +43,10 @@
  "11025,11065 and 11155 northeast 8th street, bellevue, wa 98004": {
   "lat": 47.6173,
   "lon": -122.19152
+ },
+ "1110 american parkway northeast, allentown, pa 18109": {
+  "lat": 40.63021,
+  "lon": -75.4501
  },
  "1121 w hildebrand ave, san antonio, tx 78201": {
   "lat": 29.46651,
@@ -84,6 +92,10 @@
  "13660 breton ridge st, houston, tx 77070": {
   "lat": 29.97092,
   "lon": -95.54424
+ },
+ "1420 wright avenue, alma, mi 48801": {
+  "lat": 43.39188,
+  "lon": -84.6667
  },
  "14200 shady grove road, rockville, md 20850": {
   "lat": 39.09228,
@@ -190,6 +202,10 @@
   "lat": 40.12078,
   "lon": -75.05708
  },
+ "2600 yorkmont road, charlotte, nc 28208": {
+  "lat": 35.19012,
+  "lon": -80.92325
+ },
  "2663 fairfield commons drive, beavercreek, oh 45431": {
   "lat": 39.76447,
   "lon": -84.05691
@@ -291,6 +307,10 @@
  "4747 28th street southeast, grand rapids, mi 49512": {
   "lat": 42.91261,
   "lon": -85.55058
+ },
+ "4808 lincoln highway, matteson, il 60443": {
+  "lat": 41.50622,
+  "lon": -87.73361
  },
  "4925 steffani ln, houston, tx 77041": {
   "lat": 29.84179,
@@ -397,6 +417,10 @@
   "lat": 29.67119,
   "lon": -95.28858
  },
+ "789 elmgrove rd, rochester, ny 11222": {
+  "lat": 43.15962,
+  "lon": -77.73247
+ },
  "7903 s loop e, houston, tx 77012": null,
  "8 east 34th street, new york, ny 10016": {
   "lat": 40.74826,
@@ -417,6 +441,10 @@
  "832/834 lexington avenue, brooklyn, ny 11211": {
   "lat": 40.69046,
   "lon": -73.92625
+ },
+ "8615 us highway 24 west, fort wayne, in 46804": {
+  "lat": 41.02296,
+  "lon": -85.25269
  },
  "8710 richmond ave, houston, tx 77063": {
   "lat": 29.72931,
