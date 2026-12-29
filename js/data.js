@@ -19107,6 +19107,50 @@ const RELAW_DATA = {
         { when: "January 14, 2026", label: "The Center and Sierra Club file a second suit, over the commission's approval; Sierra Club joins the first suit on or about the same date" },
         { when: "December 8, 2026", label: "Settlement agreement signed; dismissal of both suits is conditional", current: true }
       ]
+    },
+    {
+      id: "live-559",
+      seoTitle: "U.S. Bank v. Brandegee Garden: $24,520,752.88 Foreclosure Ruling",
+      seoDescription: "A New York court granted U.S. Bank's motion for a foreclosure judgment on six apartment properties in Utica, Whitesboro and New Hartford.",
+      addedDate: "2026-12-29",
+      title: "U.S. Bank, National Association v. Brandegee Garden NY, LLC: Court Grants Foreclosure Judgment Motion on Six Apartment Properties and Approves Post-Auction Sale Procedures",
+      brief: "An Oneida County court granted a certificate trustee's unopposed motion for a foreclosure judgment on six apartment properties, confirmed $24,520,752.88 as due, and approved procedures for a sale to a third party after the auction.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-21",
+      jurisdiction: "New York Supreme Court, Oneida County",
+      state: "NY",
+      amount: "$24,520,752.88 due per the referee's report",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26276.shtml",
+      propertyType: "Multifamily",
+      summary: "On December 21, 2026, the New York Supreme Court in Oneida County granted U.S. Bank, National Association's motion to confirm a referee's report and to enter a judgment of foreclosure and sale in an action that, the decision says, concerns six multifamily properties in Utica, Whitesboro and New Hartford, New York. The referee reported $24,520,752.88 due as of September 23, 2026, exclusive of legal fees. The court also approved the plaintiff's proposed post-auction sale procedures. No opposition to the motion was submitted.",
+      significance: "The court wrote that the proposed post-auction procedures are not expressly addressed in any reported New York foreclosure decision the plaintiff cited, and approved them in the exercise of its equitable authority under what it called the unique circumstances of the case. The court found that the procedures do not eliminate the public foreclosure auction, alter bidding procedures or impair any redemption rights.",
+      body: [
+        "U.S. Bank, National Association, suing as trustee for the holders of multifamily pass-through certificates, Series 2020-KF91, filed the foreclosure action on October 6, 2025. The decision says the action was brought against the commercial mortgage borrowers, a guarantor and subordinate lienholders, and that it concerns six multifamily properties in Utica, Whitesboro and New Hartford, New York that secure the loan. The defendants include six limited liability companies. The court appointed a receiver to manage and operate the properties while the case is pending. By an order dated July 27, 2026, it granted the plaintiff summary judgment and granted default judgment against the defendants that did not appear.",
+        "A referee's report filed November 13, 2026 put the amount due to the plaintiff at $24,520,752.88 as of September 23, 2026, exclusive of legal fees, and determined that the properties should be sold as one parcel. The plaintiff then moved to confirm the report and for a judgment of foreclosure and sale. No opposition was submitted. In a decision dated December 21, 2026, Justice Elizabeth Snyder Fortino confirmed the report, granted the motion for a judgment of foreclosure and sale, ordered the properties sold as one parcel, and awarded the plaintiff attorney's fees of $244,319.35, disbursements of $3,250.13 and statutory costs and disbursements of $1,085.00. The plaintiff was directed to settle a judgment consistent with the decision.",
+        "The plaintiff also asked the court to approve post-auction sale procedures that, as the decision describes them, would permit continued receivership management, marketing of the properties after the foreclosure auction, assignment of the plaintiff's successful bid, and direct delivery of a referee's deed to a third-party purchaser identified after the auction. The court wrote that the procedures are not expressly addressed in any reported New York foreclosure decision cited by the plaintiff, and that the absence of a directly analogous precedent does not preclude approval. It described the collateral as six multifamily residential properties operating under court-supervised receivership and subject to federal housing and regulatory requirements, and said the plaintiff had shown the procedures are intended, among other things, to facilitate participation by qualified third-party purchasers who may require additional time to complete regulatory approvals.",
+        "The court found that the procedures do not eliminate the public foreclosure auction, alter bidding procedures, impair any redemption rights or otherwise deprive any party of the protections of the state's foreclosure statute, and approved them."
+      ],
+      tags: ["foreclosure", "multifamily", "cmbs", "receivership", "new york"],
+      parties: [
+        { name: "U.S. Bank, National Association, as Trustee for Registered Holders of Banc of America Merrill Lynch Commercial Mortgage Inc., Multi-Family Pass-Through Certificates, Series 2020-KF91", role: "Plaintiff" },
+        { name: "Brandegee Garden NY, LLC", role: "Defendant" },
+        { name: "Genesee Tower NY, LLC", role: "Defendant" },
+        { name: "Cooper Apartments NY, LLC", role: "Defendant" },
+        { name: "Knamm Apartments NY, LLC", role: "Defendant" },
+        { name: "Buck Apartments NY, LLC", role: "Defendant" },
+        { name: "Village Point NY, LLC", role: "Defendant" }
+      ],
+      judge: "Elizabeth Snyder Fortino",
+      amountUsd: 24520752.88,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "October 6, 2025", label: "U.S. Bank, as trustee, files the mortgage foreclosure action" },
+        { when: "July 27, 2026", label: "Order grants the plaintiff summary judgment and default judgment against the non-appearing defendants" },
+        { when: "November 13, 2026", label: "Referee's report filed, stating $24,520,752.88 due as of September 23, 2026" },
+        { when: "December 21, 2026", label: "Court confirms the referee's report, grants the motion for a judgment of foreclosure and sale and approves post-auction sale procedures", current: true }
+      ]
     }
   ],
 

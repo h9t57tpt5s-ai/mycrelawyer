@@ -2494,6 +2494,22 @@
      "https://biologicaldiversity.org/programs/urban/pdfs/2026-12-08_Final_North_Lancaster_Settlement_Agreement_fully_executed_4979-9041-8664_1.pdf"
     ]
    }
+  },
+  "live-559": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26276.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26276.shtml"
+   ],
+   "quotes": 20,
+   "confirmedByChecker": 20,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26276.shtml"
+    ]
+   }
   }
  }
 }
