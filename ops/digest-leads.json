@@ -1,16 +1,4 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": [
-  {
-   "found": "2026-12-29",
-   "title": "Rhines v. City of Missoula (CubCloud AI) \u2014 first court test of Montana's Right to Compute Act on data-center zoning",
-   "urls": [
-    "https://montanaindependent.substack.com/p/missoula-ai-company-sues-city-over-data-center-restrictions",
-    "https://suedatacenters.org/lawsuits/missoula-cubcloud-right-to-compute-lawsuit",
-    "https://www.lawcommentary.com/articles/missoula-approves-two-year-pause-on-data-center-development-amid-lawsuit"
-   ],
-   "why": "CubCloud AI (plaintiff Josh Rhines, its CEO) sued the City of Missoula, Montana on Nov. 4, 2026 in the Fourth Judicial District Court, alleging the city's zoning amendment confining data centers to a heavy-industrial zone that doesn't exist on the city map violates Montana's 2025 Right to Compute Act -- reportedly the first lawsuit to test that statute in court. On Dec. 14, 2026 the Missoula City Council unanimously approved a two-year moratorium on data-center zoning changes while the litigation continues, which is the fresh news peg. Checked js/data.js: no existing matter for this case (distinct from the already-tracked Terra Equity I v. Orange County, N.C. and BLE Landholdings/Beltline v. Yukon, Okla. data-center-zoning matters). This cloud routine cannot open the court filing or verify quotes itself (CLAUDE.md 2026-11-16); needs the local newsroom's real docket/source access to confirm case name, docket number and verify figures before publishing.",
-   "eventDate": "2026-12-14"
-  }
- ]
+ "leads": []
 }

@@ -2510,6 +2510,25 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_26276.shtml"
     ]
    }
+  },
+  "live-560": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://www.hendersonvillelightning.com/news/16537-judges-order-clears-way-for-transfer-of-cedars-to-lender-free-of-all-claims.html",
+   "urls": [
+    "https://wlos.com/news/local/buyers-cannot-block-36-million-dollars-sale-failed-hendersonville-luxury-condo-fairmont-heritage-place-the-cedars-project-judge-shirley-rules-fuse-10-llc-deposits-units-nc",
+    "https://www.hendersonvillelightning.com/news/16537-judges-order-clears-way-for-transfer-of-cedars-to-lender-free-of-all-claims.html"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.hendersonvillelightning.com/news/16537-judges-order-clears-way-for-transfer-of-cedars-to-lender-free-of-all-claims.html",
+     "https://wlos.com/news/local/buyers-cannot-block-36-million-dollars-sale-failed-hendersonville-luxury-condo-fairmont-heritage-place-the-cedars-project-judge-shirley-rules-fuse-10-llc-deposits-units-nc",
+     "https://www.hendersonvillelightning.com/business/16107-in-lawsuit-seeking-receivership-lender-calls-cedars-developer-insolvent.html"
+    ]
+   }
   }
  }
 }

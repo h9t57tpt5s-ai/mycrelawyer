@@ -19151,6 +19151,44 @@ const RELAW_DATA = {
         { when: "November 13, 2026", label: "Referee's report filed, stating $24,520,752.88 due as of September 23, 2026" },
         { when: "December 21, 2026", label: "Court confirms the referee's report, grants the motion for a judgment of foreclosure and sale and approves post-auction sale procedures", current: true }
       ]
+    },
+    {
+      id: "live-560",
+      seoTitle: "Cedars Hendersonville: $36 Million Credit Bid Sale to Fuse 10",
+      seoDescription: "A North Carolina Business Court order makes the sale of the Cedars hotel and condo tower in Hendersonville to lender Fuse 10 free of all claims.",
+      property: {"name": "The Cedars", "address": null, "city": "Hendersonville", "state": "NC"},
+      addedDate: "2026-12-29",
+      title: "The Cedars, Hendersonville, N.C.: Business Court Order Clears Sale of Hotel and Half-Finished Condo Tower to Lender Fuse 10 on $36 Million Credit Bid",
+      brief: "A North Carolina Business Court order signed Dec. 15 makes the sale of the Cedars hotel and half-finished condo tower in Hendersonville to lender Fuse 10 LLC, on a $36 million credit bid, free of all claims, the Hendersonville Lightning reported.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-15",
+      jurisdiction: "North Carolina Business Court",
+      state: "NC",
+      amount: "$36 million credit bid",
+      source: "live",
+      sourceUrl: "https://www.hendersonvillelightning.com/news/16537-judges-order-clears-way-for-transfer-of-cedars-to-lender-free-of-all-claims.html",
+      summary: "In an order signed Dec. 15, 2026, North Carolina Business Court Judge A. Graham Shirley ruled in favor of a motion by the Cedars project's receiver and its primary lender, the Hendersonville Lightning reported. The Lightning reported that the order makes the sale of the property to Fuse 10 LLC for a credit bid of $36 million free of all claims, interests and encumbrances. WLOS reported on Oct. 8 that the judge had approved the sale over a challenge from a group of condo buyers.",
+      significance: "According to the Lightning, the order removes the potential claims against the property of secondary lenders, the general contractor, more than two dozen subcontractors and the condo purchase depositors, and Fuse 10 will own the land, the hotel and the tower once a deed is recorded, barring a higher court's intervention. The Lightning quoted the order as saying nothing in it precludes the condo purchasers or other creditors from pursuing claims against the developer.",
+      body: [
+        "The Hendersonville Lightning reported on Dec. 29 that North Carolina Business Court Judge A. Graham Shirley, in an order signed Dec. 15, ruled in favor of a motion by the receiver for the Cedars project in downtown Hendersonville and the project's primary lender. The Lightning reported that the order makes the sale of the property to Fuse 10 LLC for a credit bid of $36 million \"free of all claims, interests and encumbrances,\" including those of two groups of EB5 investors, building contractors and suppliers, and condo buyers.",
+        "The Lightning described Fuse 10 as a South Florida-based lender that sued the Cedars developer for loan default in May, and a photo caption in its report says Fuse 10 sent a default letter that month to the project's developer, an individual, and to Cedars Lodge & Spa LLC. It reported that Fuse 10 will become the owner of the land, the historic Cedars Hotel and the half-finished condo tower as soon as a deed is recorded, barring a higher court's intervention. According to court records cited by the Lightning, at least 57 and as many as 65 buyers signed contracts and put down deposits totaling at least $18 million. WLOS reported in October that the judge said in his brief there were approximately 43 condo buyers who entered into purchase and sale agreements.",
+        "WLOS reported on Oct. 8 that Judge Shirley ruled that day that condo buyers have no legal basis to challenge the property's $36 million sale to a construction loan lender, and that he ruled Fuse 10 provided a $32 million construction loan for the project. WLOS reported that the judge approved the sale and that the ruling \"in essence officially allows Fuse 10 to assume ownership of the lot.\" WLOS reported that the judge was not convinced by the buyers' arguments that condo owners who paid deposits had any legal right to halt the sale. According to WLOS, the judge said his ruling does not put the condo purchasers in any worse position with respect to any hypothetical lien rights. WLOS said it had asked an attorney representing more than 20 condo buyers for comment and had not heard back.",
+        "The Lightning reported that Business Court decisions can be appealed only to the N.C. Supreme Court. An attorney for the receiver told the Lightning that the Dec. 15 order can be appealed, \"but an appeal would not undo the transfer of the property.\" The Lightning quoted the order as saying nothing in it precludes the condo purchasers or other creditors from pursuing claims against the developer. The Lightning said it also sought comment by email from the Cedars, Fuse, EB5 investors, contractors and condo buyers."
+      ],
+      tags: ["receivership sale", "credit bid", "hotel", "condo tower", "north carolina"],
+      parties: [
+        { name: "Fuse 10 LLC", role: "Lender" },
+        { name: "Cedars Lodge & Spa LLC", role: "Company named with the developer in the lender's default letter" }
+      ],
+      judge: "A. Graham Shirley",
+      amountUsd: 36000000,
+      amountBasis: "other",
+      timeline: [
+        { when: "May 2026", label: "Fuse 10 LLC sues the Cedars developer for loan default" },
+        { when: "October 8, 2026", label: "Judge rules condo buyers have no legal basis to challenge the $36 million sale and approves it, per WLOS" },
+        { when: "December 15, 2026", label: "Business Court order signed on the receiver's and primary lender's motion; sale to Fuse 10 on a $36 million credit bid is free of all claims", current: true }
+      ]
     }
   ],
 
