@@ -24,6 +24,37 @@
    ],
    "why": "ops/federal-suits.json shows a new federal suit filed 2026-12-28 naming Union Station Investco, LLC as defendant. WebSearch found reporting from September 2025 on a related-sounding dispute: Chipotle sued over a $443,400 rent payment mistakenly sent to its former Union Station (Washington, DC) landlord entities (Union Station Investco / Rexmark) instead of Amtrak, after Amtrak's 2022 eminent-domain takeover of the station's commercial leasehold and a 2022 UCC mezzanine-lender foreclosure (Rexmark) reported by Commercial Observer. It is unclear from search snippets alone whether this new Dec. 28, 2026 docket is the same 2025 dispute continuing/refiled, a new related claim, or an unrelated matter -- this environment has no access to open the actual D.D.C. docket to check the complaint. Needs a local-newsroom session with real docket/PACER access to confirm what this new filing actually alleges before any write-up.",
    "eventDate": "2026-12-28"
+  },
+  {
+   "found": "2026-12-29",
+   "title": "Wardman Tower Residential Condominium Unit Owners Assn. v. JBG Smith Properties, et al. (D.C. Ct. of Appeals order, 2026-12-16) -- $118.7M of $356.1M judgment made enforceable pending appeal",
+   "urls": [
+    "https://kalkine.com/news/announcements/jbg-smith-faces-1187m-enforceable-wardman-tower-judgment",
+    "https://www.bisnow.com/news/washington-dc/multifamily/jbg-smith-postpones-earnings-release-after-wardman-tower-court-ruling",
+    "https://www.costar.com/article/1146308282/jbg-smith-to-appeal-356-million-dc-condo-judgment",
+    "https://www.bisnow.com/news/washington-dc/washington-dc-legal/64be9f54-02c7-4510-bb51-790691d59490"
+   ],
+   "why": "WebSearch found secondary reporting (apparently built on a JBG Smith 8-K) that the D.C. Court of Appeals, on December 16, 2026, made the $118.7 million compensatory portion of the Wardman Tower judgment (plus interest) enforceable during JBG Smith's pending appeal, while leaving the trebled portion of the full ~$356.1 million judgment stayed without a bond requirement. The underlying case is Wardman Tower Residential Condominium Unit Owners Association v. JBG Smith Properties, et al., No. 2020 CA 004807 B, D.C. Superior Court (judgment entered July 31, 2026; JBG Smith appealed August 27, 2026) -- a construction-defect/developer-liability dispute against a major, publicly traded commercial REIT/developer. Not found in js/data.js (checked for 'wardman', 'jbg smith', '356 million'). This environment could not open the Court of Appeals' own order or JBG Smith's 8-K/10-Q text directly (WebFetch/browser blocked here), so the order's exact wording, and whether it addresses the merits at all, needs confirming against the primary document by a session that can open it.",
+   "eventDate": "2026-12-16"
+  },
+  {
+   "found": "2026-12-29",
+   "title": "Ada Real Estate Joint Venture, Ltd. v. Staples the Office Superstore East, Inc. (10th Cir., No. 25-7074, order and judgment 2026-12-28)",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11456572/ada-real-estate-joint-venture-v-staples-the-office-superstore-east/",
+    "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf"
+   ],
+   "why": "From ops/opinion-leads.json (key 11456572): a Tenth Circuit order and judgment, filed December 28, 2026, in a commercial landlord-tenant lease dispute between Ada Real Estate Joint Venture, Ltd. (an Ohio LLC, as landlord) and Staples the Office Superstore East, Inc./Staples Inc. (as tenant), over which side had to fund roof repairs after hail damage under the lease's insurance/maintenance provisions. The panel (Holmes, Tymkovich, Moritz) dismissed Ada's appeal of a partial summary judgment for lack of appellate jurisdiction under Fed. R. Civ. P. 54(b), because Staples' voluntarily-dismissed-without-prejudice counterclaim (seeking a declaratory judgment on the same lease issue) remains unresolved and inseparable from Ada's appealed claim -- so the merits of who owes for the roof were not decided. Originally filed in Oklahoma state court (removed to E.D. Okla., No. 6:24-CV-00437-JAR). The stored opinion text (12,000 of 18,573 chars) covers the background and holding in full; not checked against js/data.js beyond a 'Staples'/'Ada Real Estate' grep (only an unrelated Westborough, MA shopping-center matter mentions Staples as an anchor tenant there).",
+   "eventDate": "2026-12-28"
+  },
+  {
+   "found": "2026-12-29",
+   "title": "SBH Real Estate Group, Inc. v. 7th Ave. Village LP (Cal. Ct. of Appeal, 2nd Dist., Div. 7, No. B351671, published opinion 2026-12-18)",
+   "urls": [
+    "https://courts.ca.gov/opinion/published/2026-12-18/b351671"
+   ],
+   "why": "WebSearch confirmed this published California Court of Appeal opinion exists (caption and docket metadata only: SBH Real Estate Group, Inc. v. 7th Ave. Village LP, 2nd District, Division 7, No. B351671, published December 18, 2026) but returned no detail on the facts, holding, or whether 7th Ave. Village LP is a commercial property entity -- this environment cannot open the courts.ca.gov PDF/DOCX directly (WebFetch/browser blocked here). Flagging because a published (not unpublished) opinion naming a real estate entity as a party is worth a look, but it is UNVERIFIED as commercial-real-estate-on-its-face -- needs a session that can actually open and read the opinion before any write-up, and may turn out not to qualify.",
+   "eventDate": "2026-12-18"
   }
  ]
 }
