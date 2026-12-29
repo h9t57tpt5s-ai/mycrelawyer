@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-28T23:56:35+00:00",
- "pagesChecked": 1191,
+ "generatedAt": "2026-12-29T21:31:03+00:00",
+ "pagesChecked": 1201,
  "pagesByFolder": {
-  "root": 248,
-  "matters": 463,
-  "chapter-11": 282,
-  "federal-cases": 198
+  "root": 247,
+  "matters": 468,
+  "chapter-11": 286,
+  "federal-cases": 200
  },
  "summary": {
   "zeroStatCounters": 0,
@@ -24,18 +24,18 @@
   "imagesWithoutAlt": 0,
   "heavyPages": 1,
   "staleFeeds": 0,
-  "staleGuideCounts": 5
+  "staleGuideCounts": 0
  },
  "freshness": {
-  "matters": 463,
-  "newestMatterAdded": "2026-12-28",
+  "matters": 468,
+  "newestMatterAdded": "2026-12-29",
   "daysSinceNewestMatter": 0,
-  "ch11Petitions": 282,
-  "newestCh11Petition": "2026-12-28",
+  "ch11Petitions": 286,
+  "newestCh11Petition": "2026-12-29",
   "daysSinceNewestCh11": 0,
-  "federalSuits": 200,
+  "federalSuits": 202,
   "newestFederalSuit": "2026-12-28",
-  "daysSinceNewestSuit": 0
+  "daysSinceNewestSuit": 1
  },
  "findings": {
   "zeroStatCounters": [],
@@ -63,32 +63,6 @@
    }
   ],
   "staleFeeds": [],
-  "staleGuideCounts": [
-   {
-    "page": "california-zoning-land-use.html",
-    "stated": 3,
-    "actual": 2
-   },
-   {
-    "page": "florida-lending-foreclosure.html",
-    "stated": 9,
-    "actual": 10
-   },
-   {
-    "page": "illinois-lending-foreclosure.html",
-    "stated": 19,
-    "actual": 18
-   },
-   {
-    "page": "massachusetts-zoning-land-use.html",
-    "stated": 5,
-    "actual": 4
-   },
-   {
-    "page": "new-york-lending-foreclosure.html",
-    "stated": 27,
-    "actual": 26
-   }
-  ]
+  "staleGuideCounts": []
  }
 }

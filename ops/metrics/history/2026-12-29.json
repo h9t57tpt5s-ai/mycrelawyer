@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T21:31:03+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 142,
+  "pageViews": 157,
+  "multiPageVisits": 10,
+  "multiPageRate": 0.0704,
+  "engagedVisits": 63,
+  "engagedRate": 0.4437,
+  "returningVisits": 31,
+  "newTabContinuations": 3,
+  "reachedPageEnd": 57,
+  "funnel": {
+   "viewedAMatter": 70,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 2,
+   "signedUpOrIn": 2,
+   "readFullWriteUp": 69,
+   "clickedWatchlist": 1,
+   "shared": 0
+  },
+  "signUps": 2,
+  "follows": 0,
+  "newsletterSignups": 2,
+  "contactSends": 0,
+  "sourceClicks": 4,
+  "searches": 1,
+  "byEvent": {
+   "page_view": 88,
+   "full_read": 75,
+   "matter_page_view": 69,
+   "read_end": 58,
+   "panel_open": 7,
+   "source_click": 4,
+   "signin_open": 2,
+   "signup": 2,
+   "signin": 1,
+   "watchlist_cta": 1,
+   "search": 1
+  },
+  "topPages": [
+   [
+    "/bank-cre-stress.html",
+    8
+   ],
+   [
+    "/matters/live-266.html",
+    6
+   ],
+   [
+    "/litigation.html",
+    5
+   ],
+   [
+    "/distress-radar.html",
+    4
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    4
+   ],
+   [
+    "/matters/live-550.html",
+    4
+   ],
+   [
+    "/matters/live-087.html",
+    4
+   ],
+   [
+    "/matters/live-489.html",
+    3
+   ],
+   [
+    "/matters/live-133.html",
+    3
+   ],
+   [
+    "/newsletter.html",
+    3
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 0,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 1,
+   "-tracker": 4
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    76
+   ],
+   [
+    "google.com",
+    39
+   ],
+   [
+    "utm:credocket",
+    7
+   ],
+   [
+    "utm:chatgpt.com",
+    5
+   ],
+   [
+    "bing.com",
+    4
+   ],
+   [
+    "duckduckgo.com",
+    4
+   ],
+   [
+    "internal",
+    3
+   ],
+   [
+    "search.yahoo.com",
+    1
+   ],
+   [
+    "facebook.com",
+    1
+   ],
+   [
+    "hoteliertimes.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-266",
+    6
+   ],
+   [
+    "live-558",
+    5
+   ],
+   [
+    "live-550",
+    4
+   ],
+   [
+    "live-087",
+    4
+   ],
+   [
+    "live-489",
+    3
+   ],
+   [
+    "live-133",
+    3
+   ],
+   [
+    "live-538",
+    3
+   ],
+   [
+    "live-548",
+    3
+   ],
+   [
+    "live-546",
+    3
+   ],
+   [
+    "live-539",
+    3
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 942,
+  "pageViews": 1151,
+  "multiPageVisits": 57,
+  "multiPageRate": 0.0605,
+  "engagedVisits": 671,
+  "engagedRate": 0.7123,
+  "returningVisits": 164,
+  "newTabContinuations": 9,
+  "reachedPageEnd": 625,
+  "funnel": {
+   "viewedAMatter": 299,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 15,
+   "signedUpOrIn": 9,
+   "readFullWriteUp": 297,
+   "clickedWatchlist": 2,
+   "shared": 0
+  },
+  "signUps": 9,
+  "follows": 0,
+  "newsletterSignups": 4,
+  "contactSends": 1,
+  "sourceClicks": 11,
+  "searches": 3,
+  "byEvent": {
+   "page_view": 846,
+   "read_end": 638,
+   "full_read": 345,
+   "matter_page_view": 305,
+   "panel_open": 42,
+   "signin_open": 16,
+   "source_click": 11,
+   "signup": 9,
+   "search": 3,
+   "watchlist_cta": 3,
+   "signin": 2,
+   "contact_email_click": 1,
+   "contact_submit": 1
+  },
+  "topPages": [
+   [
+    "/contact.html",
+    190
+   ],
+   [
+    "/bank-cre-stress.html",
+    92
+   ],
+   [
+    "/litigation.html",
+    50
+   ],
+   [
+    "/",
+    30
+   ],
+   [
+    "/matters/live-502.html",
+    23
+   ],
+   [
+    "/distress-radar.html",
+    21
+   ],
+   [
+    "/matters/live-489.html",
+    14
+   ],
+   [
+    "/matters/live-266.html",
+    11
+   ],
+   [
+    "/texas-foreclosures.html",
+    11
+   ],
+   [
+    "/bankruptcy-watch.html",
+    10
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 7,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 3,
+   "-tracker": 14
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    706
+   ],
+   [
+    "google.com",
+    141
+   ],
+   [
+    "utm:chatgpt.com",
+    22
+   ],
+   [
+    "bing.com",
+    12
+   ],
+   [
+    "utm:credocket",
+    12
+   ],
+   [
+    "internal",
+    9
+   ],
+   [
+    "duckduckgo.com",
+    9
+   ],
+   [
+    "facebook.com",
+    5
+   ],
+   [
+    "hoteliertimes.com",
+    2
+   ],
+   [
+    "search.yahoo.com",
+    2
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-502",
+    24
+   ],
+   [
+    "live-489",
+    14
+   ],
+   [
+    "live-266",
+    11
+   ],
+   [
+    "live-539",
+    10
+   ],
+   [
+    "live-137",
+    9
+   ],
+   [
+    "live-487",
+    7
+   ],
+   [
+    "live-538",
+    7
+   ],
+   [
+    "live-447",
+    6
+   ],
+   [
+    "live-536",
+    5
+   ],
+   [
+    "live-149",
+    5
+   ]
+  ]
+ },
+ "last28Days": null,
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 1,
+   "staleFeeds": 0,
+   "staleGuideCounts": 0
+  },
+  "freshness": {
+   "matters": 468,
+   "newestMatterAdded": "2026-12-29",
+   "daysSinceNewestMatter": 0,
+   "ch11Petitions": 286,
+   "newestCh11Petition": "2026-12-29",
+   "daysSinceNewestCh11": 0,
+   "federalSuits": 202,
+   "newestFederalSuit": "2026-12-28",
+   "daysSinceNewestSuit": 1
+  },
+  "pagesChecked": 1201
+ },
+ "pipelines": {
+  "chapter11Petitions": 286,
+  "federalSuits": 202,
+  "secLeads": 78,
+  "wireLeads": 13,
+  "leadsHandled": 1432
+ }
+}
