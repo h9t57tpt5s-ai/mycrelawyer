@@ -3574,7 +3574,16 @@
         "visits7": 1264
       },
       "checkAfter": "2026-12-29",
-      "status": "watching"
+      "status": "no clear effect",
+      "verdict": {
+        "date": "2026-12-29",
+        "value": {
+          "multiPageRate7": 0.0362,
+          "multiPageRate7Adjusted": 0.0692,
+          "last28Days.multiPageRate": 0.0638
+        },
+        "note": "Raw multiPageRate7 fell 0.0538 -> 0.0362 (-32.7%, clears the mechanical threshold) but the 28-day trend does not confirm it (0.0679 -> 0.0638, -5.7%, well under the threshold) -- and multiPageRate7Adjusted moved the OPPOSITE direction, 0.0546 -> 0.0692 (+26.7%), with botFlaggedDays7 non-empty again (2026-12-22/23). Same /contact.html contamination shape G19/imp-113/117/137 already flagged as unresolved on this exact metric: visits7's denominator is inflated by bot hits, deflating the raw rate, while the bot-adjusted number actually rose. Read as confounded, not a real decline. Not reverted -- the banner markup itself is unchanged from the 6 other pages it already shipped on with a prior 'helped' verdict (G11/imp-056). Joint effect with imp-157 (same metric, open until 2027-01-01) -- don't attribute either direction to this change alone."
+      }
     },
     {
       "id": "imp-151",
@@ -3832,7 +3841,15 @@
       "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/imp-156's longTitle fix)",
       "baseline": "staleGuideCounts 0 immediately after the fix; a live-550 matter another session pushed during this run's second rebase flipped california-lease-disputes.html stale again within minutes (7 -> actual 8) -- the new check caught it exactly as designed, fixed before this entry was committed, back to 0.",
       "checkAfter": "2026-12-29",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-29",
+        "value": {
+          "staleGuideCounts_before_fix": 5,
+          "staleGuideCounts_after_fix": 0
+        },
+        "note": "The check did exactly what it was built for: a live site_audit.py run this morning found staleGuideCounts back at 5 (california-zoning-land-use.html 3->2, florida-lending-foreclosure.html 9->10, illinois-lending-foreclosure.html 19->17, massachusetts-zoning-land-use.html 5->4, new-york-lending-foreclosure.html 27->26 -- ordinary drift from new/updated matters since imp-162 shipped, not a bug in the check). Fixed all 5 ledes (commit 3fa2d01); re-ran site_audit.py --print and confirmed staleGuideCounts back to 0, nothing else regressed. Per this item's own checkAfter note ('confirm ... any future nonzero reading gets fixed by correcting the page's lede, not by weakening the check') -- exactly what happened. Expect this to recur periodically as new matters land in these 16 states/categories; keep fixing the lede, never widen or disable the check."
+      }
     },
     {
       "id": "imp-163",
@@ -3850,7 +3867,15 @@
         "note": "no goals.json metric watches this; it is a draft, not a shipped site change"
       },
       "checkAfter": "2026-12-29",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-29",
+        "value": {
+          "file_exists": true,
+          "lines": 72
+        },
+        "note": "No goals.json metric watches this (a draft for Jeff, same as every other G5 entry). ops/social-drafts/2026-12-28.md confirmed present and intact (72 lines, 5 posts), unmodified since imp-163 shipped it."
+      }
     }
   ]
 }
