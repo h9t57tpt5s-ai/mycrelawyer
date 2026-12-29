@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T20:14:31+00:00",
+ "updatedAt": "2026-12-29T17:28:09+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 22,
  "errors": [],
@@ -195,6 +195,20 @@
   "66730007": {
    "entries": [
     {
+     "date": "2026-12-28",
+     "number": 126,
+     "text": "Intervene AND Order",
+     "url": "https://www.courtlistener.com/docket/66730007/126/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-28",
+     "number": 125,
+     "text": "Leave to File Document",
+     "url": "https://www.courtlistener.com/docket/66730007/125/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-18",
      "number": 124,
      "text": "Notice (Other)",
@@ -237,7 +251,7 @@
    "docketNumber": "2:23-cv-00146",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66730007/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
-   "lastEntryDate": "2026-11-18"
+   "lastEntryDate": "2026-12-28"
   },
   "67279084": {
    "entries": [],
@@ -1508,6 +1522,13 @@
   "73684397": {
    "entries": [
     {
+     "date": "2026-12-28",
+     "number": 28,
+     "text": "Order for Initial Pretrial Conference",
+     "url": "https://www.courtlistener.com/docket/73684397/28/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-17",
      "number": 27,
      "text": "Memo Endorsement",
@@ -1555,13 +1576,6 @@
      "text": "Letter",
      "url": "https://www.courtlistener.com/docket/73684397/21/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-18",
-     "number": 20,
-     "text": "Certificate of Service Complaints",
-     "url": "https://www.courtlistener.com/docket/73684397/20/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -1571,7 +1585,7 @@
    "docketNumber": "1:26-cv-06435",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73684397/wilmington-savings-fund-society-fsb-v-milton-90-pleasant-valley-street/",
-   "lastEntryDate": "2026-12-17"
+   "lastEntryDate": "2026-12-28"
   },
   "73687065": {
    "entries": [
@@ -2544,6 +2558,13 @@
    "entries": [
     {
      "date": "2026-12-28",
+     "number": 9,
+     "text": "Order Setting Answer Deadline",
+     "url": "https://www.courtlistener.com/docket/75308949/9/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-28",
      "number": 8,
      "text": "Stipulation",
      "url": "https://www.courtlistener.com/docket/75308949/8/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
@@ -2971,19 +2992,6 @@
    "entry": 223,
    "url": "https://www.courtlistener.com/docket/69074245/223/united-states-of-america-v-realpage-inc/",
    "firstSeen": "2026-10-01"
-  },
-  {
-   "key": "71964352:52:2026-09-29:memorandum & opinion and ~util - set deadlines/hearings",
-   "docketId": "71964352",
-   "caseIds": [
-    "live-022"
-   ],
-   "date": "2026-09-29",
-   "kind": "ruling",
-   "text": "Memorandum & Opinion AND ~Util - Set Deadlines/Hearings",
-   "entry": 52,
-   "url": "https://www.courtlistener.com/docket/71964352/52/realpage-inc-v-james/",
-   "firstSeen": "2026-09-30"
   }
  ]
 }
