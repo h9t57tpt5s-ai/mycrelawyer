@@ -21,3 +21,6 @@
 !/case_valuation_project/registry
 # Drafts waiting for source verification; not part of the site.
 /ops/pending-signals
+# Working instructions and held drafts; no page loads them.
+/ops/*.md
+/ops/held-matters

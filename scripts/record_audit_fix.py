@@ -3,17 +3,20 @@
 
 A matter that failed the monthly accuracy audit is fixed, recorded with
 scripts/log_correction.py, and re-checked by an independent fact-checker that did
-not write the fix. Once that re-check passes, run this to record it; the
-health check then stops reporting the matter.
+not write the fix. Once that re-check passes, run this to record it;
+`python3 scripts/record_audit.py --status` then stops listing the matter.
+The audit record lives outside this repository, in
+~/CREdocket-private/audits/ (see scripts/record_audit.py).
 
   python3 scripts/record_audit_fix.py 2026-12 live-413 --date 2026-12-07 --note "re-check passed"
 """
 
 import argparse
 import json
+import os
 import pathlib
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+PRIVATE = pathlib.Path(os.environ.get("CREDOCKET_PRIVATE_DIR") or pathlib.Path.home() / "CREdocket-private")
 
 
 def main():
@@ -23,7 +26,7 @@ def main():
     ap.add_argument("--date", required=True)
     ap.add_argument("--note", default="corrected; independent re-check passed")
     args = ap.parse_args()
-    path = ROOT / "ops" / "audits" / f"{args.month}.json"
+    path = PRIVATE / "audits" / f"{args.month}.json"
     data = json.loads(path.read_text())
     by_id = {r["id"]: r for r in data["results"]}
     for i in args.ids:

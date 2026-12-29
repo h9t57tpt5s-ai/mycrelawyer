@@ -131,21 +131,9 @@ def check_content(problems, notes):
     held = sorted(p.stem for p in (ROOT / "ops/held-matters").glob("*.json"))
     if held:
         problems.append(f"{len(held)} matter(s) held for failing the verification gate, not published: {', '.join(held)}")
-    # Monthly accuracy audit (credocket-monthly-audit task): a failed matter
-    # is reported until it is corrected and passes a second independent check
-    # (scripts/record_audit_fix.py sets "corrected" on its result).
-    audits = sorted((ROOT / "ops/audits").glob("*.json"))
-    if audits:
-        a = json.loads(audits[-1].read_text())
-        failed = [r for r in a.get("results", []) if r.get("verdict") != "pass"]
-        open_ = [r["id"] for r in failed if not r.get("corrected")]
-        if open_:
-            problems.append(f"Accuracy audit {a.get('month')}: {len(failed)} of {a.get('checked')} published matters failed an independent check, "
-                            f"{len(open_)} not yet corrected: {', '.join(open_)} (ops/audits/{audits[-1].name})")
-        elif failed:
-            notes.append(f"Accuracy audit {a.get('month')}: {len(failed)} of {a.get('checked')} failed; all corrected and re-checked")
-        else:
-            notes.append(f"Accuracy audit {a.get('month')}: all {a.get('checked')} matters passed")
+    # The monthly accuracy audit is not checked here (Jeff, 2026-12-29): its
+    # results are kept outside the repository, and this run's log is public.
+    # `python3 scripts/record_audit.py --status` reports it on Jeff's Mac.
     # Matters are published only by the newsroom task on Jeff's Mac. Since
     # 2026-11-17 the cloud digest routine only queues leads for it, so a gap
     # here means the newsroom stopped, whatever the digest is doing. The
