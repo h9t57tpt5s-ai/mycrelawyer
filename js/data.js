@@ -19018,6 +19018,50 @@ const RELAW_DATA = {
         { when: "April 14, 2025", label: "Chipotle sent Investco a demand for reimbursement, according to the complaint" },
         { when: "December 28, 2026", label: "Chipotle filed its complaint against Investco in federal court in the District of Columbia", current: true }
       ]
+    },
+    {
+      id: "live-557",
+      seoTitle: "Parmer Crossing Austin: Planet Fitness Operator Loses EOS Appeal",
+      seoDescription: "Texas appeals court affirms denial of a temporary injunction against an EOS gym at Parmer Crossing, finding the gym-use clause ambiguous.",
+      property: {"name": "Parmer Crossing Shopping Center", "address": null, "city": "Austin", "state": "TX"},
+      addedDate: "2026-12-29",
+      title: "Excel Fitness X, LLC v. 12707 Parmer LLC: Texas Appeals Court Affirms Denial of Temporary Injunction Against Second Gym at Austin Shopping Center",
+      brief: "A Texas appeals court left in place the denial of a temporary injunction against a second gym at Austin's Parmer Crossing Shopping Center, finding the amended use restriction ambiguous on whether more than one gym is allowed.",
+      category: "title-property-rights",
+      status: "ruling",
+      date: "2026-12-23",
+      jurisdiction: "Texas Court of Appeals, Third District (Austin)",
+      state: "TX",
+      amount: "Injunctive relief",
+      source: "live",
+      sourceUrl: "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=af332533-c5ca-4ad9-9cf5-fd907a48f60d&coa=coa03&DT=Opinion&MediaID=74a990ed-a1d3-46e6-8107-85a4d514caf0",
+      propertyType: "Retail",
+      summary: "The Texas Court of Appeals in Austin affirmed an order denying Excel Fitness X, LLC, which operates a Planet Fitness at Parmer Crossing Shopping Center, a temporary injunction against 12707 Parmer LLC and EOS Fitness Texas, LLC. Excel alleges that the center's reciprocal easement agreement, as amended, prohibits more than one gym. The majority found the amended clause ambiguous and held that the trial court did not abuse its discretion. Justice Ellis dissented.",
+      significance: "The ruling leaves the denial of the temporary injunction in place and does not decide whether the amended agreement allows more than one gym at Parmer Crossing. The majority found both sides' readings reasonable and said the clause's meaning has not been tried on the merits. Excel's lease claims against its landlord, Brixmor Holdings 12 SPE, LLC, were not before the appeals court.",
+      body: [
+        "The Texas Court of Appeals in Austin on December 23, 2026 affirmed a trial court order denying Excel Fitness X, LLC a temporary injunction against 12707 Parmer LLC and EOS Fitness Texas, LLC. Excel leases approximately 23,000 square feet at Parmer Crossing Shopping Center from Brixmor Holdings 12 SPE, LLC and operates a Planet Fitness there. In July 2025, EOS signed a lease with Parmer for approximately 40,000 square feet in the center's former Fry's Electronics building, also for a gym.",
+        "The center's three parcels are separately owned and subject to a 1991 reciprocal easement and operation agreement. A 2018 amendment deleted a sentence permitting one aerobics or health studio of up to 3,000 square feet on either of two parcels. The agreement now says that \"a fitness studio, fitness center or gym\" is permitted in the shopping center. Excel argues that the wording allows only one gym. Parmer and EOS argue that it allows more than one, pointing to the express numeric limits the same paragraph places on other uses.",
+        "Excel sued Brixmor, Parmer and EOS in December 2025, and the trial court denied the temporary injunction on February 5, 2026. The appeals court limited its review to the breach-of-contract claim. The majority found the clause unclear and both readings reasonable, and noted that no witness testified to personal knowledge of what the amendment's parties intended. It concluded that a genuine issue exists about the amendment's meaning and that the trial court did not abuse its discretion. The clause's meaning, the majority said, has not been tried on the merits.",
+        "Justice Ellis dissented and would hold that the amended agreement unambiguously allows only one gym. In the dissent's view, the case does not need to go to trial."
+      ],
+      tags: ["reciprocal easement agreement", "use restriction", "temporary injunction", "shopping center", "fitness tenants"],
+      parties: [
+        { name: "Excel Fitness X, LLC", role: "Appellant (Plaintiff; Tenant)" },
+        { name: "12707 Parmer LLC", role: "Appellee (Defendant)" },
+        { name: "EOS Fitness Texas, LLC", role: "Appellee (Defendant)" },
+        { name: "Brixmor Holdings 12 SPE, LLC", role: "Defendant in trial court (Excel's landlord; not a party to the appeal)" }
+      ],
+      judge: "Karin Crump",
+      amountUsd: null,
+      timeline: [
+        { when: "August 30, 1991", label: "Kmart Corporation and Parmer Point Limited sign the reciprocal easement and operation agreement" },
+        { when: "June 22, 2018", label: "Brixmor leases space to Excel for a Planet Fitness" },
+        { when: "September 18, 2018", label: "Successor owners sign the second amendment, which changes the gym provision" },
+        { when: "July 23, 2025", label: "Parmer and EOS sign a lease for a gym in the former Fry's Electronics building" },
+        { when: "December 2025", label: "Excel sues Brixmor, Parmer and EOS and applies for injunctions" },
+        { when: "February 5, 2026", label: "Trial court denies Excel's application for a temporary injunction" },
+        { when: "December 23, 2026", label: "Texas Court of Appeals in Austin affirms the denial; Justice Ellis dissents", current: true }
+      ]
     }
   ],
 

@@ -2458,6 +2458,24 @@
      "https://www.courtlistener.com/docket/75578174/chipotle-mexican-grill-of-colorado-llc-v-union-station-investco-llc/"
     ]
    }
+  },
+  "live-557": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=af332533-c5ca-4ad9-9cf5-fd907a48f60d&coa=coa03&DT=Opinion&MediaID=74a990ed-a1d3-46e6-8107-85a4d514caf0",
+   "urls": [
+    "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=af332533-c5ca-4ad9-9cf5-fd907a48f60d&coa=coa03&DT=Opinion&MediaID=74a990ed-a1d3-46e6-8107-85a4d514caf0",
+    "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=c35085ef-e4f7-42f8-baac-8e90628e2814&coa=coa03&DT=Opinion&MediaID=04cb2de5-691d-46b5-8ee6-01d05255df25"
+   ],
+   "quotes": 25,
+   "confirmedByChecker": 25,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=af332533-c5ca-4ad9-9cf5-fd907a48f60d&coa=coa03&DT=Opinion&MediaID=74a990ed-a1d3-46e6-8107-85a4d514caf0",
+     "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=c35085ef-e4f7-42f8-baac-8e90628e2814&coa=coa03&DT=Opinion&MediaID=04cb2de5-691d-46b5-8ee6-01d05255df25"
+    ]
+   }
   }
  }
 }
