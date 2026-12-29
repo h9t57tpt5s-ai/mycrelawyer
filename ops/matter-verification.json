@@ -2441,6 +2441,23 @@
      "https://storage.courtlistener.com/pdf/2026/12/28/ada_real_estate_joint_venture_v._staples_the_office_superstore_east.pdf"
     ]
    }
+  },
+  "live-556": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.300233/gov.uscourts.dcd.300233.1.0.pdf",
+   "urls": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.dcd.300233/gov.uscourts.dcd.300233.1.0.pdf"
+   ],
+   "quotes": 27,
+   "confirmedByChecker": 27,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://storage.courtlistener.com/recap/gov.uscourts.dcd.300233/gov.uscourts.dcd.300233.1.0.pdf",
+     "https://www.courtlistener.com/docket/75578174/chipotle-mexican-grill-of-colorado-llc-v-union-station-investco-llc/"
+    ]
+   }
   }
  }
 }

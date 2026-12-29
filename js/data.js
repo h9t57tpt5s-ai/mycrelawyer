@@ -18978,6 +18978,46 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 28, 2026", label: "Tenth Circuit dismisses Ada's appeal for lack of appellate jurisdiction", current: true }
       ]
+    },
+    {
+      id: "live-556",
+      seoTitle: "Union Station DC: Chipotle Suit Alleges Rent Wrongly Kept",
+      seoDescription: "Chipotle alleges Union Station Investco kept at least $443,361.13 in lease payments after landlord rights at Washington Union Station moved to Amtrak.",
+      property: {"name": "Washington Union Station", "address": null, "city": "Washington", "state": "DC"},
+      addedDate: "2026-12-29",
+      title: "Chipotle Mexican Grill of Colorado, LLC v. Union Station Investco, LLC: Chipotle Alleges Former Landlord Kept $443,361.13 in Washington Union Station Lease Payments",
+      brief: "Chipotle alleges in a federal complaint that Union Station Investco, its former landlord at Washington Union Station, kept at least $443,361.13 in rent, utility and other lease payments after landlord rights passed to Amtrak.",
+      category: "lease-disputes",
+      status: "filed",
+      date: "2026-12-28",
+      jurisdiction: "U.S. District Court, District of Columbia",
+      state: "DC",
+      amount: "At least $443,361.13 in damages sought",
+      source: "live",
+      sourceUrl: "https://storage.courtlistener.com/recap/gov.uscourts.dcd.300233/gov.uscourts.dcd.300233.1.0.pdf",
+      summary: "Chipotle Mexican Grill of Colorado, LLC filed a complaint against Union Station Investco, LLC on December 28, 2026, in federal court in the District of Columbia. The complaint alleges that Investco's landlord rights at Washington Union Station transferred to Amtrak effective July 29, 2024, and that Investco went on accepting Chipotle's lease payments through at least January 2025. Chipotle says Investco retained at least $443,361.13 and has refused to return it.",
+      significance: "As the complaint frames it, the dispute is over which company was entitled to Chipotle's lease payments after July 29, 2024, and who must bear the cost of payments sent to the former landlord. Chipotle says it later paid the outstanding rent to Amtrak, and it now seeks to recover from Investco the money it says Investco kept.",
+      body: [
+        "Chipotle Mexican Grill of Colorado, LLC alleges that Union Station Investco, LLC kept rent, utility and other lease payments it no longer had a right to collect. According to the complaint, Chipotle leases and operates restaurant premises within Washington Union Station, and Investco was its landlord before July 29, 2024. The complaint says possession of Investco's leasehold interest, along with its landlord rights, transferred to National Railroad Passenger Corporation, known as Amtrak, effective that day.",
+        "The complaint alleges that two notices were issued on July 29, 2024: one from Investco and Amtrak telling tenants that Amtrak would administer leases and collect rents, and one from Amtrak directing Chipotle to make future payments to Amtrak. It alleges that Investco nevertheless accepted and retained Chipotle's payments from no later than August 2024 through at least January 2025, without telling Chipotle that it lacked authority to receive them and without sending the money to Amtrak. Chipotle says it reasonably believed the payments satisfied its lease obligations and could not reasonably have known otherwise until it received a default notice from Amtrak.",
+        "Chipotle says it then investigated and found that Investco had retained at least $443,361.13. According to the complaint, Chipotle demanded reimbursement on April 14, 2025, Investco refused to return the funds, and Chipotle paid the outstanding rent to Amtrak.",
+        "The complaint pleads unjust enrichment, conversion, fraudulent concealment, negligent misrepresentation in the alternative, and constructive trust and accounting. Chipotle asks for compensatory damages of not less than $443,361.13, restitution, and punitive damages on the fraudulent concealment claim, and it demands a jury trial."
+      ],
+      tags: ["commercial lease", "rent payments", "change of landlord", "unjust enrichment", "washington union station"],
+      parties: [
+        { name: "Chipotle Mexican Grill of Colorado, LLC", role: "Plaintiff" },
+        { name: "Union Station Investco, LLC", role: "Defendant" },
+        { name: "National Railroad Passenger Corporation", role: "Landlord (not a party to the suit)" }
+      ],
+      judge: null,
+      amountUsd: 443361.13,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "July 29, 2024", label: "Investco's leasehold interest and landlord rights at Washington Union Station transferred to Amtrak, and notices of the change were issued, the complaint alleges" },
+        { when: "August 2024", label: "By this month Investco had begun accepting and retaining Chipotle's lease payments, continuing through at least January 2025, the complaint alleges" },
+        { when: "April 14, 2025", label: "Chipotle sent Investco a demand for reimbursement, according to the complaint" },
+        { when: "December 28, 2026", label: "Chipotle filed its complaint against Investco in federal court in the District of Columbia", current: true }
+      ]
     }
   ],
 
