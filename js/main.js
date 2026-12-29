@@ -1028,8 +1028,8 @@
       // reader thinks about their own dispute is the time to offer the
       // calculator. It never values this matter (one-sided facts).
       function calculatorEndHtml() {
-        // business-disputes has no calculator category of its own.
-        const cat = c.category === "landlord-tenant" ? "lease-disputes" : (c.category === "business-disputes" ? "" : c.category);
+        // business-disputes and title-property-rights have no calculator category of their own.
+        const cat = c.category === "landlord-tenant" ? "lease-disputes" : (["business-disputes", "title-property-rights"].includes(c.category) ? "" : c.category);
         return `
           <p class="body-text" style="margin-top:20px;"><strong>Facing a dispute like this one?</strong> <a href="/case-valuation.html${cat ? `?category=${cat}` : ""}#cv-form">Get a free damages range for your own facts &rarr;</a></p>`;
       }

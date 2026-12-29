@@ -27,7 +27,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "js" / "data.js"
 CATEGORIES = {"landlord-tenant", "zoning-land-use", "reit-securities", "construction-defect", "lending-foreclosure",
-              "environmental", "eminent-domain", "lease-disputes", "premises-liability", "business-disputes"}
+              "environmental", "eminent-domain", "lease-disputes", "premises-liability", "business-disputes",
+              "title-property-rights"}
 STATUSES = {"filed", "pending", "ruling", "settled", "appeal"}
 # `brief`: the one-to-two-sentence scan line shown above the write-up on
 # tracker cards (Jeff, 2026-10-23). Who, what happened, the stake.

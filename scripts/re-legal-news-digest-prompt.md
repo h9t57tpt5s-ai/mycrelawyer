@@ -59,7 +59,7 @@ Three files in the repo, written by the site's own jobs, point to disputes the n
 
 Before searching, read `js/data.js`'s `cases` array and compute today's actual
 coverage picture — this only takes a minute and directly steers the searches below:
-count matters per `category` (10 categories: business-disputes, landlord-tenant, zoning-land-use,
+count matters per `category` (11 categories: business-disputes, title-property-rights, landlord-tenant, zoning-land-use,
 reit-securities, construction-defect, lending-foreclosure, environmental,
 eminent-domain, lease-disputes, premises-liability) and per `state`. Note which
 categories are thinnest (lowest count, or a small share of the total) and which
@@ -173,7 +173,7 @@ otherwise.
 1. Read `js/data.js` in this repo. It exports `RELAW_DATA` with `categories` (ids:
    landlord-tenant, zoning-land-use, reit-securities, construction-defect,
    lending-foreclosure, environmental, eminent-domain, lease-disputes,
-   premises-liability, business-disputes), `statuses` (ids: filed, pending, ruling, settled, appeal),
+   premises-liability, business-disputes, title-property-rights), `statuses` (ids: filed, pending, ruling, settled, appeal),
    and a `cases` array. Every entry has `source: "live"` — find the highest existing
    `live-NNN` id.
 2. Add ONE object per genuinely real, verified, non-duplicate matter you have —

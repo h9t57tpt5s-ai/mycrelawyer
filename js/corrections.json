@@ -4,6 +4,125 @@
  "entries": [
   {
    "date": "2026-12-28",
+   "scope": "site",
+   "subject": "Tracker category names",
+   "kind": "Corrected: displayed label",
+   "was": "Category named Construction Defect",
+   "now": "Category named Construction-Related Disputes | new category Title & Property Rights added",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that most entries under Construction Defect were payment, lien and delay disputes that allege no defect, and that easement, deed-restriction, title and trespass disputes had no category and sat mostly under Zoning & Land Use."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-064",
+   "caseId": "live-064",
+   "subject": "C.D. Smith Construction, Inc. v. The Edison Project LLC (Milwaukee Mass-Timber Tower Lien Foreclosure)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Lending & Foreclosure",
+   "now": "Category shown as Construction-Related Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a construction payment dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-192",
+   "caseId": "live-192",
+   "subject": "A&F Williams Street LLC v. New York Power Authority ($3M+ Structural Damage Suit Over White Plains Garage Demolition)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Premises Liability",
+   "now": "Category shown as Construction-Related Disputes",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an adjacent construction damage, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-111",
+   "caseId": "live-111",
+   "subject": "Mississippi Supreme Court Upholds Private Title to Biloxi Waterfront Tract (Tidelands Dispute)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a title dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-243",
+   "caseId": "live-243",
+   "subject": "Puerto Rico Court Dismisses DBR Dorado's Bid to Block Hilton-Branded Hotel",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a deed restriction dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-347",
+   "caseId": "live-347",
+   "subject": "RJ's International Trading, LLC v. Crown Castle South, LLC (Florida Supreme Court: Easement Attorney's-Fee Clauses Don't Run With the Land)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an easement dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-375",
+   "caseId": "live-375",
+   "subject": "Torchlight Sues Prime Group to Halt LaSalle Street Office Conversion Above JW Marriott Chicago",
+   "kind": "Corrected: category",
+   "was": "Category shown as Lending & Foreclosure",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an easement dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-418",
+   "caseId": "live-418",
+   "subject": "BTE Properties, L.L.C. v. Township of Parkman: Divided Ohio Appeals Court Enforces 1843 Public-Square Deed Restriction on Parcel Within Commercial Lot (2026-Ohio-4538)",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a deed restriction dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-454",
+   "caseId": "live-454",
+   "subject": "Siegel LV North Strip Tolleson LLC v. EC 215 Las Vegas LLC: Nevada Supreme Court Affirms Order Requiring Removal of Fence and Gate System From Las Vegas Strip Parking Lot",
+   "kind": "Corrected: category",
+   "was": "Category shown as Commercial Lease Disputes",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an easement dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-455",
+   "caseId": "live-455",
+   "subject": "Kings Mountain Land Development Partners, LLC v. Catawba Indian Nation: North Carolina Court of Appeals Vacates Sovereign Immunity Dismissal in Trespass and Easement Suit Over Land Around the Tribe's Kings Mountain Casino",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a trespass and easement dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-504",
+   "caseId": "live-504",
+   "subject": "Hamptonburgh Distribution, LLC v. 587 Route 303 LLC: Court Ends Blauvelt Parking Easement Tied to Closed Diner",
+   "kind": "Corrected: category",
+   "was": "Category shown as Zoning & Land Use",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, an easement dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
+   "scope": "live-520",
+   "caseId": "live-520",
+   "subject": "SBH Real Estate Group v. 7th Avenue Village LP: Court of Appeal Revives Buyer's Claims Over Utility Work on Parcel in Escrow",
+   "kind": "Corrected: category",
+   "was": "Category shown as Construction Defect",
+   "now": "Category shown as Title & Property Rights",
+   "basis": "A Dec. 28, 2026 review of every tracker entry's category found that this case, a trespass and interference dispute, was not described by its label."
+  },
+  {
+   "date": "2026-12-28",
    "scope": "live-502",
    "caseId": "live-502",
    "subject": "Equistone Development Sues Four Ten Properties Over 19.99 Percent Stake in Fort Lauderdale Jewelry Store Project",
