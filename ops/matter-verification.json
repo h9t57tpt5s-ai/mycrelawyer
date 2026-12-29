@@ -2476,6 +2476,24 @@
      "https://search.txcourts.gov/SearchMedia.aspx?MediaVersionID=c35085ef-e4f7-42f8-baac-8e90628e2814&coa=coa03&DT=Opinion&MediaID=04cb2de5-691d-46b5-8ee6-01d05255df25"
     ]
    }
+  },
+  "live-558": {
+   "verifiedOn": "2026-12-29",
+   "sourceUrl": "https://biologicaldiversity.org/w/news/press-releases/agreement-secures-solar-clean-trucks-conservation-fund-for-california-warehouse-2026-12-22/",
+   "urls": [
+    "https://biologicaldiversity.org/programs/urban/pdfs/2026-12-08_Final_North_Lancaster_Settlement_Agreement_fully_executed_4979-9041-8664_1.pdf",
+    "https://biologicaldiversity.org/w/news/press-releases/agreement-secures-solar-clean-trucks-conservation-fund-for-california-warehouse-2026-12-22/"
+   ],
+   "quotes": 23,
+   "confirmedByChecker": 21,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://biologicaldiversity.org/w/news/press-releases/agreement-secures-solar-clean-trucks-conservation-fund-for-california-warehouse-2026-12-22/",
+     "https://biologicaldiversity.org/programs/urban/pdfs/2026-12-08_Final_North_Lancaster_Settlement_Agreement_fully_executed_4979-9041-8664_1.pdf"
+    ]
+   }
   }
  }
 }

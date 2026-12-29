@@ -19062,6 +19062,51 @@ const RELAW_DATA = {
         { when: "February 5, 2026", label: "Trial court denies Excel's application for a temporary injunction" },
         { when: "December 23, 2026", label: "Texas Court of Appeals in Austin affirms the denial; Justice Ellis dissents", current: true }
       ]
+    },
+    {
+      id: "live-558",
+      seoTitle: "North Lancaster Warehouse Plan: NorthPoint Settles CEQA Suits",
+      seoDescription: "NorthPoint and the City of Lancaster, California settled two suits over an industrial plan; terms include $7 million for habitat and a water cap.",
+      property: {"name": "North Lancaster Industrial Specific Plan", "address": null, "city": "Lancaster", "state": "CA"},
+      addedDate: "2026-12-29",
+      title: "Center for Biological Diversity and Sierra Club Settle Suits Over North Lancaster Industrial Plan With City and NorthPoint Entities",
+      brief: "Two environmental groups settled suits challenging Lancaster, California's approval of an industrial plan. The NorthPoint developer entities agreed to electric-truck, solar and water terms and to $7 million in habitat funding.",
+      category: "zoning-land-use",
+      status: "settled",
+      date: "2026-12-08",
+      jurisdiction: "Superior Court of California, County of Los Angeles",
+      state: "CA",
+      amount: "$7 million habitat funding",
+      source: "live",
+      sourceUrl: "https://biologicaldiversity.org/w/news/press-releases/agreement-secures-solar-clean-trucks-conservation-fund-for-california-warehouse-2026-12-22/",
+      propertyType: "Industrial",
+      summary: "The Center for Biological Diversity and Sierra Club signed a settlement agreement dated December 8, 2026 with the City of Lancaster, NP AV Logistics Center, L.P. and NorthPoint Development, LLC. It resolves two Los Angeles Superior Court suits over the Westside Annexation and North Lancaster Industrial Specific Plan. The Center announced the agreement on December 22, 2026, and said in a release that it includes a $7 million habitat preservation fund. Dismissal of the suits is conditional on later steps, and the agreement says it is not an admission by the developer or the City.",
+      significance: "The agreement ties the NorthPoint project to electric-vehicle, solar and water terms that go beyond the payments. A transfer of any of the covered properties must include a written assumption of the obligations that pertain to the transferred portion. The agreement does not limit a lien holder's ability to foreclose, but its terms, as applicable, run with the land in a foreclosure.",
+      body: [
+        "The Center for Biological Diversity sued the City of Lancaster and the NorthPoint developer entities on or about November 13, 2025, alleging that the City's approvals violated the California Environmental Quality Act and other laws. The approvals included a specific plan allowing up to 38.5 million square feet of industrial uses on 1,860 acres. Sierra Club was added on or about January 14, 2026. On January 14, 2026, the two groups filed a second suit, against the Local Agency Formation Commission for the County of Los Angeles, the City and the developer, among others, over the commission's approval of the annexation.",
+        "The Center announced the settlement on December 22, 2026, and said in a release that it includes a $7 million habitat preservation fund. The agreement, dated December 8, 2026, lists the payments separately: $1,500,000.00 to the Wildlands Conservancy and $500,000 to the Rose Foundation within sixty days, and another $5,000,000.00 to the Wildlands Conservancy in equal installments over five years, starting one year after dismissal. The developer must also pay $250,000 toward the groups' attorney fees and fund a community benefits package of no more than $7,500,000.00.",
+        "The developer must limit its water use in its planning areas to 800 acre-feet per year, install solar power under one of several options, and require future tenants or warehouse owners to commit to a vehicle electrification schedule. Heavy-duty trucks serving the project must be fully electric within six years of each warehouse building's certificate of occupancy, or when such trucks are widely commercially available, whichever is later.",
+        "The groups must dismiss both suits with prejudice within ten days of a notice from the developer, if conditions in the agreement are met; those conditions turn on the City adopting a greenhouse gas threshold and a water-use condition. The groups also agreed not to challenge the NorthPoint project if it is built according to the agreement and its environmental impact report. The agreement describes the claims as disputed and says it is not an admission by the developer or the City regarding the merits."
+      ],
+      tags: ["ceqa", "warehouse development", "specific plan", "annexation", "settlement"],
+      parties: [
+        { name: "Center for Biological Diversity", role: "Petitioner" },
+        { name: "Sierra Club", role: "Petitioner" },
+        { name: "City of Lancaster", role: "City" },
+        { name: "NP AV Logistics Center, L.P.", role: "Developer" },
+        { name: "NorthPoint Development, LLC", role: "Developer" },
+        { name: "Local Agency Formation Commission for the County of Los Angeles", role: "Sued in second action (not a party to the settlement)" }
+      ],
+      judge: null,
+      amountUsd: 7000000,
+      amountBasis: "settlement",
+      timeline: [
+        { when: "October 14, 2025", label: "On or about this date, the City Council certifies the environmental impact report and issues approvals for the annexation and specific plan project" },
+        { when: "November 13, 2025", label: "On or about this date, the Center for Biological Diversity sues the City and the developer" },
+        { when: "December 10, 2025", label: "On or about this date, the Local Agency Formation Commission approves the annexation" },
+        { when: "January 14, 2026", label: "The Center and Sierra Club file a second suit, over the commission's approval; Sierra Club joins the first suit on or about the same date" },
+        { when: "December 8, 2026", label: "Settlement agreement signed; dismissal of both suits is conditional", current: true }
+      ]
     }
   ],
 
