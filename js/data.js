@@ -19265,6 +19265,42 @@ const RELAW_DATA = {
         { when: "December 15, 2026", label: "Twin Creeks declares the contract was terminated months earlier, according to the complaint as reported" },
         { when: "December 18, 2026", label: "Ashco sues Twin Creeks SPE to force the sale or recover damages", current: true }
       ]
+    },
+    {
+      id: "live-563",
+      seoTitle: "CleanSpark Sues Austin County, Texas Over Data Center Blocks",
+      seoDescription: "CleanSpark subsidiary Sealy Power DC filed a federal lawsuit against Austin County, Texas, asking the court to void its data center and battery storage blocks.",
+      addedDate: "2026-12-30",
+      title: "Sealy Power DC v. Austin County: CleanSpark Subsidiary Files Federal Suit Over Texas County's Data Center and Battery Storage Blocks",
+      brief: "A CleanSpark subsidiary filed a federal lawsuit against Austin County, Texas, and its commissioners, asking the court to declare the county's battery energy storage and data center blocks void.",
+      category: "zoning-land-use",
+      status: "filed",
+      date: "2026-12-21",
+      jurisdiction: "U.S. District Court, Southern District of Texas",
+      state: "TX",
+      amount: "Declaratory relief",
+      source: "live",
+      sourceUrl: "https://www.sealynews.com/article/9642,cleanspark-sues-austin-county-for-indefinite-and-standardless-data-center-blocks",
+      docketUrl: "https://www.courtlistener.com/docket/75555052/sealy-power-dc-v-austin-county/",
+      docketLabel: "CourtListener docket",
+      propertyType: "Data Center",
+      summary: "CleanSpark's subsidiary Sealy Power DC filed a federal lawsuit on Dec. 21 against Austin County, Texas, and its commissioners, the Sealy News reported. The suit asks the court to declare the county's battery energy storage system and data center blocks void.",
+      significance: "The suit puts a county's blocks on data centers and battery energy storage systems before a federal court. The openly readable part of the Sealy News report does not include the county's response.",
+      body: [
+        "CleanSpark's subsidiary Sealy Power DC filed a federal lawsuit against Austin County and its commissioners on Monday, Dec. 21, asking the court to declare the county's battery energy storage system and data center blocks void, the Sealy News reported on Dec. 30. The outlet's headline quotes a description of the blocks as \"indefinite and standardless.\"",
+        "CourtListener's docket lists the case in the U.S. District Court for the Southern District of Texas, filed Dec. 21, 2026. Only the opening of the Sealy News article is readable without a subscription."
+      ],
+      tags: ["data center", "battery storage", "county moratorium", "texas"],
+      parties: [
+        { name: "Sealy Power DC", role: "Plaintiff" },
+        { name: "CleanSpark", role: "Parent of the plaintiff" },
+        { name: "Austin County", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 21, 2026", label: "Sealy Power DC files a federal lawsuit against Austin County and its commissioners", current: true }
+      ]
     }
   ],
 

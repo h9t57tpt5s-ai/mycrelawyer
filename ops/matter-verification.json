@@ -2566,6 +2566,25 @@
      "https://www.jaxdailyrecord.com/news/2026/jun/05/beachwalk-shops-nearing-construction-in-st-johns-county/"
     ]
    }
+  },
+  "live-563": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://www.sealynews.com/article/9642,cleanspark-sues-austin-county-for-indefinite-and-standardless-data-center-blocks",
+   "urls": [
+    "https://www.courtlistener.com/docket/75555052/sealy-power-dc-v-austin-county/",
+    "https://www.sealynews.com/article/9642,cleanspark-sues-austin-county-for-indefinite-and-standardless-data-center-blocks"
+   ],
+   "quotes": 3,
+   "confirmedByChecker": 1,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.sealynews.com/article/9642,cleanspark-sues-austin-county-for-indefinite-and-standardless-data-center-blocks",
+     "https://www.courtlistener.com/docket/75555052/sealy-power-dc-v-austin-county/",
+     "https://www.sealynews.com/articles/210/bess-and-data-centers"
+    ]
+   }
   }
  }
 }
