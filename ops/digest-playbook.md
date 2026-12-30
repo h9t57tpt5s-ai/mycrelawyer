@@ -517,6 +517,46 @@ an appeal, a settlement), is not covered by this list and needs a real read
 like any other lead -- if that happens, say so in the skip text rather than
 silently lumping it in, so this list doesn't start suppressing real news.
 
+## Sponsor/JV-fund disputes: a short, known list keeps resurfacing in the 22:00 UTC beat (added 2026-12-30)
+
+Checked ops/leads-handled.json's "beat:*22utc"/"big-players" entries from
+2026-11-24 through 2026-12-29: 17 of 35 logged runs independently re-searched
+and re-confirmed the same handful of named sponsor/fund and JV-partner
+disputes in that beat's "JV/sponsor-fund dispute" search leg, each already
+reconfirmed on an earlier run per that run's own text -- Stanly Ranch v.
+Mandrake Capital (Napa Valley JV fight, filed ~March 2026, coverage from May,
+stale, never queued); Lotis Wellington/JKM Wellington (Palm Beach FL JV
+dispute, from ~June 2026, stale, never queued); WindMass/Fundamental (from
+2024, stale, never queued); Portal Innovations v. Beacon Capital (stale,
+never queued); Philadelphia Bourse JV ouster suit, Keystone v. Dean Adler
+(already live in js/data.js); and Copper Mill v. partners/Dorchester, the
+750-unit JV collapse (already live in js/data.js). None of these is
+CRE-newsworthy today -- the stale ones have no fresh ruling or filing, and
+the two live ones are already published -- but the standard "JV fight,
+sponsor dispute, fund litigation" search phrase this beat uses (see
+"Beat for each run" above) surfaces the same old coverage of all of them most
+times it's run, and each run has been re-reading and re-verifying the same
+conclusion rather than recognizing the name from a prior run. Same shape as
+the data-center-moratorium list above, just on the big-players beat's
+JV/sponsor-fund search leg instead of the leasing-and-development beat's
+data-center search.
+
+So: before spending a read confirming one of these is still stale or still
+already-live, check whether its party name matches this list first. If it
+does and nothing in this run's own search results shows a new ruling, appeal,
+settlement or filing dated after what's already on record, record it as
+"already-confirmed sponsor/JV dispute, see known list" (for the stale ones)
+or "already live in js/data.js, see known list" (for Philadelphia
+Bourse/Keystone and Copper Mill/Dorchester) rather than re-deriving the
+conclusion from scratch. This is about reading effort only, not coverage:
+none of the stale ones has ever cleared the freshness bar to be queued, and
+the two live ones are already published, so skipping the re-verification
+loses nothing. A sponsor/JV dispute at a different company, or genuinely new
+activity on one of these named ones (a ruling, an appeal, a settlement, a
+new JV collapse), is not covered by this list and needs a real read like any
+other lead -- if that happens, say so in the skip text rather than silently
+lumping it in, so this list doesn't start suppressing real news.
+
 ## What we have learned
 
 <!-- The self-improvement routine adds dated lines here: what changed in the digest's guidance and what happened to the news metrics afterwards. -->
