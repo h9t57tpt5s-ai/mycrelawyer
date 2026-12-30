@@ -1,4 +1,15 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": []
+ "leads": [
+  {
+   "found": "2026-12-30",
+   "title": "Mezz Lender Sues Hotelier Howard Wurzak Over Personal Guarantee on Fort Lauderdale Dalmar and Element Hotels",
+   "urls": [
+    "https://therealdeal.com/miami/2026/12/23/hotelier-howard-wurzak-sued-over-delmar-element-hotels-loan/",
+    "https://hoteliertimes.com/mezz-lender-sues-wurzak-fort-lauderdale-guarantee/"
+   ],
+   "why": "DLP 299 Federal Mezz Lender LP sued Howard Wurzak in New York Supreme Court on his personal guarantee for $11.6M of mezzanine financing on the 209-room Dalmar and 114-room Element hotels at 299 North Federal Highway, Fort Lauderdale. The suit alleges the borrowing entity is liable for \"intentionally causing waste\" at the hotels, breaching the guaranty -- not a missed payment. The Real Deal reported it Dec. 23, 2026 (loan matures April 2029); Hotelier Times corroborates with the same $11.6M figure (The Real Deal's own headline says $12M). Named lender, guarantor and hotels; no existing mention in js/data.js or ops/leads-handled.json found by this run.",
+   "eventDate": "2026-12-23"
+  }
+ ]
 }
