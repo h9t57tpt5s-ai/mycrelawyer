@@ -3968,6 +3968,27 @@
       },
       "checkAfter": "2027-01-06",
       "status": "watching"
+    },
+    {
+      "id": "imp-168",
+      "date": "2026-12-30",
+      "track": "subscription",
+      "title": "Flag a stale tracker dataset on coverage.html (subscription checklist item 4); fix a drifted guide-page count found along the way",
+      "why": "Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic] (calculator gap 0.483 behind on finalRangeHitRate/calculatorViews7, conversion gap 0.311 behind on follows7/multiPageRate7, traffic gap 0.148 behind on googleLandings7; news on track, gap 0.0). Checked every goal by metric before picking work, same as imp-167 this morning: calculator's calculatorViews7 carries two open watchers (imp-143 until 2027-01-01, imp-161 until 2027-01-03) and finalRangeHitRate stays Jeff-gated with no new ops/calculator-proposals.md annotation since the 2026-12-02 approvals (grepped directly) -- imp-083's 'no tenth unreviewed G15 decision' rule and the 'one open experiment per goal' backlog rule both still apply. Conversion's multiPageRate7 sits inside imp-157's open watcher (until 2027-01-01), newsletterSignups7 inside imp-159's (until 2027-01-02), and follows7 is G17/G45's reconfirmed structural dead end. Traffic's visits7/googleLandings7 carry three open structured-data watchers (imp-142/145/146, through 2027-01-01/02/03). News already got this morning's imp-167. Full gridlock on every scored goal's real lever -- subscription (no dedicated numeric gap) and least recently touched by track (imp-158, 2026-12-26, 4 days ago) was checked next per the standing gridlock-fallback practice. Re-ran site_audit.py --print and found staleGuideCounts=1 (new-york-lending-foreclosure.html stated 27 vs. actual 28, the same ordinary steady-state drift imp-162/164/165/166 already described) -- fixed on sight per Step 3.1 (real breakage comes first), confirmed back to 0. Then re-read every card builder in scripts/prerender.ts's coverage.html/alert-log.html sections per G7's own standing instruction ('any live-rendered table or card that displays a status/count without checking it against a freshness or correctness condition') and found coverage.html's 'Tracked matters' row -- showing data.lastUpdatedDate with no staleness flag at all -- was the one card still missing it, unlike the radar/outcomes rows directly below it on the same page (which already got this same fix via imp-148, 2026-12-20, for the Court Outcomes card). Added a >4-day staleness flag (new matters land via the digest + a local review step, not a fully automated daily job, so a slightly longer threshold than the radar/bank-cre jobs' 2 days avoids flagging an ordinary day or two of lag, while still catching a genuinely stalled pipeline the way G32's 44-day-dead feed was). Verified the threshold's own math in Node (2 days -> not stale; 30 days -> stale) since the real data (1 day old at commit time) can't itself demonstrate the stale branch right now. deno unavailable; type-checked scripts/prerender.ts clean with tsc --noEmit against a Deno ambient shim. HTML tag-balance check clean on new-york-lending-foreclosure.html; check_case_fields.py and site_audit.py --print both re-run clean after each of three upstream rebases (matters count moved 470 -> 474 as the digest/newsroom routines pushed live-561 through live-564 during this run), no count regressed each time; git status --short showed exactly the two intended files; reverted this run's own incidental regeneration of ops/metrics/goals.json before the first commit attempt. coverage.html's live-baked HTML is unchanged this run (today's dataset is 0-1 days old, so the new flag doesn't fire yet) -- the next CI prerender run bakes the logic in.",
+      "files": [
+        "scripts/prerender.ts",
+        "new-york-lending-foreclosure.html"
+      ],
+      "commit": "da97a7947c800de8b965caa636d7eaf35776a0c0",
+      "metric": "Direct inspection, not a goals.json number (subscription has no dedicated numeric gap, same shape as imp-085/086/091/148/158) -- confirm the staleness flag still correctly does not fire while js/data.js keeps updating normally, and would fire if lastUpdatedDate ever went stale.",
+      "window": "n/a (direct inspection)",
+      "baseline": {
+        "lastUpdatedDateAtCommit": "2026-12-29",
+        "daysOldAtCommit": 1,
+        "staleThresholdDays": 4
+      },
+      "checkAfter": "2027-01-13",
+      "status": "watching"
     }
   ]
 }
