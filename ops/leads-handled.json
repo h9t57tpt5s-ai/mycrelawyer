@@ -1,5 +1,45 @@
 {
  "handled": {
+  "beat:2026-12-30-12utc": {
+   "at": "2026-12-30",
+   "action": "12:00 UTC court-rulings beat (cloud routine, task fired ~12:06 UTC; AM run per Step 0; CREdocket digest trigger actually fires 4x/day per ops/digest-playbook.md despite its 'twice-daily' trigger name). Repo CLAUDE.md's 2026-11-16 rule overrides the stored digest prompt's Steps 2-4/4A-4E -- this run only queues leads to ops/digest-leads.json for the local newsroom; no js/data.js matters, articles, profile pages, quarterly.html or Market Signal drafts written (Step 4E out of scope regardless per CLAUDE.md and the playbook). Step 1A ops/fresh-filings.json (8 petitions, updatedAt 2026-12-30T02:58, unchanged since the 06:00 UTC beat) and Step 1D ops/federal-suits.json (4 filings in the 3-day window, same updatedAt, unchanged), ops/sec-litigation-leads.json (0 in window) and ops/securities-suit-leads.json (3 Arbor Realty Trust duplicate wires) were all already fully handled by this morning's 06:00 UTC beat -- re-verified via file updatedAt timestamps and docket-ID/key checks, nothing new, no re-research spent. Step 1C ops/docket-activity.json: 30 events, all 30 already in ops/docket-activity-handled.json -- 0 unhandled, no docket-text timeline entry needed. This beat's own focus (court rulings issued in the last 3 days, priority 0 per the playbook: ops/opinion-leads.json) worked the 9 opinion-leads.json entries dated 2026-12-29 not yet logged by any earlier beat today (all other entries already handled by prior beats this week): queued one new lead (Board of Mgrs. of the 135 W. 52nd St. Condominium v. 135 W. 52nd St. Owner LLC, see opinion:11457372 and ops/digest-leads.json) and skipped the other 8 as not CRE/residential/thin (see each opinion: entry below). Two candidates initially pulled from the matchedTerms list as possibly-CRE turned out already handled by earlier beats this week: Cross Creek Office Center, LLC v. 975 Building LLC (opinion:11456205, queued 2026-12-25, now live in js/data.js as an office-building foreclosure-sale-confirmation matter -- confirmed by grep) and Labat v. Ralph Gershom, LLC (opinion:11457086, correctly skipped 2026-12-29 as a sovereign-immunity/procedural holding, not a CRE ownership/financing/leasing dispute) -- no duplicate work done once these were found in ops/leads-handled.json. Step 1B geographic diversity: tried Idaho (0 tracked matters in js/data.js per a state-count grep; North Dakota and Wyoming were already tried by the 06:00 UTC beat today) -- two targeted WebSearches (general CRE lawsuit/developer search, then Idaho Business Review-style search) surfaced only stale or off-point items: the Union Block/Ken Howell v. City of Boise condemned-building dispute (Ninth Circuit appeal opened April 2026, briefing completed August 2026, no ruling since; state case stayed pending the appeal since June 2026) is the closest CRE-shaped match but has no activity within the freshness window, so not queued despite a genuine attempt. 1 new lead queued to ops/digest-leads.json this run (135 W. 52nd St. Condominium, event date 2026-12-29). 0 docket-activity timeline updates. 0 js/data.js changes. 0 Market Signal drafts (out of scope per CLAUDE.md regardless)."
+  },
+  "opinion:11457372": {
+   "at": "2026-12-30",
+   "action": "lead queued in ops/digest-leads.json -- Board of Mgrs. of the 135 W. 52nd St. Condominium v. 135 W. 52nd St. Owner LLC (N.Y. App. Div., 1st Dept., Dec. 29, 2026, 2026 NY Slip Op 07755). Partially reverses dismissal of the condo board's construction-defect/fraud/ILSA suit against the building's sponsor LLCs and individual defendants David Bistricer and Meyer Chetrit, reinstating breach-of-contract, fraud and Interstate Land Sales Full Disclosure Act claims. Checked '135 W. 52nd'/'135 West 52nd'/'Chetrit'/'Bistricer' against js/data.js -- the only hits are an unrelated matter (500-512 Seventh Avenue foreclosure, also involving the Chetrit family); this condo-sponsor-liability case is not previously tracked."
+  },
+  "opinion:11457502": {
+   "at": "2026-12-30",
+   "action": "skipped: not commercial real estate -- Citizens for a Better Flathead v. Lakeside County Water and Sewer District (Mont. Sup. Ct., Dec. 29, 2026) is an environmental-group TRO/injunction appeal against a public water and sewer district over water rights, not a real estate ownership/financing/leasing dispute."
+  },
+  "opinion:11457479": {
+   "at": "2026-12-30",
+   "action": "skipped: residential mortgage foreclosure (caseName pattern), not read -- City of Calabasas v. Westin matchedTerms is exactly {\"foreclos\",\"mortgage\"} and the defendant side (Westin) carries no LLC/Inc/Corp/LLP/Trust/Partners/Group/Realty suffix, the same fingerprint the playbook's 2026-10-24 section identifies as residential every time it has been checked."
+  },
+  "opinion:11457464": {
+   "at": "2026-12-30",
+   "action": "skipped: residential tenant dispute -- Kessler v. Kathryns Park Place (Ohio Ct. App., 10th Dist., Dec. 29, 2026) is a pro se individual tenant's rent-escrow-deposit dispute in municipal court; residential, out of scope per CLAUDE.md regardless of the landlord's business form."
+  },
+  "opinion:11457463": {
+   "at": "2026-12-30",
+   "action": "skipped: thin/not a CRE business dispute -- Manalac v. SP Plus Corp. (Ohio Ct. App., 10th Dist., Dec. 29, 2026) affirms summary judgment for a parking garage operator in an individual's slip-and-fall personal-injury suit at a Columbus airport garage; a premises-liability tort ruling with no ownership/financing/leasing dispute to report to CRE readers."
+  },
+  "opinion:11457448": {
+   "at": "2026-12-30",
+   "action": "skipped: residential/individual property dispute -- Wervey v. Purdy (Ohio Ct. App., 6th Dist., Dec. 29, 2026) is an easement/access dispute between individual owners of a 76-acre parcel with a residence in Erie County, Ohio; no business entity on either side."
+  },
+  "opinion:11457371": {
+   "at": "2026-12-30",
+   "action": "skipped: residential mortgage litigation -- Finkelstein v. Bank of N.Y. Mellon / U.S. Bank, N.A. (N.Y. App. Div., 1st Dept., Dec. 29, 2026) is an individual plaintiff's consolidated appeal in his own mortgage-foreclosure-adjacent litigation against trustee banks; no commercial property or business party identified in the caption or opinion."
+  },
+  "opinion:11457168": {
+   "at": "2026-12-30",
+   "action": "skipped: residential mortgage foreclosure (caseName pattern), not read -- First Commonwealth Bank v. Seitzinger matchedTerms is exactly {\"foreclos\",\"mortgage\"} and the defendant side (Seitzinger) carries no business-entity suffix, the same fingerprint the playbook's 2026-10-24 section identifies as residential every time it has been checked."
+  },
+  "opinion:11457154": {
+   "at": "2026-12-30",
+   "action": "skipped: residential tenant dispute -- Price v. Neves Group Property Management, Inc. (Ill. App. Ct., 5th Dist., Dec. 28, 2026) is a small-claims habitability action by an individual tenant; residential, out of scope per CLAUDE.md regardless of the property manager's corporate form."
+  },
   "opinion:11456666": {
    "at": "2026-12-29",
    "action": "skipped: residential mortgage foreclosure -- Napoleoni v. Deutsche Bank Nat'l Trust Co. (Nev. Ct. App., 2026-12-28) is an individual homeowner's appeal from denial of a Nevada Foreclosure Mediation Program petition; the loan is held in an IMPAC Secured Assets Corp. residential mortgage-backed pass-through trust (Series 2007-1), Clark County, no business-entity party on either side. Not commercial real estate."
