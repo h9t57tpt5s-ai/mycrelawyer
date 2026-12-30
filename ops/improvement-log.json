@@ -3898,7 +3898,12 @@
         "staleGuideCounts_after_fix": 0
       },
       "checkAfter": "2026-12-30",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-30",
+        "value": "staleGuideCounts=1 this morning (new-york-lending-foreclosure.html drifted 27->26 stated vs 27 actual again, opposite direction from imp-164s own fix), fixed on sight to 0 this run",
+        "note": "The check imp-164 added is doing its job: it caught a fresh instance of the exact drift it was built to catch, on the very page imp-164 itself last corrected, and the fix-on-sight pattern (same as imp-162/imp-165) held. Not reverted."
+      }
     },
     {
       "id": "imp-165",
@@ -3918,6 +3923,50 @@
         "staleGuideCounts_after_fix": 0
       },
       "checkAfter": "2026-12-30",
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-30",
+        "value": "staleGuideCounts=1 this morning (new-york-lending-foreclosure.html, unrelated to the two California pages imp-165 fixed), fixed on sight to 0 this run",
+        "note": "Same verdict as imp-164: the check and fix-on-sight pattern are both working as designed on ordinary matter-count churn; no regression. Not reverted."
+      }
+    },
+    {
+      "id": "imp-166",
+      "date": "2026-12-30",
+      "track": "audit",
+      "title": "Fix 1 drifted state/category guide-page count (third staleGuideCounts regression since imp-162)",
+      "why": "Step 1: ran site_audit.py --print before anything else per the playbook and found staleGuideCounts back at 1 (new-york-lending-foreclosure.html stated 26 matters, actual 27 -- the same page imp-164 corrected the opposite direction on 2026-12-29, now drifted again from a newly added matter). Ordinary matter-count churn on these hand-baked pages, not a bug in the check (same steady-state pattern imp-162/164/165's own notes describe). Per Step 3.1 ('fix real breakage first') and CLAUDE.md's accuracy rule, fixed before judging older entries or picking goal work: corrected the lede text to 27, recounted directly via check_case_fields.load_cases(). Confirmed staleGuideCounts back to 0 and no other audit count regressed (1203 pages; missingDescription 3/heavyPages 1, both pre-existing and already explained).",
+      "files": [
+        "new-york-lending-foreclosure.html"
+      ],
+      "commit": "413d6952fb97b9d6302ec94d56b496ef05ee60b8",
+      "metric": "ops/metrics/audit.json summary.staleGuideCounts",
+      "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/156/162/164/165)",
+      "baseline": {
+        "staleGuideCounts_before_fix": 1,
+        "staleGuideCounts_after_fix": 0
+      },
+      "checkAfter": "2026-12-31",
+      "status": "watching"
+    },
+    {
+      "id": "imp-167",
+      "date": "2026-12-30",
+      "track": "news",
+      "title": "Name the 22:00 UTC big-players beat's known-stale sponsor/JV-fund dispute list in ops/digest-playbook.md",
+      "why": "Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic] (calculator gap 0.483 behind on finalRangeHitRate/calculatorViews7, conversion gap 0.311 behind on follows7/multiPageRate7, traffic gap 0.148 behind on googleLandings7; news on track, gap 0.0). Checked every goal by metric, not label, before picking work: calculator's calculatorViews7 carries two open watchers (imp-143 until 2027-01-01, imp-161 until 2027-01-03) and finalRangeHitRate stays Jeff-gated with no new ops/calculator-proposals.md annotation since the 2026-12-02 approvals (grepped directly) -- imp-083's 'no tenth unreviewed G15 decision' rule still applies, and the 'one open experiment per goal' backlog rule already bars a third calculatorViews7 experiment. Conversion's multiPageRate7 sits inside imp-157's open watcher (until 2027-01-01), newsletterSignups7 inside imp-159's (until 2027-01-02), and follows7 is G17/G45's reconfirmed structural dead end (js/auth.js off-limits). Traffic's visits7/googleLandings7 carry three open structured-data watchers (imp-142/145/146, through 2027-01-01/02/03). Full gridlock on every behind goal's real lever -- the same recurring G20 shape. News had no open watcher on its own three main metrics (sourcedMatters7/freshSourcedMatters7/medianDaysEventToAdded; imp-140/imp-154 cover only narrow dedup-text/measurement-transparency shapes), so per the playbook's own standing gridlock-fallback practice (used repeatedly since 2026-12-15, e.g. imp-136/imp-138/imp-144/imp-150) it got this run's substantive work. Sampled ops/leads-handled.json's 'beat:*22utc' entries (35 total since 2026-11-24): 17 of 35 (49%) independently re-searched and re-confirmed the same named sponsor/fund and JV-partner disputes in the big-players beat's JV/sponsor-fund search leg -- Stanly Ranch/Mandrake Capital, Lotis Wellington/JKM Wellington, WindMass/Fundamental and Portal Innovations/Beacon Capital (all stale, never queued), plus Philadelphia Bourse/Keystone v. Dean Adler and Copper Mill/Dorchester (already live in js/data.js) -- the same shape G41/imp-136 already fixed for the 17:00 UTC beat's data-center-moratorium search, just a different beat/search leg, independently discovered by reading the beat text directly rather than assuming G41's fix covered every beat. Added a mirrored 'Sponsor/JV-fund disputes' section to ops/digest-playbook.md. No js/data.js, scripts/pull_leads.py or scripts/ingest_court_filings.py change -- reading-effort guidance only. Validated: check_case_fields.py and site_audit.py --print both clean, no count regressed (no .html touched, so no tag-balance check needed); git status --short showed exactly the one intended file; no upstream drift to rebase onto.",
+      "files": [
+        "ops/digest-playbook.md"
+      ],
+      "commit": "668262f2167dba2fac7c6cc1f13c41264035d681",
+      "metric": "news.metrics.sourcedMatters7 / freshSourcedMatters7 / medianDaysEventToAdded (weak, reading-effort-only proxy -- same caveat as G18/G26/G30/G31/G41s own verdicts); the more direct check is whether this named list stops being independently re-verified in future 22:00 UTC beat entries",
+      "window": "7 days (page/guidance change)",
+      "baseline": {
+        "sourcedMatters7": 28,
+        "freshSourcedMatters7": 17,
+        "medianDaysEventToAdded": 7.0
+      },
+      "checkAfter": "2027-01-06",
       "status": "watching"
     }
   ]
