@@ -2608,6 +2608,28 @@
      "https://www.courtlistener.com/docket/72067063/x/"
     ]
    }
+  },
+  "live-565": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://connecticutpropertyreport.com/en/articles/trumbull-mall-court-sale-approval-december-2026/",
+   "urls": [
+    "https://connecticutpropertyreport.com/en/articles/trumbull-mall-court-sale-approval-december-2026/",
+    "https://ctreal.estate/story/court-approves-sale-of-trumbull-mall-to-los-angeles-investor/"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://connecticutpropertyreport.com/en/articles/trumbull-mall-court-sale-approval-december-2026/",
+     "https://ctreal.estate/story/court-approves-sale-of-trumbull-mall-to-los-angeles-investor/",
+     "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34310095",
+     "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34306435",
+     "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34106817",
+     "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34345718"
+    ]
+   }
   }
  }
 }

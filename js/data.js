@@ -19344,6 +19344,46 @@ const RELAW_DATA = {
         { when: "December 22, 2026", label: "A docket captioned Dos Mares I, LLC. v. Municipality of Fajardo is opened, per CourtListener" },
         { when: "December 23, 2026", label: "Dos Mares I LLC files its complaint seeking $10 million, as reported; a second docket with the same caption shows a complaint filed this day", current: true }
       ]
+    },
+    {
+      id: "live-565",
+      seoTitle: "Trumbull Mall Sale Approved: Receiver to Sell to Pacific Retail",
+      seoDescription: "A Connecticut Superior Court judge authorized the receiver of Trumbull Mall to sell it to Trumbull Mall Owner LLC amid foreclosure of a $152 million loan.",
+      property: {"name": "Trumbull Mall", "address": null, "city": null, "state": "CT"},
+      addedDate: "2026-12-30",
+      title: "Trumbull Mall Receivership: Connecticut Judge Authorizes Receiver's Sale to Pacific Retail Successor in Foreclosure of $152 Million Loan",
+      brief: "A Connecticut Superior Court judge in Bridgeport authorized the receiver of Trumbull Mall to sell it to Trumbull Mall Owner LLC, a Pacific Retail successor, during the foreclosure of a $152 million loan. No closing is confirmed.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-21",
+      jurisdiction: "Connecticut Superior Court, Bridgeport",
+      state: "CT",
+      amount: "$152 million loan in foreclosure",
+      source: "live",
+      sourceUrl: "https://connecticutpropertyreport.com/en/articles/trumbull-mall-court-sale-approval-december-2026/",
+      propertyType: "Retail",
+      summary: "A Connecticut Superior Court judge in Bridgeport granted an order on Dec. 21, 2026 authorizing the court-appointed receiver to sell Trumbull Mall, according to Connecticut Property Report, which says it reviewed the signed order and that Hartford Business Journal reported the approval on Dec. 29. The approved terms identify the prospective buyer as Trumbull Mall Owner LLC, which the receiver's consent motion describes as the successor in interest to Pacific Retail Acquisitions LLC. The records establish authorization, not a completed sale, Connecticut Property Report says.",
+      significance: "The mall has been in a foreclosure case since May 2025 and under a receiver since June 2025, Connecticut Property Report says. Under the approved terms it describes, the transfer is subject to the existing mortgage loan as modified by the lender and the purchaser. A final sale price and closing date could not be verified from the records it reviewed.",
+      body: [
+        "A Connecticut Superior Court judge in Bridgeport granted an order on Dec. 21, 2026 authorizing the court-appointed receiver to sell Trumbull Mall, Connecticut Property Report wrote on Dec. 29. The site says Hartford Business Journal reported the approval that day and that it separately reviewed the signed order, the approved terms and the court docket.",
+        "The approved terms identify the prospective buyer as Trumbull Mall Owner LLC, and the receiver's consent motion identifies that company as the successor in interest to Pacific Retail Acquisitions LLC, according to Connecticut Property Report. It says the transfer is subject to the existing mortgage loan as modified by the lender and purchaser, that the records establish judicial authorization but do not confirm a completed sale, and that a final sale price and closing date could not be verified.",
+        "A summary of the Hartford Business Journal report published by ctreal.estate says the mall has been in receivership during the foreclosure of a $152 million loan and that court filings show the receiver, Trigild IVL, agreed to sell to Trumbull Mall Owner LLC for a price equal to the outstanding mortgage balance, with no dollar figure disclosed. That summary also says the deal fell apart in October before being revived.",
+        "Connecticut Property Report says the foreclosure case was filed in May 2025 and the mall has been under court-appointed receivership since June 2025."
+      ],
+      tags: ["receivership", "mall", "foreclosure", "receiver sale", "connecticut"],
+      parties: [
+        { name: "Trigild IVL", role: "Receiver" },
+        { name: "Trumbull Mall Owner LLC", role: "Prospective buyer" },
+        { name: "Pacific Retail Acquisitions LLC", role: "Predecessor in interest to the prospective buyer" }
+      ],
+      judge: null,
+      amountUsd: 152000000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "May 2025", label: "Foreclosure case filed, per Connecticut Property Report" },
+        { when: "June 2025", label: "Mall placed under a court-appointed receiver, per Connecticut Property Report" },
+        { when: "December 21, 2026", label: "Connecticut Superior Court judge in Bridgeport grants order authorizing the receiver to sell the mall", current: true }
+      ]
     }
   ],
 
