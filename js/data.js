@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-29",
+  lastUpdatedDate: "2026-12-30",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -19188,6 +19188,82 @@ const RELAW_DATA = {
         { when: "May 2026", label: "Fuse 10 LLC sues the Cedars developer for loan default" },
         { when: "October 8, 2026", label: "Judge rules condo buyers have no legal basis to challenge the $36 million sale and approves it, per WLOS" },
         { when: "December 15, 2026", label: "Business Court order signed on the receiver's and primary lender's motion; sale to Fuse 10 on a $36 million credit bid is free of all claims", current: true }
+      ]
+    },
+    {
+      id: "live-561",
+      seoTitle: "Salmon Run Mall, Watertown: M&T Bank Files Foreclosure Action",
+      seoDescription: "M&T Bank filed a Dec. 18 foreclosure action on the Salmon Run Mall in Watertown, N.Y. NNY360 reports a claim of about $47 million on a $56 million mortgage.",
+      property: {"name": "Salmon Run Mall", "address": null, "city": "Watertown", "state": "NY"},
+      addedDate: "2026-12-30",
+      title: "M&T Bank Files Foreclosure Action on Salmon Run Mall in Watertown, N.Y., and Asks for a Temporary Receiver",
+      brief: "M&T Bank filed a foreclosure action on the Salmon Run Mall in Watertown, N.Y., and a temporary receiver has been requested. NNY360 reports about $47 million claimed on a $56 million mortgage.",
+      category: "lending-foreclosure",
+      status: "filed",
+      date: "2026-12-18",
+      jurisdiction: "New York Supreme Court",
+      state: "NY",
+      amount: "Mortgage foreclosure; reports differ on the loan amount",
+      source: "live",
+      sourceUrl: "https://www.nny360.com/news/bank-files-foreclosure-action-on-salmon-run-mall/article_9d3abded-96fa-54eb-9885-2e8766cb78fa.html",
+      propertyType: "Retail",
+      summary: "Manufacturers and Traders Trust Co. filed a state Supreme Court action on Dec. 18 against Salmon Run Shopping Center LLC and Pyramid Company of Watertown, NNY360 reported. According to NNY360, the bank claims it is owed about $47 million remaining on a $56 million mortgage provided to the mall in 2010, and the mortgage holder has requested that a temporary receiver be appointed to take over the shopping center's operations. A Beloud summary of a second report gives a different figure, a $64.5 million mortgage.",
+      significance: "The lender has started a foreclosure action on the mall and a temporary receiver to take over its operations has been requested. The published accounts differ on the size of the mortgage.",
+      body: [
+        "The holder of the mortgage on the Salmon Run Mall in Watertown, N.Y., has started a foreclosure action and requested that a temporary receiver be appointed to take over the shopping center's operations, NNY360 reported. According to NNY360, Manufacturers and Traders Trust Co. filed the state Supreme Court action on Dec. 18 against Salmon Run Shopping Center LLC and Pyramid Company of Watertown, claiming it is owed about $47 million remaining on a $56 million mortgage provided to the mall in 2010.",
+        "A syracuse.com report republished by the Niagara Gazette said M&T Bank filed for foreclosure on the mall on Dec. 18 and that the action names the borrowers as Pyramid Co. of Watertown, Salmon Run Shopping Center LLC and Woodchuck Hill Associates.",
+        "Beloud's summary of the Niagara Gazette article says the filing states the borrowers defaulted on a $64.5 million mortgage and that the bank has asked a state court to appoint a receiver to manage the mall until it can be sold."
+      ],
+      tags: ["foreclosure", "mall", "receiver", "retail"],
+      parties: [
+        { name: "Manufacturers and Traders Trust Co.", role: "Plaintiff" },
+        { name: "Salmon Run Shopping Center LLC", role: "Defendant" },
+        { name: "Pyramid Company of Watertown", role: "Defendant" },
+        { name: "Woodchuck Hill Associates", role: "Borrower" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 18, 2026", label: "Manufacturers and Traders Trust Co. files a foreclosure action in New York state Supreme Court", current: true }
+      ]
+    },
+    {
+      id: "live-562",
+      seoTitle: "Beachwalk Shops, St. Johns County: Ashco Sues Twin Creeks SPE",
+      seoDescription: "Ashco sued Twin Creeks SPE on Dec. 18, asking a St. Johns County judge to force a $3 million land sale for a planned Beachwalk shopping center.",
+      property: {"name": "Beachwalk Shops (planned)", "address": "County Road 210", "city": null, "state": "FL"},
+      addedDate: "2026-12-30",
+      title: "Ashco v. Twin Creeks SPE: Developer Sues to Force $3 Million Land Sale for Planned Beachwalk Shopping Center in St. Johns County, Fla.",
+      brief: "Ashco is asking a St. Johns County judge to force Twin Creeks SPE to sell 1.93 vacant acres along County Road 210 in a $3 million deal, or to award damages. Twin Creeks says the contract ended.",
+      category: "business-disputes",
+      status: "filed",
+      date: "2026-12-18",
+      jurisdiction: "Florida state court, St. Johns County",
+      state: "FL",
+      amount: "$3 million land deal",
+      source: "live",
+      sourceUrl: "https://sjcitizen.com/beachwalk-shopping-center-lawsuit/",
+      propertyType: "Retail",
+      summary: "Jacksonville-based Ashco sued Twin Creeks SPE on Dec. 18, asking a St. Johns County judge to force the sale of 1.93 vacant acres along County Road 210 near BJ's Wholesale Club or award damages, the St. Johns Citizen reported. The developer accuses the landowner of backing out of a $3 million deal. Twin Creeks' manager told the outlet the contract automatically terminated on Oct. 10 and that the company will defend against the complaint.",
+      significance: "The dispute is over whether a purchase contract for a planned retail site was still in force in December. The Citizen reported that Ashco has recorded a notice in county records that the property is in litigation, a step the outlet said can make it harder to sell while the case is pending.",
+      body: [
+        "Jacksonville-based Ashco sued Twin Creeks SPE on Dec. 18, asking a St. Johns County judge to force the sale of 1.93 vacant acres along County Road 210 near BJ's Wholesale Club or award damages, the St. Johns Citizen reported on Dec. 28. The outlet described the developer as accusing the landowner of backing out of a $3 million deal. Plans submitted to the county in July showed 10 units for stores and restaurants and 115 parking spaces, in a project called Beachwalk Shops.",
+        "The contract took effect June 1, the Citizen reported, and Ashco claims that by late July Twin Creeks said it would not deliver the off-site stormwater facilities the deal required. Ashco says it was ready to buy the land until Twin Creeks declared on Dec. 15 that the contract had been terminated months earlier and that the property would be put on the market. The suit alleges that one day earlier Twin Creeks had sent Ashco site plans to approve.",
+        "The final amendment gave Ashco until Oct. 9 to inspect the property and decide whether to proceed, and the contract would automatically terminate unless Ashco gave written notice by then, the Citizen reported. The complaint does not say whether Ashco provided that notice or secured another extension, according to the outlet; it says the company met its obligations under the contract or was ready to do so, and argues that Twin Creeks continued to treat the contract as valid into December.",
+        "Twin Creeks' manager told the Citizen that the contract automatically terminated on Oct. 10, that the complaint is \"totally and completely without merit\" and that the company will defend against it. Twin Creeks had not filed a response as of Monday, Dec. 28, and the Citizen said it had reached out to Ashco for comment."
+      ],
+      tags: ["purchase contract", "specific performance", "retail development", "florida"],
+      parties: [
+        { name: "Ashco", role: "Plaintiff" },
+        { name: "Twin Creeks SPE", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 3000000,
+      amountBasis: "purchase price",
+      timeline: [
+        { when: "June 1, 2026", label: "Contract takes effect, as the St. Johns Citizen reported" },
+        { when: "December 15, 2026", label: "Twin Creeks declares the contract was terminated months earlier, according to the complaint as reported" },
+        { when: "December 18, 2026", label: "Ashco sues Twin Creeks SPE to force the sale or recover damages", current: true }
       ]
     }
   ],

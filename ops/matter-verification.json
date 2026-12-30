@@ -2529,6 +2529,43 @@
      "https://www.hendersonvillelightning.com/business/16107-in-lawsuit-seeking-receivership-lender-calls-cedars-developer-insolvent.html"
     ]
    }
+  },
+  "live-561": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://www.nny360.com/news/bank-files-foreclosure-action-on-salmon-run-mall/article_9d3abded-96fa-54eb-9885-2e8766cb78fa.html",
+   "urls": [
+    "https://www.beloud.com/news/154720490",
+    "https://www.niagara-gazette.com/news/web_extra/fourth-mall-may-be-slipping-away-from-pyramid-walden-galleria-owner-already-reeling-from-3/article_677fe1d6-009c-4251-9b3f-e0c7df90f279.html",
+    "https://www.nny360.com/news/bank-files-foreclosure-action-on-salmon-run-mall/article_9d3abded-96fa-54eb-9885-2e8766cb78fa.html"
+   ],
+   "quotes": 6,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nny360.com/news/bank-files-foreclosure-action-on-salmon-run-mall/article_9d3abded-96fa-54eb-9885-2e8766cb78fa.html",
+     "https://www.niagara-gazette.com/news/web_extra/fourth-mall-may-be-slipping-away-from-pyramid-walden-galleria-owner-already-reeling-from-3/article_677fe1d6-009c-4251-9b3f-e0c7df90f279.html",
+     "https://www.beloud.com/news/154720490"
+    ]
+   }
+  },
+  "live-562": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://sjcitizen.com/beachwalk-shopping-center-lawsuit/",
+   "urls": [
+    "https://sjcitizen.com/beachwalk-shopping-center-lawsuit/"
+   ],
+   "quotes": 14,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://sjcitizen.com/beachwalk-shopping-center-lawsuit/",
+     "https://www.jaxdailyrecord.com/news/2026/jun/05/beachwalk-shops-nearing-construction-in-st-johns-county/"
+    ]
+   }
   }
  }
 }
