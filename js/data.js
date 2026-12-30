@@ -19422,6 +19422,92 @@ const RELAW_DATA = {
         { when: "December 2026", label: "Notice of trustee's sale published in The Desert Sun, per The Palm Springs Post" },
         { when: "December 30, 2026", label: "Hotel goes back to the lender for $18,014,056 at foreclosure auction in Corona, per KESQ", current: true }
       ]
+    },
+    {
+      id: "live-567",
+      seoTitle: "Lake Castleton Loan Suit: Delaware Court Keeps Lender's Key Claims",
+      seoDescription: "Delaware Chancery lets UFUND LC Mezz Debt pursue loan and guaranty claims on a $3.8 million loan to Lake Castleton Investors, rejecting a time-bar defense.",
+      addedDate: "2026-12-30",
+      title: "UFUND LC Mezz Debt LLC v. Lake Castleton Investors, LLC: Delaware Chancery Lets Lender's Loan and Guaranty Claims Proceed, Rejects Time-Bar Defense",
+      brief: "Delaware's Court of Chancery held a lender's claims on a $3.8 million loan, its guaranty and a pledge timely, letting the loan and guaranty counts proceed and the pledge count in part, and dismissed fraudulent transfer and conversion counts.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-30",
+      jurisdiction: "Delaware Court of Chancery",
+      state: "DE",
+      amount: "$3.8 million loan",
+      source: "live",
+      sourceUrl: "https://courts.delaware.gov/opinions/download.aspx?id=405580",
+      summary: "The Delaware Court of Chancery on Dec. 30, 2026 granted in part and denied in part a motion to dismiss a suit by UFUND LC Mezz Debt LLC over a loan to Lake Castleton Investors, LLC. The court held that the loan, guaranty and pledge claims are not time-barred and let the loan and guaranty counts proceed. It dismissed the specific performance requests, the fraudulent transfer and conversion counts and an accounting request.",
+      significance: "Each agreement behind the loan, guaranty and pledge counts had a one-year limitations period, and the defendants argued it began with the first missed payment. The court held that the period for claims seeking the total balance due under an installment contract does not begin to run unless the creditor has accelerated payment, which this lender did 29 days before it sued.",
+      body: [
+        "UFUND LC Mezz Debt LLC and Lake Castleton Investors, LLC signed a loan on June 10, 2024 to finance a real estate project in Indianapolis, according to the order, which draws its facts from the complaint. The initial principal of $3.2 million was increased to $3.8 million on July 10, 2024. Pepper Pike Acquisition Associates, LLC pledged its membership interests in three Southgate Green entities, which own indirect interests in the owner of an apartment complex in Michigan.",
+        "According to the order's account of the complaint, the borrower failed to make the first quarterly payment, due January 1, 2025, and later payments. The lender sent a notice on February 23, 2026 declaring a default and accelerating the loan, and filed its complaint on March 24, 2026. The defendants argued that the one-year limitations period began with the first missed payment. Chancellor Kathaleen St. J. McCormick called that premise faulty and held that the period did not begin to run until February 23, 2026.",
+        "The court let the loan claim proceed against the borrower, the guaranty claim against the individual guarantor, a contract claim against the pledgor and a subordination agreement claim against the borrower and Lake Castleton JV, LLC; it dismissed the subordination agreement claim against the individual guarantor. A request for a constructive trust survived against the pledgor and the individual guarantor and was dismissed against the three Southgate Green entities. A tortious interference count against the individual guarantor was dismissed as to the guaranty and survived as to the loan, pledge and subordination agreements, and the declaratory judgment count survived in part.",
+        "The court dismissed the requests for specific performance, the contract claim against the three Southgate Green entities, which it said are not parties to the pledge agreement, the fraudulent transfer count, the conversion count and the request for an accounting. It granted the motions to dismiss by Southgate Green Owner, LLC and Southgate Green Investors, LLC, and said the complaint fails to state a claim against Southgate Green GP, LLC and Southgate Green Promote, LLC."
+      ],
+      tags: ["loan default", "guaranty", "statute of limitations", "pledge agreement", "motion to dismiss"],
+      parties: [
+        { name: "UFUND LC Mezz Debt LLC", role: "Plaintiff" },
+        { name: "Lake Castleton Investors, LLC", role: "Defendant (borrower)" },
+        { name: "Pepper Pike Acquisition Associates, LLC", role: "Defendant (pledgor)" },
+        { name: "Lake Castleton JV, LLC", role: "Defendant" },
+        { name: "Southgate Green Investors, LLC", role: "Defendant" },
+        { name: "Southgate Green GP, LLC", role: "Defendant" },
+        { name: "Southgate Green Promote, LLC", role: "Defendant" },
+        { name: "Southgate Green Owner, LLC", role: "Defendant" }
+      ],
+      judge: "Kathaleen St. J. McCormick",
+      amountUsd: 3800000,
+      amountBasis: "loan",
+      timeline: [
+        { when: "June 10, 2024", label: "Loan agreement, promissory note and pledge agreement signed" },
+        { when: "July 10, 2024", label: "Loan amended, increasing the principal to $3.8 million" },
+        { when: "February 23, 2026", label: "Lender sends notice declaring a default and accelerating the loan" },
+        { when: "March 24, 2026", label: "Complaint filed" },
+        { when: "December 30, 2026", label: "Court of Chancery grants in part and denies in part the motion to dismiss", current: true }
+      ]
+    },
+    {
+      id: "live-568",
+      seoTitle: "Waterway Plaza, Little River SC: Wheeler REIT Sued Over Shooting",
+      seoDescription: "A wrongful-death suit alleges Wheeler REIT companies budgeted nothing for security at Waterway Plaza in Little River, S.C., before a deadly shooting.",
+      property: {"name": "Waterway Plaza", "address": "3389 Highway 9 East", "city": "Little River", "state": "SC"},
+      addedDate: "2026-12-30",
+      title: "Wrongful-Death Suit Names Wheeler REIT Companies Over Security at Waterway Plaza Shopping Center in Little River, S.C.",
+      brief: "A wrongful-death complaint filed Dec. 21 alleges Wheeler REIT companies budgeted no money for security at Waterway Plaza, a Little River, S.C., shopping center, from 2021 through 2023, before a deadly shooting outside a tenant bar.",
+      category: "premises-liability",
+      status: "filed",
+      date: "2026-12-21",
+      jurisdiction: "Horry County Circuit Court, South Carolina",
+      state: "SC",
+      amount: "Actual and punitive damages (no figure reported)",
+      source: "live",
+      sourceUrl: "https://www.wmbfnews.com/2026/12/29/lawsuit-shopping-center-owners-budgeted-0-security-before-deadly-little-river-bar-shooting/",
+      propertyType: "Retail",
+      summary: "A wrongful-death complaint was filed on Dec. 21, 2026 in Horry County Circuit Court against four Virginia Beach-based real estate companies that owned and managed Waterway Plaza in Little River, WMBF News reported. According to the complaint, the center's budgets from 2021 through 2023 included no money for security guards, patrols, cameras or alarms. Defense counsel for the shopping center subsidiary declined to comment, and WMBF said it was awaiting a response from Wheeler Real Estate Investment Trust.",
+      significance: "The new complaint reaches past WHLR-Waterway LLC, the subsidiary that held title to the shopping center, to its parent owners and two sister management firms, arguing the subsidiary had no employees of its own and was run directly by its parents. These are the complaint's allegations as WMBF reported them; no ruling is reported.",
+      body: [
+        "A wrongful-death complaint filed Dec. 21, 2026 in Horry County Circuit Court on behalf of an estate names four Virginia Beach-based real estate companies that owned and managed a Little River shopping center, WMBF News reported. The suit concerns a shooting on Dec. 31, 2023 outside a bar that was a tenant at Waterway Plaza, 3389 Highway 9 East.",
+        "According to the complaint as WMBF described it, Waterway Plaza's budgets from 2021 through 2023 included no money for security guards, patrols, cameras or alarms. The lawsuit claims the parent companies budgeted nothing for security over three years despite internal inspection reports flagging broken fencing, failing lights and rising crime.",
+        "WMBF reported that the new filing expands on an active August 2025 lawsuit against the bar, its operator and WHLR-Waterway LLC, the subsidiary that held the shopping center's property title. The new suit argues WHLR-Waterway had no employees of its own and was run directly by its parent owners, Wheeler Real Estate Investment Trust Inc. and Wheeler REIT L.P., alongside sister management firms Wheeler Real Estate LLC and Wheeler Interests LLC. The plaintiff plans to combine the two lawsuits and is seeking actual and punitive damages to be determined by a jury.",
+        "Defense counsel representing the shopping center subsidiary declined to comment on pending litigation, WMBF reported, and the station said it was still awaiting a response from Wheeler Real Estate Investment Trust."
+      ],
+      tags: ["premises liability", "negligent security", "shopping center", "reit", "south carolina"],
+      parties: [
+        { name: "Wheeler Real Estate Investment Trust Inc.", role: "Defendant" },
+        { name: "Wheeler REIT L.P.", role: "Defendant" },
+        { name: "Wheeler Real Estate LLC", role: "Defendant" },
+        { name: "Wheeler Interests LLC", role: "Defendant" },
+        { name: "WHLR-Waterway LLC", role: "Title-holding subsidiary; defendant in the related August 2025 suit" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 31, 2023", label: "Shooting outside a tenant bar at Waterway Plaza" },
+        { when: "August 2025", label: "Earlier lawsuit filed against the bar, its operator and WHLR-Waterway LLC" },
+        { when: "December 21, 2026", label: "Wrongful-death complaint filed against four Wheeler companies in Horry County Circuit Court", current: true }
+      ]
     }
   ],
 

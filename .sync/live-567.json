@@ -1,0 +1,22 @@
+{
+ "id": "live-567",
+ "title": "UFUND LC Mezz Debt LLC v. Lake Castleton Investors, LLC: Delaware Chancery Lets Lender's Loan and Guaranty Claims Proceed, Rejects Time-Bar Defense",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-12-30",
+ "jurisdiction": "Delaware Court of Chancery",
+ "state": "DE",
+ "amount": "$3.8 million loan",
+ "source": "live",
+ "source_url": "https://courts.delaware.gov/opinions/download.aspx?id=405580",
+ "summary": "The Delaware Court of Chancery on Dec. 30, 2026 granted in part and denied in part a motion to dismiss a suit by UFUND LC Mezz Debt LLC over a loan to Lake Castleton Investors, LLC. The court held that the loan, guaranty and pledge claims are not time-barred and let the loan and guaranty counts proceed. It dismissed the specific performance requests, the fraudulent transfer and conversion counts and an accounting request.",
+ "significance": "Each agreement behind the loan, guaranty and pledge counts had a one-year limitations period, and the defendants argued it began with the first missed payment. The court held that the period for claims seeking the total balance due under an installment contract does not begin to run unless the creditor has accelerated payment, which this lender did 29 days before it sued.",
+ "judge": "Kathaleen St. J. McCormick",
+ "tags": [
+  "loan default",
+  "guaranty",
+  "statute of limitations",
+  "pledge agreement",
+  "motion to dismiss"
+ ]
+}

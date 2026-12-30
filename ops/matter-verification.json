@@ -2648,6 +2648,39 @@
      "https://thepalmspringspost.com/colorful-saguaro-palm-springs-faces-foreclosure-auction-tied-to-23-7-million-debt/"
     ]
    }
+  },
+  "live-567": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://courts.delaware.gov/opinions/download.aspx?id=405580",
+   "urls": [
+    "https://courts.delaware.gov/opinions/download.aspx?id=405580"
+   ],
+   "quotes": 35,
+   "confirmedByChecker": 35,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://courts.delaware.gov/opinions/download.aspx?id=405580"
+    ]
+   }
+  },
+  "live-568": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://www.wmbfnews.com/2026/12/29/lawsuit-shopping-center-owners-budgeted-0-security-before-deadly-little-river-bar-shooting/",
+   "urls": [
+    "https://www.wmbfnews.com/2026/12/29/lawsuit-shopping-center-owners-budgeted-0-security-before-deadly-little-river-bar-shooting/"
+   ],
+   "quotes": 10,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.wmbfnews.com/2026/12/29/lawsuit-shopping-center-owners-budgeted-0-security-before-deadly-little-river-bar-shooting/",
+     "https://www.yahoo.com/news/articles/mother-19-old-killed-2023-194443661.html"
+    ]
+   }
   }
  }
 }
