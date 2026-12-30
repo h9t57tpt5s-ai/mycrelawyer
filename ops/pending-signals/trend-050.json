@@ -1,0 +1,68 @@
+{
+ "trend": {
+  "id": "trend-050",
+  "title": "Trepp: 98 CMBS Loans Totaling $9.6 Billion Returned From Special Servicing in January-October 2026, With Office 45% of the Balance",
+  "category": "lending-foreclosure",
+  "date": "2026-12-29",
+  "scope": "U.S. CMBS loans returned from special servicers to master servicers, January through October 2026 (Trepp data, as reported by CRE Daily)",
+  "metric": "98 loans, $9.6 billion; office $4.33 billion (45% of the balance); retail $2.21 billion (22.9%); $2.9 billion returned with no modification on record, up 99% from $1.5 billion; modified returns $6.7 billion, down from $8.4 billion; nine loans (7.1% of the returned balance) back in special servicing by October",
+  "source": "live",
+  "sourceUrl": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/",
+  "summary": "CRE Daily reported on Dec. 29, 2026, citing Trepp, that from January through October 2026, 98 CMBS loans totaling $9.6 billion moved from special servicers back to master servicers. Office led with 45% of the balance: thirty-two office loans worth $4.33 billion. Retail was second at $2.21 billion across 26 loans, or 22.9% of the balance. About $2.9 billion returned with no modification on record, up 99% from $1.5 billion in the same stretch of 2025, while modified loans still made up most of the total at $6.7 billion, down from $8.4 billion. Nine of the 98 loans were already back with a special servicer by October, equal to 7.1% of the returned balance.",
+  "significance": "A loan's return from special servicing does not always end the risk: nine of the 98 loans were back with a special servicer by October. For borrowers and guarantors, a return with a modification usually means new terms, most often more time, and the modified documents set the next maturity and default triggers. The figures cover Trepp's CMBS data as reported by CRE Daily, not bank or other commercial mortgages.",
+  "tags": [
+   "cmbs",
+   "special servicing",
+   "loan modifications",
+   "office",
+   "trepp"
+  ]
+ },
+ "verification": [
+  {
+   "claim": "98 loans, $9.6 billion, January through October 2026, office $4.3 billion",
+   "quote": "From January through October 2026, 98 CMBS loans totaling $9.6 billion moved from special servicers back to master servicers, with office supplying $4.3 billion of the balance.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Trepp is the source",
+   "quote": "worked their way out of special servicing and back to normal, Trepp reports.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Office 45% of the balance",
+   "quote": "Together they carried $9.6 billion. The surprise is who led the comeback: office, with 45% of the balance.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Thirty-two office loans, $4.33 billion; retail $2.21 billion, 26 loans, 22.9%",
+   "quote": "Thirty-two office loans worth $4.33 billion made it back. Retail was second at $2.21 billion across 26 loans, or 22.9% of the balance.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "$2.9 billion unmodified; modified $6.7 billion from $8.4 billion",
+   "quote": "Loans that came back with no modification on record nearly doubled to $2.9 billion, while modified returns dropped to $6.7 billion from $8.4 billion a year earlier.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Up 99% from $1.5 billion",
+   "quote": "on record, up 99% from $1.5 billion in the same stretch of 2025.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Modified loans most of the total, usually more time",
+   "quote": "They still made up most of the total at $6.7 billion, usually after getting more time, but that’s down from $8.4 billion.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "Nine of the 98 loans back by October",
+   "quote": "Nine of the 98 loans were already back with a special servicer by October, so lenders and bond buyers should watch for repeat trouble.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  },
+  {
+   "claim": "7.1% of the returned balance",
+   "quote": ", equal to 7.1% of the returned balance.",
+   "url": "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/"
+  }
+ ]
+}
