@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:28:09+00:00",
+ "updatedAt": "2026-12-30T17:14:25+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 22,
  "errors": [],
@@ -127,6 +127,13 @@
   "66581116": {
    "entries": [
     {
+     "date": "2026-12-30",
+     "number": null,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-23",
      "number": 195,
      "text": "Certificate of Service",
@@ -174,13 +181,6 @@
      "text": "Status Conference",
      "url": "https://www.courtlistener.com/docket/66581116/189/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-08",
-     "number": null,
-     "text": "Order AND ~Util - Set Hearings",
-     "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -190,7 +190,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-23"
+   "lastEntryDate": "2026-12-30"
   },
   "66730007": {
    "entries": [
@@ -2060,6 +2060,20 @@
   "74914151": {
    "entries": [
     {
+     "date": "2026-12-29",
+     "number": 258,
+     "text": "Certificate of service",
+     "url": "https://www.courtlistener.com/docket/74914151/258/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 257,
+     "text": "Certificate of service",
+     "url": "https://www.courtlistener.com/docket/74914151/257/american-hospitality-properties-reit-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-23",
      "number": 256,
      "text": "Pay",
@@ -2100,20 +2114,6 @@
      "text": "Notice (generic)",
      "url": "https://www.courtlistener.com/docket/74914151/251/american-hospitality-properties-reit-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 250,
-     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
-     "url": "https://www.courtlistener.com/docket/74914151/250/american-hospitality-properties-reit-inc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 249,
-     "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
-     "url": "https://www.courtlistener.com/docket/74914151/249/american-hospitality-properties-reit-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2123,7 +2123,7 @@
    "docketNumber": "26-80071",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/74914151/american-hospitality-properties-reit-inc/",
-   "lastEntryDate": "2026-12-23"
+   "lastEntryDate": "2026-12-29"
   },
   "74922581": {
    "entries": [
@@ -2600,6 +2600,60 @@
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75308949/apple-cinemas-riverview-plaza-inc-v-riverview-iii-llc/",
    "lastEntryDate": "2026-12-28"
+  },
+  "75555052": {
+   "entries": [
+    {
+     "date": "2026-12-29",
+     "number": 17,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/17/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 16,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/16/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 15,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/15/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 14,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/14/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 13,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/13/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 12,
+     "text": "Waiver of Service Executed",
+     "url": "https://www.courtlistener.com/docket/75555052/12/sealy-power-dc-llc-v-lapham/",
+     "ruling": false
+    }
+   ],
+   "caseIds": [
+    "live-563"
+   ],
+   "court": "S.D. Tex.",
+   "docketNumber": "4:26-cv-10916",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75555052/sealy-power-dc-llc-v-lapham/",
+   "lastEntryDate": "2026-12-29"
   }
  },
  "events": [
@@ -2979,19 +3033,6 @@
    "entry": 6,
    "url": "https://www.courtlistener.com/docket/74638795/6/us-bank-national-association-as-trustee-for-morgan-stanley-bank-of-america/",
    "firstSeen": "2026-10-09"
-  },
-  {
-   "key": "69074245:223:2026-09-30:memorandum opinion and order",
-   "docketId": "69074245",
-   "caseIds": [
-    "live-062"
-   ],
-   "date": "2026-09-30",
-   "kind": "ruling",
-   "text": "Memorandum Opinion and Order",
-   "entry": 223,
-   "url": "https://www.courtlistener.com/docket/69074245/223/united-states-of-america-v-realpage-inc/",
-   "firstSeen": "2026-10-01"
   }
  ]
 }

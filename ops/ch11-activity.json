@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:30:13+00:00",
+ "updatedAt": "2026-12-30T17:17:24+00:00",
  "source": "CourtListener RECAP archive (federal courts only): orders, judgments, dismissals and closings on recent commercial real estate Chapter 11 dockets. Entries appear when CourtListener receives them, so some are late or missing.",
  "errors": [],
  "dockets": {
@@ -62,7 +62,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "mcneill-properties-v-llc-njb-26-19953",
    "court": "Bankr. D.N.J.",
    "docketNumber": "26-19953",
@@ -4885,7 +4885,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "495-north-ave-llc-ganb-26-66126",
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66126",
@@ -4895,7 +4895,7 @@
   },
   "75242078": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "a-j-m-d-realty-llc-gamb-26-11312",
    "court": "Bankr. M.D. Ga.",
    "docketNumber": "26-11312",
@@ -4905,7 +4905,7 @@
   },
   "75243795": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "westpoint-village-shopping-center-i-llc-scb-26-05582",
    "court": "Bankr. D.S.C.",
    "docketNumber": "26-05582",
@@ -4915,7 +4915,7 @@
   },
   "75244034": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "west-end-hotel-llc-txnb-26-50475",
    "court": "Bankr. N.D. Tex.",
    "docketNumber": "26-50475",
@@ -4947,7 +4947,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "g-k-covenant-properties-llc-ganb-26-66165",
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66165",
@@ -4979,7 +4979,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "g-k-covenant-properties-ii-llc-ganb-26-66166",
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66166",
@@ -5004,7 +5004,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "5410-springfield-llc-paeb-26-15083",
    "court": "Bankr. E.D. Pa.",
    "docketNumber": "26-15083",
@@ -5014,7 +5014,7 @@
   },
   "75256437": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "crown-property-llc-nyeb-1-26-45542",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45542",
@@ -5039,7 +5039,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "erion-real-estate-investors-llc-paeb-26-15085",
    "court": "Bankr. E.D. Pa.",
    "docketNumber": "26-15085",
@@ -5099,7 +5099,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3600-lower-roswell-road-llc-ganb-26-66179",
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66179",
@@ -5159,7 +5159,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "unique-luxury-properties-boutique-pc-ganb-26-66189",
    "court": "Bankr. N.D. Ga.",
    "docketNumber": "26-66189",
@@ -5191,7 +5191,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "sunshine-properties-rlb-llc-txwb-26-53544",
    "court": "Bankr. W.D. Tex.",
    "docketNumber": "26-53544",
@@ -5237,7 +5237,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "hunt-properties-jackson-gp-tnwb-26-11820",
    "court": "Bankr. W.D. Tenn.",
    "docketNumber": "26-11820",
@@ -5262,7 +5262,7 @@
      "ruling": true
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "landcrowd-developers-llc-txeb-26-44272",
    "court": "Bankr. E.D. Tex.",
    "docketNumber": "26-44272",
@@ -5315,7 +5315,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "r-gant-properties-llc-ohnb-26-32863",
    "court": "Bankr. N.D. Ohio",
    "docketNumber": "26-32863",
@@ -5340,7 +5340,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "127-lakes-rd-llc-nysb-26-36277",
    "court": "Bankr. S.D.N.Y.",
    "docketNumber": "26-36277",
@@ -5350,7 +5350,7 @@
   },
   "75290743": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "927-utica-owner-llc-nyeb-1-26-45579",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45579",
@@ -5396,7 +5396,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "equity-trust-realty-inc-flnb-26-31251",
    "court": "Bankr. N.D. Fla.",
    "docketNumber": "26-31251",
@@ -5406,7 +5406,7 @@
   },
   "75297649": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "healthy-oceans-property-company-llc-canb-26-51845",
    "court": "Bankr. N.D. Cal.",
    "docketNumber": "26-51845",
@@ -5416,7 +5416,7 @@
   },
   "75301254": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "railroad-property-development-corp-nyeb-1-26-45597",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45597",
@@ -5426,6 +5426,20 @@
   },
   "75319823": {
    "entries": [
+    {
+     "date": "2026-12-29",
+     "number": 15,
+     "text": "Notice of Dismissal",
+     "url": "https://www.courtlistener.com/docket/75319823/15/duwamish-development-llc/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-29",
+     "number": 14,
+     "text": "~Dismissing Case",
+     "url": "https://www.courtlistener.com/docket/75319823/14/duwamish-development-llc/",
+     "ruling": false
+    },
     {
      "date": "2026-12-08",
      "number": 10,
@@ -5441,13 +5455,13 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "duwamish-development-llc-wawb-26-13832",
    "court": "Bankr. W.D. Wash.",
    "docketNumber": "26-13832",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75319823/duwamish-development-llc/",
-   "lastEntryDate": "2026-12-08"
+   "lastEntryDate": "2026-12-29"
   },
   "75330230": {
    "entries": [
@@ -5487,7 +5501,7 @@
      "ruling": true
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "beach-property-ventures-llc-flmb-8-26-bk-11048",
    "court": "Bankr. M.D. Fla.",
    "docketNumber": "8:26-bk-11048",
@@ -5512,7 +5526,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "10-west-122nd-street-ma-llc-nysb-26-12857",
    "court": "Bankr. S.D.N.Y.",
    "docketNumber": "26-12857",
@@ -5530,7 +5544,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "5353-round-meadow-road-llc-cacb-1-26-bk-12648",
    "court": "Bankr. C.D. Cal.",
    "docketNumber": "1:26-bk-12648",
@@ -5562,7 +5576,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "2727-thompson-webb-llc-paeb-26-15167",
    "court": "Bankr. E.D. Pa.",
    "docketNumber": "26-15167",
@@ -5587,7 +5601,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "s-l-n-p-properties-llc-paeb-26-15169",
    "court": "Bankr. E.D. Pa.",
    "docketNumber": "26-15169",
@@ -5597,7 +5611,7 @@
   },
   "75389698": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "458-bridgehampton-sag-harbor-llc-nyeb-8-26-74733",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "8-26-74733",
@@ -5629,7 +5643,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "birmingham-real-property-development-inc-alnb-26-04067",
    "court": "Bankr. N.D. Ala.",
    "docketNumber": "26-04067",
@@ -5654,7 +5668,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "275-hyw-holdings-llc-flmb-8-26-bk-11131",
    "court": "Bankr. M.D. Fla.",
    "docketNumber": "8:26-bk-11131",
@@ -5672,7 +5686,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "detail-empire-realty-group-llc-cob-26-19039",
    "court": "Bankr.D. Colo.",
    "docketNumber": "26-19039",
@@ -5697,7 +5711,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "965-college-ave-llc-nysb-26-12882",
    "court": "Bankr. S.D.N.Y.",
    "docketNumber": "26-12882",
@@ -5715,7 +5729,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "414-w-ridgecrest-rd-llc-arb-2-26-bk-12580",
    "court": "Bankr. D. Ariz.",
    "docketNumber": "2:26-bk-12580",
@@ -5740,7 +5754,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "arya-properties-llc-mssb-26-52002",
    "court": "Bankr. S.D. Miss.",
    "docketNumber": "26-52002",
@@ -5750,7 +5764,7 @@
   },
   "75489877": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "cab-properties-llc-tneb-2-26-bk-51654",
    "court": "Bankr. E.D. Tenn.",
    "docketNumber": "2:26-bk-51654",
@@ -5768,7 +5782,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "5901-west-ave-properties-llc-nyeb-1-26-45697",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45697",
@@ -5778,7 +5792,7 @@
   },
   "75493369": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "penthouse-real-estate-llc-nyeb-1-26-45703",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45703",
@@ -5788,7 +5802,7 @@
   },
   "75495991": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "28-bsj-llc-nyeb-1-26-45706",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45706",
@@ -5827,7 +5841,7 @@
      "ruling": true
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "763-east-217-st-llc-nysb-26-12901",
    "court": "Bankr. S.D.N.Y.",
    "docketNumber": "26-12901",
@@ -5859,7 +5873,7 @@
      "ruling": true
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "1662-hammersley-ave-corp-nysb-26-12902",
    "court": "Bankr. S.D.N.Y.",
    "docketNumber": "26-12902",
@@ -5884,7 +5898,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "weisser-real-estate-holdings-llc-flsb-26-26432",
    "court": "Bankr. S.D. Florida",
    "docketNumber": "26-26432",
@@ -5902,7 +5916,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "8825-27-plum-llc-laeb-26-13085",
    "court": "Bankr. E.D. La.",
    "docketNumber": "26-13085",
@@ -5912,7 +5926,7 @@
   },
   "75506979": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3-quogue-llc-nyeb-8-26-74830",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "8-26-74830",
@@ -5923,6 +5937,13 @@
   "75511248": {
    "entries": [
     {
+     "date": "2026-12-29",
+     "number": 14,
+     "text": "For Order Employing Professional (Ch 11)-(LBR 2014-1) (motion)",
+     "url": "https://www.courtlistener.com/docket/75511248/14/943-normandie-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-15",
      "number": 2,
      "text": "Order setting initial status conference in chapter 11 case (BNC-PDF)",
@@ -5930,13 +5951,13 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "943-normandie-llc-cacb-2-26-bk-22498",
    "court": "Bankr. C.D. Cal.",
    "docketNumber": "2:26-bk-22498",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75511248/943-normandie-llc/",
-   "lastEntryDate": "2026-12-15"
+   "lastEntryDate": "2026-12-29"
   },
   "75514689": {
    "entries": [
@@ -5955,7 +5976,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "126-holding-llc-njb-26-23966",
    "court": "Bankr. D.N.J.",
    "docketNumber": "26-23966",
@@ -6015,7 +6036,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "depuy-house-property-owners-association-pamb-5-26-bk-03582",
    "court": "Bankr. M.D. Penn.",
    "docketNumber": "5:26-bk-03582",
@@ -6061,7 +6082,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "fairway-house-property-owners-association-pamb-5-26-bk-03586",
    "court": "Bankr. M.D. Penn.",
    "docketNumber": "5:26-bk-03586",
@@ -6107,7 +6128,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "mountain-valley-realty-llc-arb-0-26-bk-12837",
    "court": "Bankr. D. Ariz.",
    "docketNumber": "0:26-bk-12837",
@@ -6174,7 +6195,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "rp-real-estate-investment-llc-njb-26-24013",
    "court": "Bankr. D.N.J.",
    "docketNumber": "26-24013",
@@ -6184,7 +6205,7 @@
   },
   "75521661": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "property-a10-llc-nyeb-8-26-74847",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "8-26-74847",
@@ -6194,7 +6215,7 @@
   },
   "75522243": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "first-city-realty-llc-nhb-26-11118",
    "court": "Bankr. D.N.H.",
    "docketNumber": "26-11118",
@@ -6212,7 +6233,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "2-hillard-ave-llc-njb-26-24024",
    "court": "Bankr. D.N.J.",
    "docketNumber": "26-24024",
@@ -6222,7 +6243,7 @@
   },
   "75536452": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "2144-atlantic-llc-nyeb-1-26-45792",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45792",
@@ -6240,7 +6261,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "ceravolo-cp-property-llc-flmb-2-26-bk-03245",
    "court": "Bankr. M.D. Fla.",
    "docketNumber": "2:26-bk-03245",
@@ -6258,7 +6279,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "175-ave-llc-nyeb-1-26-45799",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45799",
@@ -6268,7 +6289,7 @@
   },
   "75548169": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "gylmar-developments-inc-flsb-26-26771",
    "court": "Bankr. S.D. Florida",
    "docketNumber": "26-26771",
@@ -6278,7 +6299,7 @@
   },
   "75553307": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "rochester-development-group-llc-nywb-2-26-21052",
    "court": "Bankr. W.D.N.Y.",
    "docketNumber": "2-26-21052",
@@ -6288,7 +6309,7 @@
   },
   "75555622": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "2312-washington-llc-arb-2-26-bk-13055",
    "court": "Bankr. D. Ariz.",
    "docketNumber": "2:26-bk-13055",
@@ -6298,7 +6319,7 @@
   },
   "75562348": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "406-s-12th-st-llc-nebraskab-26-81506",
    "court": "Bankr. D. Neb.",
    "docketNumber": "26-81506",
@@ -6308,7 +6329,7 @@
   },
   "75567947": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "p-j-development-llc-nhb-26-11146",
    "court": "Bankr. D.N.H.",
    "docketNumber": "26-11146",
@@ -6319,10 +6340,45 @@
   "75569838": {
    "entries": [
     {
+     "date": "2026-12-29",
+     "number": 22,
+     "text": "Notice of Deficient Filing and Show Cause Hearing",
+     "url": "https://www.courtlistener.com/docket/75569838/22/1819-news-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-29",
+     "number": 18,
+     "text": "*ENTERED IN ERROR* Notice of Deficient Filing and Show Cause Hearing Why Case Should Not be Dismissed for Failure to File Proper Schedules",
+     "url": "https://www.courtlistener.com/docket/75569838/18/1819-news-llc/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-28",
+     "number": 17,
+     "text": "Certificate of Service",
+     "url": "https://www.courtlistener.com/docket/75569838/17/1819-news-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-28",
      "number": 16,
      "text": "Chapter 11 Operating Order",
      "url": "https://www.courtlistener.com/docket/75569838/16/1819-news-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-28",
+     "number": 16,
+     "text": "PDF Picklist Creditors & Ptys: Notice Recipients",
+     "url": "https://www.courtlistener.com/docket/75569838/16/1/1819-news-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-28",
+     "number": 15,
+     "text": "Expedite Hearing",
+     "url": "https://www.courtlistener.com/docket/75569838/15/1819-news-llc/",
      "ruling": false
     },
     {
@@ -6338,47 +6394,19 @@
      "text": "Motion to Pay",
      "url": "https://www.courtlistener.com/docket/75569838/11/1819-news-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 10,
-     "text": "Declaration",
-     "url": "https://www.courtlistener.com/docket/75569838/10/1819-news-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 9,
-     "text": "Continuation of Utility Service",
-     "url": "https://www.courtlistener.com/docket/75569838/9/1819-news-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 8,
-     "text": "Motion to Pay",
-     "url": "https://www.courtlistener.com/docket/75569838/8/1819-news-llc/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 7,
-     "text": "Motion to Pay",
-     "url": "https://www.courtlistener.com/docket/75569838/7/1819-news-llc/",
-     "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "1819-news-llc-alnb-26-04271",
    "court": "Bankr. N.D. Ala.",
    "docketNumber": "26-04271",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75569838/1819-news-llc/",
-   "lastEntryDate": "2026-12-28"
+   "lastEntryDate": "2026-12-29"
   },
   "75570539": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "444-melrose-sme-llc-nyeb-1-26-45849",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "1-26-45849",
@@ -6388,7 +6416,7 @@
   },
   "75570689": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "4038-42-normal-st-b-llc-casb-26-05468",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05468",
@@ -6398,7 +6426,7 @@
   },
   "75570692": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3450-60-harding-st-b-llc-casb-26-05465",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05465",
@@ -6408,7 +6436,7 @@
   },
   "75570696": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "4578-jicarillo-b-llc-casb-26-05470",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05470",
@@ -6418,7 +6446,7 @@
   },
   "75570710": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "7150-volta-lp-casb-26-05471",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05471",
@@ -6428,7 +6456,7 @@
   },
   "75570758": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3827-29-clairemont-dr-b-llc-casb-26-05473",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05473",
@@ -6438,7 +6466,7 @@
   },
   "75570765": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3879-boren-b-llc-casb-26-05474",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05474",
@@ -6447,14 +6475,22 @@
    "lastEntryDate": null
   },
   "75570775": {
-   "entries": [],
-   "checkedAt": "2026-12-29",
+   "entries": [
+    {
+     "date": "2026-12-30",
+     "number": 8,
+     "text": "Order re: Motion",
+     "url": "https://www.courtlistener.com/docket/75570775/8/4674-firestone-b-llc/",
+     "ruling": false
+    }
+   ],
+   "checkedAt": "2026-12-30",
    "slug": "4674-firestone-b-llc-casb-26-05475",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05475",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75570775/4674-firestone-b-llc/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-30"
   },
   "75572801": {
    "entries": [
@@ -6466,7 +6502,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "20-billingsgate-llc-mab-26-30837",
    "court": "Bankr. D. Mass.",
    "docketNumber": "26-30837",
@@ -6484,7 +6520,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "925-walker-llc-ncmb-26-10991",
    "court": "Bankr. M.D.N.C.",
    "docketNumber": "26-10991",
@@ -6494,7 +6530,7 @@
   },
   "75574350": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "kendall-family-properties-llc-tneb-1-26-bk-13670",
    "court": "Bankr. E.D. Tenn.",
    "docketNumber": "1:26-bk-13670",
@@ -6519,7 +6555,7 @@
      "ruling": false
     }
    ],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "3700-keating-spe-llc-casb-26-05490",
    "court": "Bankr. S.D. Cal.",
    "docketNumber": "26-05490",
@@ -6529,7 +6565,7 @@
   },
   "75577743": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "345-7th-avenue-realty-mezz-llc-nyeb-8-26-74945",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "8-26-74945",
@@ -6539,16 +6575,81 @@
   },
   "75578259": {
    "entries": [],
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2026-12-30",
    "slug": "2201-op-i-llc-nyeb-8-26-74947",
    "court": "Bankr. E.D.N.Y.",
    "docketNumber": "8-26-74947",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75578259/2201-op-i-llc/",
    "lastEntryDate": null
+  },
+  "75578956": {
+   "entries": [
+    {
+     "date": "2026-12-29",
+     "number": 5,
+     "text": "Order Of Impending Dismissal",
+     "url": "https://www.courtlistener.com/docket/75578956/5/3005-w-euclid-ave-llc/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-29",
+     "number": 2,
+     "text": "Order Authorizing DIP to Operate Business",
+     "url": "https://www.courtlistener.com/docket/75578956/2/3005-w-euclid-ave-llc/",
+     "ruling": false
+    }
+   ],
+   "checkedAt": "2026-12-30",
+   "slug": "3005-w-euclid-ave-llc-flmb-8-26-bk-11788",
+   "court": "Bankr. M.D. Fla.",
+   "docketNumber": "8:26-bk-11788",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75578956/3005-w-euclid-ave-llc/",
+   "lastEntryDate": "2026-12-29"
+  },
+  "75580293": {
+   "entries": [],
+   "checkedAt": "2026-12-30",
+   "slug": "6119-lyons-llc-flsb-26-27104",
+   "court": "Bankr. S.D. Florida",
+   "docketNumber": "26-27104",
+   "dateTerminated": null,
+   "url": "https://www.courtlistener.com/docket/75580293/6119-lyons-llc/",
+   "lastEntryDate": null
   }
  },
  "events": [
+  {
+   "key": "75569838:18:2026-12-29:*entered in error* notice of deficient filing and show cause hearing why case should not be dismissed for failure to file proper schedules",
+   "docketId": "75569838",
+   "date": "2026-12-29",
+   "kind": "ruling",
+   "text": "*ENTERED IN ERROR* Notice of Deficient Filing and Show Cause Hearing Why Case Should Not be Dismissed for Failure to File Proper Schedules",
+   "entry": 18,
+   "url": "https://www.courtlistener.com/docket/75569838/18/1819-news-llc/",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "key": "75578956:5:2026-12-29:order of impending dismissal",
+   "docketId": "75578956",
+   "date": "2026-12-29",
+   "kind": "ruling",
+   "text": "Order Of Impending Dismissal",
+   "entry": 5,
+   "url": "https://www.courtlistener.com/docket/75578956/5/3005-w-euclid-ave-llc/",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "key": "75319823:15:2026-12-29:notice of dismissal",
+   "docketId": "75319823",
+   "date": "2026-12-29",
+   "kind": "ruling",
+   "text": "Notice of Dismissal",
+   "entry": 15,
+   "url": "https://www.courtlistener.com/docket/75319823/15/duwamish-development-llc/",
+   "firstSeen": "2026-12-30"
+  },
   {
    "key": "75497518:7:2026-12-25:certificate of mailing - ntc of hearing on dismissal",
    "docketId": "75497518",
