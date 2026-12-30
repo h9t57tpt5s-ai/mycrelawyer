@@ -2630,6 +2630,24 @@
      "https://civilinquiry.jud.ct.gov/DocumentInquiry/DocumentInquiry.aspx?DocumentNo=34345718"
     ]
    }
+  },
+  "live-566": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://kesq.com/news/2026/12/30/palm-springs-saguaro/",
+   "urls": [
+    "https://kesq.com/news/2026/12/30/palm-springs-saguaro/",
+    "https://thepalmspringspost.com/colorful-saguaro-palm-springs-faces-foreclosure-auction-tied-to-23-7-million-debt/"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://kesq.com/news/2026/12/30/palm-springs-saguaro/",
+     "https://thepalmspringspost.com/colorful-saguaro-palm-springs-faces-foreclosure-auction-tied-to-23-7-million-debt/"
+    ]
+   }
   }
  }
 }

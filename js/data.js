@@ -19384,6 +19384,44 @@ const RELAW_DATA = {
         { when: "June 2025", label: "Mall placed under a court-appointed receiver, per Connecticut Property Report" },
         { when: "December 21, 2026", label: "Connecticut Superior Court judge in Bridgeport grants order authorizing the receiver to sell the mall", current: true }
       ]
+    },
+    {
+      id: "live-566",
+      seoTitle: "Saguaro Palm Springs Hotel Foreclosed: Lender Takes It at Auction",
+      seoDescription: "The Saguaro hotel in Palm Springs went back to its lender for $18,014,056 at a Dec. 30 foreclosure auction; the notice of sale amount was $23,655,910.99.",
+      property: {"name": "The Saguaro Palm Springs", "address": "1800 East Palm Canyon Drive", "city": "Palm Springs", "state": "CA"},
+      addedDate: "2026-12-30",
+      title: "Saguaro Palm Springs Hotel Goes Back to Lender for $18,014,056 at Foreclosure Auction After No One Outbids the Lender",
+      brief: "The Saguaro hotel in Palm Springs went back to its lender for $18,014,056 at a Dec. 30 foreclosure auction after no one outbid the lender, KESQ reported. The notice of sale amount was $23,655,910.99.",
+      category: "lending-foreclosure",
+      status: "pending",
+      date: "2026-12-30",
+      jurisdiction: "Nonjudicial foreclosure (trustee's sale held in Corona, California)",
+      state: "CA",
+      amount: "$18,014,056 at auction; notice of sale amount $23,655,910.99",
+      source: "live",
+      sourceUrl: "https://kesq.com/news/2026/12/30/palm-springs-saguaro/",
+      propertyType: "Hospitality",
+      summary: "The Saguaro hotel in Palm Springs was foreclosed on Wednesday morning, Dec. 30, 2026, KESQ reported: no one outbid the lender at an auction in Corona, so the hotel went back to the lender for $18,014,056. KESQ said the debt and costs totaled nearly $23.7 million and that the auction records do not name the lender. The Palm Springs Post reported earlier in December that a notice of trustee's sale indicated Palm Canyon Hotel LLC had defaulted on a loan secured by its leasehold interest in the resort.",
+      significance: "Before the sale, The Palm Springs Post reported that the auction was scheduled to involve the resort's leasehold interest and that the underlying land was not included, and it described the sale as part of California's nonjudicial foreclosure process. KESQ reported after the auction that it is not clear what happens to the hotel next.",
+      body: [
+        "The Saguaro hotel in Palm Springs was foreclosed on Wednesday morning, Dec. 30, 2026, KESQ reported. No one outbid the lender at an auction in Corona, so the hotel went back to the lender for $18,014,056, the station said, citing auction records. KESQ reported that the debt and costs totaled nearly $23.7 million, that the records do not name the lender and that it is not clear what happens to the hotel next.",
+        "The Palm Springs Post reported earlier in December that a notice of trustee's sale published in The Desert Sun indicated Palm Canyon Hotel LLC had defaulted on a loan secured by its leasehold interest in the resort at 1800 East Palm Canyon Drive, and that a foreclosure auction listing put the notice of sale amount at $23,655,910.99. The Post said the lease was assigned to Palm Canyon Hotel LLC in December 2022 and that the company secured financing through a deed of trust naming PRP-Tower V LLC as the beneficiary.",
+        "The Post reported at the time that the scheduled auction involved the resort's leasehold interest, that the underlying land was not included, and that the sale was being conducted through California's nonjudicial foreclosure process, which does not require a court judgment. It said the circumstances surrounding the loan default remained unclear. The Post said it reached out to the hotel's leadership about the foreclosure proceedings and the ownership structure and had received no response as of publication."
+      ],
+      tags: ["hotel", "trustee's sale", "leasehold", "nonjudicial foreclosure", "palm springs"],
+      parties: [
+        { name: "Palm Canyon Hotel LLC", role: "Borrower" },
+        { name: "PRP-Tower V LLC", role: "Beneficiary under the deed of trust" }
+      ],
+      judge: null,
+      amountUsd: 23655910.99,
+      amountBasis: "claim",
+      timeline: [
+        { when: "December 2022", label: "Lease assigned to Palm Canyon Hotel LLC, per The Palm Springs Post" },
+        { when: "December 2026", label: "Notice of trustee's sale published in The Desert Sun, per The Palm Springs Post" },
+        { when: "December 30, 2026", label: "Hotel goes back to the lender for $18,014,056 at foreclosure auction in Corona, per KESQ", current: true }
+      ]
     }
   ],
 
