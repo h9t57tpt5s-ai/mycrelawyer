@@ -2585,6 +2585,29 @@
      "https://www.sealynews.com/articles/210/bess-and-data-centers"
     ]
    }
+  },
+  "live-564": {
+   "verifiedOn": "2026-12-30",
+   "sourceUrl": "https://www.puertorico.com/news/developer-sues-puerto-rico-for-10m-over-blocked-fajardo-hotel",
+   "urls": [
+    "https://www.courtlistener.com/docket/72067063/x/",
+    "https://www.courtlistener.com/docket/75561364/x/",
+    "https://www.courtlistener.com/docket/75564509/x/",
+    "https://www.puertorico.com/news/developer-sues-puerto-rico-for-10m-over-blocked-fajardo-hotel"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.puertorico.com/news/developer-sues-puerto-rico-for-10m-over-blocked-fajardo-hotel",
+     "https://newsismybusiness.com/developer-sues-puerto-rico-for-10m-over-fajardo-hotel-plans/",
+     "https://www.courtlistener.com/docket/75564509/x/",
+     "https://www.courtlistener.com/docket/75561364/x/",
+     "https://www.courtlistener.com/docket/72067063/x/"
+    ]
+   }
   }
  }
 }

@@ -1,25 +1,4 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": [
-  {
-   "found": "2026-12-30",
-   "title": "Appellate Court Reinstates Condo Board's Fraud and ILSA Claims Against 135 W. 52nd St. Sponsor, Bistricer and Chetrit",
-   "urls": [
-    "https://www.courtlistener.com/opinion/11457372/board-of-mgrs-of-the-135-w-52nd-st-condominium-v-135-w-52nd-st-owner/",
-    "https://storage.courtlistener.com/html/2026/12/29/board_of_mgrs._of_the_135_w._52nd_st._condominium_v._135_w._52nd_st._owner.html"
-   ],
-   "why": "New York's Appellate Division, First Department, ruled Dec. 29, 2026 (2026 NY Slip Op 07755) on the condo board of 135 West 52nd Street's suit against the building's sponsor, successor sponsors (135 West 52nd Street Owner LLC, Clipper 135 West LLC, West 52nd Units Owner LLC) and individuals David Bistricer and Meyer Chetrit over alleged construction and offering-plan defects. The court modified the trial court's dismissal, reinstating breach-of-contract claims against the successor sponsors (based on their express assumption of common-element/unit defect liability in the 17th amendment to the offering plan), fraud/negligent-misrepresentation claims against the original sponsor (an alleged false certification in the offering plan, not preempted by the Martin Act), and an Interstate Land Sales Full Disclosure Act claim against sponsor and successor sponsors (the court found no record showing the condo units were 'complete' for the improved-lot exemption to apply); the veil-piercing claim and an attachment motion against Chetrit's apartment were denied. This is a primary court opinion (CourtListener, no additional secondary source read in this environment); no existing mention in js/data.js found by this run (checked '135 W. 52nd'/'Chetrit'/'Bistricer' -- the only hits are an unrelated Chetrit-family matter, the 500-512 Seventh Avenue foreclosure).",
-   "eventDate": "2026-12-29"
-  },
-  {
-   "found": "2026-12-30",
-   "title": "Mezz Lender Sues Hotelier Howard Wurzak Over Personal Guarantee on Fort Lauderdale Dalmar and Element Hotels",
-   "urls": [
-    "https://therealdeal.com/miami/2026/12/23/hotelier-howard-wurzak-sued-over-delmar-element-hotels-loan/",
-    "https://hoteliertimes.com/mezz-lender-sues-wurzak-fort-lauderdale-guarantee/"
-   ],
-   "why": "DLP 299 Federal Mezz Lender LP sued Howard Wurzak in New York Supreme Court on his personal guarantee for $11.6M of mezzanine financing on the 209-room Dalmar and 114-room Element hotels at 299 North Federal Highway, Fort Lauderdale. The suit alleges the borrowing entity is liable for \"intentionally causing waste\" at the hotels, breaching the guaranty -- not a missed payment. The Real Deal reported it Dec. 23, 2026 (loan matures April 2029); Hotelier Times corroborates with the same $11.6M figure (The Real Deal's own headline says $12M). Named lender, guarantor and hotels; no existing mention in js/data.js or ops/leads-handled.json found by this run.",
-   "eventDate": "2026-12-23"
-  }
- ]
+ "leads": []
 }

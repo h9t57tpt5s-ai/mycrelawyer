@@ -19301,6 +19301,49 @@ const RELAW_DATA = {
       timeline: [
         { when: "December 21, 2026", label: "Sealy Power DC files a federal lawsuit against Austin County and its commissioners", current: true }
       ]
+    },
+    {
+      id: "live-564",
+      seoTitle: "Fajardo Hotel Site: Dos Mares I LLC Sues Puerto Rico for $10M",
+      seoDescription: "Dos Mares I LLC filed a Dec. 23 federal suit seeking $10 million from Puerto Rico, alleging conservation rules on its Las Croabas land in Fajardo are a taking.",
+      property: {"name": null, "address": null, "city": "Fajardo", "state": "PR"},
+      addedDate: "2026-12-30",
+      title: "Dos Mares I, LLC v. Municipality of Fajardo: Developer Seeks $10 Million, Alleging Conservation Rules Blocked Its Planned Puerto Rico Hotel",
+      brief: "Dos Mares I LLC is seeking $10 million from the Puerto Rico government, alleging that conservation restrictions on 51.4 cuerdas it kept in Fajardo blocked a planned hotel.",
+      category: "eminent-domain",
+      status: "filed",
+      date: "2026-12-23",
+      jurisdiction: "U.S. District Court, District of Puerto Rico",
+      state: "PR",
+      amount: "$10 million in damages sought",
+      source: "live",
+      sourceUrl: "https://www.puertorico.com/news/developer-sues-puerto-rico-for-10m-over-blocked-fajardo-hotel",
+      propertyType: "Hospitality",
+      summary: "Dos Mares I LLC filed a complaint on Dec. 23 in the U.S. District Court for the District of Puerto Rico seeking $10 million in damages from the Puerto Rico government, the Planning Board and the municipality of Fajardo, PuertoRico.com reported, citing News is my Business. The company alleges that conservation restrictions prevented it from building a hotel on land in the Las Croabas area of Fajardo and amount to a taking without compensation.",
+      significance: "The suit asks a federal court to award damages for conservation zoning on land a developer says it planned for a hotel. The report does not address whether the government will contest the claims.",
+      body: [
+        "San Juan-based Dos Mares I LLC filed a complaint on Dec. 23 in the U.S. District Court for the District of Puerto Rico, alleging that conservation restrictions prevented it from building a hotel on land in the Las Croabas area of Fajardo, according to PuertoRico.com, which summarized a News is my Business report. The company seeks $10 million in damages from the Puerto Rico government, the Planning Board and the municipality of Fajardo.",
+        "According to the report, the company sold nearly two-thirds of its 141.3-cuerda tract to the Department of Natural and Environmental Resources in 2013 and kept 51.4 cuerdas it planned to develop as a hotel. Dos Mares traces the blockage to Act 126 of 2012, which created the Northeast Ecological Corridor Natural Reserve, and to later Planning Board decisions. The report says a later request to rezone the property was denied in a letter from the central government, the board and the municipality.",
+        "The developer claims that the Planning Board approved similar projects on neighboring parcels and that the restrictions violate the Fifth and 14th Amendments, PuertoRico.com reported. The outlet said all of the claims come from the developer's lawsuit and that whether the government will contest them is not addressed.",
+        "CourtListener lists two dockets in that court this month captioned Dos Mares I, LLC. v. Municipality of Fajardo: one filed Dec. 22, 2026, which shows a second complaint entry on Dec. 24 and a summons issued on Dec. 28, and one filed Dec. 23, 2026, whose only entry is the complaint. The complaints are not available there, and the reports do not say which docket they describe. CourtListener also shows an earlier case by the company against the municipality in the same court, filed Dec. 22, 2025. That docket shows motions to dismiss entered on July 8 and Aug. 3, 2026, a notice of voluntary dismissal on Sept. 14, 2026 and a judgment on Sept. 15, 2026; the docket text does not state that case's claims, who filed the motions or how the court ruled on them."
+      ],
+      tags: ["regulatory taking", "hotel development", "conservation zoning", "puerto rico"],
+      parties: [
+        { name: "Dos Mares I LLC", role: "Plaintiff" },
+        { name: "Puerto Rico government", role: "Defendant" },
+        { name: "Planning Board", role: "Defendant" },
+        { name: "Municipality of Fajardo", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: 10000000,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "December 22, 2025", label: "Dos Mares I, LLC files an earlier case against the Municipality of Fajardo in the same court, per CourtListener" },
+        { when: "July 8, 2026", label: "Motions to dismiss entered on the earlier case's docket, per CourtListener" },
+        { when: "September 15, 2026", label: "Judgment entered in the earlier case after a notice of voluntary dismissal, per CourtListener" },
+        { when: "December 22, 2026", label: "A docket captioned Dos Mares I, LLC. v. Municipality of Fajardo is opened, per CourtListener" },
+        { when: "December 23, 2026", label: "Dos Mares I LLC files its complaint seeking $10 million, as reported; a second docket with the same caption shows a complaint filed this day", current: true }
+      ]
     }
   ],
 
