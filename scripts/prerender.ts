@@ -410,8 +410,17 @@ function filingCard(label: string, noun: string, newest: Filing[], total: number
   const last30 = data.cases.filter((c) => c.addedDate && (Date.now() - new Date(c.addedDate).getTime()) / 86_400_000 <= 30).length;
   const parties = data.cases.filter((c) => Array.isArray((c as unknown as { parties?: unknown[] }).parties) && ((c as unknown as { parties: unknown[] }).parties).length).length;
   const row = (k: string, v: string, note = "") => `<tr><td style="padding:10px 0; border-bottom:1px solid var(--border-soft);">${k}${note ? `<div class="text-muted" style="font-size:12px; margin-top:2px;">${note}</div>` : ""}</td><td class="mono" style="padding:10px 0; border-bottom:1px solid var(--border-soft); text-align:right; white-space:nowrap; vertical-align:top;">${v}</td></tr>`;
+  // The tracker's own freshness was shown here with no staleness check at
+  // all, unlike the radar/outcomes rows below -- the one card on this page
+  // G7's standing "any live count without a freshness check" sweep had
+  // missed. New matters normally land daily or every few days (the digest
+  // queues leads; a local session reviews and publishes them), so a short
+  // gap is routine; 4 days catches a genuinely stalled pipeline (the kind
+  // G32's 44-day-dead feed was) without flagging an ordinary day or two.
+  const updateDays = data.lastUpdatedDate ? Math.round((Date.now() - new Date(`${data.lastUpdatedDate}T00:00:00Z`).getTime()) / 86_400_000) : null;
+  const updateStale = updateDays != null && updateDays > 4;
   const table = `<table style="width:100%; border-collapse:collapse; font-size:14px;"><tbody>` +
-    row("Tracked matters", String(data.cases.length), `Last dataset update ${data.lastUpdatedDate ?? "unknown"}; ${last30} added in the last 30 days`) +
+    row("Tracked matters", String(data.cases.length), `Last dataset update ${data.lastUpdatedDate ?? "unknown"}${updateStale ? ` <span style="color:#b45309;">&mdash; ${updateDays} days ago, longer than usual</span>` : ""}; ${last30} added in the last 30 days`) +
     row("Federal court", String(federal), "Read from each matter's court name") +
     row("State court", String(data.cases.length - federal)) +
     row("Docket-linked", `${docket} (${Math.round(100 * docket / data.cases.length)}%)`, "A confirmed link to the actual docket or opinion; every other matter is sourced to reporting") +
