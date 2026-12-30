@@ -1,8 +1,7 @@
 {
  "generated": "2026-12-30",
  "failed": {
-  "fortbend": "Fort Bend CAD parcel service refused the query: Token Required",
-  "williamson": "<urlopen error timed out>"
+  "fortbend": "Fort Bend CAD parcel service refused the query: Token Required"
  },
  "properties": [
   {
@@ -2930,6 +2929,13 @@
   "collin:4187959",
   "collin:4187961",
   "collin:4187964",
+  "collin:4188163",
+  "collin:4188362",
+  "collin:4188365",
+  "collin:4188367",
+  "collin:4188371",
+  "collin:4188373",
+  "collin:4188375",
   "harris:FRCL-2026-4751",
   "harris:FRCL-2026-5688",
   "harris:FRCL-2026-5803",
@@ -5216,6 +5222,21 @@
   "harris:FRCL-2026-9889",
   "harris:FRCL-2026-9891",
   "harris:FRCL-2026-9892",
+  "harris:FRCL-2026-9893",
+  "harris:FRCL-2026-9894",
+  "harris:FRCL-2026-9895",
+  "harris:FRCL-2026-9896",
+  "harris:FRCL-2026-9897",
+  "harris:FRCL-2026-9898",
+  "harris:FRCL-2026-9899",
+  "harris:FRCL-2026-9900",
+  "harris:FRCL-2026-9901",
+  "harris:FRCL-2026-9902",
+  "harris:FRCL-2026-9903",
+  "harris:FRCL-2026-9904",
+  "harris:FRCL-2026-9910",
+  "harris:FRCL-2026-9911",
+  "harris:FRCL-2026-9912",
   "https://www.dallascounty.org/department/countyclerk/media/foreclosure/April/Addison_1.pdf",
   "https://www.dallascounty.org/department/countyclerk/media/foreclosure/April/Balch-Springs_1.pdf",
   "https://www.dallascounty.org/department/countyclerk/media/foreclosure/April/Balch-Springs_2.pdf",
