@@ -3350,7 +3350,12 @@
       "window": "14 days, matching imp-110/131's own window for this shape",
       "baseline": "97 docket IDs with 2+ keys (2 confirmed clean post-fix cases: 75292586 missed-duplicate, 75495163 same-ID different-case) on 2026-12-17",
       "checkAfter": "2026-12-31",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-31",
+        "value": "No new occurrence of either failure mode in the 14-day window: scanned every petition:/federal-suit:-prefixed and bare-URL key in ops/leads-handled.json for 2+ keys sharing one docket ID (97 total, same as the 2026-12-17 baseline count, all pre-dating the fix or differing only by a cosmetic slug variant, e.g. \"central-mall-realty-holding(s)\" -- none is a genuine different-case false match). Also found the check being actively re-applied as intended: the 2026-12-17 dillards-v-stonecrest-mall-spe-ii lead was correctly re-skipped as an already-handled duplicate on the identical docket, the behavior the Equity & Trust Realty miss (2026-12-03/04) lacked before this fix.",
+        "note": "Helped -- the two confirmed failure modes (a missed-duplicate application, and a false same-ID merge of two unrelated cases) have not recurred since the fix shipped, and the dedup check is visibly being re-applied every lead rather than treated as a one-time cleanup."
+      }
     },
     {
       "id": "imp-141",
@@ -3947,7 +3952,12 @@
         "staleGuideCounts_after_fix": 0
       },
       "checkAfter": "2026-12-31",
-      "status": "watching"
+      "status": "helped",
+      "verdict": {
+        "date": "2026-12-31",
+        "value": "A fresh site_audit.py --print run this morning (before this run's own fix) found staleGuideCounts=1, but on a different page -- california-lending-foreclosure.html (stated 10, actual 11) -- not a recurrence on new-york-lending-foreclosure.html, the page imp-166 itself corrected on 2026-12-30. Recomputed the live state/category counts directly: new-york-lending-foreclosure.html's stated count (27) still matches its actual count (27) exactly.",
+        "note": "Helped -- the specific page this entry fixed has stayed correct; today's drift is the same ordinary steady-state churn imp-162/164/165/166 already described, just on a different page, fixed separately this run (see imp-169)."
+      }
     },
     {
       "id": "imp-167",
@@ -3988,6 +3998,41 @@
         "staleThresholdDays": 4
       },
       "checkAfter": "2027-01-13",
+      "status": "watching"
+    },
+    {
+      "id": "imp-169",
+      "date": "2026-12-31",
+      "track": "audit",
+      "title": "Fix a second drifted state/category guide-page count (california-lending-foreclosure.html)",
+      "why": "Step 1: ran site_audit.py --print before anything else per the playbook and found staleGuideCounts=1: california-lending-foreclosure.html's lede stated \"10 matters currently tracked in California courts\" against an actual count of 11 (recomputed directly from js/data.js's state/category tally) -- the same ordinary steady-state drift imp-162/164/165/166/168 already described on other guide pages (a new matter landed via the digest since the page was last hand-corrected), not a bug in the check itself. Per Step 3.1 ('fix real breakage first') and CLAUDE.md's accuracy rule, fixed before judging older entries or picking goal work: corrected the lede to 11. Step 2: judged imp-140 (news, helped) and imp-166 (audit, helped) -- see their own verdicts in the log. Step 3: goal_scoreboard.py mostBehind [calculator, conversion, traffic] (calculator gap 0.473 behind on finalRangeHitRate/calculatorViews7; conversion gap 0.25 behind on follows7; traffic gap 0.15 behind on googleLandings7; news on track, gap 0.0). Checked every goal by metric before picking further work, same standing practice as recent runs: calculator's calculatorViews7 carries open watchers (imp-143 until 2027-01-01, imp-149/153/161 evidence-only/weak-joint) and finalRangeHitRate stays Jeff-gated -- grepped ops/calculator-proposals.md directly and confirmed no new Jeff annotation since the 2026-12-02 approvals, so imp-083's 'no tenth unreviewed G15 decision' rule still applies. Conversion's multiPageRate7/newsletterSignups7 sit inside imp-157/imp-159's open watchers and follows7 is G17/G45's reconfirmed structural dead end. Traffic's visits7/googleLandings7 carry three open structured-data watchers (imp-142/145/146, through 2027-01-01/02/03). News's own metrics are covered by imp-154/imp-167. Subscription is covered by imp-148/158/168. Full gridlock on every goal's real lever, the same recurring G20 shape. HTML tag-balance check clean on the one touched file; check_case_fields.py (478 matters, OK) and site_audit.py --print both re-run clean after the fix (staleGuideCounts 1 -> 0), no other count regressed; git status --short showed exactly the one intended file after reverting this run's own incidental regeneration of ops/metrics/goals.json; no upstream drift to rebase onto.",
+      "files": [
+        "california-lending-foreclosure.html"
+      ],
+      "commit": "78c514f3ad5a8c3d70c231a9fadb1414bcde78ca",
+      "metric": "ops/metrics/audit.json summary.staleGuideCounts",
+      "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/156/162/164/165/166)",
+      "baseline": {
+        "staleGuideCounts_before_fix": 1,
+        "staleGuideCounts_after_fix": 0
+      },
+      "checkAfter": "2027-01-01",
+      "status": "watching"
+    },
+    {
+      "id": "imp-170",
+      "date": "2026-12-31",
+      "track": "news",
+      "title": "Refresh ops/social-drafts/ (17 new matters since 2026-12-28)",
+      "why": "With every scored goal's real lever gridlocked (see imp-169's own Step 3 analysis, confirmed again before picking this) and the one open audit item already fixed, worked the backlog's own fallback instruction ('fix something from the audit or backlog that is not measured by a goal metric'). ops/social-drafts/ was last refreshed 2026-12-28 (imp-163, through live-551) and js/data.js had grown 17 new matters since (live-552 through live-568, addedDate 2026-12-28 through 2026-12-30) -- a substantial batch, not the thin 1-3-matter refreshes this routine has chosen to skip in several recent runs. Screened all 17 for an individual named as an actual sued/adjudicated party before drafting, the same check every prior refresh has applied: skipped live-552 (Stillwater Portfolio's suit against Paul Brenneke and Sortis companies, sent to arbitration) because Brenneke is a named individual defendant in the suit itself, the same shape as the already-skipped Blatstein/Cardone/Venetos/Billis matters. No other matter in this batch names an individual as an actual party. Drafted 5 of the remaining 16 for diversity (category: premises-liability, zoning-land-use, business-disputes, lending-foreclosure, eminent-domain; state: SC, TX, FL, CA, PR; property type: Retail, Data Center, Retail, Hospitality, Hospitality), copying every fact verbatim from the published matter write-ups -- nothing added or embellished. Doc-only change -- HTML tag-balance/deno checks don't apply; check_case_fields.py and site_audit.py --print both re-run clean, no count regressed; confirmed nothing under case_valuation_project/data/ touched; no upstream drift to rebase onto.",
+      "files": [
+        "ops/social-drafts/2026-12-31.md"
+      ],
+      "commit": "4161485ef0172fc7554e8d0a29b7bb6dfcb9ed75",
+      "metric": "none directly (same no-goal-metric shape as imp-018/023/027/031/035/037/039/163 -- drafts, never posted by this routine)",
+      "window": "n/a",
+      "baseline": "ops/social-drafts/2026-12-31.md created, covering live-552 through live-568 (minus the one excluded individual-named matter)",
+      "checkAfter": "2027-01-14",
       "status": "watching"
     }
   ]
