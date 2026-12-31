@@ -18062,7 +18062,8 @@ const RELAW_DATA = {
         { when: "July 14, 2026", label: "Class opt-out period ends; more than 850 investors opt out" },
         { when: "October 19, 2026", label: "Defendants move for summary judgment" },
         { when: "October 20, 2026", label: "Lead plaintiff moves for summary judgment" },
-        { when: "December 18, 2026", label: "Court grants the defendants' motion and denies the plaintiff's motion; joint proposed judgment due on or before December 30, 2026", current: true }
+        { when: "December 18, 2026", label: "Court grants the defendants' motion and denies the plaintiff's motion; joint proposed judgment due on or before December 30, 2026" },
+        { when: "December 30, 2026", label: "Court enters judgment (docket entry 335)", current: true }
       ]
     },
     {

@@ -354,6 +354,11 @@
       "caseId": "live-062",
       "at": "2026-12-16",
       "action": "docket text only -- a bare \"Judgment\" docket entry (237) in United States v. RealPage, Inc., following the Dec. 4, 2026 motion for entry of consent decree and proposed final judgment re Willow Bridge Property Company, LLC (entry 236); the docket text alone does not say which party or parties the judgment resolves, so added a timeline entry restating the docket text only, without changing status or summary"
+    },
+    "18446228:335:2026-12-30:judgment": {
+      "caseId": "live-531",
+      "at": "2026-12-31",
+      "action": "docket text only -- WebSearch found a Daily Journal report of the Dec. 18, 2026 summary-judgment ruling already reflected in live-531's timeline, but no source states the terms of the Dec. 30 entered judgment itself (entry 335, captioned \"Judgment\"); added a timeline entry restating the docket text, without changing status or summary"
     }
   }
 }
