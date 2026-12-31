@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-30T20:12:40+00:00",
+ "updatedAt": "2026-12-31T07:55:27+00:00",
  "about": "Litigation that public real estate companies disclosed in SEC filings (full-text search, real estate SIC codes). Excerpts are verbatim from the filing at url. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "0000908311-26-000125:exhibit102-barclaysxsherat.htm",
+   "company": "Creative Media & Community Trust Corp  (CMCT)",
+   "cik": "908311",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-30",
+   "periodEnding": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/908311/000090831126000125/exhibit102-barclaysxsherat.htm",
+   "phrases": [
+    "appointment of a receiver",
+    "deed in lieu of foreclosure"
+   ],
+   "excerpts": [
+    "This Agreement shall continue to be effective, or be reinstated automatically, as the case may be, if at any time payment, in whole or in part, of any of the obligations guaranteed hereby is rescinded or otherwise must be restored or returned by Agent or any Lender (whether as a preference, fraudulent conveyance or otherwise) upon or in connection with the insolvency, bankruptcy, dissolution, liquidation or reorganization of Borrower, Guarantor or any other Person, or upon or as a result of the appointment of a receiver, intervenor or conservator of, or trustee or similar officer for, Borrower, Guarantor or any other Person or for a substantial part of Borrower\u2019s, Guarantor\u2019s or any of such other Person\u2019s property, as the case may be, or otherwise, all as though such payment had been due but had not been made. Guarantor further agrees that in the event any such payment is rescinded or must be restored or returned, all out-of-pocket costs and reasonable expenses (including, without limitation, reasonable legal fees and expenses) incurred by or on behalf of Agent or any Lender in defending or enforcing such continuance or reinstatement, as the case may be, shall constitute costs of e"
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "key": "0000908311-26-000125:exhibit103-barclaysxsherat.htm",
+   "company": "Creative Media & Community Trust Corp  (CMCT)",
+   "cik": "908311",
+   "sic": "6798",
+   "form": "8-K",
+   "filed": "2026-12-30",
+   "periodEnding": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/908311/000090831126000125/exhibit103-barclaysxsherat.htm",
+   "phrases": [
+    "deed in lieu of foreclosure"
+   ],
+   "excerpts": [
+    "Any one of Indemnitors or one or more parties constituting Indemnitor or any other party liable upon or in respect of this Agreement or the Loan may be released without affecting the liability of any party not so released. 15. The obligations and liabilities of Indemnitors under this Agreement shall fully survive indefinitely notwithstanding any termination, satisfaction, assignment, entry of a judgment of foreclosure, exercise of any power of sale, or delivery of a deed in lieu of foreclosure of the Mortgage. Notwithstanding the foregoing, the liabilities and indemnification obligations of each Indemnitor under Section 4 of this Agreement shall terminate, with respect to the applicable Mortgaged Property, on the date that is two (2) years after the date on which each of the conditions precedent set forth in the following clauses (i) - (v) are satisfied (such date, the \u201c Testing Date \u201d): (i) the Loan has been indefeasibly repaid and satisfied in full, (ii) the applicable Borrower, at its sole cost and expense, has delivered a then-current Phase I environmental assessment (dated as of the Testing Date) of such Mortgaged Property in form and substance reasonably acceptable to Agent a"
+   ],
+   "captions": [],
+   "courts": [],
+   "firstSeen": "2026-12-31"
+  },
   {
    "key": "0001437749-26-040676:ex_1061229.htm",
    "company": "CNL Strategic Residential Credit, Inc.",
