@@ -36,3 +36,4 @@ jobs:
       - run: python3 scripts/tests/test_mine_opinions.py
       - run: python3 scripts/tests/test_courtlistener_courts.py
       - run: python3 scripts/tests/test_briefed_motions.py
+      - run: python3 scripts/tests/test_matter_updates.py

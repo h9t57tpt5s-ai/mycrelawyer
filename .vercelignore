@@ -24,3 +24,6 @@
 # Working instructions and held drafts; no page loads them.
 /ops/*.md
 /ops/held-matters
+# Unverified follow-up leads and the update ledger; no page loads them.
+/ops/matter-followups.json
+/ops/matter-updates.json

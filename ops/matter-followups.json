@@ -1,0 +1,510 @@
+{
+ "note": "Unverified leads about matters already on the site, noted by newsroom runs (python3 scripts/newsroom_files.py followups). scripts/matters_due.py lists them for the update step; scripts/update_matters.py marks them done or to retry. Nothing here is published or confirmed.",
+ "followups": [
+  {
+   "id": "live-524",
+   "noted": "2026-12-31",
+   "notes": [
+    "New Mexico Supreme Court reportedly stayed the bond transaction Dec. 29, Albuquerque Journal, not opened"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-552",
+   "noted": "2026-12-31",
+   "notes": [
+    "a second Willamette Week story of Dec. 23, not opened"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-208",
+   "noted": "2026-12-31",
+   "notes": [
+    "mezzanine entity's Dec. 28 Chapter 11"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-400",
+   "noted": "2026-12-31",
+   "notes": [
+    "motion to dismiss reported Dec. 28, WRDW",
+    "county's answer and dismissal request, WRDW",
+    "county's response, WRDW Dec. 28"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-115",
+   "noted": "2026-12-31",
+   "notes": [
+    "Indiana Supreme Court reportedly ordered Simon dismissed Dec. 21, Simon v. Stewart; seen in search results only, WTHR not opened; worth a timeline update next run",
+    "Indiana Supreme Court ruling for Simon Dec. 21, IBJ, not opened"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-428",
+   "noted": "2026-12-31",
+   "notes": [
+    "Nov. 23 reply and reported $20 million buyout demand, Business Record"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-468",
+   "noted": "2026-12-31",
+   "notes": [
+    "judge declined to block the referendum",
+    "judge declined to stop the vote, Times-Herald"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-538",
+   "noted": "2026-12-31",
+   "notes": [
+    "upset bids close Dec. 29"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-442",
+   "noted": "2026-12-31",
+   "notes": [
+    "condemnation refiled Dec. 21",
+    "eminent domain suit refiled against Wilshaw Hotel LLC, announced Dec. 21",
+    "suit refiled Dec. 21"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-434",
+   "noted": "2026-12-31",
+   "notes": [
+    "Cumberland County judge paused construction about Dec. 18, per WITF",
+    "conference Jan. 15",
+    "construction stayed Dec. 18",
+    "developers' emergency motion to lift the Dec. 18 stay",
+    "construction pause reported lifted pending the hearing, WGAL",
+    "construction freeze coverage"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-494",
+   "noted": "2026-12-31",
+   "notes": [
+    "a second Ky. Ct. App. decision reported by mpamag, date unconfirmed"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-424",
+   "noted": "2026-12-31",
+   "notes": [
+    "Bisnow Dec. 18 headline that an injunction was denied; paywalled",
+    "Bisnow, Dec. 18",
+    "injunction denied Dec. 9, per Bisnow, paywalled",
+    "Dec. 17 8-K on the injunction denial",
+    "injunction denied Dec. 9 per the Dec. 17 8-K"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-310",
+   "noted": "2026-12-31",
+   "notes": [
+    "apparently related Tex. App. ruling, Dec. 11",
+    "related Tex. App. ruling, Dec. 11"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-285",
+   "noted": "2026-12-31",
+   "notes": [
+    "appeal filed Oct. 20"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-201",
+   "noted": "2026-12-31",
+   "notes": [
+    "preliminary injunction Dec. 7 barring Victor 2040 LLC from the town's condemnation plan, per Fingerlakes1 and RBJ",
+    "judge blocks the eminent domain plan, The Real Deal, Dec. 14",
+    "Propmodo, Dec. 15, on the injunction"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-371",
+   "noted": "2026-12-31",
+   "notes": [
+    "Clipper 8-K filed Dec. 11: Dec. 10 letter agreement, $6.6M non-refundable deposit, $44.0M discounted payoff by Jan. 25, 2027 with a one-time extension to Feb. 24, 2027 for $3.0M more, and the foreclosure to be discontinued and the receiver discharged on payoff; WebFetch gave only paraphrases, so confirm with curl first",
+    "Clipper 8-K Dec. 11",
+    "Dec. 11 8-K",
+    "Dec. 10 letter agreement"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-338",
+   "noted": "2026-12-31",
+   "notes": [
+    "Champaign County Common Pleas affirmed the BZA's data center denial Dec. 9, per the Urbana Daily Citizen",
+    "Dec. 9 ruling, a final appealable order per Peak of Ohio"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-481",
+   "noted": "2026-12-31",
+   "notes": [
+    "second residents' zoning suit filed Dec. 3, per WTOC Dec. 6"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-173",
+   "noted": "2026-12-31",
+   "notes": [
+    "ruling reported due Jan. 8"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-451",
+   "noted": "2026-12-31",
+   "notes": [
+    "the federal class action above",
+    "homeowners' class action filed Dec. 2",
+    "Hernandez v. DataOne USA, D.N.J. 1:26-cv-15404, filed Dec. 2, residents' class action"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-231",
+   "noted": "2026-12-31",
+   "notes": [
+    "Metro Board of Zoning Appeals ruled unanimously on Dec. 3 that DC Blox could not have the data center next to the Nashville Zoo reviewed under the older zoning rules, per WSMV and FOX 17; the \"5-0\" tally in the digest lead was not in the pages read",
+    "BZA ruling Dec. 3; digest lead cleared",
+    "Dec. 3 BZA hearing",
+    "mayor reportedly considering eminent domain",
+    "Metro BZA voted 5-0 on Dec. 3 that DC Blox lacked vested rights; $23 million land price per WSMV; Chancery appeal window 60 days"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-409",
+   "noted": "2026-12-31",
+   "notes": [
+    "the owner, Colangelo Massachusetts Real Estate, LLC, filed Chapter 11 on Nov. 27, D. Mass. 26-41431, per ops/ch11-petitions.json and a Bondoro alert; no coverage tying it to the auction",
+    "Bondoro Dec. 8: Chapter 11 filed to stop a December foreclosure sale; lender claims about $35M; a $51M sale to Crosspoint Acquisitions reported pending",
+    "Worcester Business Journal on the owner's Chapter 11",
+    "owner's Dec. 8 declaration, Worcester Business Journal via Yahoo",
+    "auction moved to April 27, 2027, per MassLive on Yahoo, Dec. 11"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": "2026-12-31",
+   "result": "Brought up to date on 2026-12-31 from sources opened and independently checked."
+  },
+  {
+   "id": "live-457",
+   "noted": "2026-12-31",
+   "notes": [
+    "the Almanac names the parties as SPG Center LLC, Mezze South Bay LLC and Think Food Group LLC, a $1,990,004.39 claim, and reports that a Zaytinya representative said on Nov. 23 the parties reached an agreement",
+    "Palo Alto Online headline says the center is no longer considering eviction"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-433",
+   "noted": "2026-12-31",
+   "notes": [
+    "sale and confirmation orders due Dec. 18, per Bondoro",
+    "about $30 million sale approved, order dated Dec. 17 per Bondoro",
+    "sale closed, The Real Deal Dec. 24"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-188",
+   "noted": "2026-12-31",
+   "notes": [
+    "hearing set Dec. 1, snippet only",
+    "a Will County judge ruled the original residents' group lacked standing; status hearing Jan. 5"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-426",
+   "noted": "2026-12-31",
+   "notes": [
+    "preliminary injunction reported denied about Nov. 24, snippet only"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-155",
+   "noted": "2026-12-31",
+   "notes": [
+    "Bryemere Holding's separate damages suit, Inquirer, Nov. 3"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-403",
+   "noted": "2026-12-31",
+   "notes": [
+    "residents' Nov. 9 letter seeking revocation of the zoning certificate, per Spectrum News and Newsweek"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-222",
+   "noted": "2026-12-31",
+   "notes": [
+    "Nov. 18 agreed order dismissing eight hotel subsidiaries, per elevenflo"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-100",
+   "noted": "2026-12-31",
+   "notes": [
+    "foreclosure sale reported for mid-December",
+    "Dec. 18 sale, Star Tribune 429",
+    "Deutsche Bank as trustee reportedly took the tower at the Dec. 18 sheriff's sale on a credit bid of just over $48 million, Star Tribune, not opened",
+    "lender credit bid at the Dec. 18 sheriff's sale, Star Tribune, not opened"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": "2026-12-31",
+   "result": "Brought up to date on 2026-12-31 from sources opened and independently checked."
+  },
+  {
+   "id": "live-263",
+   "noted": "2026-12-31",
+   "notes": [
+    "agreement to end the suit, per paywalled Law360",
+    "Law360 headline of a settlement, paywalled"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-357",
+   "noted": "2026-12-31",
+   "notes": [
+    "servicer seeking a receiver, new $190.9M appraisal, per Bisnow"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-422",
+   "noted": "2026-12-31",
+   "notes": [
+    "UALR Public Radio Dec. 9: federal judge declined to pause the zoning rules",
+    "Judge Rudofsky denied the preliminary injunction Mon., Dec. 7, per KATV Dec. 8",
+    "PI denied Dec. 7",
+    "expanded suit",
+    "amended complaint",
+    "amended complaint Dec. 11"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-315",
+   "noted": "2026-12-31",
+   "notes": [
+    "auction postponed again"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-369",
+   "noted": "2026-12-31",
+   "notes": [
+    "Nov. 17 evidentiary hearing"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": "2026-12-31",
+   "result": "Brought up to date on 2026-12-31 from sources opened and independently checked."
+  },
+  {
+   "id": "live-410",
+   "noted": "2026-12-31",
+   "notes": [
+    "plan cleared for a creditor vote, per a paywalled Law360 report",
+    "lender withdrew its plan objection Dec. 14, per elevenflo",
+    "plan confirmed Dec. 16; Law360 paywalled"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": "2026-12-31",
+   "result": "Brought up to date on 2026-12-31 from sources opened and independently checked."
+  },
+  {
+   "id": "live-046",
+   "noted": "2026-12-31",
+   "notes": [
+    "council approved the development agreement"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-189",
+   "noted": "2026-12-31",
+   "notes": [
+    "data center ban set for the March 2027 ballot"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-176",
+   "noted": "2026-12-31",
+   "notes": [
+    "sheriff's sale set Dec. 28",
+    "sheriff's sale was due Dec. 28, no outcome found"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-368",
+   "noted": "2026-12-31",
+   "notes": [
+    "board weighing an appeal, per WSLS Dec. 15",
+    "board voted Dec. 15 to appeal",
+    "hearing Dec. 28, appeal notice due Dec. 31",
+    "board vote Dec. 28 on a new public hearing",
+    "board approved an amended Google agreement Dec. 28, WVTF",
+    "revised Google agreement approved Dec. 28, WSLS"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-164",
+   "noted": "2026-12-31",
+   "notes": [
+    "injunction denied Nov. 9",
+    "moratorium extension vote"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  }
+ ]
+}

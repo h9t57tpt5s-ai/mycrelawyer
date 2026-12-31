@@ -134,6 +134,23 @@ def check_content(problems, notes):
     # The monthly accuracy audit is not checked here (Jeff, 2026-12-29): its
     # results are kept outside the repository, and this run's log is public.
     # `python3 scripts/record_audit.py --status` reports it on Jeff's Mac.
+    # Existing matters (2026-12-31): the newsroom's first step each run is
+    # scripts/matters_due.py + update_matters.py. A hearing, sale or vote
+    # still shown as "Scheduled" two days after its date means that step
+    # did not run or could not finish.
+    try:
+        import datetime as _dt
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from check_case_fields import load_cases as _load
+        from matters_due import due as _due, parse_when as _when
+        _today = _dt.date.today()
+        late = [p for p in _due(_load(), _today)[0] if (_today - _when(p["when"])).days >= 2]
+        if late:
+            problems.append(f"{len(late)} matter(s) still show a passed date as scheduled: " + ", ".join(f"{p['id']} ({p['when']})" for p in late[:12]))
+        else:
+            notes.append("No matter shows a passed date as scheduled")
+    except Exception as err:  # never let this check break the report
+        notes.append(f"Passed-date check could not run: {err}")
     # Matters are published only by the newsroom task on Jeff's Mac. Since
     # 2026-11-17 the cloud digest routine only queues leads for it, so a gap
     # here means the newsroom stopped, whatever the digest is doing. The

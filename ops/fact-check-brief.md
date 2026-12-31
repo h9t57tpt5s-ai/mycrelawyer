@@ -43,3 +43,16 @@ The drafted matter as JSON. It includes its `sourceUrl`, `factCheck` (the writer
 
 - **"pass"** only if you found no problems at all. One wrong name, figure, date or unsupported sentence is a "fail".
 - **Don't fix the matter yourself.** Report what is wrong.
+
+## Checking an update to a published matter (added 2026-12-31)
+Some checks are of an update to a matter already on the site, not a new matter. You get three things: the published matter, the proposed update (`resolve`, `notFound`, `add`, `remove`, `text`, `set`, and the writer's `factCheck` quotes), and the matter as it would read after the update. Your verdict decides whether the update is published. Check every changed or added line and sentence exactly as above (names, figures, dates, attribution, the other side, nothing extra, wording, people, credit), and also:
+- **Outcome:** a source you opened must state what the update says happened. A date passing is not evidence that a hearing was held, a sale closed or a vote passed. "Held", "approved", "sold", "confirmed", "postponed" and "cancelled" each need a source that says so. An inference is a problem unless the text says plainly that it is one.
+- **Event dates:** each timeline `when` is the event's own date as the source gives it, never the article's date.
+- **Future dates:** a line marked `upcoming` must be a date a source states, not one the writer worked out.
+- **Leftovers:** read the whole updated matter. Any sentence in the title, SEO text, brief, summary, significance or body that still treats a passed date as ahead, or that the update now contradicts, is a problem.
+- **`status` and `date`:** if the update changes either, check it as above. If it leaves them alone and the update makes them wrong, that is a problem.
+- **Length:** the update adds only what the sources state, and the body stays at 4 paragraphs or fewer.
+- Text the update does not touch is not part of your verdict. If you see an error there, list it under `existingProblems` so it can be corrected separately.
+- **`confirmedQuotes`:** the publishing script cannot read PDFs, court docket pages or pages that block automated readers. For every `factCheck` quote on such a page, open the page yourself, find the quote word for word, and copy the exact sentence into `confirmedQuotes`. If the writer's quote is not exact, give the exact sentence and list the difference under `problems`.
+
+For an update, return the same JSON as above plus `"existingProblems": [...]`.

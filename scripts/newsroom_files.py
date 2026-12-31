@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The newsroom run's three small edits to tracked files, done by a script.
+"""The newsroom run's small edits to tracked files, done by a script.
 
 Why this exists: a scheduled run has nobody to approve anything, and on this
 Mac every Write or Edit tool call inside the repo waits for approval the first
@@ -25,9 +25,19 @@ them into place.
       which opens every source and publishes only what matches. Refused when
       that id is already queued, rejected or published.
 
+  python3 scripts/newsroom_files.py followups <file.json>
+      <file.json> is a JSON list of {"id": "live-NNN", "note": "<what was
+      seen and where, e.g. 'sheriff's sale reported held Dec. 18, Star
+      Tribune, not opened'>"}: something new in a matter already on the
+      site. Each is added to ops/matter-followups.json, where
+      scripts/matters_due.py lists it for the update step of a later run.
+      These are unverified leads; nothing is published from them.
+
 The script changes nothing else and never publishes a matter: matters go
-only through scripts/add_matters.py.
+only through scripts/add_matters.py, and updates to a published matter
+only through scripts/update_matters.py.
 """
+import datetime as dt
 import json
 import pathlib
 import re
@@ -104,8 +114,33 @@ def signal(src: pathlib.Path) -> None:
     print(f"queued {QUEUE.relative_to(ROOT)}/{tid}.json for scripts/verify_signals.py")
 
 
+def followups(src: pathlib.Path) -> None:
+    items = json.loads(src.read_text())
+    if not isinstance(items, list) or not all(isinstance(x, dict) and re.fullmatch(r"live-\d{3,}", x.get("id") or "") and (x.get("note") or "").strip() for x in items):
+        sys.exit('followups: the file must be a JSON list of {"id": "live-NNN", "note": "..."}')
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from matters_due import FOLLOWUPS, load_followups
+    live = set(re.findall(r'\n      id: "(live-\d+)"', DATA.read_text()))
+    doc, today, added = load_followups(), dt.date.today().isoformat(), 0
+    for x in items:
+        cid, note = x["id"], x["note"].strip()
+        if cid not in live:
+            print(f"NOT A PUBLISHED MATTER (nothing added): {cid}")
+            continue
+        cur = next((f for f in doc["followups"] if f["id"] == cid and not f.get("done")), None)
+        if cur is None:
+            cur = {"id": cid, "noted": today, "notes": [], "tries": 0, "lastTried": None, "done": None, "result": None}
+            doc["followups"].append(cur)
+        if note not in cur["notes"]:
+            cur["notes"].append(note)
+            cur["noted"] = today
+            added += 1
+    FOLLOWUPS.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
+    print(f"{added} follow-up note(s) added; {sum(1 for f in doc['followups'] if not f.get('done'))} matter(s) have open follow-ups")
+
+
 def main() -> None:
-    cmds = {"leads-done": leads_done, "lessons": lessons, "signal": signal}
+    cmds = {"leads-done": leads_done, "lessons": lessons, "signal": signal, "followups": followups}
     if len(sys.argv) != 3 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
     src = pathlib.Path(sys.argv[2])
