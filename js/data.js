@@ -20229,6 +20229,19 @@ const RELAW_DATA = {
       summary: "CRE Daily, citing The Wall Street Journal, reported on Dec. 24, 2026 that loan servicers have linked immigration enforcement to possible distress on at least 53 apartment loans in the past 12 months. Most of the properties are in Texas and Colorado, based on servicer records gathered by Atrium Data. At one 300-unit San Antonio complex bought for roughly $30 million, with $8 million put into renovations, occupancy had topped 90%; after federal agents arrested three residents, vacancy sits near 20% and a unit that rented for $1,000 a month goes for $700. Lion Real Estate Group cut rents 20% at a 260-unit community outside Atlanta that saw several raids in 2025, and one in 10 apartments there is still vacant. Investors and lenders in Houston, Dallas, Minneapolis, Denver and Los Angeles also reported sharp occupancy drops after raids.",
       significance: "The count is of loans on which a servicer named enforcement as a possible cause, not a finding that it caused any default. A sudden occupancy loss at an older, lower-rent property cuts the income used to test debt service coverage, which can trigger cash-management provisions, fail extension conditions and make a refinancing harder; CRE Daily, citing Newmark, says loans maturing in the third quarter reset from an average 4.04% to 5.69%. That combination tends to produce modification requests, receivership motions, foreclosure postings and guaranty claims. Owners, lenders and guarantors of older apartments in the affected metros should review coverage tests and maturity dates.",
       tags: ["multifamily", "servicer commentary", "occupancy", "texas", "loan distress"]
+    },
+    {
+      id: "trend-050",
+      title: "Trepp: 98 CMBS Loans Totaling $9.6 Billion Returned From Special Servicing in January-October 2026, With Office 45% of the Balance",
+      category: "lending-foreclosure",
+      date: "2026-12-29",
+      scope: "U.S. CMBS loans returned from special servicers to master servicers, January through October 2026 (Trepp data, as reported by CRE Daily)",
+      metric: "98 loans, $9.6 billion; office $4.33 billion (45% of the balance); retail $2.21 billion (22.9%); $2.9 billion returned with no modification on record, up 99% from $1.5 billion; modified returns $6.7 billion, down from $8.4 billion; nine loans (7.1% of the returned balance) back in special servicing by October",
+      source: "live",
+      sourceUrl: "https://www.credaily.com/briefs/special-servicing-sends-9-6b-of-cmbs-loans-back-in-2026/",
+      summary: "CRE Daily reported on Dec. 29, 2026, citing Trepp, that from January through October 2026, 98 CMBS loans totaling $9.6 billion moved from special servicers back to master servicers. Office led with 45% of the balance: thirty-two office loans worth $4.33 billion. Retail was second at $2.21 billion across 26 loans, or 22.9% of the balance. About $2.9 billion returned with no modification on record, up 99% from $1.5 billion in the same stretch of 2025, while modified loans still made up most of the total at $6.7 billion, down from $8.4 billion. Nine of the 98 loans were already back with a special servicer by October, equal to 7.1% of the returned balance.",
+      significance: "A loan's return from special servicing does not always end the risk: nine of the 98 loans were back with a special servicer by October. For borrowers and guarantors, a return with a modification usually means new terms, most often more time, and the modified documents set the next maturity and default triggers. The figures cover Trepp's CMBS data as reported by CRE Daily, not bank or other commercial mortgages.",
+      tags: ["cmbs", "special servicing", "loan modifications", "office", "trepp"]
     }
   ],
 
