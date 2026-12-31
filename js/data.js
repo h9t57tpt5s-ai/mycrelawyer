@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-30",
+  lastUpdatedDate: "2026-12-31",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -19507,6 +19507,85 @@ const RELAW_DATA = {
         { when: "December 31, 2023", label: "Shooting outside a tenant bar at Waterway Plaza" },
         { when: "August 2025", label: "Earlier lawsuit filed against the bar, its operator and WHLR-Waterway LLC" },
         { when: "December 21, 2026", label: "Wrongful-death complaint filed against four Wheeler companies in Horry County Circuit Court", current: true }
+      ]
+    },
+    {
+      id: "live-569",
+      seoTitle: "7 West 51st Street: Second Circuit Upholds Lease Termination",
+      seoDescription: "Second Circuit affirms that Rock 51 LLC's commercial lease at 7 West 51st Street in Manhattan ended before the tenant's Chapter 11 filing.",
+      property: {"name": null, "address": "7 West 51st Street", "city": "Manhattan", "state": "NY"},
+      addedDate: "2026-12-31",
+      title: "Rock 51 LLC v. Pref 7 West 51st Street LLC: Second Circuit Affirms Manhattan Lease Ended Before Tenant's Chapter 11 Filing",
+      brief: "The Second Circuit affirmed a ruling that Rock 51 LLC's lease for planned restaurant space at 7 West 51st Street in Manhattan ended before its Chapter 11 filing, finding the landlord's default notice sufficient under New York law.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-30",
+      jurisdiction: "U.S. Court of Appeals for the Second Circuit",
+      state: "NY",
+      amount: "Lease termination and possession of the premises",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11457879/in-re-rock-51-llc/",
+      propertyType: "Retail",
+      summary: "The Second Circuit affirmed a judgment upholding a bankruptcy court's determination that Rock 51 LLC's commercial lease with Pref 7 West 51st Street LLC terminated before the tenant filed for Chapter 11. Rock 51 argued that the landlord's default notice did not adequately warn that failing to cure the rent defaults could end the lease. The court concluded that the notice was sufficient under New York law. The decision is a summary order without precedential effect.",
+      significance: "For these parties, the ruling leaves in place the bankruptcy court's order allowing Pref 7 to continue its state-court proceeding to recover the space. The appeal turned on the wording of one default notice and the lease provisions it cited. Because it is a summary order, the ruling does not have precedential effect.",
+      body: [
+        "Rock 51 leased portions of the ground floor, mezzanine, second floor and lower levels of a building at 7 West 51st Street in February 2022 and planned to operate an Italian restaurant there. Fixed rent was $93,750 a month in 2024, plus additional rent and other charges. According to the order, Rock 51 fell behind beginning in April 2024 and attributed its nonpayment to flooding and water infiltration that it alleged Pref 7 failed to remedy.",
+        "Pref 7 sent a default notice on July 12, 2024, identifying $389,984.37 in arrears and requiring payment by July 29. Rock 51 paid $83,333 but not the remaining $306,651.37 by the deadline. On July 30, Pref 7 sent a separate notice stating that the lease would terminate on August 9, 2024, and it later began a state-court holdover proceeding. Rock 51 filed for Chapter 11 on January 12, 2025, the day before that proceeding was scheduled for trial.",
+        "In the bankruptcy court, Rock 51 disputed the termination and sought to cure its defaults and assume the lease. The bankruptcy court held that the default notice complied with the lease and New York law and that the lease validly terminated on August 9, 2024. It permitted Pref 7 to continue the state-court proceeding, and the district court affirmed.",
+        "On appeal, Rock 51 objected that the default notice neither used the word \"termination\" nor cited the lease subsection authorizing it. The Second Circuit found that neither omission made the notice inadequate. It said the notice identified the defaults, specified the cure deadline, cited the governing lease provisions and warned of the possible consequences of failing to cure. The court found Rock 51's remaining arguments without merit and affirmed the district court's judgment."
+      ],
+      tags: ["lease termination", "default notice", "chapter 11", "restaurant space", "holdover proceeding"],
+      parties: [
+        { name: "Rock 51 LLC", role: "Tenant/Debtor-Appellant" },
+        { name: "Pref 7 West 51st Street LLC", role: "Landlord/Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "February 2022", label: "Rock 51 enters into a commercial lease with Pref 7 for space at 7 West 51st Street" },
+        { when: "July 12, 2024", label: "Pref 7 sends a default notice identifying $389,984.37 in arrears" },
+        { when: "July 30, 2024", label: "Pref 7 sends a separate notice of termination" },
+        { when: "August 9, 2024", label: "Lease terminates, as the bankruptcy court later held" },
+        { when: "January 12, 2025", label: "Rock 51 files for Chapter 11 bankruptcy" },
+        { when: "March 31, 2025", label: "Bankruptcy court holds that the lease validly terminated before the filing" },
+        { when: "January 2, 2026", label: "District court affirms the bankruptcy court's order" },
+        { when: "December 30, 2026", label: "Second Circuit affirms the district court's judgment by summary order", current: true }
+      ]
+    },
+    {
+      id: "live-570",
+      seoTitle: "Leelanau Pines Campground: Sixth Circuit Rejects Takings Claim",
+      seoDescription: "The Sixth Circuit affirmed for Centerville Township, Michigan, holding its zoning denials of a Leelanau Pines campground expansion were not a taking.",
+      property: {"name": "Leelanau Pines", "address": null, "city": "Centerville Township", "state": "MI"},
+      addedDate: "2026-12-31",
+      title: "Northgate Leelanau Pines, LLC v. Centerville Township, Michigan: Sixth Circuit Rejects Takings Claim Over Denied Campground Expansion",
+      brief: "The owner of a campground on 80 acres in Centerville Township lost its takings appeal over the denial of a plan to go from 161 to 447 campsites and of a smaller revised plan.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-30",
+      jurisdiction: "U.S. Court of Appeals for the Sixth Circuit",
+      state: "MI",
+      amount: "Takings claim over a denied campground expansion",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11458445/northgate-leelanau-pines-llc-v-centerville-twp-mich/",
+      summary: "The Sixth Circuit affirmed summary judgment for Centerville Township, Michigan, in a federal takings suit brought by Northgate Leelanau Pines, the owner of a campground there. The Township's Planning Commission had denied Northgate's expansion plan and then a smaller revised plan. The court held that the Township's application of its zoning ordinance to Northgate was neither a regulatory taking nor an unconstitutional condition.",
+      significance: "The decision leaves in place the summary judgment for the Township on Northgate's takings claims. In rejecting the regulatory takings claim, the court pointed to the campground's continued and growing profits and to what Northgate knew about the approval process when it bought the property. It rejected the unconstitutional condition claim because the Township had not asked Northgate for an easement or money in exchange for approval.",
+      body: [
+        "Northgate bought the campground, known as Leelanau Pines or Leelanau Lake Campground, in 2021. It has operated since 1969 on 80 acres of wooded land zoned Commercial Resort. Northgate proposed a 14-acre renovation that would have raised the number of campsites from 161 to 447 and boat slips from 82 to 239, with seven new buildings spanning 18,000 square feet. The Planning Commission denied the application, finding that it met none of the ordinance's 17 standards and did not satisfy the Township's Master Plan. The Zoning Board of Appeals and the Leelanau County Circuit Court each found some of the standards met but still ruled against Northgate, and the Michigan Court of Appeals affirmed.",
+        "After Northgate sought mediation, the parties agreed that it could propose a plan adding 150 campsites and no boat slips, still subject to Planning Commission approval. The Commission rejected that plan too, while acknowledging improvements. On Northgate's administrative appeal, the Zoning Board of Appeals increased the number of violations from three to five, and the Leelanau County Circuit Court affirmed on all five. Northgate appealed again to the Michigan Court of Appeals but voluntarily dismissed that appeal. It sued the Township in federal court, where the district court granted summary judgment to the Township.",
+        "Writing for the Sixth Circuit, Circuit Judge Sutton said the economic impact of the Township's decisions did not support a taking, noting that Northgate made $500,000 in 2024 and that its profits had grown. The court also said Northgate knew when it bought the campground that a substantial renovation would need Planning Commission approval, and that the Township had used its zoning law to protect the community's natural strengths and character without physically invading the property. On the separate claim of an unconstitutional condition, the court said the doctrine did not apply because the Township applied its ordinance and denied the applications without seeking an easement or payment.",
+        "Northgate argued that animus, not legitimate public goals, drove the Township's decision. The court said Northgate credibly contended that the Planning Commission and the Zoning Board of Appeals engaged in several ex parte communications, but it treated such matters as primarily a state concern absent a fundamental procedural irregularity, racial animus or the like. It added that the Equal Protection and Due Process Clauses are better outlets than the Takings Clause for accusations of that type."
+      ],
+      tags: ["zoning", "regulatory taking", "campground", "special land use", "michigan"],
+      parties: [
+        { name: "Northgate Leelanau Pines, LLC", role: "Plaintiff-Appellant" },
+        { name: "Centerville Township, Michigan", role: "Defendant-Appellee" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "December 17, 2026", label: "The Sixth Circuit hears oral argument in Northgate's appeal" },
+        { when: "December 30, 2026", label: "The Sixth Circuit affirms summary judgment for Centerville Township", current: true }
       ]
     }
   ],

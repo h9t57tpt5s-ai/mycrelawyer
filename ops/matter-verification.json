@@ -2681,6 +2681,38 @@
      "https://www.yahoo.com/news/articles/mother-19-old-killed-2023-194443661.html"
     ]
    }
+  },
+  "live-569": {
+   "verifiedOn": "2026-12-31",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11457879/in-re-rock-51-llc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11457879/in-re-rock-51-llc/"
+   ],
+   "quotes": 26,
+   "confirmedByChecker": 26,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11457879/in-re-rock-51-llc/"
+    ]
+   }
+  },
+  "live-570": {
+   "verifiedOn": "2026-12-31",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11458445/northgate-leelanau-pines-llc-v-centerville-twp-mich/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11458445/northgate-leelanau-pines-llc-v-centerville-twp-mich/"
+   ],
+   "quotes": 36,
+   "confirmedByChecker": 36,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11458445/northgate-leelanau-pines-llc-v-centerville-twp-mich/"
+    ]
+   }
   }
  }
 }
