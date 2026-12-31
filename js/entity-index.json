@@ -37,6 +37,7 @@
   "jetall/croix properties": "/parties/jetall-croix-properties-lp.html",
   "zap realty": "/parties/zap-realty-corp.html",
   "lesam realty": "/parties/lesam-realty-llc.html",
+  "bakersfield hotel": "/parties/bakersfield-hotel-llc.html",
   "state farm fire and casualty": "/parties/state-farm-fire-and-casualty-company.html",
   "creative realty partners": "/parties/creative-realty-partners-inc.html",
   "aberdeen developers": "/parties/aberdeen-developers-llc.html",
@@ -68,6 +69,7 @@
   "oak tree executive center a": "/parties/t-mobile-central-llc.html",
   "endeavor real estate group": "/parties/endeavor-group-real-estate-llc.html",
   "michaelson real estate group": "/parties/creative-realty-partners-inc.html",
+  "richmond national insurance": "/parties/bakersfield-hotel-llc.html",
   "first-citizens bank and trust": "/parties/byblos-development-inc.html",
   "chipotle mexican grill of colorado": "/parties/union-station-investco-llc.html",
   "redbird capital partners management": "/parties/cooperstown-properties-llc.html",
@@ -424,6 +426,18 @@
    {
     "name": "Lesam Realty LLC",
     "page": "/parties/lesam-realty-llc.html"
+   }
+  ],
+  "/federal-cases/richmond-national-insurance-company-v-bakersfield-hotel-llc-caed-1-26-at-04580.html": [
+   {
+    "name": "Bakersfield Hotel LLC",
+    "page": "/parties/bakersfield-hotel-llc.html"
+   }
+  ],
+  "/federal-cases/richmond-national-insurance-company-v-bakersfield-hotel-llc-caed-1-26-cv-10995.html": [
+   {
+    "name": "Bakersfield Hotel LLC",
+    "page": "/parties/bakersfield-hotel-llc.html"
    }
   ],
   "/federal-cases/florida-boys-properties-llc-v-state-farm-fire-and-casualty-company-wvsd-2-26-cv-00793.html": [
