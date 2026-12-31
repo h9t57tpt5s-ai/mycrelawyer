@@ -1,21 +1,14 @@
 {
  "ok": true,
- "generatedAt": "2026-12-30T18:42:54.438Z",
+ "generatedAt": "2026-12-31T03:01:13.356Z",
  "days": 30,
  "portfolios": 2,
  "entitiesWatched": 2,
  "sources": {
   "courtlistener": {
-   "stored": 740,
+   "stored": 753,
    "liveSince": "2026-09-19",
-   "lagSample": 740,
-   "medianLagDays": 1,
-   "p90LagDays": 2
-  },
-  "sec_edgar": {
-   "stored": 187,
-   "liveSince": "2026-09-19",
-   "lagSample": 187,
+   "lagSample": 753,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -32,11 +25,18 @@
    "lagSample": 26,
    "medianLagDays": 2,
    "p90LagDays": 3
+  },
+  "sec_edgar": {
+   "stored": 177,
+   "liveSince": "2026-09-19",
+   "lagSample": 177,
+   "medianLagDays": 1,
+   "p90LagDays": 2
   }
  },
  "byDay": {
   "2026-12-01": {
-   "stored": 78,
+   "stored": 24,
    "alerts": 0,
    "emailed": 0
   },
@@ -174,11 +174,27 @@
    "stored": 22,
    "alerts": 0,
    "emailed": 0
+  },
+  "2026-12-31": {
+   "stored": 57,
+   "alerts": 1,
+   "emailed": 1
   }
  },
- "alerts": [],
- "alertsEmailed": 0,
+ "alerts": [
+  {
+   "source": "courtlistener",
+   "filingType": "civil",
+   "dateFiled": "2026-12-30",
+   "storedAt": "2026-12-31T03:01:03.504308+00:00",
+   "matchedAt": "2026-12-31T03:01:04.927591+00:00",
+   "emailedAt": "2026-12-31T03:01:05.793+00:00",
+   "confidence": "exact",
+   "overdue": false
+  }
+ ],
+ "alertsEmailed": 1,
  "alertsOverdue": 0,
- "medianEmailMinutes": null,
- "maxEmailMinutes": null
+ "medianEmailMinutes": 0,
+ "maxEmailMinutes": 0
 }

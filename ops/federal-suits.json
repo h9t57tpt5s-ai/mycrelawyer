@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-30T18:42:53+00:00",
+ "updatedAt": "2026-12-31T03:01:11+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Richmond National Insurance Company v. Bakersfield Hotel LLC",
+   "court": "District Court, E.D. California",
+   "courtId": "caed",
+   "docketNumber": "1:26-cv-10995",
+   "dateFiled": "2026-12-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75590696/richmond-national-insurance-company-v-bakersfield-hotel-llc/",
+   "docketId": 75590696,
+   "suitNature": "",
+   "cause": "",
+   "slug": "richmond-national-insurance-company-v-bakersfield-hotel-llc-caed-1-26-cv-10995",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Richmond National Insurance Company v. Bakersfield Hotel LLC",
+   "court": "District Court, E.D. California",
+   "courtId": "caed",
+   "docketNumber": "1:26-at-04580",
+   "dateFiled": "2026-12-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75590486/richmond-national-insurance-company-v-bakersfield-hotel-llc/",
+   "docketId": 75590486,
+   "suitNature": "",
+   "cause": "",
+   "slug": "richmond-national-insurance-company-v-bakersfield-hotel-llc-caed-1-26-at-04580",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Amstar Property Rights Holding, L.L.C. v. Tripadvisor L.L.C.",
+   "court": "District Court, D. Massachusetts",
+   "courtId": "mad",
+   "docketNumber": "1:26-cv-15712",
+   "dateFiled": "2026-12-30",
+   "docketUrl": "https://www.courtlistener.com/docket/75590512/amstar-property-rights-holding-llc-v-tripadvisor-llc/",
+   "docketId": 75590512,
+   "suitNature": "",
+   "cause": "",
+   "slug": "amstar-property-rights-holding-l-l-c-v-tripadvisor-l-l-c-mad-1-26-cv-15712",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "U.S. Bank National Association, as Trustee for the Registered Holders of Wells Fargo Commercial Mortgage Securities, Inc., Multifamily Mortgage Pass-Through Certificates, Series 2018-SB46 v. Bergen Property Holdings LLC",
    "court": "District Court, E.D. New York",
