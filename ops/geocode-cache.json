@@ -15,6 +15,10 @@
   "lat": 41.76795,
   "lon": -72.69844
  },
+ "1000 windward concourse, alpharetta, ga 30005": {
+  "lat": 34.09478,
+  "lon": -84.23928
+ },
  "1027-1031 west madison street, chicago, il 60607": {
   "lat": 41.88164,
   "lon": -87.65229
@@ -48,6 +52,10 @@
   "lat": 40.63021,
   "lon": -75.4501
  },
+ "11120 & 11130 east ocean air drive, san diego, ca 92130": {
+  "lat": 32.92063,
+  "lon": -117.21603
+ },
  "1121 w hildebrand ave, san antonio, tx 78201": {
   "lat": 29.46651,
   "lon": -98.51209
@@ -59,6 +67,10 @@
  "11313 kingsley rd, dallas, tx 75041": {
   "lat": 32.87884,
   "lon": -96.6849
+ },
+ "115 delancey street, new york, ny 10002": {
+  "lat": 40.71838,
+  "lon": -73.98819
  },
  "11726 west ave, san antonio, tx 78216": {
   "lat": 29.5468,
@@ -108,6 +120,14 @@
  "14400 59 north, humble, tx 77396": {
   "lat": 29.92591,
   "lon": -95.30127
+ },
+ "15111-15129 main street, mill creek, wa 98012": {
+  "lat": 47.86114,
+  "lon": -122.22046
+ },
+ "1551 west rialto avenue, rialto, ca 92335": {
+  "lat": 34.09945,
+  "lon": -117.40284
  },
  "15830 east fwy, channelview, tx 77530": {
   "lat": 29.77797,
@@ -210,6 +230,12 @@
   "lat": 39.76447,
   "lon": -84.05691
  },
+ "288 quality drive, mocksville, nc 27028": {
+  "lat": 35.93492,
+  "lon": -80.60304
+ },
+ "2909 lola avenue, lubbock, tx 79407": null,
+ "300 market street, johnstown, pa 15901": null,
  "300 s. grand avenue, los angeles, ca 90071": {
   "lat": 34.05294,
   "lon": -118.25119
@@ -217,6 +243,14 @@
  "301 w 8th st, dallas, tx 75208": {
   "lat": 32.7481,
   "lon": -96.82658
+ },
+ "302 blessinger drive, fort walton beach, fl 32547": {
+  "lat": 30.44193,
+  "lon": -86.65897
+ },
+ "3035 west pentagon parkway, dallas, tx 75233": {
+  "lat": 32.70626,
+  "lon": -96.87058
  },
  "3101 broadway st, san antonio, tx 78209": {
   "lat": 29.45522,
@@ -247,6 +281,10 @@
   "lon": -86.79783
  },
  "3500, 3700 & 3800 colonnade parkway, birmingham, al 35243": null,
+ "3551 wilshire way, richardson, tx 75082": {
+  "lat": 33.00038,
+  "lon": -96.6976
+ },
  "360 wymore road, altamonte springs, fl 32714": {
   "lat": 28.65653,
   "lon": -81.39037
@@ -335,6 +373,10 @@
  "5302 la branch st, houston, tx 77004": {
   "lat": 29.7252,
   "lon": -95.38382
+ },
+ "555 rohnert park expressway w, rohnert park, ca 94928": {
+  "lat": 38.34887,
+  "lon": -122.72256
  },
  "5600 mt. solo road, longview, wa 98632": {
   "lat": 46.16846,
@@ -466,6 +508,10 @@
  "918 mccullough ave, san antonio, tx 78215": {
   "lat": 29.43641,
   "lon": -98.48946
+ },
+ "95 fulton street, boonton, nj 07005": {
+  "lat": 40.91268,
+  "lon": -74.39218
  },
  "9540 kempwood drive, houston, tx 77080": {
   "lat": 29.82199,
