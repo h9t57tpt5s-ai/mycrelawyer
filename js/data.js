@@ -6489,15 +6489,15 @@ const RELAW_DATA = {
     },
     {
       id: "live-219",
-      seoTitle: "Willow Park Menlo Park: N17 Sues Over 665-Unit Project",
-      seoDescription: "N17 Development sued Menlo Park on Oct. 2, 2026, alleging the city broke state housing laws in reviewing its 665-unit Willow Park project at 80 Willow Road.",
+      seoTitle: "Willow Park Menlo Park: Owner Sues Over 665-Unit Project",
+      seoDescription: "Willow Project LLC sued Menlo Park over the 665-unit Willow Park project at 80 Willow Road. A Dec. 1, 2026 settlement would end the suit if the city approves the project.",
       property: {"name": "Willow Park", "address": "80 Willow Road", "city": "Menlo Park", "state": "CA"},
       addedDate: "2026-10-03",
       featured: true,
-      title: "N17 Development v. City of Menlo Park (Willow Park Housing-Law Suit)",
-      brief: "N17 Development sued Menlo Park, alleging the city violated state housing laws in reviewing its 665-unit Willow Park project; the city says it followed state law. A writ hearing is set for Dec. 14.",
+      title: "Willow Project LLC v. City of Menlo Park (Willow Park Housing-Law Suit)",
+      brief: "The owner of the Willow Park site sued Menlo Park, alleging the city violated state housing laws in reviewing the 665-unit project; the city says it followed state law. A Dec. 1 settlement would end the suit if the city approves the project within 45 days.",
       category: "zoning-land-use",
-      status: "filed",
+      status: "pending",
       date: "2026-10-02",
       jurisdiction: "San Mateo County Superior Court",
       state: "CA",
@@ -6507,17 +6507,18 @@ const RELAW_DATA = {
       amountBasis: "other",
       source: "live",
       sourceUrl: "https://news.theregistrysf.com/n17-sues-menlo-park-over-rejected-665-unit-willow-park-towers-putting-up-to-33mm-in-state-penalties-in-play/",
-      summary: "N17 Development filed a complaint and petition for writ of mandate against the City of Menlo Park on October 2, 2026, alleging the city violated state housing laws by not processing its 665-unit Willow Park project at 80 Willow Road under AB 2011 and by denying it Builder's Remedy protections, according to the city and KQED. The suit followed a July 29, 2026 notice from the California Attorney General's office that the city had violated AB 2011 and the Housing Accountability Act. Menlo Park disputes the Attorney General's analysis and says it processed the application under state law.",
-      significance: "KQED reported that under AB 712 a court ruling against the city must come with fines of $10,000 per housing unit, at least $6.65 million here, and The Registry's headline puts up to $33 million in state penalties in play. The case also tests the city's position that a project with a hotel does not qualify for the state's streamlined housing approvals.",
+      summary: "N17 Development filed a complaint and petition for writ of mandate against the City of Menlo Park on October 2, 2026, alleging the city violated state housing laws by not processing its 665-unit Willow Park project at 80 Willow Road under AB 2011 and by denying it Builder's Remedy protections, according to the city and KQED. The suit followed a July 29, 2026 notice from the California Attorney General's office that the city had violated AB 2011 and the Housing Accountability Act. Menlo Park disputes the Attorney General's analysis and says it processed the application under state law. On December 1, 2026, the city council approved a settlement that would end the suit if the city approves the project within 45 days on conditions both sides accept; if it does not, the parties are to ask the court for a new hearing date. The petition is in the name of Willow Project LLC, the property's owner.",
+      significance: "KQED reported that under AB 712 a court ruling against the city must come with fines of $10,000 per housing unit, at least $6.65 million here, and The Registry's headline puts up to $33 million in state penalties in play. The suit also challenged the city's position that a project with a hotel does not qualify for the state's streamlined housing approvals. The December 1 settlement would end the case without a contested ruling on that question if the city approves the project.",
       body: [
         "N17 Development sued the City of Menlo Park on October 2, 2026, filing a complaint and petition for writ of mandate over the city's review of Willow Park, a proposed redevelopment of the former Sunset Magazine campus at 80 Willow Road, according to the city's project page. KQED reported the case is in San Mateo County Superior Court. The 6.7-acre project would include about 665 homes, about 100 of them below market rate according to KQED, plus about 332,000 square feet of office space, about 17,000 square feet of retail and a 130-room hotel, in towers ranging from 301 to 458 feet.",
-        "N17 filed a preliminary application in December 2023 under the Builder's Remedy. The city's timeline shows it found the application incomplete twice in 2024, deemed it complete in November 2024, and then repeatedly found it inconsistent with development standards and ineligible for streamlined processing under AB 2011. The lawsuit says the project is 'by right' and that 'the city is not permitted to say no to the project,' KQED reported. N17 also seeks a refund of roughly $300,000 in legal fees the city had it pay for the review.",
+        "N17 filed a preliminary application in December 2023 under the Builder's Remedy. The city's timeline shows it found the application incomplete twice in 2024, deemed it complete in November 2024, and then repeatedly found it inconsistent with development standards and ineligible for streamlined processing under AB 2011. The lawsuit says the project is 'by right' and that 'the city is not permitted to say no to the project,' KQED reported. The lawsuit also seeks a refund of roughly $300,000 in legal fees the developer was asked to pay for the review, KQED reported.",
         "On July 29, 2026, the Attorney General's office sent the city a notice under AB 712 stating that it had violated AB 2011 and the Housing Accountability Act, and the suit invokes the penalties described in that notice. After a September 29 closed session, the city council said it disagreed with the Attorney General's analysis, and on October 1 the city told the Attorney General it had processed the application under state law. Mayor Betsy Nash told KQED, 'We are not rejecting the project. We are continuing our review in the standard way.' The city's position is that the hotel space keeps the project from qualifying as a housing project under the recent laws, KQED reported.",
-        "The Registry, which described the city as refusing to approve the project, reported that up to $33 million in state penalties are in play; KQED reported that a loss would require fines of at least $6.65 million under AB 712. According to the city, briefing runs through December 8, a hearing on the writ petition is set for December 14, 2026, and a decision is expected in mid-to-late January 2027."
+        "The Registry, which described the city as refusing to approve the project, reported that up to $33 million in state penalties are in play; KQED reported that a loss would require fines of at least $6.65 million under AB 712. On December 1, 2026, the city council approved a settlement with Willow Project LLC, the property's owner and the petitioner in the case, which is captioned Willow Project LLC v. City of Menlo Park, No. 26-CIV-07675. If the city approves the project within 45 days on conditions both sides accept, the parties will ask the court to enter a stipulated judgment, the owner will release its claims, and the city will pay it $200,000, waive the first $283,000 of certain project fees and cut the project's park fees by half, according to the agreement. The agreement says the city has not promised to approve the project; if it does not do so in time, and the period is not extended, the agreement ends and the parties are to ask the court for a new hearing date. The parties filed a stipulation to vacate the December 14 hearing and the remaining briefing deadlines, according to the city. On December 14, Palo Alto's city council authorized a lawsuit challenging Menlo Park's anticipated approval, Palo Alto Online reported."
       ],
       judge: null,
       parties: [
-        { name: "N17 Development", role: "Plaintiff/Developer" },
+        { name: "Willow Project LLC", role: "Petitioner/Property owner" },
+        { name: "N17 Development", role: "Developer" },
         { name: "City of Menlo Park", role: "Defendant" }
       ],
       timeline: [
@@ -6526,8 +6527,10 @@ const RELAW_DATA = {
         { when: "November 7, 2025", label: "The city finds the project inconsistent with development standards and ineligible for AB 2011 streamlined processing" },
         { when: "July 29, 2026", label: "The Attorney General's office notifies the city it violated AB 2011 and the Housing Accountability Act" },
         { when: "October 1, 2026", label: "The city responds to the Attorney General, saying it followed state law" },
-        { when: "October 2, 2026", label: "N17 files a complaint and petition for writ of mandate against the city", current: true },
-        { when: "December 14, 2026", label: "Hearing on the writ petition", upcoming: true }
+        { when: "October 2, 2026", label: "Willow Project LLC files a complaint and petition for writ of mandate against the city; the city's project page says N17 Development filed it" },
+        { when: "November 18, 2026", label: "The developer files its opening brief in San Mateo County Superior Court (Case No. 26-CIV-07675)" },
+        { when: "December 1, 2026", label: "The city council approves a contingent settlement: if the city approves the project within 45 days on conditions both sides accept, the suit ends in a stipulated judgment; if not, the case goes back to court" },
+        { when: "December 14, 2026", label: "Palo Alto's city council votes to authorize a lawsuit challenging Menlo Park's anticipated approval of the project, Palo Alto Online reports", current: true }
       ],
       tags: ["zoning", "builders-remedy", "housing-law", "california", "mixed-use-development"]
     },
