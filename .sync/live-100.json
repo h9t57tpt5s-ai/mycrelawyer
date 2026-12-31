@@ -1,0 +1,22 @@
+{
+ "id": "live-100",
+ "title": "Deutsche Bank (CMBS Trustee) Foreclosure on Minneapolis's Foshay Tower, Home of the W Minneapolis",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-08-25",
+ "jurisdiction": "Hennepin County District Court, Minnesota",
+ "state": "MN",
+ "amount": "$51M mortgage; judgment of $42.3M+",
+ "source": "live",
+ "source_url": "https://www.connectcre.com/stories/return-to-lender-week-of-nov-5-2026/",
+ "summary": "Deutsche Bank, as trustee for bondholders in a commercial mortgage-backed securities trust, sued the owner of Minneapolis's Foshay Tower after it failed to pay off a $51 million mortgage that matured in May 2025, seeking a receiver and roughly $43 million in unpaid principal, interest and fees, Weekly Real Estate News reported in April 2026, citing the Star Tribune. A Hennepin County District Court judge ruled on August 25, 2026 that the owner of the 32-story tower at 821 S. Marquette Ave., which houses the 229-room W Minneapolis hotel, owes more than $42.3 million, Connect CRE reported, citing the Minneapolis/St. Paul Business Journal. Deutsche Bank prevailed at the December 18, 2026 sheriff's sale with a credit bid of more than $48 million, MinneapoliMedia reported, citing the Minnesota Star Tribune.",
+ "significance": "The ruling set the amount owed on the matured CMBS loan, and the sheriff's sale that followed ended with the lender as winning bidder for one of downtown Minneapolis's best-known landmarks, now a hotel. The case began as a maturity default: the loan came due in May 2025 without being paid off.",
+ "judge": null,
+ "tags": [
+  "foreclosure",
+  "hotel",
+  "cmbs",
+  "minnesota",
+  "minneapolis"
+ ]
+}

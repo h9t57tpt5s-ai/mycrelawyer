@@ -1,0 +1,200 @@
+{
+ "note": "Updates to published matters that passed scripts/update_matters.py. Quotes are kept locally, not here.",
+ "updates": [
+  {
+   "id": "live-073",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "body",
+    "summary"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://bgdailynews.com/2026/11/23/cave-city-kia-to-build-their-cases-in-ongoing-data-center-lawsuit/",
+    "https://glasgownews1.com/2026/12/08/timetable-set-for-data-center-related-lawsuit/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-100",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://minneapolimedia.town.news/g/coon-rapids-mn/n/401427/minneapolimedia-news-lender-takes-control-historic-foshay-tower-following"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-109",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.oscn.net/dockets/GetCaseInformation.aspx?db=oklahoma&number=CJ-2026-1275"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-212",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.courtlistener.com/docket/68461369/colorado-apartment-association-v-ryan/?order_by=desc"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-275",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "summary",
+    "body",
+    "status"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172938659/gov.uscourts.txwd.1172938659.16.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172938659/gov.uscourts.txwd.1172938659.17.0_1.pdf"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-289",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000170/bhr-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000196/bhr-20261221.htm",
+    "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000196/ex991annualmeetingresultspr.htm"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-369",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "brief",
+    "summary",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://apps.azcourts.gov/aacc/appella/1CA/SA/SA260445.PDF",
+    "https://www.superiorcourt.maricopa.gov/docket/CivilCourtCases/caseInfo.asp?caseNumber=CV2026-009522"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-407",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "brief",
+    "significance",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.wfdd.org/politics-government/2026-11-23/stokes-county-commissioners-approve-15-year-agreement-for-project-delta",
+    "https://www.wunc.org/2026-11-20/stokes-county-weighs-15-year-agreement-for-controversial-data-center-project"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-409",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "title",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body",
+    "jurisdiction",
+    "status",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://finance.yahoo.com/real-estate/articles/central-mass-shopping-center-owner-175851414.html",
+    "https://storage.courtlistener.com/recap/gov.uscourts.mab.528269/gov.uscourts.mab.528269.14.0.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.mab.528269/gov.uscourts.mab.528269.24.0.pdf",
+    "https://www.courtlistener.com/docket/75181470/colangelo-massachusetts-real-estate-llc/",
+    "https://www.pesco.com/real-estate-auction-calendar/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-410",
+   "date": "2026-12-31",
+   "changed": [
+    "timeline",
+    "title",
+    "seoTitle",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body",
+    "date",
+    "sourceUrl"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://cases.stretto.com/f/AQ6H7M6wVfCEilkE8v9oeehsvbl1ZhGbXX-UDBdp1nfAp7bW50BHsUu6c7X7ccLsSEPg7RmpALrolnn0LMDccr-v92yjFfAuSOiFOKMYpjGVGIU.pdf",
+    "https://cases.stretto.com/f/AY27w43HusijeaXffa3wXCtz4BjAYM3HsZB_aJBy8HvfAF2jSw3wt9MVp27Inpc2NIkr-1NCSbJ2Y6zUjLH21UB48pilO2dceNTtRItFC0msw9c.pdf",
+    "https://cases.stretto.com/f/AZ-MImTzN4WKs7J_3KD2RWb-JgjyS9MMrgFafQSuNg5tcwPIVKwxKs3GN2dzXoNCqQcVgOrT63tDANZzIR-nOsEGiRN88EN7BV8YNhLHSBIXmdU.pdf",
+    "https://cases.stretto.com/f/Ad2YwhzmQKyyNRg7GuDnftgiuKUd-PAmgXbR2MP5pn175-X7DCF9HrA4lckxU9eg2NvKQ119nyR3ofGVl1v6eJLukN_suHf6Vv-U3666IZgrdRE.pdf"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-100",
+   "date": "2026-12-31",
+   "changed": [
+    "brief"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-409",
+   "date": "2026-12-31",
+   "changed": [
+    "brief"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  }
+ ]
+}
