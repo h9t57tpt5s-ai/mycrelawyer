@@ -5923,6 +5923,50 @@
   "opinion:11457879": {
    "at": "2026-12-31",
    "action": "queued to ops/digest-leads.json -- In re Rock 51 LLC, 2d Cir., affirming that a Manhattan commercial restaurant lease terminated before the tenant's Chapter 11 filing"
+  },
+  "opinion:11458784": {
+   "at": "2026-12-31",
+   "action": "skipped: Grey Outdoor, LLC v. N.C. Dep't of Transp. (N.C. Ct. App., per curiam, filed 2026-12-31) -- read in full; billboard permit denial/regulatory-takings appeal against NCDOT over outdoor-advertising structures, not an office/retail/industrial ownership, development or leasing dispute. Borderline on CLAUDE.md's commercial-real-estate-on-its-face test; left out per 'if a candidate is borderline, leave it out.'"
+  },
+  "opinion:11458669": {
+   "at": "2026-12-31",
+   "action": "skipped: Heintz Family Trust v. Township of Mullett (Mich. Ct. App., 2026-12-30) -- read in full; a family trust's easement/recorded-plat dispute with dozens of individually named neighboring homeowners over a lakefront subdivision. Residential, individual parties named throughout; not commercial real estate."
+  },
+  "opinion:11458641": {
+   "at": "2026-12-31",
+   "action": "skipped: Saticoy Bay, LLC v. Demetillo (Nev. Ct. App., 2026-12-30) -- read in full; a wrongful-foreclosure action by an individual homeowner (Alma Demetillo) against her HOA and the HOA-sale purchaser over her own residence in Clark County. Residential HOA foreclosure sale dispute with a named individual; not commercial real estate despite the LLC appellant."
+  },
+  "opinion:11458443": {
+   "at": "2026-12-31",
+   "action": "skipped: Friendship Water Company v. City of Friendship, Tennessee (Tenn. Ct. App., 2026-12-30) -- read in full; a water utility's breach-of-contract/inverse-condemnation suit against a municipality over termination of a water-service agreement. Not an owner/developer/landlord real estate dispute; a utility-services contract fight, out of CRE scope on its face."
+  },
+  "opinion:11458395": {
+   "at": "2026-12-31",
+   "action": "skipped: In Re: Miller Trust Agreement, Appeal of: Miller, W. (Pa. Super. Ct., 2026-12-30) -- read in full; an orphans'-court/probate dispute between named individual family members (William R. Miller, Michael R. Miller) over trust proceeds from the sale of a family real estate parcel and a constructive-trust remedy. Individual-party probate/trust litigation, not a commercial real estate business dispute; also excluded on the no-individuals'-names rule."
+  },
+  "search:raising-canes-boston-chicken-odor-eviction-2026": {
+   "at": "2026-12-31",
+   "action": "checked, not queued -- Raising Cane's v. 755 Boylston LLC (Heath Properties affiliate), Back Bay Boston lease-termination/odor-nuisance suit. Reporting is from Feb. 2026 (10+ months stale), no newer coverage found; does not clear the freshness bar."
+  },
+  "search:faneuil-hall-j-safra-tenant-suits-2026": {
+   "at": "2026-12-31",
+   "action": "checked, not queued -- J. Safra Real Estate's seven unpaid-rent suits against Faneuil Hall Marketplace tenants (Sugar Factory, FoMu, Popular Properties Realty, ~$2M total). Reporting is from August 2026 (4+ months stale), no newer coverage found."
+  },
+  "search:hackensack-sears-condemnation-recheck-2026-12-31": {
+   "at": "2026-12-31",
+   "action": "re-confirmed stale -- Arcolo Hackensack LLC et al. v. City of Hackensack Sears-building eminent-domain/redevelopment-designation suit. Already established on 2026-12-15 (see search:hackensack-sears-condemnation-2025) that the filing date is Nov. 26, 2025, not 2026; no new coverage found this run either. Not re-queued."
+  },
+  "search:cubcloud-ai-v-missoula-recheck-2026-12-31": {
+   "at": "2026-12-31",
+   "action": "re-confirmed stale -- CubCloud AI, LLC v. City of Missoula, MT data-center zoning suit (filed Nov. 4, 2026) already queued/published via search:cubcloud-ai-v-missoula-datacenter-dec2026 on 2026-12-23; the Dec. 14, 2026 city-council 2-year moratorium vote is a further development on the same already-known matter, not a new filing. Not re-queued."
+  },
+  "geo-diversity:2026-12-31-17utc-NH": {
+   "at": "2026-12-31",
+   "action": "New Hampshire (tied-low at 2 tracked matters, last tried 2026-12-23). 1 WebSearch round (NH commercial real estate lawsuit developer/landlord sued, dated December 2026) found no fresh match: closest hits were Common Man Roadside v. NH Liquor Commission (Aug-Sept. 2026, a state-procurement dispute, not landlord/developer litigation), a Lebanon unpermitted-apartments dispute (April 2026, residential), an undated Keene apartment-complex purchase-rescission suit, and an undated Hillsborough Superior Court liquor-store lease suit. None clears the freshness bar. No new NH lead queued."
+  },
+  "beat:2026-12-31-17utc": {
+   "at": "2026-12-31",
+   "action": "17:00 UTC leasing-and-development beat (PM run per Step 0's AM/PM rule; task fired ~17:07 UTC). Repo CLAUDE.md's 2026-11-16 rule ('Cloud routines never publish matters... queue leads in ops/digest-leads.json instead') and ops/digest-playbook.md's matching override note both explicitly name this twice-daily digest and override the stored scheduled-task prompt's Steps 2-4/4A-4E regardless of what that prompt itself says -- followed CLAUDE.md/playbook: no js/data.js matters, articles, judge/company profile pages, quarterly.html edits, or Market Signal drafts written this run. Freshness floor OK: max(date) in js/data.js is 2026-12-30, lastUpdatedDate 2026-12-30, today 2026-12-31 -- within the 2-weekday floor. Step 1A ops/fresh-filings.json (8 petitions, updatedAt 2026-12-31T03:01): all 8 already handled by docket-ID cross-check against the 06:00 UTC run and earlier days -- 0 unhandled. Step 1C ops/docket-activity.json (29 events, updatedAt 2026-12-30T17:14:25Z): all 29 already in ops/docket-activity-handled.json -- 0 unhandled, no docket-text timeline entry needed. Step 1D ops/federal-suits.json (205 filings, 7 filed in the last 3 days), ops/sec-litigation-leads.json (2 recent, both the same CMCT Barclays/Sheraton boilerplate guaranty exhibit) and ops/securities-suit-leads.json (2 recent, both duplicate Arbor Realty Trust lead-plaintiff-deadline wires): all already logged as handled by the 06:00 UTC run today -- 0 unhandled. ops/opinion-leads.json (35 leads, updatedAt 2026-12-31T13:32:21Z): 5 unhandled (ids 11458784, 11458669, 11458641, 11458443, 11458395), all read in full and skipped as residential/individual-party/non-CRE-scope (see opinion: keys above) -- 0 queued. Beat research (landlord-tenant fights with businesses, ground leases, data center/warehouse zoning and moratoria, eminent domain, construction/mechanics'-lien suits on commercial projects), 11 WebSearch rounds dated this week plus older-but-potentially-significant checks: commercial landlord-tenant (no December 2026 ruling found; closest was the Feb. 2026 Coral Broome Street/Rosenberg & Estis appellate win, already stale); ground lease disputes (Hudson Hotel Ch. 11 recharacterization fight is an existing, already-known case per a Dec. 14 law360/Olshan piece, not a new filing; Cornell v. Graduate Hotel and Safehold v. Thakkar both from April/May 2026, stale); mechanics' lien (no December 2026 filing surfaced, only general explainer/commentary content); eminent domain (Hackensack NJ Sears-building suit re-confirmed misdated/stale -- see search key above; Carteret NJ Dec. 3 item is a residential home, out of scope); construction defect (nothing commercial/office/retail dated December 2026; hits were residential condo-defect trend pieces or a UK case); data-center/warehouse zoning moratorium (Missoula MT re-confirmed as an already-known, already-queued matter -- see search key above; all other named suits match the playbook's known-stale list, not re-verified); retail-chain lease fights (Raising Cane's Boston and J. Safra/Faneuil Hall both checked and found stale -- see search keys above; Saks/Simon, Toys R Us/RioCan, Valentino, Ulta are all older, already-reported 2026 stories, presumed already evaluated); office-tower lender/borrower defaults (Worldwide Plaza, Chicago West Loop, Coral Gables -- all Feb-June 2026, stale); Irvine Company v. Formation House Century City rent suit (August 2026, stale). No candidate cleared the freshness/verification bar. Step 1B geographic diversity: New Hampshire -- see geo-diversity key above, no fresh match. Net result: 0 new leads queued to ops/digest-leads.json this run (queue remains empty). 0 docket-activity timeline edits. 0 js/data.js changes of any kind. 0 Market Signal drafts (out of scope per CLAUDE.md/playbook regardless of the stored prompt's Step 4E). An honest quiet beat: every structured-feed item was already handled by the 06:00 UTC run, and extensive beat-research search effort surfaced only stories that are either already tracked, already queued/stale, or lack verifiable fresh coverage."
   }
  }
 }
