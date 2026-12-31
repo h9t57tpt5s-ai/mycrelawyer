@@ -19587,6 +19587,41 @@ const RELAW_DATA = {
         { when: "December 17, 2026", label: "The Sixth Circuit hears oral argument in Northgate's appeal" },
         { when: "December 30, 2026", label: "The Sixth Circuit affirms summary judgment for Centerville Township", current: true }
       ]
+    },
+    {
+      id: "live-571",
+      seoTitle: "Google Data Center, Monrovia, Ind.: Judge Sides With Morgan County",
+      seoDescription: "A Morgan Superior Court judge ruled for the Morgan County Board of Commissioners in property owners' suits over Google's data center near Monrovia.",
+      property: {"name": "Google data center", "address": null, "city": "Monrovia", "state": "IN"},
+      addedDate: "2026-12-31",
+      title: "Judge Rules for Morgan County Commissioners in Property Owners' Challenge to Rezoning for Google Data Center Near Monrovia, Ind.",
+      brief: "A Morgan Superior Court judge ruled Dec. 29 for the Morgan County Board of Commissioners in consolidated suits by property owners who challenged the rezoning for Google's data center near Monrovia, Ind., WTHR reported.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-29",
+      jurisdiction: "Morgan Superior Court, Indiana",
+      state: "IN",
+      amount: "Challenge to a data center rezoning",
+      source: "live",
+      sourceUrl: "https://www.yahoo.com/news/us/articles/judge-sides-morgan-county-lawsuit-052104565.html",
+      propertyType: "Data Center",
+      summary: "Morgan Superior Court Judge Dakota VanLeeuwen ruled on Dec. 29 in favor of the Morgan County Board of Commissioners in a lawsuit over Google's data center near Monrovia, WTHR reported in a story carried by Yahoo News. Property owners had challenged the rezoning. The station reported that the judge found commissioners followed the required legislative process.",
+      significance: "According to WTHR, the judge found that the area had already been identified for growth and that commissioners had been presented with no documented proof of declining property values. The station reported that it is unclear whether the remaining plaintiffs will appeal.",
+      body: [
+        "Judge Dakota VanLeeuwen of Morgan Superior Court ruled in favor of the Morgan County Board of Commissioners on Dec. 29, WTHR reported in a story carried by Yahoo News. The ruling stems from two lawsuits filed in 2025 that were later consolidated, according to the station.",
+        "WTHR reported that the property owners argued commissioners disregarded the county's comprehensive plan and raised concerns about declining property values. In a six-page ruling, the judge found that commissioners followed the required legislative process, the station reported. It also reported that she found the area had already been identified for growth and that commissioners had been presented with no documented proof of declining property values.",
+        "An attorney for the property owners declined an interview but told the station he was disappointed with the decision, WTHR reported. The station said it is unclear whether the remaining plaintiffs will appeal."
+      ],
+      tags: ["data center", "rezoning", "indiana", "google", "county commissioners"],
+      parties: [
+        { name: "Morgan County Board of Commissioners", role: "Defendant" }
+      ],
+      judge: "Dakota VanLeeuwen",
+      amountUsd: null,
+      timeline: [
+        { when: "2025", label: "Two lawsuits are filed and later consolidated" },
+        { when: "December 29, 2026", label: "Morgan Superior Court rules in favor of the Morgan County Board of Commissioners", current: true }
+      ]
     }
   ],
 

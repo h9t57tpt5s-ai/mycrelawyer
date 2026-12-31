@@ -2713,6 +2713,23 @@
      "https://www.courtlistener.com/opinion/11458445/northgate-leelanau-pines-llc-v-centerville-twp-mich/"
     ]
    }
+  },
+  "live-571": {
+   "verifiedOn": "2026-12-31",
+   "sourceUrl": "https://www.yahoo.com/news/us/articles/judge-sides-morgan-county-lawsuit-052104565.html",
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/judge-sides-morgan-county-lawsuit-052104565.html"
+   ],
+   "quotes": 9,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.yahoo.com/news/us/articles/judge-sides-morgan-county-lawsuit-052104565.html",
+     "https://www.yahoo.com/news/dakota-vanleeuwen-replaces-peter-foley-103219128.html"
+    ]
+   }
   }
  }
 }
