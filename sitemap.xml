@@ -907,7 +907,7 @@
   </url>
   <url>
     <loc>https://credocket.com/judges.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3597,6 +3597,11 @@
   </url>
   <url>
     <loc>https://credocket.com/matters/live-570.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-571.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
   </url>
