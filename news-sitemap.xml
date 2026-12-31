@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://credocket.com/matters/live-570.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Northgate Leelanau Pines, LLC v. Centerville Township, Michigan: Sixth Circuit Rejects Takings Claim Over Denied Campground Expansion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://credocket.com/matters/live-569.html</loc>
+    <news:news>
+      <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Rock 51 LLC v. Pref 7 West 51st Street LLC: Second Circuit Affirms Manhattan Lease Ended Before Tenant's Chapter 11 Filing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://credocket.com/matters/live-568.html</loc>
     <news:news>
       <news:publication><news:name>CREdocket</news:name><news:language>en</news:language></news:publication>
