@@ -1,23 +1,23 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T20:52:44+00:00",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T21:01:17+00:00",
  "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
  "last1Day": {
-  "visits": 114,
-  "pageViews": 141,
+  "visits": 108,
+  "pageViews": 132,
   "multiPageVisits": 15,
-  "multiPageRate": 0.1316,
-  "engagedVisits": 49,
-  "engagedRate": 0.4298,
-  "returningVisits": 25,
-  "newTabContinuations": 0,
-  "reachedPageEnd": 38,
+  "multiPageRate": 0.1389,
+  "engagedVisits": 54,
+  "engagedRate": 0.5,
+  "returningVisits": 36,
+  "newTabContinuations": 11,
+  "reachedPageEnd": 37,
   "funnel": {
-   "viewedAMatter": 47,
-   "sawSignInPrompt": 0,
+   "viewedAMatter": 45,
+   "sawSignInPrompt": 2,
    "openedSignIn": 1,
-   "signedUpOrIn": 0,
-   "readFullWriteUp": 47,
+   "signedUpOrIn": 1,
+   "readFullWriteUp": 44,
    "clickedWatchlist": 0,
    "shared": 0
   },
@@ -25,199 +25,191 @@
   "follows": 0,
   "newsletterSignups": 0,
   "contactSends": 0,
-  "sourceClicks": 3,
-  "searches": 5,
+  "sourceClicks": 10,
+  "searches": 0,
   "byEvent": {
-   "page_view": 93,
-   "full_read": 48,
-   "matter_page_view": 48,
-   "read_end": 39,
-   "search": 5,
-   "source_click": 3,
+   "page_view": 85,
+   "full_read": 70,
+   "matter_page_view": 47,
+   "read_end": 37,
+   "panel_open": 24,
+   "source_click": 10,
+   "gate_shown": 2,
+   "magic_link_sent": 1,
    "signin_open": 1
   },
   "topPages": [
    [
     "/bank-cre-stress.html",
-    14
+    18
    ],
    [
-    "/",
-    6
+    "/litigation.html",
+    10
    ],
    [
-    "/matters/live-489.html",
-    5
-   ],
-   [
-    "/distress-radar.html",
+    "/matters/live-566.html",
     4
    ],
    [
-    "/matters/live-509.html",
-    4
+    "/cmbs/victory-on-30th-los-angeles-ca-foreclosure-2026-12.html",
+    3
    ],
    [
-    "/matters/live-547.html",
-    4
+    "/properties/ranch-motel-26-rooms-san-antonio-tx.html",
+    3
+   ],
+   [
+    "/matters/live-523.html",
+    2
+   ],
+   [
+    "/markets/california.html",
+    2
+   ],
+   [
+    "/cmbs-watch.html",
+    2
+   ],
+   [
+    "/cmbs/doubletree-charlotte-airport-charlotte-nc-foreclosure-2026-12.html",
+    2
    ],
    [
     "/matters/live-087.html",
-    4
-   ],
-   [
-    "/cmbs/elgin-office-campus-elgin-il-reo-2026-10.html",
-    4
-   ],
-   [
-    "/matters/live-548.html",
-    3
-   ],
-   [
-    "/matters/live-559.html",
-    3
+    2
    ]
   ],
   "toolViews": {
-   "case-valuation": 1,
+   "case-valuation": 0,
    "lease-clause-redline": 0,
    "settlement-benchmarks": 0,
    "litigation-index": 1,
-   "-tracker": 2
+   "-tracker": 3
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    54
+    51
    ],
    [
     "google.com",
-    31
+    33
    ],
    [
-    "utm:chatgpt.com",
-    16
-   ],
-   [
-    "bing.com",
-    5
+    "internal",
+    11
    ],
    [
     "utm:credocket",
     4
    ],
    [
+    "utm:chatgpt.com",
+    4
+   ],
+   [
     "duckduckgo.com",
-    2
-   ],
-   [
-    "search.yahoo.com",
-    1
-   ],
-   [
-    "com.google.android.gm",
-    1
+    4
    ]
   ],
   "topMatters": [
    [
-    "live-489",
-    5
+    "live-560",
+    18
    ],
    [
-    "live-509",
+    "live-410",
+    6
+   ],
+   [
+    "live-566",
     4
    ],
    [
-    "live-547",
-    4
+    "live-523",
+    2
    ],
    [
     "live-087",
-    4
-   ],
-   [
-    "live-548",
-    3
-   ],
-   [
-    "live-559",
-    3
-   ],
-   [
-    "live-424",
-    3
-   ],
-   [
-    "live-100",
     2
    ],
    [
-    "live-536",
+    "live-550",
     2
    ],
    [
-    "live-376",
+    "live-221",
+    2
+   ],
+   [
+    "live-554",
+    2
+   ],
+   [
+    "live-568",
+    2
+   ],
+   [
+    "live-547",
     2
    ]
   ]
  },
  "last7Days": {
   "visits": 678,
-  "pageViews": 890,
-  "multiPageVisits": 56,
-  "multiPageRate": 0.0826,
-  "engagedVisits": 393,
-  "engagedRate": 0.5796,
-  "returningVisits": 154,
-  "newTabContinuations": 6,
-  "reachedPageEnd": 350,
+  "pageViews": 868,
+  "multiPageVisits": 65,
+  "multiPageRate": 0.0959,
+  "engagedVisits": 366,
+  "engagedRate": 0.5398,
+  "returningVisits": 180,
+  "newTabContinuations": 17,
+  "reachedPageEnd": 309,
   "funnel": {
-   "viewedAMatter": 262,
-   "sawSignInPrompt": 0,
+   "viewedAMatter": 284,
+   "sawSignInPrompt": 2,
    "openedSignIn": 14,
    "signedUpOrIn": 8,
-   "readFullWriteUp": 261,
+   "readFullWriteUp": 281,
    "clickedWatchlist": 2,
    "shared": 0
   },
-  "signUps": 8,
+  "signUps": 7,
   "follows": 0,
   "newsletterSignups": 3,
   "contactSends": 1,
-  "sourceClicks": 13,
+  "sourceClicks": 22,
   "searches": 7,
   "byEvent": {
-   "page_view": 621,
-   "read_end": 362,
-   "full_read": 292,
-   "matter_page_view": 269,
-   "panel_open": 24,
+   "page_view": 574,
+   "full_read": 336,
+   "read_end": 318,
+   "matter_page_view": 294,
+   "panel_open": 45,
+   "source_click": 22,
    "signin_open": 15,
-   "source_click": 13,
-   "signup": 8,
+   "signup": 7,
    "search": 7,
    "watchlist_cta": 3,
    "signin": 2,
+   "gate_shown": 2,
    "contact_email_click": 1,
-   "contact_submit": 1
+   "contact_submit": 1,
+   "magic_link_sent": 1
   },
   "topPages": [
    [
     "/bank-cre-stress.html",
-    95
+    85
    ],
    [
     "/litigation.html",
-    39
+    45
    ],
    [
     "/",
-    33
-   ],
-   [
-    "/contact.html",
-    30
+    32
    ],
    [
     "/matters/live-502.html",
@@ -225,19 +217,23 @@
    ],
    [
     "/distress-radar.html",
-    18
+    17
    ],
    [
     "/matters/live-489.html",
-    15
+    13
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    13
    ],
    [
     "/matters/live-266.html",
     12
    ],
    [
-    "/data-center-litigation-tracker.html",
-    12
+    "/matters/live-087.html",
+    11
    ],
    [
     "/matters/live-539.html",
@@ -245,40 +241,40 @@
    ]
   ],
   "toolViews": {
-   "case-valuation": 8,
+   "case-valuation": 6,
    "lease-clause-redline": 0,
    "settlement-benchmarks": 0,
    "litigation-index": 4,
-   "-tracker": 16
+   "-tracker": 18
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    436
+    408
    ],
    [
     "google.com",
-    140
+    153
    ],
    [
     "utm:chatgpt.com",
-    33
+    36
    ],
    [
     "utm:credocket",
-    14
-   ],
-   [
-    "bing.com",
-    13
-   ],
-   [
-    "duckduckgo.com",
-    11
+    17
    ],
    [
     "internal",
-    6
+    17
+   ],
+   [
+    "duckduckgo.com",
+    15
+   ],
+   [
+    "bing.com",
+    12
    ],
    [
     "facebook.com",
@@ -299,19 +295,27 @@
     24
    ],
    [
+    "live-560",
+    18
+   ],
+   [
     "live-489",
-    15
+    13
    ],
    [
     "live-266",
     12
    ],
    [
+    "live-087",
+    11
+   ],
+   [
     "live-539",
     10
    ],
    [
-    "live-087",
+    "live-550",
     9
    ],
    [
@@ -323,91 +327,83 @@
     8
    ],
    [
-    "live-538",
+    "live-547",
     7
-   ],
-   [
-    "live-550",
-    7
-   ],
-   [
-    "live-149",
-    5
    ]
   ]
  },
  "last28Days": {
-  "visits": 4476,
-  "pageViews": 5327,
-  "multiPageVisits": 278,
-  "multiPageRate": 0.0621,
-  "engagedVisits": 2007,
-  "engagedRate": 0.4484,
-  "returningVisits": 304,
-  "newTabContinuations": 11,
-  "reachedPageEnd": 1728,
+  "visits": 4457,
+  "pageViews": 5291,
+  "multiPageVisits": 271,
+  "multiPageRate": 0.0608,
+  "engagedVisits": 2036,
+  "engagedRate": 0.4568,
+  "returningVisits": 340,
+  "newTabContinuations": 22,
+  "reachedPageEnd": 1765,
   "funnel": {
-   "viewedAMatter": 1403,
-   "sawSignInPrompt": 2,
-   "openedSignIn": 49,
-   "signedUpOrIn": 39,
+   "viewedAMatter": 1404,
+   "sawSignInPrompt": 4,
+   "openedSignIn": 48,
+   "signedUpOrIn": 37,
    "readFullWriteUp": 1398,
    "clickedWatchlist": 16,
    "shared": 0
   },
-  "signUps": 32,
+  "signUps": 28,
   "follows": 1,
-  "newsletterSignups": 13,
-  "contactSends": 2,
-  "sourceClicks": 138,
-  "searches": 68,
+  "newsletterSignups": 11,
+  "contactSends": 1,
+  "sourceClicks": 132,
+  "searches": 65,
   "byEvent": {
-   "page_view": 3880,
-   "read_end": 1750,
-   "full_read": 1561,
-   "matter_page_view": 1447,
-   "source_click": 138,
-   "panel_open": 130,
-   "search": 68,
-   "signin_open": 57,
-   "signup": 32,
+   "page_view": 3841,
+   "read_end": 1787,
+   "full_read": 1580,
+   "matter_page_view": 1450,
+   "panel_open": 147,
+   "source_click": 132,
+   "search": 65,
+   "signin_open": 56,
+   "signup": 28,
    "watchlist_cta": 28,
-   "magic_link_sent": 9,
-   "gate_shown": 9,
+   "gate_shown": 11,
+   "magic_link_sent": 10,
    "signin": 6,
-   "contact_submit": 2,
    "permalink": 2,
    "docket_follow": 1,
-   "contact_email_click": 1
+   "contact_email_click": 1,
+   "contact_submit": 1
   },
   "topPages": [
    [
     "/contact.html",
-    723
+    721
    ],
    [
     "/litigation.html",
-    293
+    285
    ],
    [
     "/matters/live-489.html",
-    167
+    168
    ],
    [
     "/bank-cre-stress.html",
-    147
+    164
    ],
    [
     "/",
-    136
+    134
    ],
    [
     "/distress-radar.html",
-    125
+    120
    ],
    [
     "/texas-foreclosures.html",
-    63
+    56
    ],
    [
     "/bankruptcy-watch.html",
@@ -415,7 +411,7 @@
    ],
    [
     "/data-center-litigation-tracker.html",
-    46
+    41
    ],
    [
     "/compare-companies.html",
@@ -423,44 +419,44 @@
    ]
   ],
   "toolViews": {
-   "case-valuation": 26,
+   "case-valuation": 25,
    "lease-clause-redline": 4,
    "settlement-benchmarks": 2,
-   "litigation-index": 28,
-   "-tracker": 75
+   "litigation-index": 27,
+   "-tracker": 72
   },
   "landingReferrers": [
    [
     "direct or unknown",
-    3162
+    3157
    ],
    [
     "google.com",
-    850
+    842
    ],
    [
     "utm:chatgpt.com",
-    191
+    170
    ],
    [
     "bing.com",
-    68
-   ],
-   [
-    "duckduckgo.com",
-    31
+    65
    ],
    [
     "utm:credocket",
-    31
+    35
+   ],
+   [
+    "duckduckgo.com",
+    34
+   ],
+   [
+    "internal",
+    22
    ],
    [
     "search.yahoo.com",
     17
-   ],
-   [
-    "internal",
-    11
    ],
    [
     "utm:defebdxfg",
@@ -474,7 +470,7 @@
   "topMatters": [
    [
     "live-489",
-    167
+    168
    ],
    [
     "live-502",
@@ -486,30 +482,30 @@
    ],
    [
     "live-266",
-    32
+    31
    ],
    [
     "live-424",
-    25
+    26
    ],
    [
     "live-487",
     25
    ],
    [
-    "live-173",
-    17
+    "live-560",
+    18
    ],
    [
-    "live-208",
-    17
-   ],
-   [
-    "live-272",
+    "live-109",
     16
    ],
    [
-    "live-137",
+    "live-208",
+    16
+   ],
+   [
+    "live-272",
     15
    ]
   ]
@@ -532,26 +528,26 @@
    "imagesWithoutAlt": 0,
    "heavyPages": 1,
    "staleFeeds": 0,
-   "staleGuideCounts": 0
+   "staleGuideCounts": 1
   },
   "freshness": {
-   "matters": 474,
-   "newestMatterAdded": "2026-12-30",
+   "matters": 481,
+   "newestMatterAdded": "2026-12-31",
    "daysSinceNewestMatter": 0,
    "ch11Petitions": 286,
    "newestCh11Petition": "2026-12-29",
-   "daysSinceNewestCh11": 1,
-   "federalSuits": 202,
-   "newestFederalSuit": "2026-12-28",
-   "daysSinceNewestSuit": 2
+   "daysSinceNewestCh11": 2,
+   "federalSuits": 207,
+   "newestFederalSuit": "2026-12-31",
+   "daysSinceNewestSuit": 0
   },
-  "pagesChecked": 1207
+  "pagesChecked": 1219
  },
  "pipelines": {
   "chapter11Petitions": 286,
-  "federalSuits": 202,
-  "secLeads": 78,
+  "federalSuits": 207,
+  "secLeads": 80,
   "wireLeads": 13,
-  "leadsHandled": 1451
+  "leadsHandled": 1487
  }
 }
