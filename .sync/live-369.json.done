@@ -1,1 +1,22 @@
-{"id": "live-369", "title": "Phoenix Must Defend Data-Center Zoning Rules or Face $54M Takings Claim, Arizona Court Rules", "category": "zoning-land-use", "status": "ruling", "date": "2026-10-28", "jurisdiction": "Maricopa County Superior Court, Arizona", "state": "AZ", "amount": "$54 million in lost property value claimed", "source": "live", "source_url": "https://www.kjzz.org/politics/2026-10-28/court-phoenix-must-prove-data-center-rules-are-a-necessary-protection-or-face-54m-lawsuit", "summary": "A Maricopa County Superior Court judge ruled that the City of Phoenix must prove at a full evidentiary hearing that its 2025 data-center zoning ordinance is necessary to protect public health, safety, or welfare, or face liability under Arizona's Proposition 207 to developer West Buckeye Road L.P. (WBR). The court dismissed WBR's separate claim that the ordinance's own text created a right to sue for compensation, but let the Proposition 207 claim proceed, with an evidentiary hearing set for November 17, 2026.", "significance": "The ruling makes Phoenix's permitting regime for data centers a test case for Arizona's Proposition 207, which lets landowners recover the drop in fair market value caused by a land-use law unless the government proves a narrow statutory exemption applies. More than a dozen other landowners have filed similar claims against the same ordinance, so the outcome of WBR's November hearing is likely to shape settlement leverage and litigation strategy for that entire docket, and for any other Prop 207 jurisdiction regulating data centers.", "judge": null, "tags": ["zoning", "data-center", "proposition-207", "takings", "arizona"]}
+{
+ "id": "live-369",
+ "title": "Phoenix Must Show Data-Center Rules Protect Public Health or Face $54M Prop 207 Claim, Judge Rules",
+ "category": "zoning-land-use",
+ "status": "ruling",
+ "date": "2026-10-28",
+ "jurisdiction": "Maricopa County Superior Court, Arizona",
+ "state": "AZ",
+ "amount": "More than $54 million in lost property value claimed",
+ "source": "live",
+ "source_url": "https://www.kjzz.org/politics/2026-10-28/court-phoenix-must-prove-data-center-rules-are-a-necessary-protection-or-face-54m-lawsuit",
+ "summary": "A Maricopa County Superior Court judge ruled earlier in October 2026 that the City of Phoenix must prove at a full evidentiary hearing that its 2025 data-center ordinance is necessary to guard public health, or face a claim by Texas developer West Buckeye Road L.P. (WBR) for more than $54 million in lost property value under Arizona's Proposition 207, KJZZ reported. The judge rejected WBR's separate claim that the ordinance itself lets a developer sue the city for compensation. KJZZ reported that the hearing was set for Nov. 17, 2026; the court's calendar lists that date as a pretrial conference. The court granted a stipulation to stay proceedings on Nov. 4, court records show. Phoenix petitioned the Arizona Court of Appeals on Nov. 17, and that court declined jurisdiction on Dec. 14. A pretrial conference is listed for May 25, 2027.",
+ "significance": "The ruling puts Phoenix's special-permit requirement for data centers to a test under Proposition 207, which requires compensation when a new land-use law lowers property values unless the rule falls within an exemption such as protecting public health. The city will have to make that showing with evidence rather than win dismissal outright.",
+ "judge": null,
+ "tags": [
+  "zoning",
+  "data-center",
+  "proposition-207",
+  "takings",
+  "arizona"
+ ]
+}
