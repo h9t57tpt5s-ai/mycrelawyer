@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-30T17:14:25+00:00",
+ "updatedAt": "2026-12-31T17:25:31+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
- "requestsUsed": 22,
+ "requestsUsed": 23,
  "errors": [],
  "dockets": {
   "14669317": {
@@ -24,7 +24,29 @@
    "lastEntryDate": "2026-12-02"
   },
   "18446228": {
-   "entries": [],
+   "entries": [
+    {
+     "date": "2026-12-30",
+     "number": 335,
+     "text": "Judgment",
+     "url": "https://www.courtlistener.com/docket/18446228/335/christine-pino-v-cardone-capital-llc/",
+     "ruling": true
+    },
+    {
+     "date": "2026-12-30",
+     "number": 334,
+     "text": "Report",
+     "url": "https://www.courtlistener.com/docket/18446228/334/christine-pino-v-cardone-capital-llc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-30",
+     "number": 333,
+     "text": "Notice of Lodging",
+     "url": "https://www.courtlistener.com/docket/18446228/333/christine-pino-v-cardone-capital-llc/",
+     "ruling": false
+    }
+   ],
    "caseIds": [
     "live-531"
    ],
@@ -32,7 +54,7 @@
    "docketNumber": "2:20-cv-08499",
    "dateTerminated": "2023-10-11",
    "url": "https://www.courtlistener.com/docket/18446228/christine-pino-v-cardone-capital-llc/",
-   "lastEntryDate": null
+   "lastEntryDate": "2026-12-30"
   },
   "63107484": {
    "entries": [],
@@ -58,6 +80,20 @@
   },
   "63600354": {
    "entries": [
+    {
+     "date": "2026-12-30",
+     "number": 158,
+     "text": "Order on Motion for Leave to File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/158/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-30",
+     "number": 157,
+     "text": "File Excess Pages",
+     "url": "https://www.courtlistener.com/docket/63600354/157/industrial-park-center-llc-v-great-northern-insurance-company/",
+     "ruling": false
+    },
     {
      "date": "2026-12-23",
      "number": 156,
@@ -99,20 +135,6 @@
      "text": "Order on Motion for Leave to File Excess Pages",
      "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-18",
-     "number": 150,
-     "text": "Transcript Request",
-     "url": "https://www.courtlistener.com/docket/63600354/150/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
-    },
-    {
-     "date": "2026-12-18",
-     "number": 148,
-     "text": "Transcript Request",
-     "url": "https://www.courtlistener.com/docket/63600354/148/industrial-park-center-llc-v-great-northern-insurance-company/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -122,7 +144,7 @@
    "docketNumber": "2:22-cv-01196",
    "dateTerminated": "2024-07-26",
    "url": "https://www.courtlistener.com/docket/63600354/industrial-park-center-llc-v-great-northern-insurance-company/",
-   "lastEntryDate": "2026-12-23"
+   "lastEntryDate": "2026-12-30"
   },
   "66581116": {
    "entries": [
@@ -195,6 +217,20 @@
   "66730007": {
    "entries": [
     {
+     "date": "2026-12-30",
+     "number": 127,
+     "text": "Order on Motion for Order AND Order on Motion to Intervene",
+     "url": "https://www.courtlistener.com/docket/66730007/127/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-30",
+     "number": null,
+     "text": "Set Motion and R&R Deadlines/Hearings",
+     "url": "https://www.courtlistener.com/docket/66730007/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-28",
      "number": 126,
      "text": "Intervene AND Order",
@@ -235,13 +271,6 @@
      "text": "Enforce",
      "url": "https://www.courtlistener.com/docket/66730007/121/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
      "ruling": false
-    },
-    {
-     "date": "2026-10-30",
-     "number": 120,
-     "text": "Report Of",
-     "url": "https://www.courtlistener.com/docket/66730007/120/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -251,7 +280,7 @@
    "docketNumber": "2:23-cv-00146",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66730007/wells-fargo-bank-national-association-as-trusteefor-the-benefit-of/",
-   "lastEntryDate": "2026-12-28"
+   "lastEntryDate": "2026-12-30"
   },
   "67279084": {
    "entries": [],
@@ -319,6 +348,20 @@
   "68461369": {
    "entries": [
     {
+     "date": "2026-12-30",
+     "number": 129,
+     "text": "Withdraw as Attorney",
+     "url": "https://www.courtlistener.com/docket/68461369/129/colorado-apartment-association-v-ryan/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-30",
+     "number": null,
+     "text": "Order on Motion to Withdraw as Attorney",
+     "url": "https://www.courtlistener.com/docket/68461369/colorado-apartment-association-v-ryan/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-17",
      "number": 128,
      "text": "MINUTE ENTRY for proceedings held before Magistrate Judge Kathryn A. Starnella: Status Conference held on 11/17/2026. It is ORDERED parties are GRANTED leave to",
@@ -333,7 +376,7 @@
    "docketNumber": "1:24-cv-01093",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/68461369/colorado-apartment-association-v-ryan/",
-   "lastEntryDate": "2026-11-17"
+   "lastEntryDate": "2026-12-30"
   },
   "68996234": {
    "entries": [
@@ -645,6 +688,13 @@
   "69929611": {
    "entries": [
     {
+     "date": "2026-12-30",
+     "number": null,
+     "text": "Order",
+     "url": "https://www.courtlistener.com/docket/69929611/platkin-v-realpage-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-11",
      "number": null,
      "text": "Text Order AND ~Util - Set Hearings",
@@ -692,13 +742,6 @@
      "text": "Text Order",
      "url": "https://www.courtlistener.com/docket/69929611/platkin-v-realpage-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-11-16",
-     "number": 265,
-     "text": "Order",
-     "url": "https://www.courtlistener.com/docket/69929611/265/platkin-v-realpage-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -708,7 +751,7 @@
    "docketNumber": "2:25-cv-03057",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/69929611/platkin-v-realpage-inc/",
-   "lastEntryDate": "2026-12-11"
+   "lastEntryDate": "2026-12-30"
   },
   "70189262": {
    "entries": [
@@ -922,6 +965,20 @@
   "71959712": {
    "entries": [
     {
+     "date": "2026-12-30",
+     "number": 105,
+     "text": "Memorandum in Opposition to Motion",
+     "url": "https://www.courtlistener.com/docket/71959712/105/warren-hern-v-alexandria-real-estate-equities-inc/",
+     "ruling": false
+    },
+    {
+     "date": "2026-12-30",
+     "number": 104,
+     "text": "Objection/Opposition (Motion related)",
+     "url": "https://www.courtlistener.com/docket/71959712/104/warren-hern-v-alexandria-real-estate-equities-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-23",
      "number": 103,
      "text": "For Judicial Notice",
@@ -943,7 +1000,7 @@
    "docketNumber": "2:25-cv-11319",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/71959712/warren-hern-v-alexandria-real-estate-equities-inc/",
-   "lastEntryDate": "2026-11-23"
+   "lastEntryDate": "2026-12-30"
   },
   "71964352": {
    "entries": [
@@ -2657,6 +2714,19 @@
   }
  },
  "events": [
+  {
+   "key": "18446228:335:2026-12-30:judgment",
+   "docketId": "18446228",
+   "caseIds": [
+    "live-531"
+   ],
+   "date": "2026-12-30",
+   "kind": "ruling",
+   "text": "Judgment",
+   "entry": 335,
+   "url": "https://www.courtlistener.com/docket/18446228/335/christine-pino-v-cardone-capital-llc/",
+   "firstSeen": "2026-12-31"
+  },
   {
    "key": "63600354:156:2026-12-23:response to motion for summary judgment",
    "docketId": "63600354",
