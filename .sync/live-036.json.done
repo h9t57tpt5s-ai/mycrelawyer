@@ -1,1 +1,22 @@
-{"id": "live-036", "title": "Wilmington Trust National Association v. Rubenstein Partners (312 Elm Street Office Tower Foreclosure)", "category": "lending-foreclosure", "status": "pending", "date": "2026-08-12", "jurisdiction": "Hamilton County Court of Common Pleas, Ohio", "state": "OH", "amount": "$39.6M sought on 312 Elm St.; companion suit seeks $16M+ on 312 Plum St.'s $18.4M loan", "source": "live", "source_url": "https://www.colliers.com/en/news/cincinnati/receiver-appointed-for-prominent-downtown-office-building-facing-foreclosure", "summary": "Philadelphia-based Rubenstein Partners admitted in an August 12, 2026 answer that it defaulted on the $46.1M mortgage securing 312 Elm Street, a 26-story downtown Cincinnati office tower, after lender Wilmington Trust National Association sued to foreclose on June 7 seeking $39.6M. A court-appointed receiver, Paul Plattner of Colliers Real Estate Management Services, took over the property last month — the third downtown Cincinnati office building to enter receivership this cycle. The same lender sued the same sponsor over a second tower it acquired in the identical 2015 transaction, 312 Plum Street, in December 2024.", "significance": "Two related foreclosures against the same sponsor by the same lender, both admitted or well advanced, signal structural rather than asset-specific distress and typically move faster to judgment and sheriff's sale than a single isolated default. Owners, lenders, and receivers tracking CBD office distress should treat concentrated multi-loan defaults by one sponsor, and receivership appointments generally, as leading indicators of which buildings are headed for a lender-driven sale rather than a workout.", "judge": null, "tags": ["foreclosure", "office", "receivership", "loan default", "distress"]}
+{
+ "id": "live-036",
+ "title": "Wilmington Trust v. Rubenstein Partners (312 Elm Street Office Tower Foreclosure, Cincinnati)",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2024-08-12",
+ "jurisdiction": "Hamilton County Court of Common Pleas, Ohio",
+ "state": "OH",
+ "amount": "$39.6M sought on 312 Elm St.'s $46.1M note; companion suit sought $16.2M on 312 Plum St.'s $18.4M loan",
+ "source": "live",
+ "source_url": "https://www.colliers.com/en/news/cincinnati/receiver-appointed-for-prominent-downtown-office-building-facing-foreclosure",
+ "summary": "Wilmington Trust sued Philadelphia-based Rubenstein Partners on June 7, 2024 to foreclose on the 312 Elm St. office tower in downtown Cincinnati, claiming $39.6 million in principal, interest, late charges and fees on a $46.1 million note from 2015, the Cincinnati Business Courier reported. Rubenstein's August 12, 2024 answer admitted every allegation, including the default, after Hamilton County Common Pleas Judge Lisa Allen appointed a Colliers executive as receiver on July 30, 2024. In May 2026 the Business Courier reported that the foreclosure cases over 312 Elm and Rubenstein's nearby 312 Plum St. tower were resolved and both buildings were listed for a sheriff's auction starting June 17, 2026. In December 2026 it reported that both towers had sold at their statutory minimum prices and reverted to their lenders.",
+ "significance": "The Elm Street case moved from filing to a court-appointed receiver and an admitted default in about two months, and the same lender later sued the same owner over a second tower bought the same day in 2015. The Business Courier reported in December 2026 that both buildings sold at auction and reverted to their lenders.",
+ "judge": "Lisa Allen",
+ "tags": [
+  "foreclosure",
+  "office",
+  "receivership",
+  "loan default",
+  "cincinnati"
+ ]
+}
