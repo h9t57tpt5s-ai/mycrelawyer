@@ -1,0 +1,22 @@
+{
+ "id": "live-574",
+ "title": "Roslovic & Partners, Inc. v. SRC Properties, L.L.C.: Ohio Appeals Court Affirms Park National Bank's Foreclosure on Westerville Property, Holding a Contractor's Foreclosure Action Was an Event of Default",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-12-31",
+ "jurisdiction": "Ohio Court of Appeals, Tenth Appellate District",
+ "state": "OH",
+ "amount": "Commercial mortgage foreclosure",
+ "source": "live",
+ "source_url": "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/",
+ "summary": "The Ohio Court of Appeals, Tenth Appellate District, on December 31, 2026 affirmed summary judgment and a decree of foreclosure for Park National Bank against SRC Properties Ohio, LLC (SRC), the borrower on a commercial mortgage loan for a property at 737-833 Eastwind Drive in Westerville, and the loan's guarantors. The court held that a contractor's complaint to foreclose on the property was an event of default under the loan agreement, that acceleration required no prior notice, and that the trial court did not abuse its discretion in finding the equities favored foreclosure.",
+ "significance": "The trial court had found genuine issues of fact about whether SRC missed loan payments; the foreclosure rested instead on the loan agreement's provision making a creditor's commencement of foreclosure proceedings against the collateral an event of default. The appeals court read \"creditor\" in that provision to mean an alleged creditor and noted that SRC did not claim to have given the bank written notice of a dispute or posted a surety bond, the steps the agreement provided for avoiding that default. The court also held that the agreement's anti-waiver provision precluded a finding that the bank waived its rights by accepting payments after the contractor sued.",
+ "judge": "Julia L. Dorrian",
+ "tags": [
+  "commercial foreclosure",
+  "event of default",
+  "mechanic's lien",
+  "guaranty",
+  "acceleration"
+ ]
+}

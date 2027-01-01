@@ -2746,6 +2746,38 @@
      "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml"
     ]
    }
+  },
+  "live-573": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://therealdeal.com/chicago/2026/12/31/judge-tosses-most-of-grayslake-data-center-lawsuit/",
+   "urls": [
+    "https://therealdeal.com/chicago/2026/12/31/judge-tosses-most-of-grayslake-data-center-lawsuit/"
+   ],
+   "quotes": 13,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://therealdeal.com/chicago/2026/12/31/judge-tosses-most-of-grayslake-data-center-lawsuit/"
+    ]
+   }
+  },
+  "live-574": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/"
+   ],
+   "quotes": 26,
+   "confirmedByChecker": 26,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/"
+    ]
+   }
   }
  }
 }

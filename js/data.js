@@ -19692,6 +19692,85 @@ const RELAW_DATA = {
         { when: "September 22, 2025", label: "Supreme Court, Broome County, order denying the summary judgment motions is entered" },
         { when: "December 31, 2026", label: "Appellate Division, Third Department, dismisses the cross-claims against Hanover and otherwise affirms", current: true }
       ]
+    },
+    {
+      id: "live-573",
+      seoTitle: "T5 Grayslake Data Center: Judge Dismisses Most of Residents' Suit",
+      seoDescription: "A Lake County judge dismissed three of four counts against T5 Data Centers' $18 billion Grayslake campus as filed too late; an Open Meetings Act claim proceeds.",
+      property: {"name": "T5 @ Chicago IV", "address": null, "city": "Grayslake", "state": "IL"},
+      addedDate: "2027-01-01",
+      title: "Grayslake, Ill. Data Center: Lake County Judge Dismisses Three of Four Counts in Residents' Suit Over T5's $18 Billion Campus; Open Meetings Claim Proceeds",
+      brief: "A Lake County judge ruled that residents sued too late to contest zoning approvals for T5 Data Centers' 472-acre, $18 billion Grayslake campus, but let an Open Meetings Act claim go forward, The Real Deal reported.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-30",
+      jurisdiction: "Illinois state court, Lake County",
+      state: "IL",
+      amount: "$18 billion data center campus",
+      source: "live",
+      sourceUrl: "https://therealdeal.com/chicago/2026/12/31/judge-tosses-most-of-grayslake-data-center-lawsuit/",
+      propertyType: "Data Center",
+      summary: "Lake County Judge Janelle Christensen dismissed three of four counts in a lawsuit against T5 and the Village of Grayslake that seeks to stop the 472-acre T5 @ Chicago IV data center campus, ruling that the residents sued too late, The Real Deal reported, citing the Chicago Tribune. She let stand a claim that the village board violated the Open Meetings Act by negotiating parts of the approvals and its development agreement with T5 in closed session.",
+      significance: "According to the report, the judge started the 90-day period for contesting a zoning decision on May 6, 2025, when the village board gave final approval. The surviving claim alleges that the village board violated the Open Meetings Act by negotiating parts of the approvals and its development agreement with T5 in closed session; the village denied deciding anything in closed session, and the claim now heads to discovery. The Real Deal reported that nothing in the ruling halts construction.",
+      body: [
+        "The Real Deal, citing the Chicago Tribune, reported on Thursday, December 31, 2026 that Lake County Judge Janelle Christensen on Wednesday dismissed three of four counts in a lawsuit against T5 and the Village of Grayslake that seeks to stop the 472-acre T5 @ Chicago IV campus, ruling that the residents sued too late. The report's Wednesday is December 30. She let stand a claim that the village board violated the Open Meetings Act by negotiating parts of the approvals and its development agreement with T5 in closed session.",
+        "The residents, organized as the Preservation of Community Well-being Collective, want the court to void that agreement, invalidate the campus approvals and bar further permits, according to the report. State law gives challengers 90 days to contest a zoning decision. The judge said the clock started May 6, 2025, when the board gave final approval and \"data center\" first appeared on its agenda. The report says the residents did not sue until July 31 and does not give the year. She rejected their argument that the village hid the project behind agenda names, citing earlier village records that mentioned a data center.",
+        "The judge kept T5 in the case because it holds the development agreements, and the open-meetings claim now heads to discovery. The residents' attorney plans to amend the dismissed counts by Jan. 27, The Real Deal reported. The village said it was \"pleased\" and denied deciding anything in closed session. Alter Asset Management is also a defendant in the lawsuit. The Real Deal reported that nothing in the ruling halts construction."
+      ],
+      tags: ["data center", "zoning", "open meetings act", "illinois"],
+      parties: [
+        { name: "Preservation of Community Well-being Collective", role: "Plaintiff" },
+        { name: "T5 Data Centers", role: "Defendant" },
+        { name: "Village of Grayslake", role: "Defendant" },
+        { name: "Alter Asset Management", role: "Defendant" }
+      ],
+      judge: "Janelle Christensen",
+      amountUsd: null,
+      timeline: [
+        { when: "May 6, 2025", label: "Grayslake village board gives final approval, the date the judge said started the 90-day period to contest the zoning decision" },
+        { when: "December 30, 2026", label: "Lake County judge dismisses three of four counts; Open Meetings Act claim proceeds to discovery", current: true }
+      ]
+    },
+    {
+      id: "live-574",
+      seoTitle: "Park National Bank Foreclosure, Eastwind Drive Westerville Affirmed",
+      seoDescription: "Ohio's Tenth District affirmed Park National Bank's foreclosure on 737-833 Eastwind Drive, Westerville: a contractor's foreclosure action was an event of default.",
+      property: {"name": null, "address": "737-833 Eastwind Drive", "city": "Westerville", "state": "OH"},
+      addedDate: "2027-01-01",
+      title: "Roslovic & Partners, Inc. v. SRC Properties, L.L.C.: Ohio Appeals Court Affirms Park National Bank's Foreclosure on Westerville Property, Holding a Contractor's Foreclosure Action Was an Event of Default",
+      brief: "An Ohio appeals court affirmed Park National Bank's foreclosure on 737-833 Eastwind Drive in Westerville, holding that a contractor's action to foreclose on the property was itself an event of default under the loan agreement.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "Ohio Court of Appeals, Tenth Appellate District",
+      state: "OH",
+      amount: "Commercial mortgage foreclosure",
+      source: "live",
+      sourceUrl: "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/",
+      summary: "The Ohio Court of Appeals, Tenth Appellate District, on December 31, 2026 affirmed summary judgment and a decree of foreclosure for Park National Bank against SRC Properties Ohio, LLC (SRC), the borrower on a commercial mortgage loan for a property at 737-833 Eastwind Drive in Westerville, and the loan's guarantors. The court held that a contractor's complaint to foreclose on the property was an event of default under the loan agreement, that acceleration required no prior notice, and that the trial court did not abuse its discretion in finding the equities favored foreclosure.",
+      significance: "The trial court had found genuine issues of fact about whether SRC missed loan payments; the foreclosure rested instead on the loan agreement's provision making a creditor's commencement of foreclosure proceedings against the collateral an event of default. The appeals court read \"creditor\" in that provision to mean an alleged creditor and noted that SRC did not claim to have given the bank written notice of a dispute or posted a surety bond, the steps the agreement provided for avoiding that default. The court also held that the agreement's anti-waiver provision precluded a finding that the bank waived its rights by accepting payments after the contractor sued.",
+      body: [
+        "The opinion's text identifies the borrower as SRC Properties Ohio, LLC, which it calls SRC; the court's citation line gives the case as Roslovic & Partners, Inc. v. SRC Properties, L.L.C. According to the opinion, SRC is in the business of acquiring and renovating real property for use as substance-use treatment centers. On October 23, 2020 it entered into a Business Loan Agreement with Park National Bank to purchase a property at 737-833 Eastwind Drive in Westerville, and guarantors signed commercial guaranties. In October 2022 SRC contracted with Roslovic & Partners, Inc. for construction work on the property. Roslovic filed an affidavit of mechanic's lien in April 2023, alleging non-payment, and on October 23, 2024 filed an action seeking to foreclose on the property. The bank responded with a third-party foreclosure complaint against SRC and the guarantors.",
+        "The bank moved for summary judgment on July 30, 2025. The Franklin County Court of Common Pleas granted it on October 15, 2025, finding that fact issues remained about whether SRC failed to make timely loan payments but that Roslovic's foreclosure complaint was an event of default, and entered a final judgment and decree of foreclosure on December 4, 2025. The appeals court noted that the bank first raised the creditor-foreclosure default at summary judgment, and said the appellants had not meaningfully argued that this warranted reversal.",
+        "On appeal, SRC and the guarantors argued that Roslovic was not shown to be a creditor because SRC denied owing it, that genuine issues of fact remained about whether the bank had accelerated the note and given notice, and that waiver, estoppel and equitable considerations barred foreclosure. The Tenth District held that Roslovic's complaint for foreclosure was an event of default under the loan agreement, and that SRC did not claim to have given the bank written notice that it disputed Roslovic's claims or to have posted a surety bond. It held that the loan documents state that acceleration on default is automatic and that no notice is required. The court noted that the case concerns a commercial mortgage, not a residential one, and that the bank is in the first mortgage position.",
+        "The court also held that the loan agreement's anti-waiver provision precluded a finding that the bank waived its right to declare a default and accelerate merely by accepting payments after Roslovic sued, and that the trial court did not abuse its discretion in finding that the equities favored foreclosure. It overruled the guarantors' assignment of error for the same reasons and affirmed."
+      ],
+      tags: ["commercial foreclosure", "event of default", "mechanic's lien", "guaranty", "acceleration"],
+      parties: [
+        { name: "Park National Bank", role: "Lender / Third-Party Plaintiff-Appellee" },
+        { name: "SRC Properties Ohio, LLC", role: "Borrower / Defendant-Appellant" },
+        { name: "Roslovic & Partners, Inc.", role: "Plaintiff-Appellee (contractor)" }
+      ],
+      judge: "Julia L. Dorrian",
+      amountUsd: null,
+      timeline: [
+        { when: "October 23, 2020", label: "SRC enters into a Business Loan Agreement with Park National Bank to purchase the Westerville property" },
+        { when: "April 2023", label: "Roslovic files an affidavit of mechanic's lien against the property" },
+        { when: "October 23, 2024", label: "Roslovic files an action seeking to foreclose on the property" },
+        { when: "October 15, 2025", label: "Franklin County Court of Common Pleas grants Park National Bank summary judgment" },
+        { when: "December 4, 2025", label: "Trial court enters final judgment and decree of foreclosure" },
+        { when: "December 31, 2026", label: "Tenth Appellate District affirms", current: true }
+      ]
     }
   ],
 
