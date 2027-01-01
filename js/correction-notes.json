@@ -3,6 +3,16 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "caseId": "live-501",
+   "now": "The complaint was filed December 7, 2026; the redacted public version followed on December 11."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-401",
+   "now": "The loan was transferred to special servicing in June 2025."
+  },
+  {
+   "date": "2027-01-01",
    "caseId": "live-251",
    "now": "The foreclosure suit was filed September 30, 2026."
   },

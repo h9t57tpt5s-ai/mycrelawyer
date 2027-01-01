@@ -10210,8 +10210,7 @@ const RELAW_DATA = {
       judge: null,
       amountUsd: null,
       timeline: [
-        { when: "October 2026", label: "Four-day jury trial on the public use, necessity and net benefit of the takings" },
-        { when: "October 20, 2026", label: "Attorney General's office announces the jury's unanimous verdict for the state", current: true }
+        { when: "October 20, 2026", label: "Jury returns a unanimous verdict for the state after a four-day trial, per The Derry News; the Attorney General's office announces it the same day", current: true }
       ]
     },
     {
@@ -12945,7 +12944,7 @@ const RELAW_DATA = {
       body: [
         "The special servicer on 1440 Broadway, a 745,000-square-foot office building near Times Square, has gone to court to foreclose. The Real Deal reported on November 12, 2026, citing Crain's, that a division of SL Green, the special servicer of the debt, filed the suit in Manhattan Supreme Court that week. According to the report, the ownership allegedly defaulted on the mortgage about two years ago.",
         "QSuper, the Australian pension investor that is now a division of Australian Retirement Trust, bought the building with CIM Group in 2017. JPMorgan Chase and Oaktree Capital Management originated $399 million of financing in March 2021, and the debt was securitized into commercial mortgage-backed securities. By 2023 the loan was in special servicing and the owners were preparing to hand the property to the lender. That was averted, and StepStone became the owner in 2023 after a loan modification, according to The Real Deal, which updated its story on November 16 to say CIM Group is no longer involved with the property. CIM Group and QSuper did not immediately respond to a request for comment.",
-        "Morningstar Credit data cited by The Real Deal show the loan went back to special servicing this past June because of a balloon payment or maturity default. Before the loan's interest rate cap is counted, the building's debt service coverage ratio was 0.15, meaning its income covered only a small share of its debt payments.",
+        "Morningstar Credit data cited by The Real Deal show the loan went back to special servicing in June 2025 because of a balloon payment or maturity default. Before the loan's interest rate cap is counted, the building's debt service coverage ratio was 0.15, meaning its income covered only a small share of its debt payments.",
         "Amazon is the main tenant. It added 259,000 square feet last year and now occupies about 560,000 square feet, most of the building, in space run by WeWork. That lease expires in 2029, and Morningstar said \"significant capital\" might be needed then. The suit came a day after Morningstar DBRS flagged the expiration. The reports do not identify the exact plaintiff entity, the defendants, the index number or the amount claimed."
       ],
       tags: ["cmbs", "foreclosure", "office", "special servicing", "manhattan"],
@@ -12960,7 +12959,7 @@ const RELAW_DATA = {
         { when: "2017", label: "QSuper and CIM Group buy 1440 Broadway" },
         { when: "March 2021", label: "JPMorgan Chase and Oaktree originate $399 million financing, later securitized" },
         { when: "2023", label: "Loan in special servicing; StepStone becomes owner after a loan modification" },
-        { when: "June 2026", label: "Loan returns to special servicing over a balloon payment or maturity default" },
+        { when: "June 2025", label: "Loan returns to special servicing over a balloon payment or maturity default" },
         { when: "November 2026", label: "SL Green special servicing division files foreclosure suit in Manhattan Supreme Court", current: true }
       ]
     },
@@ -14585,7 +14584,7 @@ const RELAW_DATA = {
       significance: "The dismissal does not end the town's effort to acquire the property: its filing says it intends to restart condemnation if necessary. WTHR reported that a foreclosure lawsuit involving the same property has been ongoing since 2024.",
       body: [
         "The Town of Speedway has dismissed its eminent domain lawsuit over the site of the Wilshaw hotel project, The Indiana Lawyer reported on Nov. 19, 2026, relaying IBJ reporting. The town filed the suit on Oct. 28 against property owner Wilshaw Hotel LLC and four other defendants: Indianapolis Mortgage Holder I LLC, Loftus Robinson LLC, MHG Hotels LLC and Wilshaw LLC. It had asked a Marion County judge to condemn the roughly 1-acre property at the southeast corner of 16th and Main streets, where a 127-room hotel was planned. The town wants the property for redevelopment.",
-        "The reports differ on the day of the dismissal. The Indiana Lawyer said the notice of voluntary dismissal was filed Wednesday; WTHR, in a report carried by Yahoo, said it was filed Tuesday, Nov. 17. According to The Indiana Lawyer, the town said it was dropping the suit \"in an abundance of caution and to ensure complete compliance with the statutory acquisition process,\" and that it intends to restart condemnation proceedings if necessary after completing the applicable statutory prerequisites.",
+        "The court's online case summary shows the notice of voluntary dismissal file-stamped Nov. 17 and entered on the docket Nov. 18. WTHR, in a report carried by Yahoo, said it was filed Tuesday, Nov. 17; The Indiana Lawyer said it was filed Wednesday. According to The Indiana Lawyer, the town said it was dropping the suit \"in an abundance of caution and to ensure complete compliance with the statutory acquisition process,\" and that it intends to restart condemnation proceedings if necessary after completing the applicable statutory prerequisites.",
         "WTHR reported that town officials said they submitted a purchase offer to Wilshaw Hotel LLC in July, along with two appraisals, and that the two sides could not reach an agreement. WTHR also reported that a foreclosure lawsuit involving the property has been ongoing since 2024, with court filings previously alleging more than $7 million owed in connection with a loan tied to the project. The Indiana Lawyer reported that construction has been halted since September 2019.",
         "Neither report includes a response from the property owner. The Indiana Lawyer said a Speedway spokesperson did not immediately provide IBJ with a statement on the dismissal."
       ],
@@ -14603,7 +14602,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "September 2019", label: "Construction of the Wilshaw halted, per The Indiana Lawyer" },
         { when: "October 28, 2026", label: "Town of Speedway files eminent domain lawsuit against Wilshaw Hotel LLC and four other defendants" },
-        { when: "November 17, 2026", label: "Town files notice of voluntary dismissal (WTHR gives Tuesday, Nov. 17; The Indiana Lawyer says Wednesday) and says it may restart condemnation after completing statutory steps", current: true }
+        { when: "November 17, 2026", label: "Town files notice of voluntary dismissal (file-stamped Nov. 17 and entered on the court's docket Nov. 18) and says it may restart condemnation after completing statutory steps", current: true }
       ]
     },
     {
@@ -16858,14 +16857,14 @@ const RELAW_DATA = {
       brief: "Bally's, which holds a ground lease on the former Tropicana site in Las Vegas, alleges the Athletics kept building their ballpark after a temporary construction license expired Nov. 13. The A's said they are reviewing the complaint.",
       category: "business-disputes",
       status: "filed",
-      date: "2026-12-11",
+      date: "2026-12-07",
       jurisdiction: "Delaware Superior Court",
       state: "DE",
       amount: "Damages (amount not reported) and rulings on the parties' rights to the site",
       source: "live",
       sourceUrl: "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/",
       propertyType: "Land/Development",
-      summary: "Bally's Corporation and Tropicana Las Vegas Inc. sued Athletics Holdings LLC over development of the team's planned Las Vegas stadium and the property around it, FOX5 reported. The public version of the complaint, with portions redacted, was filed December 11, 2026 in Delaware Superior Court. Bally's alleges the team's temporary construction license expired November 13 and that the team has continued building without one. An A's spokesperson said the team had received the complaint and was reviewing it.",
+      summary: "Bally's Corporation and Tropicana Las Vegas Inc. sued Athletics Holdings LLC over development of the team's planned Las Vegas stadium and the property around it, FOX5 reported. The complaint was filed December 7, 2026 in Delaware Superior Court, according to the court's docket, and a public version, with portions redacted, was filed December 11. Bally's alleges the team's temporary construction license expired November 13 and that the team has continued building without one. An A's spokesperson said the team had received the complaint and was reviewing it.",
       significance: "The suit asks a court to clarify what a ground tenant and a developer building on part of the same site may each do with the rest of it. Bally's also alleges that prolonged negotiations with the Athletics kept it from obtaining funding from the landowner for work around the stadium. Those are Bally's allegations, and the Athletics have not yet responded to them in the reports reviewed.",
       body: [
         "Bally's holds a ground lease for the former Tropicana site, according to FOX5. The Nevada Independent reported that Bally's leases the 35-acre property from Gaming and Leisure Properties and provided the A's with 9 acres for the stadium. Casino.org, which described the complaint as 118 pages with 15 counts, reported that the team's use of land outside the stadium footprint has depended, according to the complaint, on a series of temporary construction licenses issued by Bally's.",
@@ -16883,7 +16882,7 @@ const RELAW_DATA = {
       amountUsd: null,
       timeline: [
         { when: "November 13, 2026", label: "Date the Athletics' temporary construction license expired, according to Bally's" },
-        { when: "December 8, 2026", label: "LasVegasSportsBiz.com first reports the lawsuit, according to The Nevada Independent" },
+        { when: "December 7, 2026", label: "Bally's Corporation and Tropicana Las Vegas Inc. file the complaint, marked confidential, in Delaware Superior Court's Complex Commercial Litigation Division (case N26C-12-053), according to the court's docket" },
         { when: "December 11, 2026", label: "Public version of the complaint filed in Delaware Superior Court, with portions redacted", current: true }
       ]
     },

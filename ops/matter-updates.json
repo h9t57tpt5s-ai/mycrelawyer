@@ -467,6 +467,65 @@
    "outcomeNotFound": 0,
    "urls": [],
    "secondCheck": null
+  },
+  {
+   "id": "live-501",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "summary",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://courtconnect.courts.delaware.gov/cc/cconnect/ck_public_qry_doct.cp_dktrpt_docket_report?backto=P&case_id=N26C-12-053&begin_date=&end_date=",
+    "https://thenevadaindependent.com/article/lawsuit-ballys-says-as-falsely-blames-the-company-for-impeding-vegas-stadium-construction",
+    "https://www.fox5vegas.com/2026/12/11/ballys-sues-athletics-over-las-vegas-stadium-development-dispute/",
+    "https://www.gaming.net/ballys-sues-athletics-holdings-in-delaware-superior-court/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-401",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://therealdeal.com/new-york/2025/06/17/1440-broadway-back-in-special-servicing-despite-lifeline/",
+    "https://therealdeal.com/new-york/2026/11/12/stepstone-faces-foreclosure-threat-at-1440-broadway/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-328",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://1370wfea.com/news/042240-jury-rules-in-favor-of-state-in-exit-4a-project/",
+    "https://www.yahoo.com/news/us/articles/land-grab-okd-exit-4-035900253.html"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-442",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://public.courts.in.gov/mycase/#/vw/Search",
+    "https://www.theindianalawyer.com/articles/speedway-drops-eminent-domain-lawsuit-over-stalled-wilshaw-hotel-project",
+    "https://www.yahoo.com/news/us/articles/speedway-drops-eminent-domain-action-172706057.html"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }
