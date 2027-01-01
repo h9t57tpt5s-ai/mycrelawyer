@@ -3414,7 +3414,16 @@
     "note": "imp-113 (baseline 549/205, shipped 2026-12-05) is also still open on this same lever/metric through 2026-12-19 -- read any movement by then as joint, not attributable to this entry alone"
    },
    "checkAfter": "2027-01-01",
-   "status": "watching"
+   "status": "no clear effect",
+   "verdict": {
+    "date": "2027-01-01",
+    "value": {
+     "visits7": 678,
+     "googleLandings7": 153,
+     "google28": 842
+    },
+    "note": "visits7 957->678 (-29.2%) and googleLandings7 268->153 (-42.9%) both clear the 25% threshold in the hurt direction, but the 28-day google.com landings series (851 on 2026-12-18 -> 842 today) is flat, not confirming a real decline; visits7 is also still recovering from the late-December /contact.html bot flood (G19) leaving the window. Read as no clear effect, not hurt -- the pages themselves are unchanged and correct."
+   }
   },
   {
    "id": "imp-143",
@@ -3434,7 +3443,15 @@
     "date": "2026-12-18"
    },
    "checkAfter": "2027-01-01",
-   "status": "watching"
+   "status": "no clear effect",
+   "verdict": {
+    "date": "2027-01-01",
+    "value": {
+     "calculatorViews7": 6,
+     "toolViews28": 25
+    },
+    "note": "calculatorViews7 8->6 (-25%) clears the threshold in the hurt direction, but last28Days.toolViews[case-valuation] rose 18->25 over the same stretch (a sustained rise, not a decline) -- the 28-day trend contradicts the 7-day drop, so no clear effect. Also a joint read with imp-161, still open on the same metric."
+   }
   },
   {
    "id": "imp-144",
@@ -3749,7 +3766,16 @@
    "window": "7 days",
    "baseline": "multiPageRate7=0.0263, multiPageRate7Adjusted=0.0384 on 2026-12-25 (target multiPageRate7=0.08); botFlaggedDays7=[2026-12-22, 2026-12-23]",
    "checkAfter": "2027-01-01",
-   "status": "watching"
+   "status": "no clear effect",
+   "verdict": {
+    "date": "2027-01-01",
+    "value": {
+     "multiPageRate7": 0.0959,
+     "multiPageRate7Adjusted": 0.1143,
+     "multiPageRate28": 0.0608
+    },
+    "note": "multiPageRate7 rose 0.0263->0.0959 (+264%), clearing the threshold hard in the helped direction, but last28Days.multiPageRate has stayed flat-to-down (0.0638 on 2026-12-28 -> 0.0608 today) the whole time -- the 7-day rise is the same /contact.html bot-flood-leaving-the-window artifact imp-150 already diagnosed on this identical metric on 2026-12-29, not a real, sustained change. No clear effect, not reverted (nothing wrong with the change itself)."
+   }
   },
   {
    "id": "imp-158",
@@ -4017,7 +4043,14 @@
     "staleGuideCounts_after_fix": 0
    },
    "checkAfter": "2027-01-01",
-   "status": "watching"
+   "status": "helped",
+   "verdict": {
+    "date": "2027-01-01",
+    "value": {
+     "staleGuideCounts": 0
+    },
+    "note": "california-lending-foreclosure.html (the page this entry fixed) still reads its correct, current count; today live site_audit.py found a new, different drifted page (new-york-lease-disputes.html, 19 vs actual 20), the same ordinary steady-state drift pattern, not a recurrence on the page imp-169 itself fixed. Fixed on sight (this run, see commit 9a616f7)."
+   }
   },
   {
    "id": "imp-170",
@@ -4049,6 +4082,41 @@
    "window": "direct inspection, not a goals.json window",
    "baseline": "6 of 8 calculator categories had a worked example before this change; now 7 of 8 (zoning-land-use remains the one gap, for lack of a good-fitting scored case)",
    "checkAfter": "2027-01-07",
+   "status": "watching"
+  },
+  {
+   "id": "imp-172",
+   "date": "2027-01-01",
+   "track": "audit",
+   "title": "Fix a third drifted state/category guide-page count (new-york-lease-disputes.html)",
+   "why": "Step 0/1: ran site_audit.py --print before judging anything, per the playbook, and found staleGuideCounts=1: new-york-lease-disputes.html stated \"19 matters currently tracked\" against a true, independently recomputed count of 20 -- the same ordinary steady-state drift imp-162/164/165/166/168/169 have each fixed before (a new matter landed via the digest since the page was last hand-corrected), not a bug in the check itself. Per Step 3.1 (\"fix real breakage first\") and CLAUDE.md's accuracy rule, fixed before judging older entries or picking goal work: corrected the lede to 20. Confirmed by recomputing the NY/lease-disputes tally directly from js/data.js (load_cases()) before editing.",
+   "files": [
+    "new-york-lease-disputes.html"
+   ],
+   "commit": "9a616f7",
+   "metric": "ops/metrics/audit.json summary.staleGuideCounts",
+   "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/156/162/164/165/166/169)",
+   "baseline": {
+    "staleGuideCounts_before_fix": 1,
+    "staleGuideCounts_after_fix": 0
+   },
+   "checkAfter": "2027-01-02",
+   "status": "watching"
+  },
+  {
+   "id": "imp-173",
+   "date": "2027-01-01",
+   "track": "news",
+   "title": "Refresh ops/social-drafts/ with the week's newest sourced matters (G5)",
+   "why": "Step 2: judged the four entries due today (imp-142 traffic, imp-143 calculator, imp-157 conversion -- all no clear effect; imp-169 audit -- helped); see verdicts recorded on each entry and the dated playbook line. Step 3: goal_scoreboard.py mostBehind [calculator (gap 0.493), conversion (gap 0.25), traffic (gap 0.117)]; news on track (gap 0.0). Checked every goal by metric before picking work, same standing practice: calculator's calculatorViews7 carries an open watcher (imp-161, until 2027-01-03) and finalRangeHitRate stays Jeff-gated with no new ops/calculator-proposals.md annotation since the 2026-12-02 approvals (grepped directly) -- imp-083's \"no tenth unreviewed G15 decision\" rule still applies. Conversion's only behind metric (follows7) is G17/G45's reconfirmed structural dead end (js/auth.js off-limits, magic-link gate, only ~17% of matters followable) -- no new angle since imp-141's own \"no clear effect\" verdict. Traffic's visits7/googleLandings7 already carry two open structured-data watchers (imp-145 until 2027-01-02, imp-146 until 2027-01-03), and today's own imp-142 verdict (no clear effect) found the 7-day googleLandings7 move isn't confirmed by the flat 28-day google.com series, so a third structured-data experiment on the same lever was ruled out rather than attempted. Full gridlock on every scored goal's real lever, the same recurring G20 shape. ops/social-drafts/2026-12-31.md (imp-170) covered through addedDate 2026-12-30 (live-568); 7 new matters existed (live-569 through live-575, addedDate 2026-12-31/2027-01-01) -- screened all 7 for an individual named as an actual party first (none found; every matter is LLC/corporate/government-body v. LLC/corporate/government-body) before picking 5 for diversity (NY lease/Chapter 11 interaction, MI zoning takings, IL data-center Open Meetings claim, NY construction-defect insurance coverage, UT Supreme Court foreclosure payoff ruling), skipping live-571 and live-574 as thematic duplicates of two of the five picked. Every fact copied verbatim from the published matter write-ups in js/data.js -- nothing added or embellished. Doc-only change, no goals.json metric watches this (same shape as imp-018/023/027/031/035/037/039/049/054/058/061/084/097/103/109/114/128/139/147/155/163/170).",
+   "files": [
+    "ops/social-drafts/2027-01-01.md"
+   ],
+   "commit": "32262a8",
+   "metric": "none directly (same no-goal-metric shape as every prior G5 refresh -- drafts, never posted by this routine)",
+   "window": "n/a",
+   "baseline": null,
+   "checkAfter": "2027-01-14",
    "status": "watching"
   }
  ]
