@@ -1,1 +1,22 @@
-{"id": "live-187", "title": "From $97.3M Default to Rebrand: ACORE Capital Repositions Salt Lake City's Industry SLC as Foundry43", "category": "lending-foreclosure", "status": "settled", "date": "2026-09-24", "jurisdiction": "Utah Business and Chancery Court", "state": "UT", "amount": "$97.3M loan default; $103.7M claimed owed in principal, interest and fees", "source": "live", "source_url": "https://buildingsaltlake.com/foreclosed-industry-slc-rebrands-as-foundry43-under-lender-acore/", "summary": "San Francisco lender ACORE Capital completed foreclosure on a defaulted $97.3 million loan against Industry SLC, a 230,000-square-foot adaptive-reuse office campus in Salt Lake City's Granary District, taking title by special warranty deed on March 9, 2026. ACORE has since partnered with Lincoln Property Company to reposition and expand the campus under a new name, Foundry43, with JLL leading leasing.", "significance": "The case is a concluded, fully documented example of how a marquee adaptive-reuse project's construction-loan default actually resolves, from a specialized commercial court's complaint through a negotiated deed transfer to a lender-funded repositioning. It shows sophisticated CRE lenders increasingly choosing to take title and reinvest rather than force a contested auction sale when the underlying asset still has redevelopment upside.", "judge": null, "tags": ["foreclosure", "office distress", "utah", "adaptive reuse", "private credit"]}
+{
+ "id": "live-187",
+ "title": "From $97.3M Default to Rebrand: ACORE Capital Repositions Salt Lake City's Industry SLC as Foundry43",
+ "category": "lending-foreclosure",
+ "status": "pending",
+ "date": "2026-08-13",
+ "jurisdiction": "Utah Business and Chancery Court",
+ "state": "UT",
+ "amount": "$97.3M loan default alleged",
+ "source": "live",
+ "source_url": "https://buildingsaltlake.com/foreclosed-industry-slc-rebrands-as-foundry43-under-lender-acore/",
+ "summary": "ACORE Capital and Lincoln Property Company have relaunched Industry SLC, a 230,000-square-foot office campus in Salt Lake City's Granary District, as Foundry43, with JLL leading leasing, Building Salt Lake reported on September 24, 2026. ACORE Capital Mortgage sued in Utah's Business and Chancery Court in fall 2025, alleging Catalyst Opportunity Funds had defaulted on a $97.3 million loan; the property went into receivership and a foreclosure sale was scheduled for early March 2026. A deed signed March 9 and recorded June 1 conveyed the parcels from ACORE to Marwood Investment Trust, a Delaware statutory trust.",
+ "significance": "The relaunch shows a lender finishing and re-leasing a defaulted adaptive-reuse campus rather than selling it. Work on the remaining office and fitness space is still under way.",
+ "judge": null,
+ "tags": [
+  "foreclosure",
+  "office distress",
+  "utah",
+  "adaptive reuse",
+  "private credit"
+ ]
+}
