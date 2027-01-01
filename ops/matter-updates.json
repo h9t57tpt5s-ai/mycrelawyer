@@ -368,6 +368,51 @@
     "https://www.credaily.com/briefs/dallas-office-foreclosure-looms-for-woods-capitals-2100-ross/"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-024",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://cases.stretto.com/public/x912/14871/PLEADINGS/1487109262680000000027.pdf",
+    "https://theamericandeveloper.com/news/brightline-miamicentral-retail-foreclosure-downtown-miami/",
+    "https://therealdeal.com/miami/2026/08/05/brightlines-miami-retail-hit-with-65-million-foreclosure/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-471",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "summary",
+    "body",
+    "date",
+    "jurisdiction"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.bisnow.com/news/washington-dc/data-center/loudoun-county-faces-184m-lawsuit-for-rejecting-two-quantum-park-data-centers",
+    "https://www.loudounnow.com/news/2-companies-file-suits-over-loudoun-data-center-substation-denials/article_7ec5fa53-c6c1-4842-849b-60f4cf3c944f.html"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-102",
+   "date": "2027-01-01",
+   "changed": [
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://api.isc.idaho.gov/uploads/Documents/Filings___Transcripts/1788477305176-ClerksRecordDue09032026.pdf"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

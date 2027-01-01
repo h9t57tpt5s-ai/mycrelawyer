@@ -3,6 +3,16 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "caseId": "live-024",
+   "now": "The foreclosure complaint was filed July 30, 2026."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-471",
+   "now": "Quantum Park LLC filed its suit on November 19, 2026; none of the reports gives the day Ox LLC filed."
+  },
+  {
+   "date": "2027-01-01",
    "caseId": "live-202",
    "now": "The owner was a partnership affiliated with Woods Capital and Pacific Elm Properties, not Dundon Capital Partners; a Dundon-led partnership bought the tower in 2015 and later sold it. The $98 million was the original 2016 loan; just over $78 million was owed at the October 2026 foreclosure sale, where the lender took the tower on a $52 million credit bid."
   },

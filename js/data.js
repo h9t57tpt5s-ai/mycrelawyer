@@ -700,7 +700,7 @@ const RELAW_DATA = {
       brief: "U.S. Bank, acting for its lenders, sued to foreclose on the 124,000 square feet of retail at Brightline's MiamiCentral station over a $65 million senior loan, alleging missed principal and interest payments.",
       category: "lending-foreclosure",
       status: "filed",
-      date: "2026-08-05",
+      date: "2026-07-30",
       jurisdiction: "Miami-Dade County Circuit Court",
       parties: [
         { name: "U.S. Bank", role: "Plaintiff (for two lender groups)" },
@@ -721,14 +721,14 @@ const RELAW_DATA = {
         "U.S. Bank, acting for two lender groups, has sued to foreclose on the retail portion of Brightline's MiamiCentral station, The Real Deal reported, citing the South Florida Business Journal. The defendants are Brightline Investment Holdings, the Brightline-affiliated owner of the 124,000 square feet of retail at 600 Northwest First Avenue, one of its subsidiaries, and property manager FECI Realty. The case does not involve the train station, the rail company or the station's office buildings, which Blackstone-managed funds bought in 2021 for $230 million, and the retail space and station remain open.",
         "The retail property was financed in 2022 with a $128.5 million loan split into two pieces. The $65 million senior piece is held by XYQ Cayman Ltd., which the lawsuit identifies as an affiliate of Boston-based Bracebridge Capital; four EB-5 funds for foreign investors seeking U.S. green cards hold the remaining $63 million. The senior piece is paid first, and the foreclosure suit concerns only that piece.",
         "The lender alleges the borrower failed to make a $16 million principal payment due Dec. 26, 2025 and a $6 million payment due March 15, 2026, and stopped making quarterly interest payments in December 2025. It says the full $65 million senior balance is now due and asks the court to foreclose, enforce guarantees from Brightline Investment Holdings and its subsidiary, and appoint a receiver to oversee the property. The report did not include a response from Brightline.",
-        "The retail space is 65 percent leased, with 41,000 square feet available, according to an online listing cited by The Real Deal. Tenants include AT&T, Starbucks, Chick-fil-A, Rosetta Bakery, Joe & The Juice and Wolf of Tacos. The suit follows Fitch's July downgrade of bonds issued by the separately owned rail operator, Brightline Trains Florida; the rating agency cited a \"very high probability\" that the operator will miss coming debt payments."
+        "The retail space is 65 percent leased, with 41,000 square feet available, according to an online listing cited by The Real Deal. Tenants include AT&T, Starbucks, Chick-fil-A, Rosetta Bakery, Joe & The Juice and Wolf of Tacos. Fitch downgraded bonds issued by the separately owned rail operator, Brightline Trains Florida, in July; the rating agency cited a \"very high probability\" that the operator will miss coming debt payments."
       ],
       tags: ["foreclosure", "receivership", "transit-oriented development", "retail", "bifurcated loan"],
       timeline: [
         { when: "2022", label: "$128.5M loan closes on the MiamiCentral retail space, split into a $65M senior piece (XYQ Cayman Ltd.) and a $63M junior piece (four EB-5 funds)" },
         { when: "December 2025", label: "Lender alleges the borrower stopped paying quarterly interest and missed a $16M principal payment due Dec. 26" },
         { when: "March 15, 2026", label: "Lender alleges a further $6M principal payment was missed" },
-        { when: "August 5, 2026", label: "U.S. Bank's foreclosure and receivership suit is reported", current: true }
+        { when: "July 30, 2026", label: "U.S. Bank files its foreclosure and receivership suit in Miami-Dade County Circuit Court", current: true }
       ]
     },
     {
@@ -2937,7 +2937,7 @@ const RELAW_DATA = {
       body: [
         "Kansas-based Diode Ventures proposed Gemstone Technology Park, a 620-acre data center project in Kuna, Idaho. The Kuna City Council rezoned the farmland from agricultural to industrial on a 3-2 vote after hours of public comment, with Mayor Joe Stear breaking a tie in favor of the project, Idaho News 6 reported. The project is separate from a data center Meta Platforms is building in Kuna, BoiseDev noted.",
         "In August 2025, a neighboring farmer and two dairy companies, Toledo Dairy I LLC and Toledo Land Holdings LLC, petitioned for judicial review of the city's approval, according to BoiseDev. They argued that council member Greg McPherson, who voted on the project, should have recused himself because he was employed by the farmer and so had an economic conflict of interest.",
-        "District Judge James Cawthon denied the petition in May 2026. He wrote that the evidence the farmer presented at the planning and zoning commission and council hearings \"did not establish an immediate or direct economic impact,\" and that his concerns about traffic, possible rezoning of his own land and higher power rates were speculative or would be felt by the whole community. Without a direct conflict on the farmer's part, the judge found, McPherson was not required to recuse. The farmer and the Toledo entities appealed to the Idaho Supreme Court in June 2026."
+        "District Judge James Cawthon denied the petition in May 2026. He wrote that the evidence the farmer presented at the planning and zoning commission and council hearings \"did not establish an immediate or direct economic impact,\" and that his concerns about traffic, possible rezoning of his own land and higher power rates were speculative or would be felt by the whole community. Without a direct conflict on the farmer's part, the judge found, McPherson was not required to recuse. The farmer and the Toledo entities appealed to the Idaho Supreme Court in June 2026 (No. 54159-2026)."
       ],
       tags: ["data center", "rezoning", "conflict of interest", "judicial review", "Idaho Supreme Court"],
       timeline: [
@@ -15692,17 +15692,17 @@ const RELAW_DATA = {
       brief: "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million after its Board of Supervisors denied applications for two data centers and substations, WJLA and the Loudoun Times-Mirror reported Dec. 1.",
       category: "zoning-land-use",
       status: "filed",
-      date: "2026-12-01",
-      jurisdiction: "Court not named in the reports (Loudoun County, Virginia)",
+      date: "2026-11-19",
+      jurisdiction: "Loudoun County Circuit Court, Virginia (named in the reports for Quantum Park LLC's suit)",
       state: "VA",
       amount: "$344 million in damages sought (two suits combined)",
       source: "live",
       sourceUrl: "https://www.winchesterstar.com/winchester_star/landowners-sue-loudoun-county-for-344m-over-data-center-substation-denials/article_ceeaddab-91e3-5b1f-ba67-6831cdfa1544.html",
       propertyType: "Data Center",
-      summary: "Two landowners, Quantum Park LLC and Ox LLC, are suing Loudoun County, Virginia, after the Board of Supervisors denied their applications, according to Dec. 1, 2026 reports by the Loudoun Times-Mirror (republished by The Winchester Star) and WJLA. Quantum Park LLC wants $184 million in damages and Ox LLC $160 million, and both ask that the denials be thrown out. The reports do not name the court or say when the suits were filed; this entry is dated to the reports.",
+      summary: "Two landowners, Quantum Park LLC and Ox LLC, are suing Loudoun County, Virginia, after the Board of Supervisors denied their applications, according to Dec. 1, 2026 reports by the Loudoun Times-Mirror (republished by The Winchester Star) and WJLA. Quantum Park LLC wants $184 million in damages and Ox LLC $160 million, and both ask that the denials be thrown out. Quantum Park LLC filed its suit on Nov. 19, 2026 in Loudoun County Circuit Court, Bisnow and Loudoun Now reported. None of the reports gives the day Ox LLC filed its suit; this entry is dated to Quantum Park LLC's filing.",
       significance: "The two suits put a combined $344 million in damages claims against a county over land-use denials for data center projects. The Times-Mirror reported that the suits come after recent debate over a potential data center moratorium, and that the board voted in November to temporarily pause some data center and substation applications while the county finishes related zoning updates.",
       body: [
-        "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million in damages, WJLA reported on Dec. 1, 2026. The Loudoun Times-Mirror, in a report republished the same day by The Winchester Star, said the companies are asking the court to invalidate the Board of Supervisors' denials of their zoning applications. Neither report names the court or gives a filing date, so this entry carries the date of the reports.",
+        "Quantum Park LLC and Ox LLC are suing Loudoun County, Virginia, for a combined $344 million in damages, WJLA reported on Dec. 1, 2026. The Loudoun Times-Mirror, in a report republished the same day by The Winchester Star, said the companies are asking the court to invalidate the Board of Supervisors' denials of their zoning applications. Bisnow and Loudoun Now reported that Quantum Park LLC filed its suit on Nov. 19, 2026 in Loudoun County Circuit Court. None of the reports gives the day Ox LLC filed its suit, so this entry carries the date of Quantum Park LLC's filing.",
         "According to the Times-Mirror, the board rejected a substation application for land owned by Ox LLC along Old Ox Road in September, citing hesitancy about replacing the current auction facility and added pressure on the power grid. The next month, supervisors denied an application for two data centers and a substation on the Quantum Park campus, owned by Quantum Park LLC along Loudoun County Parkway; the campus already has data centers, and supervisors said they were concerned about land use compatibility and strain on the electric grid.",
         "The Times-Mirror reported that Quantum Park LLC alleges violations of due process, protected property rights and the equal protection clause, and has asked that the denial be invalidated and the application sent back to the board, along with $184 million in damages. Ox LLC, the paper reported, alleges its denial was \"arbitrary and capricious,\" impermissible discrimination and a violation of due process and equal protection, and asks the courts to void the denial and award $160 million in damages. WJLA reported that Ox LLC said the board's denial of a special exception for a substation was unlawful.",
         "County spokesperson Glen Barbour declined to comment on the litigation, the Times-Mirror reported. Supervisor Sylvia Glass said in a written statement to the paper that the County Attorney's Office will defend the board's vote and that she believes the denial of the Quantum Park data centers and substation will be upheld. WJLA said it reached out to attorneys for both companies for comment."
@@ -15719,7 +15719,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "September 2026", label: "Board of Supervisors rejects a substation application for land owned by Ox LLC along Old Ox Road, per the Loudoun Times-Mirror" },
         { when: "October 2026", label: "Supervisors deny an application for two data centers and a substation on the Quantum Park campus, per the Loudoun Times-Mirror" },
-        { when: "December 1, 2026", label: "WJLA and the Loudoun Times-Mirror report that Quantum Park LLC and Ox LLC are suing the county for a combined $344 million; the court and filing dates are not reported", current: true }
+        { when: "November 19, 2026", label: "Quantum Park LLC files its suit in Loudoun County Circuit Court, per Bisnow and Loudoun Now; the day Ox LLC filed its suit is not reported", current: true }
       ]
     },
     {
