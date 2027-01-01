@@ -133,6 +133,7 @@
  },
  "properties": {
   "joliet technology center|IL": "/properties/joliet-technology-center-joliet-il.html",
+  "0 mooney rd|houston|TX": "/properties/0-mooney-rd-houston-tx.html",
   "6630 winton st|houston|TX": "/properties/6630-winton-st-houston-tx.html",
   "918 mccullough ave|san antonio|TX": "/properties/texas-personnel-service-and-income-tax-san-antonio-tx.html",
   "515 camden st|san antonio|TX": "/properties/river-city-medical-clinic-sano-welleness-san-antonio-tx.html",
@@ -193,6 +194,7 @@
   "11313 kingsley rd|dallas|TX": "/properties/11313-kingsley-rd-dallas-tx.html"
  },
  "tx": {
+  "Harris:0610350020002": "/properties/0-mooney-rd-houston-tx.html",
   "Harris:0660950050020": "/properties/6630-winton-st-houston-tx.html",
   "Bexar:109266": "/properties/texas-personnel-service-and-income-tax-san-antonio-tx.html",
   "Bexar:109165": "/properties/river-city-medical-clinic-sano-welleness-san-antonio-tx.html",
