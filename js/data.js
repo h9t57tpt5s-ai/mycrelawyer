@@ -19852,6 +19852,46 @@ const RELAW_DATA = {
         { when: "March 12, 2025", label: "Bench trial; ruling for Imperial" },
         { when: "December 31, 2026", label: "Appellate court affirms", current: true }
       ]
+    },
+    {
+      id: "live-578",
+      seoTitle: "The Pyramids Indianapolis: Judge Rules Against KennMar",
+      seoDescription: "A Marion County judge denied developer Brent Benge's injunction request and let Jarred-affiliated companies name new management at The Pyramids and other sites.",
+      property: {"name": "The Pyramids", "address": null, "city": "Indianapolis", "state": "IN"},
+      addedDate: "2027-01-01",
+      title: "KennMar and The Pyramids: Marion County Judge Lets Investment Entities Appoint New Management at Four Indianapolis-Area Properties",
+      brief: "A Marion County judge refused to block developer Brent Benge's removal as manager of The Pyramids office park and other properties, and let investment entities affiliated with Scott Jarred appoint new management once they post a $1 million bond.",
+      category: "business-disputes",
+      status: "ruling",
+      date: "2026-12-30",
+      jurisdiction: "Marion Superior Court, Indiana",
+      state: "IN",
+      amount: "Control of four properties; $1 million bond",
+      source: "live",
+      sourceUrl: "https://www.theindianalawyer.com/articles/judge-orders-kennmar-to-relinquish-control-of-four-properties-including-the-pyramids",
+      propertyType: "Office",
+      summary: "A Marion County judge denied developer Brent Benge's request to stop his investment partner, INVST founder and CEO Scott Jarred, from removing him as manager of four Indianapolis-area properties. The judge granted a cross-motion letting Jarred-affiliated entities appoint new management after they post a $1 million bond. The ruling is preliminary.",
+      significance: "The Indiana Lawyer reported that the judge upheld the companies' right to remove the manager for purposes of the preliminary injunction, citing the operating agreements and Indiana law on non-waiver clauses. The ruling does not finally decide the parties' contractual and ownership rights.",
+      body: [
+        "A Marion County judge has ordered developer Brent Benge of KennMar LLC to give up managerial control of four Indianapolis-area properties, including The Pyramids office park, The Indiana Lawyer reported. In a 16-page order issued Wednesday, Dec. 30, Judge Christina Klineman denied Benge's request for a temporary restraining order and preliminary injunction. She also granted a cross-motion by four investment entities affiliated with INVST founder and CEO Scott Jarred. The injunction takes effect only after Pyramids Park Partners LLC, Harvest Landing Partners LLC, 161 Spring Mill Partners LLC and Hotel Indy Partners LLC post a $1 million bond.",
+        "Benge sued Jarred and several affiliated companies on Dec. 4 in Marion Superior Court, alleging that Jarred improperly moved to remove him as manager of three properties and strip him of his 50% ownership. According to the report on the ruling, the companies cited missed deadlines for returning investors' initial capital at Hotel Indy, Harvest Landing and 161 Spring Mill, and a default notice from Everwise Credit Union at The Pyramids, where Everwise accelerated $21.5 million in commercial debt on Nov. 9. Benge responded that the deadlines were extended or waived and that the default notice and acceleration were not a failure by him or KennMar. For purposes of the preliminary injunction, the judge rejected the argument about the default notice, finding that the pledge agreement \"expressly identifies receipt of a default notice as an automatic\" performance failure.",
+        "Jarred said in a statement that INVST was grateful for the ruling. Benge's attorney told IBJ the order rested on a technical reading of certain contract provisions after a few hours of disputed testimony, and that Benge and KennMar would comply. Mediation on Dec. 21 did not settle the dispute. A separate suit against Jarred was filed Nov. 13 by Louisville Landmark Hotel LLC, a company Benge manages."
+      ],
+      tags: ["joint venture", "manager removal", "office park", "indianapolis", "preliminary injunction"],
+      parties: [
+        { name: "KennMar LLC", role: "Developer; manager of the properties" },
+        { name: "Pyramids Park Partners LLC", role: "Investment entity" },
+        { name: "Harvest Landing Partners LLC", role: "Investment entity" },
+        { name: "161 Spring Mill Partners LLC", role: "Investment entity" },
+        { name: "Hotel Indy Partners LLC", role: "Investment entity" }
+      ],
+      judge: "Christina Klineman",
+      amountUsd: null,
+      timeline: [
+        { when: "December 4, 2026", label: "Benge sues Jarred and affiliated companies in Marion Superior Court" },
+        { when: "December 21, 2026", label: "Mediation ends without a settlement" },
+        { when: "December 30, 2026", label: "Judge denies Benge's injunction request and grants the entities' cross-motion", current: true }
+      ]
     }
   ],
 

@@ -2812,6 +2812,24 @@
      "https://www.illinoiscourts.gov/top-level-opinions?type=appellate"
     ]
    }
+  },
+  "live-578": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://www.theindianalawyer.com/articles/judge-orders-kennmar-to-relinquish-control-of-four-properties-including-the-pyramids",
+   "urls": [
+    "https://www.theindianalawyer.com/articles/developer-claims-investment-partner-removed-him-as-property-manager-in-retaliation-for-earlier-lawsuit",
+    "https://www.theindianalawyer.com/articles/judge-orders-kennmar-to-relinquish-control-of-four-properties-including-the-pyramids"
+   ],
+   "quotes": 12,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.theindianalawyer.com/articles/judge-orders-kennmar-to-relinquish-control-of-four-properties-including-the-pyramids",
+     "https://www.theindianalawyer.com/articles/developer-claims-investment-partner-removed-him-as-property-manager-in-retaliation-for-earlier-lawsuit"
+    ]
+   }
   }
  }
 }
