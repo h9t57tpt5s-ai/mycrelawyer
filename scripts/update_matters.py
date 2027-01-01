@@ -60,6 +60,7 @@ DATA = ROOT / "js" / "data.js"
 LEDGER = ROOT / "ops" / "matter-updates.json"
 LOCAL = ROOT / ".task-tmp" / "factcheck" / "updates"
 TEXT_FIELDS = ("title", "brief", "summary", "significance", "amount", "seoTitle", "seoDescription")
+REPORT_ONLY = re.compile(r"^(?:The )?[A-Z][\w&'. -]{1,70}? reports? the (?:suit|lawsuit|case|filing|ruling|decision|sale)\b")
 SETTABLE = ("status", "date", "jurisdiction", "parties", "sourceUrl", "amount", "amountUsd", "amountBasis", "judge", "docketUrl", "docketLabel")
 STATUSES = {"filed", "pending", "ruling", "settled", "appeal"}
 SYNC_FIELDS = ("title", "status", "date", "jurisdiction", "parties", "summary", "significance", "judge", "amount")
@@ -143,6 +144,9 @@ def apply(c, u, today):
     if u.get("resolve") or u.get("notFound") or u.get("add") or u.get("remove"):
         changed.append("timeline")
         cands = [e for e in tl if e.get("current")] + [e for e in touched if (parse_when(e.get("when")) or today) <= today]
+        if not cands:
+            # The current line was removed: the latest event that has happened takes its place.
+            cands = [e for e in tl if not e.get("upcoming") and (parse_when(e.get("when")) or dt.date.min) <= today]
         if cands:
             best = max(cands, key=lambda e: (parse_when(e.get("when")) or dt.date.min, tl.index(e)))
             for e in tl:
@@ -212,7 +216,12 @@ def gate(before, after, u, new_text, cache):
     problems, verified = [], []
     old_words, old_figs = words(all_text(before)), figures(all_text(before))
     added = " ".join(new_text)
-    sourced = bool(u.get("resolve") or u.get("add") or u.get("remove") or u.get("set"))
+    # Dropping a line that only says an outlet reported the case states
+    # nothing new (the timeline lists events in the case, not coverage), so it
+    # needs no source check. Dropping any other line still does.
+    removed = [e.get("label") or "" for e in before.get("timeline") or [] if e.get("when") in (u.get("remove") or [])]
+    report_only = bool(removed) and all(REPORT_ONLY.search(x) for x in removed)
+    sourced = bool(u.get("resolve") or u.get("add") or u.get("set") or (u.get("remove") and not report_only))
     extra = sorted(words(added) - old_words - PLAIN)
     new_figs = figures(added) - old_figs
     if not sourced and (extra or new_figs):
