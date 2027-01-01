@@ -1,0 +1,22 @@
+{
+ "id": "live-575",
+ "title": "Jenco, LC v. Valderra Land Holdings, LLC: Utah Supreme Court Says Full Payoff Defeats Demand for Foreclosure Sale of St. George Land",
+ "category": "lending-foreclosure",
+ "status": "ruling",
+ "date": "2026-12-31",
+ "jurisdiction": "Utah Supreme Court",
+ "state": "UT",
+ "amount": "$1,558,615.12 payoff amount",
+ "source": "live",
+ "source_url": "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf",
+ "summary": "The Utah Supreme Court on December 31, 2026 affirmed a district court order requiring reconveyance of a trust deed on land Jenco, LC sold to Valderra Land Holdings, LLC, after Valderra tendered the $1,558,615.12 final payoff amount the district court ordered. Jenco, which rejected the payment and appealed, argued that because it elected judicial foreclosure the Mortgage Foreclosure Statute governs exclusively. The court also affirmed the prejudgment interest award, remanded the attorney fee issue for additional findings, and denied both parties' requests for attorney fees on appeal.",
+ "significance": "The court concluded that the Utah Trust Deed Act's reconveyance provision is not exclusive to nonjudicial foreclosures and applies whenever a trustor satisfies its obligations under a trust deed, and that nothing in the text of the Mortgage Foreclosure Statute prevents debtors from paying what they owe before a foreclosure sale occurs. On interest, it held that the district court lacked an evidentiary basis to calculate prejudgment interest on the principal beginning in 2015, noting that Jenco's complaint relied on an appraisal obtained when the complaint was filed in 2021.",
+ "judge": null,
+ "tags": [
+  "judicial foreclosure",
+  "trust deed",
+  "payoff",
+  "prejudgment interest",
+  "utah"
+ ]
+}

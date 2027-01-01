@@ -2778,6 +2778,22 @@
      "https://www.courtlistener.com/opinion/11459424/roslovic-partners-inc-v-src-properties-llc/"
     ]
    }
+  },
+  "live-575": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf",
+   "urls": [
+    "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf"
+   ],
+   "quotes": 33,
+   "confirmedByChecker": 33,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf"
+    ]
+   }
   }
  }
 }

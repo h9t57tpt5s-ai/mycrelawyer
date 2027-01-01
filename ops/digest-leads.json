@@ -1,15 +1,4 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": [
-  {
-   "found": "2026-12-31",
-   "title": "Jenco, LC v. Valderra Land Holdings, LLC (Utah Supreme Court, 2026 UT 42)",
-   "urls": [
-    "https://www.courtlistener.com/opinion/11459154/jenco-v-valderra-land-holdings/",
-    "https://legacy.utcourts.gov/opinions/supopin/Jenco v. Valderra Land Holdings20261231.pdf"
-   ],
-   "why": "Utah Supreme Court opinion filed today (primary source, full text on file) affirms a district court order letting Valderra Land Holdings, LLC pay off the full judgment amount -- roughly $1.2 million including Jenco's calculated principal, interest and attorney fees -- on a \"Performance Trust Deed\" and avoid the judicial foreclosure sale Jenco, LC sought, over two parcels (28.75 of 42.8 acres of undeveloped land near Snow Canyon State Park, St. George, Utah) Jenco had sold Valderra in 2010. Jenco appraised one parcel at $875,000 and separately paid $70,782.79 in delinquent property taxes Valderra had failed to pay from 2011-2014. Suggested: category lending-foreclosure, propertyType Land/Development, state UT, jurisdiction Utah Supreme Court, parties Jenco, LC (Lender/Seller) and Valderra Land Holdings, LLC (Borrower/Buyer), amountUsd 1200000 (amountBasis loan, Jenco's own calculated payoff), judge null (per curiam opinion of the Court, authored by Justice Petersen with a divided panel -- not a single presiding judge in the usual sense).",
-   "eventDate": "2026-12-31"
-  }
- ]
+ "leads": []
 }

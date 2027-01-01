@@ -19771,6 +19771,49 @@ const RELAW_DATA = {
         { when: "December 4, 2025", label: "Trial court enters final judgment and decree of foreclosure" },
         { when: "December 31, 2026", label: "Tenth Appellate District affirms", current: true }
       ]
+    },
+    {
+      id: "live-575",
+      seoTitle: "Jenco v. Valderra: Payoff Blocks St. George Land Foreclosure",
+      seoDescription: "Utah Supreme Court: Jenco, LC cannot force a foreclosure sale of St. George land after Valderra Land Holdings tendered a $1,558,615.12 payoff.",
+      property: {"name": null, "address": null, "city": "St. George", "state": "UT"},
+      addedDate: "2027-01-01",
+      title: "Jenco, LC v. Valderra Land Holdings, LLC: Utah Supreme Court Says Full Payoff Defeats Demand for Foreclosure Sale of St. George Land",
+      brief: "The Utah Supreme Court affirmed an order requiring reconveyance of a trust deed on undeveloped St. George land after buyer Valderra tendered the full $1,558,615.12 payoff. Attorney fees go back for more findings.",
+      category: "lending-foreclosure",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "Utah Supreme Court",
+      state: "UT",
+      amount: "$1,558,615.12 payoff amount",
+      source: "live",
+      sourceUrl: "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf",
+      propertyType: "Land/Development",
+      summary: "The Utah Supreme Court on December 31, 2026 affirmed a district court order requiring reconveyance of a trust deed on land Jenco, LC sold to Valderra Land Holdings, LLC, after Valderra tendered the $1,558,615.12 final payoff amount the district court ordered. Jenco, which rejected the payment and appealed, argued that because it elected judicial foreclosure the Mortgage Foreclosure Statute governs exclusively. The court also affirmed the prejudgment interest award, remanded the attorney fee issue for additional findings, and denied both parties' requests for attorney fees on appeal.",
+      significance: "The court concluded that the Utah Trust Deed Act's reconveyance provision is not exclusive to nonjudicial foreclosures and applies whenever a trustor satisfies its obligations under a trust deed, and that nothing in the text of the Mortgage Foreclosure Statute prevents debtors from paying what they owe before a foreclosure sale occurs. On interest, it held that the district court lacked an evidentiary basis to calculate prejudgment interest on the principal beginning in 2015, noting that Jenco's complaint relied on an appraisal obtained when the complaint was filed in 2021.",
+      body: [
+        "According to the opinion, Jenco, LC sold about 42.8 acres of undeveloped land near Snow Canyon State Park in St. George to Valderra Land Holdings, LLC in 2010, in a transaction secured by a \"Performance Trust Deed.\" The dispute concerns two parcels that total 28.75 acres. Valderra did not pay property taxes from 2011 through 2014, and Jenco paid the delinquent taxes, $70,782.79, in May 2015. Jenco filed its complaint in October 2021 and served it in February 2022, calculating that Valderra owed roughly $1.27 million. Valderra admitted the amount owed and later the default, and requested a payoff statement at least twice, which Jenco refused to provide.",
+        "The district court orally granted Valderra's motion in January 2023 and, in a March 2023 order, required Jenco to instruct the trustee to reconvey the trust deed once Valderra tendered the $1.27 million principal, plus interest and attorney fees. It later ordered a final payoff amount of $1,558,615.12. Valderra tendered the full payoff amount and filed a notice of tender. Jenco rejected the payment, refused to request reconveyance and appealed.",
+        "Jenco contended that, because it elected judicial foreclosure, the Mortgage Foreclosure Statute governs exclusively and gives a debtor no explicit right to avoid a sale by paying, and that the Trust Deed Act applies only in nonjudicial foreclosures. In an opinion by Justice Petersen, the Utah Supreme Court affirmed the reconveyance order. It concluded that the Trust Deed Act provision on which Valderra relied is not exclusive to nonjudicial foreclosures and applies whenever a trustor satisfies its obligations under a trust deed, and it affirmed on that basis. The court also said that nothing in the text of the Mortgage Foreclosure Statute prevents debtors from paying what they owe before a foreclosure sale occurs. Jenco also argued that Valderra was not entitled to reconveyance because it had not met nonmonetary development obligations under the trust deed, such as road construction; the court did not reach the merits and held the issue waived, noting that Jenco's complaint alleged only a monetary debt and that Jenco conceded below that the road issue was not part of the complaint. The court did not decide whether to adopt a Restatement section on equitable redemption, which Valderra invoked as additional support.",
+        "On interest, the district court had applied a 10% rate to the principal of $1,199,278.75 beginning in March 2023 and a 12% rate to the $70,782.79 tax payment beginning in May 2015. Jenco sought interest on the principal from 2015. The Supreme Court assumed for the sake of its analysis that the amount due was fixed as of 2015, but held that the district court lacked an evidentiary basis to calculate prejudgment interest on the principal beginning in 2015, and affirmed the award; the interest on the tax payment was not appealed. The district court had awarded Jenco the $50,648.13 in fees and costs it requested; because it gave no reason for denying fees incurred after January 31, 2023, the Supreme Court remanded that issue for additional findings. Both parties' requests for attorney fees on appeal were denied."
+      ],
+      tags: ["judicial foreclosure", "trust deed", "payoff", "prejudgment interest", "utah"],
+      parties: [
+        { name: "Jenco, LC", role: "Appellant (seller)" },
+        { name: "Valderra Land Holdings, LLC", role: "Appellee (buyer)" }
+      ],
+      judge: null,
+      amountUsd: 1558615.12,
+      amountBasis: "judgment",
+      timeline: [
+        { when: "2010", label: "Jenco sells about 42.8 acres of undeveloped land to Valderra, secured by a Performance Trust Deed" },
+        { when: "May 2015", label: "Jenco pays $70,782.79 in delinquent property taxes" },
+        { when: "October 2021", label: "Jenco files its complaint in the district court" },
+        { when: "January 2023", label: "District court orally grants Valderra's motion" },
+        { when: "March 2023", label: "Written order requires reconveyance of the trust deed once Valderra tenders principal, interest and attorney fees" },
+        { when: "March 2, 2026", label: "Utah Supreme Court hears the appeal" },
+        { when: "December 31, 2026", label: "Utah Supreme Court affirms the reconveyance order and interest award and remands attorney fees for additional findings", current: true }
+      ]
     }
   ],
 
