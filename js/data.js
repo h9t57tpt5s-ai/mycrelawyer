@@ -19932,6 +19932,46 @@ const RELAW_DATA = {
         { when: "December 8, 2026", label: "Defendants deny the allegations" },
         { when: "December 15, 2026", label: "Defendants remove the case to the Business Court of Texas, Third Division", current: true }
       ]
+    },
+    {
+      id: "live-580",
+      seoTitle: "44East v. Auburn Township: Truck Fueling Zoning Appeals Dismissed",
+      seoDescription: "Ohio's Eleventh District dismissed 44East's appeals in its Auburn Township tractor-trailer fueling zoning dispute because one case remains pending.",
+      property: {"name": null, "address": null, "city": "Auburn Township", "state": "OH"},
+      addedDate: "2027-01-01",
+      title: "44East, L.L.C. v. Auburn Twp. Bd. of Zoning Appeals: Ohio Appeals Court Dismisses Appeals Over Tractor-Trailer Fueling for Lack of a Final Order",
+      brief: "An Ohio appeals court dismissed 44East's appeals from a ruling that Auburn Township's zoning does not permit tractor-trailer fueling in a B-3 district, holding that one of its two zoning appeals is still pending in the trial court.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "Court of Appeals of Ohio, Eleventh Appellate District, Geauga County",
+      state: "OH",
+      amount: "Zoning and conditional use certificates",
+      source: "live",
+      sourceUrl: "https://www.supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-5304.pdf",
+      summary: "Ohio's Eleventh District Court of Appeals dismissed 44East, L.L.C.'s appeals from a trial court decision affirming the Auburn Township Board of Zoning Appeals. The court held it lacked jurisdiction because one of the two consolidated administrative appeals remains pending. It did not reach the merits.",
+      significance: "The trial court had concluded that the township's zoning resolution does not permit tractor-trailer fueling in a B-3 district. The appeals court did not decide whether that reading is correct. It held that 44East will not be denied effective relief by an appeal after the trial court resolves the remaining administrative appeal.",
+      body: [
+        "44East appealed two decisions of the Auburn Township Board of Zoning Appeals to the common pleas court: a May 13, 2025 denial of its application for a zoning certificate, and a July 8, 2025 denial of its application for a conditional use certificate. On December 12, 2025, the trial court consolidated the two appeals.",
+        "On May 5, 2026, the trial court affirmed the board. It described the township's zoning resolution as permissive, meaning all non-permitted uses are prohibited, and concluded that in a B-3 district the resolution does not permit tractor-trailer fueling. On appeal, 44East argued that the trial court was wrong to read \"auto service station\" to exclude tractor-trailer fueling, and that it erred to the extent it affirmed the board in the second case without a briefing schedule or notice that the case would be decided on the briefs filed in the first.",
+        "The board and the township moved to dismiss, arguing that the May 5 decision is not a final, appealable order. 44East agreed, but said it had filed its appeals to preserve its rights in case the court decided otherwise.",
+        "In an opinion by Judge Eugene A. Lucci, the appeals court said the trial court had addressed a brief filed only in the first case and affirmed a single decision, so the conditional use appeal remains pending. It held that the May 5 decision is not a final order because it did not determine the action, and that it does not affect a substantial right because 44East can appeal after the remaining administrative appeal is resolved. The court granted the motion and dismissed the appeals for lack of jurisdiction on December 31, 2026."
+      ],
+      tags: ["zoning", "ohio", "appellate jurisdiction", "fueling station", "conditional use"],
+      parties: [
+        { name: "44East, L.L.C.", role: "Appellant" },
+        { name: "Auburn Township Board of Zoning Appeals", role: "Appellee" },
+        { name: "Auburn Township", role: "Appellee" }
+      ],
+      judge: "Eugene A. Lucci",
+      amountUsd: null,
+      timeline: [
+        { when: "May 13, 2025", label: "Board of Zoning Appeals denies 44East's application for a zoning certificate" },
+        { when: "July 8, 2025", label: "Board denies 44East's application for a conditional use certificate" },
+        { when: "December 12, 2025", label: "Trial court consolidates the two administrative appeals" },
+        { when: "May 5, 2026", label: "Trial court affirms the board" },
+        { when: "December 31, 2026", label: "Eleventh District dismisses the appeals for lack of jurisdiction", current: true }
+      ]
     }
   ],
 
