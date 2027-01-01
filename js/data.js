@@ -5514,7 +5514,7 @@ const RELAW_DATA = {
       brief: "Rockpoint was the sole bidder at a $260 million foreclosure auction of 100 Summer St., the Boston tower it bought for $806 million in 2019 with a $470 million Wells Fargo loan.",
       category: "lending-foreclosure",
       status: "filed",
-      date: "2026-09-23",
+      date: "2026-09-18",
       jurisdiction: "Suffolk County, Massachusetts (non-judicial foreclosure by power of sale)",
       state: "MA",
       amount: "$470M mortgage; $806M 2019 purchase price; $260M winning auction bid",
@@ -5523,13 +5523,13 @@ const RELAW_DATA = {
       summary: "Wells Fargo foreclosed in September 2026 on 100 Summer St., a 32-story, 1.1-million-square-foot downtown Boston office tower owned by Rockpoint, which bought it for $806 million in October 2019 with a $470 million Wells Fargo mortgage, the Boston Globe and Bisnow reported. The foreclosure auction, first set for Oct. 20, was rescheduled. Rockpoint was the sole bidder at the $260 million opening bid, Bisnow reported on Oct. 27.",
       significance: "The $260 million result, Rockpoint's single bid at the auctioneer's opening price, is about a third of the 2019 purchase price. It follows other Boston office auctions, including One Lincoln St., which sold at auction last year for $400 million.",
       body: [
-        "100 Summer St., a 32-story, 1.1-million-square-foot office tower at Summer and Devonshire streets near South Station, went to a foreclosure auction after its lender, Wells Fargo, foreclosed in September 2026, the Boston Globe and Bisnow reported. Owner Rockpoint, a Boston-based real estate private equity firm, bought the tower in October 2019 for $806 million with a $470 million Wells Fargo mortgage, according to Suffolk County deed records cited by the Globe. Banker & Tradesman first reported the auction, the Globe said.",
+        "100 Summer St., a 32-story, 1.1-million-square-foot office tower at Summer and Devonshire streets near South Station, went to a foreclosure auction after its lender, Wells Fargo, foreclosed in September 2026, the Boston Globe and Bisnow reported. Documents showing the bank had moved to foreclose were posted in deed records on Sept. 18, according to Bisnow. Owner Rockpoint, a Boston-based real estate private equity firm, bought the tower in October 2019 for $806 million with a $470 million Wells Fargo mortgage, according to Suffolk County deed records cited by the Globe. Banker & Tradesman first reported the auction, the Globe said.",
         "Auctioneer Sullivan & Sullivan required bidders to hold a $10 million deposit in escrow the day before the sale. The tower was 72% leased, with tenants including Bloomberg and Bullhorn and at least $339 million in rent coming in, according to the auction house, the Globe reported. Rockpoint did not immediately respond to the Globe's request for comment.",
         "The auction, first scheduled for Oct. 20, was rescheduled and held outside the building's entrance on the afternoon of Tuesday, Oct. 27, Bisnow reported. The auctioneer set the opening bid at $260 million, and Rockpoint was the sole bidder. Rockpoint did not respond to requests for comment at the auction."
       ],
       timeline: [
         { when: "October 2019", label: "Rockpoint buys 100 Summer St. for $806M with a $470M Wells Fargo mortgage" },
-        { when: "September 2026", label: "Wells Fargo forecloses; a foreclosure auction is set for Oct. 20" },
+        { when: "September 18, 2026", label: "Documents showing Wells Fargo has moved to foreclose are posted in deed records, per Bisnow" },
         { when: "October 27, 2026", label: "At the rescheduled auction, Rockpoint is the sole bidder and wins at $260M", current: true }
       ],
       judge: null,
@@ -7220,7 +7220,7 @@ const RELAW_DATA = {
       brief: "Deutsche Bank sued to foreclose on Pembroke Lakes Mall in Pembroke Pines, Florida, after the $260 million loan on the BGRE-owned mall went unpaid at maturity, and asked the court to appoint a receiver.",
       category: "lending-foreclosure",
       status: "filed",
-      date: "2026-10-08",
+      date: "2026-09-30",
       jurisdiction: "Circuit Court of the 17th Judicial Circuit, Broward County, Florida",
       state: "FL",
       amount: "$260M loan",
@@ -7232,7 +7232,7 @@ const RELAW_DATA = {
       summary: "Deutsche Bank filed a foreclosure suit in September 2026 against the ownership of Pembroke Lakes Mall, a 748,800-square-foot shopping center at 11701 Pines Boulevard in Pembroke Pines, Florida, The Real Deal reported, citing the South Florida Business Journal. The lender alleges the owner did not repay the $260 million loan, issued in 2013, by its March 2025 maturity date, and it has asked the court to appoint Carmen Spinoso of Spinoso Real Estate Group as receiver. The mall is owned by BGRE, formerly Brookfield Properties, which was not named in the suit.",
       significance: "The mall still earns more than its debt payments, but its appraised value is now well below the loan, and its 3.6% rate is far below what a new loan would cost. That combination makes a maturity default hard to fix by refinancing. Owners with older CMBS loans coming due should expect lenders to ask for a receiver at the start of a foreclosure.",
       body: [
-        "Deutsche Bank has sued to foreclose on Pembroke Lakes Mall, a 748,800-square-foot regional mall at 11701 Pines Boulevard in Pembroke Pines, Florida. The Real Deal reported the case on October 8, 2026, citing the South Florida Business Journal, and said the suit was filed the previous month. The mall is owned by BGRE, formerly Brookfield Properties, which was not named as a defendant.",
+        "Deutsche Bank has sued to foreclose on Pembroke Lakes Mall, a 748,800-square-foot regional mall at 11701 Pines Boulevard in Pembroke Pines, Florida. The Real Deal reported the case on October 8, 2026, citing the South Florida Business Journal, and said the suit was filed the previous month; Connect CRE reported that it was filed on Sept. 30. The mall is owned by BGRE, formerly Brookfield Properties, which was not named as a defendant.",
         "According to the lawsuit as reported, the owner did not repay the $260 million loan, issued in 2013, when it matured in March 2025. The loan then moved to special servicing, and the lender says the borrower owes the full principal plus fees and interest. Deutsche Bank has asked the court to appoint Carmen Spinoso of Spinoso Real Estate Group as receiver to run the property.",
         "The Business Journal reported that the mall was appraised at $427 million in 2013 and at $112 million as of April 2026. The Real Deal reported that the 1992-built center is 96% occupied, with Macy's and H&M as its largest tenants; the Dillard's and JCPenney stores on the site are owned separately.",
         "The mall produced $8.3 million in net operating income in the first half of 2026, against $3.9 million in required debt service, according to the report. The Real Deal noted that refinancing could still be difficult because the loan carries a 3.6% interest rate, well below current rates."
@@ -7246,7 +7246,7 @@ const RELAW_DATA = {
         { when: "2013", label: "$260 million loan issued; mall appraised at $427 million" },
         { when: "March 2025", label: "Loan reaches maturity without being repaid, according to the lawsuit as reported" },
         { when: "April 2026", label: "Mall appraised at $112 million, per the South Florida Business Journal" },
-        { when: "September 2026", label: "Deutsche Bank files foreclosure suit and asks for a receiver", current: true }
+        { when: "September 30, 2026", label: "Deutsche Bank files foreclosure suit, per Connect CRE", current: true }
       ]
     },
     {
@@ -18714,19 +18714,19 @@ const RELAW_DATA = {
       brief: "Opponents of a five-story Amazon distribution center proposed in the Town of Wawayanda, N.Y. secured a temporary restraining order against site preparation for the 3.25 million square foot project, Mid Hudson News reported.",
       category: "zoning-land-use",
       status: "pending",
-      date: "2026-12-23",
-      jurisdiction: "New York appellate court (so described in the report's headline; the court is not otherwise named)",
+      date: "2026-12-22",
+      jurisdiction: "New York Appellate Division, Second Department",
       state: "NY",
       amount: "Injunctive relief",
       source: "live",
       sourceUrl: "https://midhudsonnews.com/2026/12/23/appellate-court-issues-tro-against-large-wawayanda-amazon-project/",
       propertyType: "Industrial",
-      summary: "Mid Hudson News reported on December 23, 2026 that opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda secured a temporary restraining order against any site preparation for the 3.25 million square foot project, pending a court hearing and final decision. The report's headline says an appellate court issued the order; the report does not give the date of the order. This entry is dated to the report.",
+      summary: "Mid Hudson News reported on December 23, 2026 that opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda secured a temporary restraining order against any site preparation for the 3.25 million square foot project, pending a court hearing and final decision. The order was issued on Dec. 22 in the Appellate Division's Second Department, the Times Union reported.",
       significance: "According to Mid Hudson News, the order bars any site preparation pending a court hearing and final decision. The attorney for the group Protect Orange County called the project \"highly unlawful\" because the Wawayanda Town Planning Board approved it after the Zoning Board of Appeals turned it down.",
       body: [
-        "Opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda have secured a temporary restraining order against any site preparation for the 3.25 million square foot project pending a court hearing and final decision, Mid Hudson News reported on December 23, 2026. The headline of the report says an appellate court issued the order. The report does not name the court further or say when the order was issued.",
-        "According to the report, the attorney for the group Protect Orange County called the project \"highly unlawful\" because the Wawayanda Town Planning Board approved it after the Zoning Board of Appeals, which the report says has the final legal say concerning height variances, turned it down.",
-        "The report says the case was heard in court on Monday. It relays the opponents' attorney's account that the lawyer for Scannell-Amazon told the judge the opponents were premature in their request because his client was not intending to begin the process of development until March 2027. The report includes no other response from the project's side."
+        "Opponents of the five-story Amazon distribution center proposed in the Town of Wawayanda have secured a temporary restraining order against any site preparation for the 3.25 million square foot project pending a court hearing and final decision, Mid Hudson News reported on December 23, 2026. The Times Union reported that the order was issued on Dec. 22 in the Appellate Division's Second Department.",
+        "According to Mid Hudson News, the attorney for the group Protect Orange County called the project \"highly unlawful\" because the Wawayanda Town Planning Board approved it after the Zoning Board of Appeals, which the report says has the final legal say concerning height variances, turned it down.",
+        "The Mid Hudson News report says the case was heard in court on Monday. It relays the opponents' attorney's account that the lawyer for Scannell-Amazon told the judge the opponents were premature in their request because his client was not intending to begin the process of development until March 2027. The Times Union reported that an Amazon spokesperson said the company is aware of the order, \"but we generally don't comment on legal matters of this nature,\" and noted that construction has not yet begun. The order came in appeals of two lawsuits that a state Supreme Court justice dismissed in July, the Times Union reported; in a response to the appeal, the developer's attorneys asked the appellate judge to uphold the dismissals."
       ],
       tags: ["warehouse", "amazon", "temporary restraining order", "zoning", "hudson valley"],
       parties: [
@@ -18736,7 +18736,7 @@ const RELAW_DATA = {
       judge: null,
       amountUsd: null,
       timeline: [
-        { when: "December 23, 2026", label: "Mid Hudson News reports a temporary restraining order against site preparation; the date of the order is not reported", current: true }
+        { when: "December 22, 2026", label: "A justice of the Appellate Division's Second Department issues an order temporarily halting site work until a hearing is held, per the Times Union", current: true }
       ]
     },
     {
