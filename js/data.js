@@ -17425,8 +17425,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "April 2026", label: "Orange County commissioners enact a 12-month moratorium on large-scale data centers, as reported by the News & Observer" },
         { when: "Week of December 7, 2026 (filing day not reported)", label: "Terra Equity I LLC files suit in Orange County Superior Court, per the News & Observer's Dec. 17 story" },
-        { when: "December 15, 2026", label: "County receives a copy of the complaint, per the News & Observer", current: true },
-        { when: "December 17, 2026", label: "News & Observer reports the suit" }
+        { when: "December 15, 2026", label: "County receives a copy of the complaint, per the News & Observer", current: true }
       ]
     },
     {
