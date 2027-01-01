@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:08:11+00:00",
+ "updatedAt": "2027-01-01T19:02:58+00:00",
  "about": "Commercial real estate filings from free state and county court data whose terms allow automated use. Business and government parties only; built by scripts/pull_state_filings.py.",
  "filings": [
   {
@@ -39,6 +39,25 @@
    "sourceName": "Hillsborough County Clerk, daily civil filings, 2026-12-29",
    "sourceUrl": "https://publicrec.hillsclerk.com/Civil/dailyfilings/CivilFiling_20261229.csv",
    "slug": "rameys-business-park-llc-v-doctor-detail-window-tinting-llc-fl-hillsborough-26-cc-064787"
+  },
+  {
+   "source": "fulton_ga",
+   "state": "GA",
+   "county": "Fulton",
+   "court": "Superior Court of Fulton County, Georgia",
+   "caseNumber": "26CV017633",
+   "caseType": "Confirmation of foreclosure sale",
+   "dateFiled": "2026-12-29",
+   "caseName": "CAF 2022-P2 REO (Cushman Cir SW), LLC v. GA CAP CUSHMAN CV22 LLC",
+   "plaintiffs": [
+    "CAF 2022-P2 REO (Cushman Cir SW), LLC"
+   ],
+   "defendants": [
+    "GA CAP CUSHMAN CV22 LLC"
+   ],
+   "sourceName": "Fulton County open data, Superior Court pending cases (CC BY 4.0)",
+   "sourceUrl": "https://sharefulton.fultoncountyga.gov/resource/u8gi-zru8.json?casenbr=26CV017633",
+   "slug": "caf-2022-p2-reo-cushman-cir-sw-llc-v-ga-cap-cushman-cv22-llc-ga-fulton-26cv017633"
   },
   {
    "source": "harris_jp_tx",
