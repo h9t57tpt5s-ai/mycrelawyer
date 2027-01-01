@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T18:51:55Z",
+  "generated": "2027-01-01T18:54:37Z",
   "about": "Commercial real estate credit indicators from the Federal Reserve (via FRED) and FDIC Call Report data. Values are the sources' own figures; FDIC aggregates and bank ratios are sums and ratios of FDIC-reported fields. Built by scripts/pull_market_pulse.py.",
   "indicators": [
     {
@@ -130,26 +130,26 @@
       "id": "fred-creacbw027sbog",
       "seriesId": "CREACBW027SBOG",
       "label": "Commercial real estate loans held by U.S. commercial banks",
-      "value": 3176.6977,
+      "value": 3182.3138,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-23",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-09",
-          "value": 3175.9115,
-          "change": 0.7862,
+          "date": "2026-12-16",
+          "value": 3176.7078,
+          "change": 5.606,
           "changeUnit": "billions of USD",
-          "changePct": 0.02
+          "changePct": 0.18
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-17",
-          "value": 3059.6856,
-          "change": 117.0121,
+          "date": "2025-12-24",
+          "value": 3061.3748,
+          "change": 120.939,
           "changeUnit": "billions of USD",
-          "changePct": 3.82
+          "changePct": 3.95
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -159,26 +159,26 @@
       "id": "fred-cldacbw027sbog",
       "seriesId": "CLDACBW027SBOG",
       "label": "Construction and land development loans held by U.S. commercial banks",
-      "value": 466.9752,
+      "value": 467.3417,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-23",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-09",
-          "value": 466.278,
-          "change": 0.6972,
+          "date": "2026-12-16",
+          "value": 466.9174,
+          "change": 0.4243,
           "changeUnit": "billions of USD",
-          "changePct": 0.15
+          "changePct": 0.09
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-17",
-          "value": 453.6523,
-          "change": 13.3229,
+          "date": "2025-12-24",
+          "value": 453.3552,
+          "change": 13.9865,
           "changeUnit": "billions of USD",
-          "changePct": 2.94
+          "changePct": 3.09
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -188,26 +188,26 @@
       "id": "fred-smpacbw027sbog",
       "seriesId": "SMPACBW027SBOG",
       "label": "Loans secured by multifamily properties held by U.S. commercial banks",
-      "value": 649.0788,
+      "value": 649.8007,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-23",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-09",
-          "value": 648.1877,
-          "change": 0.8911,
+          "date": "2026-12-16",
+          "value": 649.1138,
+          "change": 0.6869,
           "changeUnit": "billions of USD",
-          "changePct": 0.14
+          "changePct": 0.11
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-17",
-          "value": 625.1374,
-          "change": 23.9414,
+          "date": "2025-12-24",
+          "value": 626.636,
+          "change": 23.1647,
           "changeUnit": "billions of USD",
-          "changePct": 3.83
+          "changePct": 3.7
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -217,26 +217,26 @@
       "id": "fred-snfacbw027sbog",
       "seriesId": "SNFACBW027SBOG",
       "label": "Loans secured by nonfarm nonresidential properties held by U.S. commercial banks",
-      "value": 1934.6235,
+      "value": 1939.2337,
       "unit": "billions of USD",
       "frequency": "weekly",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-23",
       "comparisons": [
         {
           "label": "previous week",
-          "date": "2026-12-09",
-          "value": 1935.4255,
-          "change": -0.802,
+          "date": "2026-12-16",
+          "value": 1934.5297,
+          "change": 4.704,
           "changeUnit": "billions of USD",
-          "changePct": -0.04
+          "changePct": 0.24
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-17",
-          "value": 1860.6792,
-          "change": 73.9443,
+          "date": "2025-12-24",
+          "value": 1861.2319,
+          "change": 78.0018,
           "changeUnit": "billions of USD",
-          "changePct": 3.97
+          "changePct": 4.19
         }
       ],
       "source": "Federal Reserve Board, H.8 Assets and Liabilities of Commercial Banks in the United States (seasonally adjusted), via FRED (Federal Reserve Bank of St. Louis)",
@@ -339,30 +339,30 @@
       "id": "fred-dgs10",
       "seriesId": "DGS10",
       "label": "10-year U.S. Treasury yield (constant maturity)",
-      "value": 5.07,
+      "value": 5.06,
       "unit": "percent",
       "frequency": "daily",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "comparisons": [
         {
           "label": "previous observation",
-          "date": "2026-12-28",
-          "value": 5.04,
-          "change": 0.03,
+          "date": "2026-12-29",
+          "value": 5.07,
+          "change": -0.01,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 week earlier",
-          "date": "2026-12-22",
-          "value": 5.02,
-          "change": 0.05,
+          "date": "2026-12-23",
+          "value": 5.03,
+          "change": 0.03,
           "changeUnit": "percentage points"
         },
         {
           "label": "1 year earlier",
-          "date": "2025-12-29",
-          "value": 4.12,
-          "change": 0.95,
+          "date": "2025-12-30",
+          "value": 4.14,
+          "change": 0.92,
           "changeUnit": "percentage points"
         }
       ],
