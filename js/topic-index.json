@@ -537,12 +537,6 @@
    "name": "Office Foreclosure & Receivership Tracker"
   }
  ],
- "live-187": [
-  {
-   "slug": "office-foreclosure-tracker",
-   "name": "Office Foreclosure & Receivership Tracker"
-  }
- ],
  "live-202": [
   {
    "slug": "office-foreclosure-tracker",
@@ -601,6 +595,12 @@
   {
    "slug": "cmbs-litigation-tracker",
    "name": "CMBS Foreclosure & Special Servicing Tracker"
+  }
+ ],
+ "live-187": [
+  {
+   "slug": "office-foreclosure-tracker",
+   "name": "Office Foreclosure & Receivership Tracker"
   }
  ],
  "live-031": [
