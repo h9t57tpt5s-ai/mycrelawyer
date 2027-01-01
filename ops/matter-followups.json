@@ -3,10 +3,11 @@
  "followups": [
   {
    "id": "live-524",
-   "noted": "2026-12-31",
+   "noted": "2027-01-01",
    "notes": [
     "New Mexico Supreme Court reportedly stayed the bond transaction Dec. 29, Albuquerque Journal, not opened",
-    "Lea County, N.M.: the New Mexico Supreme Court reportedly halted the bond deal temporarily on Dec. 29, 2026. Albuquerque Journal, https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040 . Not opened."
+    "Lea County, N.M.: the New Mexico Supreme Court reportedly halted the bond deal temporarily on Dec. 29, 2026. Albuquerque Journal, https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040 . Not opened.",
+    "Jan. 1 run: the Dec. 29 New Mexico Supreme Court stay was confirmed on the Albuquerque Journal page (abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040) and the Jan. 5, 2027 response date on the KWES report carried by Yahoo, but the update failed its check twice for leaving out the other side. The next update must also give, from the Dec. 29 Journal article: the Dec. 24 filing by Mosaic Ventures, Design LLC and Google opposing an injunction, the Lea County commissioners' denial that the process was secretive, and Google's statement that it respects the court and will respond. Say only that responses are due Jan. 5 (sources differ on whether to the stay or the petition)."
    ],
    "tries": 0,
    "lastTried": null,
@@ -51,10 +52,11 @@
   },
   {
    "id": "live-115",
-   "noted": "2026-12-31",
+   "noted": "2027-01-01",
    "notes": [
     "Indiana Supreme Court reportedly ordered Simon dismissed Dec. 21, Simon v. Stewart; seen in search results only, WTHR not opened; worth a timeline update next run",
-    "Indiana Supreme Court ruling for Simon Dec. 21, IBJ, not opened"
+    "Indiana Supreme Court ruling for Simon Dec. 21, IBJ, not opened",
+    "Search results show the Indiana Supreme Court decided Simon Property Group v. Stewart on Dec. 21, 2026. Opinion not opened: https://storage.courtlistener.com/pdf/2026/12/21/simon_property_group_inc._aka_simon_property_group_l.p._v._kaya_p.r..pdf"
    ],
    "tries": 0,
    "lastTried": null,
@@ -319,9 +321,10 @@
   },
   {
    "id": "live-426",
-   "noted": "2026-12-31",
+   "noted": "2027-01-01",
    "notes": [
-    "preliminary injunction reported denied about Nov. 24, snippet only"
+    "preliminary injunction reported denied about Nov. 24, snippet only",
+    "Law360 item says a Michigan Zoning Act violation delayed the data center public hearing again; date not established, not opened. https://www.law360.com/michigan/articles/2559686"
    ],
    "tries": 0,
    "lastTried": null,
@@ -527,6 +530,39 @@
    "noted": "2026-12-31",
    "notes": [
     "CRE News headline dated Dec. 31, 2026: a Pacific Retail venture bought the Connecticut mall and assumed a 152.3 million dollar CMBS loan. https://crenews.com/2026/12/31/pacific-retail-venture-buys-conn-mall-assumes-152-3mln-cmbs-loan/ . Not opened (fetch timed out)."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-366",
+   "noted": "2027-01-01",
+   "notes": [
+    "Rochester Tech Park: RBJ (Dec. 30) reportedly says Wells Fargo asked the court on Dec. 28 for summary judgment and a foreclosure sale, with nearly 97 million dollars owed, and that the owner is not contesting default or sale. https://rbj.net/2026/12/30/wells-fargo-seeks-foreclosure-sale-of-rochester-tech-park/ . Not opened (403); search summaries only."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-208",
+   "noted": "2027-01-01",
+   "notes": [
+    "A February 2026 DailyDAC notice of a UCC sale names 345 7th Avenue Realty Mezz LLC as pledgor of the interests in 345 7th Avenue Realty Owner LLC, with BSPODF TRS HOLDCO, LLC as secured party and an auction set for March 13, 2026 (https://www.dailydac.com/public-notice-of-ucc-article-9-sale-345-7th-avenue-realty-owner-llc/, read through WebFetch). Left out of the Jan. 1 update because no source ties it to Davis's loan. Also: The Real Deal's Aug. 18, 2026 article says the 73 million dollar loan is backed by 345 Seventh Avenue along with three other buildings, and calls the debt Davis acquired the mortgage, while the Sept. 29 article calls it the mezzanine loan; the matter's body may need that made clear."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-036",
+   "noted": "2027-01-01",
+   "notes": [
+    "Fact-checker on Jan. 1 noted the matter shows status ruling with date 2024-08-12, which by its own text is the day the borrower filed its answer, not a ruling. Review the status and date fields."
    ],
    "tries": 0,
    "lastTried": null,
