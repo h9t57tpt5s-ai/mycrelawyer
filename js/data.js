@@ -19892,6 +19892,45 @@ const RELAW_DATA = {
         { when: "December 21, 2026", label: "Mediation ends without a settlement" },
         { when: "December 30, 2026", label: "Judge denies Benge's injunction request and grants the entities' cross-motion", current: true }
       ]
+    },
+    {
+      id: "live-579",
+      seoTitle: "Springs Resort, Pagosa Springs: Investors Sue Olympus, Dronet",
+      seoDescription: "Investors in The Springs Resort in Pagosa Springs allege fraud and fiduciary breach over an expansion and merger; Dronet and Olympus deny the claims.",
+      property: {"name": "The Springs Resort & Spa", "address": null, "city": "Pagosa Springs", "state": "CO"},
+      addedDate: "2027-01-01",
+      title: "Investors Sue Olympus Real Estate Group and David Dronet Over The Springs Resort Expansion in Pagosa Springs; Case Moved to Texas Business Court",
+      brief: "Legacy investors allege that David Dronet and Olympus Real Estate Group misrepresented The Springs Resort expansion and merger and added $13.5 million in undisclosed debt. The defendants deny it and have moved the case to Texas Business Court.",
+      category: "business-disputes",
+      status: "filed",
+      date: "2026-10-26",
+      jurisdiction: "Business Court of Texas, Third Division (filed in the 22nd Judicial District Court of Comal County)",
+      state: "TX",
+      amount: "$13.5 million in alleged undisclosed debt",
+      source: "live",
+      sourceUrl: "https://www.pagosasun.com/stories/texas-lawsuit-alleges-fraud-in-springs-resort-expansion,164535",
+      propertyType: "Hospitality",
+      summary: "Pagosa RGV Ltd, 2018 Springs Resort Investment LLC and an individual investor sued Olympus Real Estate Group and its founder, David Dronet, in Comal County, Texas, on Oct. 26, individually and derivatively for SPRI Ltd. They allege fraud, fraud by nondisclosure, breach of fiduciary duty and money had and received. The defendants deny the allegations and moved the case to Texas Business Court on Dec. 15.",
+      significance: "The suit tests what a resort sponsor told limited partners about an expansion and a merger, according to the plaintiffs' allegations. The defendants argue among other things that the investors lack standing, made no written demand on SPRI and sued too late. No ruling is reported.",
+      body: [
+        "Investors in The Springs Resort in Pagosa Springs, Colorado, have sued co-manager and co-owner David Dronet and Olympus Real Estate Group LLC, which Dronet founded, The Pagosa Springs Sun reported. The suit was filed Oct. 26 in Comal County District Court, Texas, by Pagosa RGV Ltd, 2018 Springs Resort Investment LLC and an individual investor, individually and derivatively on behalf of SPRI Ltd. It concerns Dronet's conduct during and after an expansion that began in 2022.",
+        "The plaintiffs allege Dronet misrepresented the finances of the expansion and the merger process, left the project more than $7 million over budget by their estimate and saddled the combined resort with $13.5 million more debt than disclosed to limited partners. They allege SPRI's equity book value fell from about $8.4 million before the merger to about negative $1.4 million after it.",
+        "In a Dec. 8 response, Dronet and Olympus denied all allegations and raised defenses including lack of standing, failure to make written demands on SPRI, failure to name SPRI as a defendant, third-party causation, limitations, waiver and estoppel. On Dec. 15 they removed the case to the Business Court of Texas, Third Division, saying more than $5 million is in controversy."
+      ],
+      tags: ["resort", "limited partners", "sponsor dispute", "texas business court", "fiduciary duty"],
+      parties: [
+        { name: "Pagosa RGV Ltd", role: "Plaintiff" },
+        { name: "2018 Springs Resort Investment LLC", role: "Plaintiff" },
+        { name: "SPRI Ltd", role: "Entity on whose behalf derivative claims are brought" },
+        { name: "Olympus Real Estate Group LLC", role: "Defendant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "October 26, 2026", label: "Suit filed in Comal County District Court" },
+        { when: "December 8, 2026", label: "Defendants deny the allegations" },
+        { when: "December 15, 2026", label: "Defendants remove the case to the Business Court of Texas, Third Division", current: true }
+      ]
     }
   ],
 

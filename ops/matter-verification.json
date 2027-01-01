@@ -2830,6 +2830,24 @@
      "https://www.theindianalawyer.com/articles/developer-claims-investment-partner-removed-him-as-property-manager-in-retaliation-for-earlier-lawsuit"
     ]
    }
+  },
+  "live-579": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://www.pagosasun.com/stories/texas-lawsuit-alleges-fraud-in-springs-resort-expansion,164535",
+   "urls": [
+    "https://finance.yahoo.com/real-estate/articles/comal-county-investor-accused-fraud-120000102.html",
+    "https://www.pagosasun.com/stories/texas-lawsuit-alleges-fraud-in-springs-resort-expansion,164535"
+   ],
+   "quotes": 11,
+   "confirmedByChecker": 0,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.pagosasun.com/stories/texas-lawsuit-alleges-fraud-in-springs-resort-expansion,164535",
+     "https://finance.yahoo.com/real-estate/articles/comal-county-investor-accused-fraud-120000102.html"
+    ]
+   }
   }
  }
 }
