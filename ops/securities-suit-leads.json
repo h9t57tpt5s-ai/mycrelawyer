@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-31T20:30:57+00:00",
+ "updatedAt": "2027-01-01T08:10:03+00:00",
  "about": "Press-release headlines announcing securities suits or investigations of public real estate companies (GlobeNewswire and PR Newswire feeds). Headlines and links only. Leads for the digest routine's STEP 1D; not published as is.",
  "leads": [
+  {
+   "key": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302977160.html",
+   "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
+   "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302977160.html",
+   "published": "Fri, 1 Jan 2027 03:32:00 +0000",
+   "ticker": "ABR",
+   "company": "ARBOR REALTY TRUST INC",
+   "cik": 1253986,
+   "firm": null,
+   "source": "www.prnewswire.com",
+   "firstSeen": "2027-01-01"
+  },
   {
    "key": "https://www.prnewswire.com/news-releases/what-does-arbor-realty-trust-incs-29-14-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975962.html",
    "title": "What Does Arbor Realty Trust, Inc.'s 29.14% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
