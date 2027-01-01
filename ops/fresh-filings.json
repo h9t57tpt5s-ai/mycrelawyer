@@ -1,7 +1,29 @@
 {
- "updatedAt": "2026-12-31T19:01:18+00:00",
+ "updatedAt": "2027-01-01T03:07:22+00:00",
  "about": "Commercial real estate Chapter 11 petitions filed in the last four days, from federal court records via CourtListener. Same name test as Chapter 11 Watch (is_cre_debtor in scripts/ingest_court_filings.py). Business debtors only.",
  "filings": [
+  {
+   "caseName": "Spine Medical Center of Jackson, LLC",
+   "court": "United States Bankruptcy Court, S.D. Mississippi",
+   "courtId": "mssb",
+   "docketNumber": "26-03554",
+   "dateFiled": "2026-12-31",
+   "docketUrl": "https://www.courtlistener.com/docket/75595462/spine-medical-center-of-jackson-llc/",
+   "docketId": 75595462,
+   "slug": "spine-medical-center-of-jackson-llc-mssb-26-03554",
+   "type": "Chapter 11 petition"
+  },
+  {
+   "caseName": "Premier Hotels 9 LLC",
+   "court": "United States Bankruptcy Court, S.D. New York",
+   "courtId": "nysb",
+   "docketNumber": "26-13033",
+   "dateFiled": "2026-12-31",
+   "docketUrl": "https://www.courtlistener.com/docket/75594612/premier-hotels-9-llc/",
+   "docketId": 75594612,
+   "slug": "premier-hotels-9-llc-nysb-26-13033",
+   "type": "Chapter 11 petition"
+  },
   {
    "caseName": "6119 Lyons LLC",
    "court": "United States Bankruptcy Court, S.D. Florida.",
@@ -77,17 +99,6 @@
    "docketUrl": "https://www.courtlistener.com/docket/75578259/2201-op-i-llc/",
    "docketId": 75578259,
    "slug": "2201-op-i-llc-nyeb-8-26-74947",
-   "type": "Chapter 11 petition"
-  },
-  {
-   "caseName": "20 Billingsgate LLC",
-   "court": "United States Bankruptcy Court, D. Massachusetts",
-   "courtId": "mab",
-   "docketNumber": "26-30837",
-   "dateFiled": "2026-12-27",
-   "docketUrl": "https://www.courtlistener.com/docket/75572801/20-billingsgate-llc/",
-   "docketId": 75572801,
-   "slug": "20-billingsgate-llc-mab-26-30837",
    "type": "Chapter 11 petition"
   }
  ]

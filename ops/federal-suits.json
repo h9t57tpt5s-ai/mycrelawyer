@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-31T19:01:18+00:00",
+ "updatedAt": "2027-01-01T03:07:22+00:00",
  "about": "New federal civil cases between businesses or governments that name a commercial real estate business, or are real property foreclosure or lease cases between businesses, from federal court records via CourtListener; is_cre_suit in scripts/ingest_court_filings.py decides which. Builds lawsuit-watch.html and federal-cases/<slug>.html (scripts/build_record_pages.ts).",
  "filings": [
+  {
+   "caseName": "Premier Hotels LLC v. 58 West 47th Street LLC",
+   "court": "District Court, S.D. New York",
+   "courtId": "nysd",
+   "docketNumber": "1:26-cv-11525",
+   "dateFiled": "2026-12-31",
+   "docketUrl": "https://www.courtlistener.com/docket/75595295/premier-hotels-llc-v-58-west-47th-street-llc/",
+   "docketId": 75595295,
+   "suitNature": "190 Contract: Other",
+   "cause": "28:1452 R&R re motions to remand (non-core)",
+   "slug": "premier-hotels-llc-v-58-west-47th-street-llc-nysd-1-26-cv-11525",
+   "type": "Federal civil case"
+  },
   {
    "caseName": "Mesquite Shopping Center, LLC v. Penn-America Insurance Company",
    "court": "District Court, N.D. Texas",
@@ -13,6 +26,19 @@
    "suitNature": "",
    "cause": "",
    "slug": "mesquite-shopping-center-llc-v-penn-america-insurance-company-txnd-3-26-cv-04583",
+   "type": "Federal civil case"
+  },
+  {
+   "caseName": "Abachi Properties LLC v. American Family Insurance Company",
+   "court": "District Court, D. Nevada",
+   "courtId": "nvd",
+   "docketNumber": "2:26-cv-04496",
+   "dateFiled": "2026-12-31",
+   "docketUrl": "https://www.courtlistener.com/docket/75594928/abachi-properties-llc-v-american-family-insurance-company/",
+   "docketId": 75594928,
+   "suitNature": "",
+   "cause": "",
+   "slug": "abachi-properties-llc-v-american-family-insurance-company-nvd-2-26-cv-04496",
    "type": "Federal civil case"
   },
   {
