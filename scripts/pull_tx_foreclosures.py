@@ -1087,6 +1087,18 @@ def notice_row(county: str, sale: str, parcel: dict, how: str, f: dict, **extra)
     }
 
 
+# Sources that are switched off, with the reason. The page keeps the notices
+# already read and says the county is not current; the health check lists a
+# paused source as a note instead of a daily problem.
+PAUSED = {
+    # 2026-12-27: Fort Bend CAD's parcel service began answering "Token
+    # Required" (the district closed public access; do not work around it).
+    # The district's Open Data Hub offers a public download of the same
+    # records, under terms that include a hold-harmless clause, so using it
+    # is Jeff's decision. Remove this entry when a source is approved.
+    "fortbend": "Fort Bend CAD closed its public parcel service on 2026-12-27; waiting on a decision about the district's open-data download",
+}
+
 # ---------------------------------------------------------------- Fort Bend
 
 FBCAD = "https://gisweb.fbcad.org/arcgis/rest/services/Hosted/FBCADPublicData/FeatureServer/0/query"
@@ -1471,6 +1483,12 @@ def main() -> None:
     for name, fn in sources.items():
         if args.only and name != args.only:
             continue
+        if name in PAUSED and args.only != name:
+            # A source that is known to be closed is skipped and reported as
+            # paused, not as a new failure every day. `--only <name>` still
+            # tries it, to test whether it has come back.
+            print(f"{name}: paused ({PAUSED[name]})", flush=True)
+            continue
         try:
             rows.extend(fn())
         except Exception as e:  # one county's outage never stops the others
@@ -1492,7 +1510,8 @@ def main() -> None:
         return
     if args.only:  # a one-county run says nothing about the other counties' last result
         failed = {**{k: v for k, v in prev.get("failed", {}).items() if k != args.only}, **failed}
-    OUT.write_text(json.dumps({"generated": today.isoformat(), "failed": failed, "properties": props, "processed": sorted(processed)[-8000:]}, indent=1) + "\n")
+    failed = {k: v for k, v in failed.items() if k not in PAUSED or args.only == k}
+    OUT.write_text(json.dumps({"generated": today.isoformat(), "failed": failed, "paused": PAUSED, "properties": props, "processed": sorted(processed)[-8000:]}, indent=1) + "\n")
     print(f"wrote {OUT.name}: {len(props)} properties", flush=True)
     if failed:
         sys.exit(f"failed: {', '.join(failed)}")

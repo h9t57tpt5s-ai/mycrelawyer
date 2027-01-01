@@ -1,7 +1,8 @@
 {
  "generated": "2026-12-31",
- "failed": {
-  "fortbend": "Fort Bend CAD parcel service refused the query: Token Required"
+ "failed": {},
+ "paused": {
+  "fortbend": "Fort Bend CAD closed its public parcel service on 2026-12-27; waiting on a decision about the district's open-data download"
  },
  "properties": [
   {

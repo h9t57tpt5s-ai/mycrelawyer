@@ -265,7 +265,12 @@ def check_feed_freshness(problems, notes):
         # A feed made of several sources records the ones that failed in its
         # last run (the Texas pull keeps going when one county fails, and its
         # workflow step is continue-on-error, so nothing else would show it).
+        paused = data.get("paused")
+        if isinstance(paused, dict) and paused:
+            notes.append(f"{label}: paused source(s): " + "; ".join(f"{k} ({str(v)[:140]})" for k, v in sorted(paused.items())))
         failed = data.get("failed")
+        if isinstance(failed, dict) and paused:
+            failed = {k: v for k, v in failed.items() if k not in paused}
         if isinstance(failed, dict) and failed:
             problems.append(f"{label}: {len(failed)} source(s) failed in the last run: "
                             + "; ".join(f"{k} ({str(v)[:120]})" for k, v in sorted(failed.items())))
