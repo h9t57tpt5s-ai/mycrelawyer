@@ -5,7 +5,8 @@
    "id": "live-524",
    "noted": "2026-12-31",
    "notes": [
-    "New Mexico Supreme Court reportedly stayed the bond transaction Dec. 29, Albuquerque Journal, not opened"
+    "New Mexico Supreme Court reportedly stayed the bond transaction Dec. 29, Albuquerque Journal, not opened",
+    "Lea County, N.M.: the New Mexico Supreme Court reportedly halted the bond deal temporarily on Dec. 29, 2026. Albuquerque Journal, https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040 . Not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -40,7 +41,8 @@
    "notes": [
     "motion to dismiss reported Dec. 28, WRDW",
     "county's answer and dismissal request, WRDW",
-    "county's response, WRDW Dec. 28"
+    "county's response, WRDW Dec. 28",
+    "McCormick County, S.C.: the county asked the court to dismiss the data center suit, reported Dec. 28, 2026. WRDW, https://www.wrdw.com/2026/12/28/mccormick-county-leaders-fire-back-court-over-data-center-suit/ . Search result only; not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -75,7 +77,8 @@
    "noted": "2026-12-31",
    "notes": [
     "judge declined to block the referendum",
-    "judge declined to stop the vote, Times-Herald"
+    "judge declined to stop the vote, Times-Herald",
+    "Coweta County Project Sail: judges reportedly declined to halt the Jan. 12 referendum; date of the ruling not confirmed. Atlanta Journal-Constitution, https://www.ajc.com/business/2026/12/coweta-data-center-referendum-moves-forward/ . Search result only; not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -86,7 +89,8 @@
    "id": "live-538",
    "noted": "2026-12-31",
    "notes": [
-    "upset bids close Dec. 29"
+    "upset bids close Dec. 29",
+    "Greenville Mall: the upset-bid period ended Dec. 29, 2026 and U.S. Bank remains the high bidder with its bid of more than 32 million dollars from the Dec. 16 auction. WCTI, Dec. 30, https://wcti12.com/newsletter-daily/greenville-mall-sale-heads-to-us-bank-after-bidding-closes . Opened by the lending beat with WebFetch; not opened by the editor."
    ],
    "tries": 0,
    "lastTried": null,
@@ -293,7 +297,8 @@
    "notes": [
     "sale and confirmation orders due Dec. 18, per Bondoro",
     "about $30 million sale approved, order dated Dec. 17 per Bondoro",
-    "sale closed, The Real Deal Dec. 24"
+    "sale closed, The Real Deal Dec. 24",
+    "The Real Deal, Dec. 24, 2026, reports the judge cleared the roughly 30 million dollar sale (final order Dec. 17), with closing said to be due by Jan. 15; check whether the matter says the sale has closed. https://therealdeal.com/miami/2026/12/24/miami-beach-condo-hotel-sells-for-30-million-in-bankruptcy/ . Not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -500,6 +505,28 @@
    "notes": [
     "injunction denied Nov. 9",
     "moratorium extension vote"
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-051",
+   "noted": "2026-12-31",
+   "notes": [
+    "Centre Square, Philadelphia: PMC Property Group reportedly closed the 70 million dollar court-approved purchase on Dec. 28, 2026. Philadelphia Inquirer, https://www.inquirer.com/real-estate/centre-square-pmc-property-group-office-residential-conversion-20261228.html , and Philadelphia Business Journal. Search results only; not opened."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-565",
+   "noted": "2026-12-31",
+   "notes": [
+    "CRE News headline dated Dec. 31, 2026: a Pacific Retail venture bought the Connecticut mall and assumed a 152.3 million dollar CMBS loan. https://crenews.com/2026/12/31/pacific-retail-venture-buys-conn-mall-assumes-152-3mln-cmbs-loan/ . Not opened (fetch timed out)."
    ],
    "tries": 0,
    "lastTried": null,
