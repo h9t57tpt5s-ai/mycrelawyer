@@ -2794,6 +2794,24 @@
      "https://legacy.utcourts.gov/opinions/supopin/Jenco%20v.%20Valderra%20Land%20Holdings20261231.pdf"
     ]
    }
+  },
+  "live-577": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://www.illinoiscourts.gov/resources/8063cd56-1268-453e-be4c-012b40b6a586/file",
+   "urls": [
+    "https://www.illinoiscourts.gov/resources/8063cd56-1268-453e-be4c-012b40b6a586/file"
+   ],
+   "quotes": 18,
+   "confirmedByChecker": 17,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.illinoiscourts.gov/resources/8063cd56-1268-453e-be4c-012b40b6a586/file",
+     "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/8063cd56-1268-453e-be4c-012b40b6a586/Imperial%20Reality%20Co%20v.%20Piliciauskiene%202026%20IL%20App%20(1st)%20250625-U.pdf",
+     "https://www.illinoiscourts.gov/top-level-opinions?type=appellate"
+    ]
+   }
   }
  }
 }

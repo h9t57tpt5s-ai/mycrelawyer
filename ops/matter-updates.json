@@ -280,6 +280,67 @@
    "outcomeNotFound": 0,
    "urls": [],
    "secondCheck": null
+  },
+  {
+   "id": "live-008",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 1,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-036",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "brief",
+    "seoDescription",
+    "summary",
+    "significance",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://local12.com/news/local/downtown-cincinnati-office-towers-fetch-32-million-dollars-auction-elm-plum"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-208",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.courtlistener.com/?q=%22345+7th+Avenue+Realty+Mezz%22&type=r",
+    "https://www.courtlistener.com/docket/75577743/345-7th-avenue-realty-mezz-llc/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-552",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "title",
+    "seoTitle",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.wweek.com/news/2026/12/23/murmurs-deflection-center-could-get-shelter-tie-in/",
+    "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

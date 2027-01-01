@@ -350,7 +350,7 @@ const RELAW_DATA = {
       ],
       timeline: [
         { when: "By July 2026", label: "CommunityAmerica Federal Credit Union files two foreclosure suits in Hennepin County District Court" },
-        { when: "September 2026", label: "Both buildings scheduled for a foreclosure auction", current: true }
+        { when: "September 2026", label: "Both buildings were scheduled for a foreclosure auction; the outcome has not been found.", current: true, outcomeChecked: "2027-01-01" }
       ],
       tags: ["foreclosure", "office", "credit union", "minnesota", "st-louis-park"]
     },
@@ -950,11 +950,11 @@ const RELAW_DATA = {
     {
       id: "live-036",
       seoTitle: "312 Elm Street Cincinnati: Wilmington Trust Office Foreclosure",
-      seoDescription: "Wilmington Trust sued Rubenstein Partners in 2024 to foreclose on Cincinnati's 312 Elm St. tower, seeking $39.6M; it was set for a 2026 sheriff's sale.",
+      seoDescription: "Wilmington Trust sued Rubenstein Partners in 2024 to foreclose on Cincinnati's 312 Elm St. tower, seeking $39.6M; it reverted to its lender at auction.",
       property: {"address": "312 Elm Street", "city": "Cincinnati", "state": "OH"},
       addedDate: "2026-08-22",
       title: "Wilmington Trust v. Rubenstein Partners (312 Elm Street Office Tower Foreclosure, Cincinnati)",
-      brief: "Rubenstein Partners admitted defaulting on the $46.1M note on 312 Elm St., a Cincinnati office tower, in Wilmington Trust's 2024 foreclosure; the tower was later set for a June 2026 sheriff's sale.",
+      brief: "Rubenstein Partners admitted defaulting on the $46.1M note on 312 Elm St., a Cincinnati office tower, in Wilmington Trust's 2024 foreclosure; the tower later sold at auction and reverted to its lender.",
       category: "lending-foreclosure",
       status: "ruling",
       date: "2024-08-12",
@@ -970,13 +970,13 @@ const RELAW_DATA = {
       amount: "$39.6M sought on 312 Elm St.'s $46.1M note; companion suit sought $16.2M on 312 Plum St.'s $18.4M loan",
       source: "live",
       sourceUrl: "https://www.colliers.com/en/news/cincinnati/receiver-appointed-for-prominent-downtown-office-building-facing-foreclosure",
-      summary: "Wilmington Trust sued Philadelphia-based Rubenstein Partners on June 7, 2024 to foreclose on the 312 Elm St. office tower in downtown Cincinnati, claiming $39.6 million in principal, interest, late charges and fees on a $46.1 million note from 2015, the Cincinnati Business Courier reported. Rubenstein's August 12, 2024 answer admitted every allegation, including the default, after Hamilton County Common Pleas Judge Lisa Allen appointed a Colliers executive as receiver on July 30, 2024. In May 2026 the Business Courier reported that the foreclosure cases over 312 Elm and Rubenstein's nearby 312 Plum St. tower were resolved and both buildings were listed for a sheriff's auction starting June 17, 2026.",
-      significance: "The Elm Street case moved from filing to a court-appointed receiver and an admitted default in about two months, and the same lender later sued the same owner over a second tower bought the same day in 2015. The Business Courier said the sheriff's sales would likely see both buildings revert to their lenders.",
+      summary: "Wilmington Trust sued Philadelphia-based Rubenstein Partners on June 7, 2024 to foreclose on the 312 Elm St. office tower in downtown Cincinnati, claiming $39.6 million in principal, interest, late charges and fees on a $46.1 million note from 2015, the Cincinnati Business Courier reported. Rubenstein's August 12, 2024 answer admitted every allegation, including the default, after Hamilton County Common Pleas Judge Lisa Allen appointed a Colliers executive as receiver on July 30, 2024. In May 2026 the Business Courier reported that the foreclosure cases over 312 Elm and Rubenstein's nearby 312 Plum St. tower were resolved and both buildings were listed for a sheriff's auction starting June 17, 2026. In December 2026 it reported that both towers had sold at their statutory minimum prices and reverted to their lenders.",
+      significance: "The Elm Street case moved from filing to a court-appointed receiver and an admitted default in about two months, and the same lender later sued the same owner over a second tower bought the same day in 2015. The Business Courier reported in December 2026 that both buildings sold at auction and reverted to their lenders.",
       body: [
         "Wilmington Trust, a Delaware-based affiliate of M&T Bank Corp., sued Philadelphia-based Rubenstein Partners on June 7, 2024 in the Hamilton County Court of Common Pleas to foreclose on the office tower at 312 Elm St. in downtown Cincinnati, the Cincinnati Business Courier reported in an article republished by Colliers. The complaint said Rubenstein owed $39.6 million in principal, interest, late charges and fees on a $46.1 million note executed in 2015, when Rubenstein bought the building. In an answer filed August 12, 2024, Rubenstein admitted each of the allegations, including that it had defaulted.",
         "Judge Lisa Allen appointed a managing director of Colliers Real Estate Management Services as receiver on July 30, 2024, with authority to collect rents, lease vacant space with the lender's consent and, with court approval, sell the building. The Business Courier said 312 Elm was the third office building in Cincinnati's central business district to go into receivership; the Netherland Plaza Hotel and the tower at 600 Vine St. were also in receivership. The tower, completed in 1992, has more than 378,000 square feet and was about 45.7% occupied.",
         "On December 30, 2024, Wilmington Trust filed a similar foreclosure suit against Rubenstein over 312 Plum St., a nearby office tower that Rubenstein bought in a deal that closed the same day as its 312 Elm purchase, the Business Courier reported. That complaint alleged Rubenstein owed $16.2 million on an $18.4 million mortgage loan and was delinquent on debts to vendors, and said the lender terminated a June 2024 discounted payoff agreement in October 2024 after Rubenstein allegedly failed to comply with it.",
-        "In May 2026, the Business Courier reported that the foreclosure cases over both towers were resolved and that the 26-story 312 Elm tower and the 312 Plum tower were listed for an online Hamilton County sheriff's auction starting June 17, 2026, a process it said would likely see them revert to their lenders."
+        "In May 2026, the Business Courier reported that the foreclosure cases over both towers were resolved and that the 26-story 312 Elm tower and the 312 Plum tower were listed for an online Hamilton County sheriff's auction starting June 17, 2026. In December 2026 it reported, in a story carried by Local 12 under a headline putting the auction total at $32M, that both towers had sold at their statutory minimum prices and reverted to their lenders. The deed transfer for 312 Plum posted Dec. 7 and the one for 312 Elm posted Dec. 14."
       ],
       timeline: [
         { when: "2015", label: "Rubenstein Partners buys 312 Elm St. and 312 Plum St. in deals that close the same day" },
@@ -985,7 +985,9 @@ const RELAW_DATA = {
         { when: "August 12, 2024", label: "Rubenstein files an answer admitting every allegation, including the default" },
         { when: "December 30, 2024", label: "Wilmington Trust sues to foreclose on 312 Plum St., claiming $16.2M" },
         { when: "May 2026", label: "Business Courier reports both foreclosure cases resolved and the towers listed for sheriff's sale" },
-        { when: "June 17, 2026", label: "Hamilton County sheriff's online auction of both towers scheduled to begin", current: true }
+        { when: "June 17, 2026", label: "Hamilton County sheriff's online auction of both towers was set to begin; the Business Courier later reported that both sold and reverted to their lenders" },
+        { when: "December 7, 2026", label: "Deed transfer posts for 312 Plum St." },
+        { when: "December 14, 2026", label: "Deed transfer posts for 312 Elm St.", current: true }
       ],
       tags: ["foreclosure", "office", "receivership", "loan default", "cincinnati"]
     },
@@ -6225,7 +6227,7 @@ const RELAW_DATA = {
       body: [
         "Seventeen investors in an entity controlled by landlord Mike Kohan, most of them from Great Neck, N.Y., sued The Davis Companies on September 29, 2026 in New York State Supreme Court to try to stop the mezzanine lender's UCC foreclosure auction of 345 Seventh Avenue, a Garment District office building. They alleged the sale process was defective and could result in the building selling for less than its value. Their request for a temporary restraining order was denied. Davis then used a credit bid to acquire an equity stake in the property, which Davis's attorney said puts the firm on a path to control the building, The Real Deal reported.",
         "The complaint also makes broader fraud allegations against Kohan. The investors allege he persuaded them to give him more than $80 million in exchange for promised membership interests in entities that owned real estate, including 345 Seventh Avenue. Instead, the complaint says, Kohan drew up fraudulent operating agreements and used them to obtain financing, and the investors never received the stakes they had been promised. The complaint alleges Kohan \"concealed or omitted investor equity, thereby deceiving both investors and lenders,\" and that he refused to give the investors documents to assess their rights after they learned of the UCC sale. Kohan and the investors' attorney did not immediately respond to The Real Deal's requests for comment.",
-        "One of the loans at issue is the building's mezzanine loan, which Davis acquired in July 2026. Davis moved to foreclose in August 2026, accusing Kohan of defaulting on a $73 million loan, falling behind on bills and not resolving building violations, The Real Deal reported. A buyer group that included Kohan and Katan Realty Group bought the 25-story, 190,000-square-foot building in 2025 for $85 million, when it was 39 percent vacant. A representative for Kohan Retail Investment Group told The Real Deal that 345 Seventh Avenue is controlled by an affiliate of Kohan individually.",
+        "One of the loans at issue is the building's mezzanine loan, which Davis acquired in July 2026. Davis moved to foreclose in August 2026, accusing Kohan of defaulting on a $73 million loan, falling behind on bills and not resolving building violations, The Real Deal reported. A buyer group that included Kohan and Katan Realty Group bought the 25-story, 190,000-square-foot building in 2025 for $85 million, when it was 39 percent vacant. A representative for Kohan Retail Investment Group told The Real Deal that 345 Seventh Avenue is controlled by an affiliate of Kohan individually. On December 28, 2026, a Chapter 11 case for a company named 345 7th Avenue Realty Mezz LLC was filed in the U.S. Bankruptcy Court for the Eastern District of New York, according to the court docket on CourtListener. The docket does not say how that company relates to the building or to this dispute; the connection drawn here is an inference from the company's name.",
         "Separately, The Real Deal reported that Kohan was recently removed as chief executive, president and a director of Kohan Properties Ltd., his British Virgin Islands-based company that raised about $112 million on the Israeli bond market. The removal followed the discovery of an allegedly unauthorized $4.5 million loan on five Manhattan office properties and $7.4 million in personal withdrawals in July 2026."
       ],
       judge: null,
@@ -6239,7 +6241,8 @@ const RELAW_DATA = {
         { when: "2025", label: "A buyer group including Kohan and Katan Realty Group buys 345 Seventh Avenue for $85 million" },
         { when: "July 2026", label: "The Davis Companies acquires the building's mezzanine loan" },
         { when: "August 2026", label: "Davis moves to foreclose, alleging default on a $73 million loan" },
-        { when: "September 29, 2026", label: "17 investors sue Davis to stop the UCC sale; their restraining order request is denied, and Davis acquires an equity stake by credit bid", current: true }
+        { when: "September 29, 2026", label: "17 investors sue Davis to stop the UCC sale; their restraining order request is denied, and Davis acquires an equity stake by credit bid" },
+        { when: "December 28, 2026", label: "A Chapter 11 case for 345 7th Avenue Realty Mezz LLC, a company whose name matches the building's address, is filed in the U.S. Bankruptcy Court for the Eastern District of New York", current: true }
       ],
       tags: ["office", "fraud", "ucc-foreclosure", "mezzanine-loan", "new-york"]
     },
@@ -18848,12 +18851,12 @@ const RELAW_DATA = {
     },
     {
       id: "live-552",
-      seoTitle: "Sortis Income Fund Suit Sent to Arbitration; Thornburgh Deal Pending",
-      seoDescription: "A judge sent Stillwater Portfolio's suit against Paul Brenneke and Sortis companies to arbitration; the $65 million Thornburgh Ranch loan question waits.",
+      seoTitle: "Sortis Income Fund Suit: Most Claims Go to Arbitration",
+      seoDescription: "A judge sent most claims in Stillwater Portfolio's suit against Paul Brenneke and Sortis firms to arbitration; the Thornburgh Ranch deal question waits.",
       property: {"name": "Thornburgh Ranch", "address": null, "city": null, "state": "OR"},
       addedDate: "2026-12-28",
-      title: "Sortis Income Fund Investor Suit: Judge Sends Stillwater Portfolio's Dispute to Arbitration, Holds Thornburgh Ranch Loan Question Until Jan. 4",
-      brief: "A judge sent Stillwater Portfolio's $5 million suit against Paul Brenneke and Sortis companies to arbitration. Whether to stop the Sortis Income Fund's planned Thornburgh Ranch transaction was held over until Jan. 4.",
+      title: "Sortis Income Fund Investor Suit: Judge Sends Most Stillwater Claims to Arbitration, Holds Thornburgh Ranch Loan Question Until Jan. 4",
+      brief: "A judge sent most claims in Stillwater Portfolio's $5 million suit against Paul Brenneke and Sortis companies to arbitration. Whether to stop the Sortis Income Fund's planned Thornburgh Ranch transaction was held over until Jan. 4.",
       category: "reit-securities",
       status: "ruling",
       date: "2026-12-18",
@@ -18863,12 +18866,12 @@ const RELAW_DATA = {
       source: "live",
       sourceUrl: "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/",
       propertyType: "Land/Development",
-      summary: "Willamette Week reported that at a hearing on Friday, Dec. 18, Judge Katharine von Ter Stegge ruled in Paul Brenneke's favor on one issue, sending Stillwater Portfolio's dispute with Brenneke and Sortis companies to arbitration. The other question, whether to prevent Brenneke from moving ahead with a transaction involving the Thornburgh Ranch development near Bend, was held over until Jan. 4, when the judge will hear further arguments.",
-      significance: "The ruling sends the Stillwater dispute to arbitration, while the court has not yet decided whether to stop a plan under which the Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest. Stillwater's attorney told the court the transaction is an unauthorized shift from a real estate lending fund to a real estate developer.",
+      summary: "Willamette Week reported that at a hearing on Friday, Dec. 18, Judge Katharine von Ter Stegge ruled in Paul Brenneke's favor on one issue, sending most claims in Stillwater Portfolio's dispute with Brenneke and Sortis companies to arbitration. The other question, whether to prevent Brenneke from moving ahead with a transaction involving the Thornburgh Ranch development near Bend, was held over until Jan. 4, when the judge will hear further arguments.",
+      significance: "The ruling sends most claims in the Stillwater dispute to arbitration, while the court has not yet decided whether to stop a plan under which the Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest. Stillwater's attorney told the court the transaction is an unauthorized shift from a real estate lending fund to a real estate developer.",
       body: [
-        "Willamette Week reported that a $5 million lawsuit against Portland businessman Paul Brenneke and several of his companies was before Judge Katharine von Ter Stegge at a hearing on Friday, Dec. 18. The judge ruled in Brenneke's favor on one issue, opting to send the Stillwater dispute to arbitration. The other question, whether to prevent Brenneke from moving ahead with what the outlet says interested parties are calling the Thornburgh deal, was held over until Jan. 4, when the judge will hear further arguments.",
+        "Willamette Week reported that a $5 million lawsuit against Portland businessman Paul Brenneke and several of his companies was before Judge Katharine von Ter Stegge at a hearing on Friday, Dec. 18. The judge ruled in Brenneke's favor on one issue, opting to send the Stillwater dispute to arbitration; a separate Willamette Week item said most claims in the dispute were going there. The other question, whether to prevent Brenneke from moving ahead with what the outlet says interested parties are calling the Thornburgh deal, was held over until Jan. 4, when the judge will hear further arguments. The separate item said the judge is expected to rule then.",
         "According to an earlier Willamette Week report, the lawsuit was filed Oct. 2 in Multnomah County Circuit Court by Texas-based Stillwater Portfolio and an individual Texas investor, and names Brenneke and three companies as defendants: Sortis Income Fund LLC, Sortis Holdings Inc. and Sortis Fund Manager LLC. The outlet reports that Sortis Holdings is now SoHi Brands. The suit alleges Brenneke defrauded investors and made risky and self-dealing loans, and the complaint alleges he diverted $21 million from Sortis Income Fund, which the outlet describes as a real estate-backed investment fund. In a statement the outlet reported earlier, Brenneke's attorney said Sortis disputes the allegations in full and would move to enforce an arbitration agreement. Neither Brenneke nor his attorneys responded to the outlet's requests for comment for its later report.",
-        "On Dec. 18, attorneys for Stillwater Portfolio LLC presented the declarations of 148 fellow investors opposed to the Thornburgh deal. The outlet reported that those investors hope to stop Brenneke from completing a $65 million bridge loan to the Thornburgh Ranch development near Bend. Under the plan, which Brenneke describes in court filings, Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest.",
+        "On Dec. 18, attorneys for Stillwater Portfolio LLC presented the declarations of 148 fellow investors opposed to the Thornburgh deal. The outlet reported that those investors hope to stop Brenneke from completing a $65 million bridge loan to the Thornburgh Ranch development near Bend. The separate item put the transaction at $62 million. Under the plan, which Brenneke describes in court filings, Sortis Income Fund would convert its $35 million loan position with the Thornburgh Resort into a controlling preferred ownership interest.",
         "Stillwater's attorney told the court the transaction represents an unauthorized shift from an unlevered real estate lending fund to a real estate developer. Brenneke's attorney noted that the investors who signed declarations are not parties to the Stillwater case. Brenneke wrote in a court filing that the conversion is \"a customary way to resolve a loan on a property of this size and complexity.\""
       ],
       tags: ["real estate fund", "arbitration", "investor suit", "resort development", "bridge loan"],
@@ -18883,7 +18886,7 @@ const RELAW_DATA = {
       amountBasis: "claim",
       timeline: [
         { when: "October 2, 2026", label: "Lawsuit filed in Multnomah County Circuit Court" },
-        { when: "December 18, 2026", label: "Judge sends the Stillwater dispute to arbitration; declarations of 148 investors presented", current: true },
+        { when: "December 18, 2026", label: "Judge sends most claims in the Stillwater dispute to arbitration; declarations of 148 investors presented", current: true },
         { when: "January 4, 2027", label: "Further arguments on whether to prevent the Thornburgh deal" }
       ]
     },
@@ -19807,6 +19810,47 @@ const RELAW_DATA = {
         { when: "March 2023", label: "Written order requires reconveyance of the trust deed once Valderra tenders principal, interest and attorney fees" },
         { when: "March 2, 2026", label: "Utah Supreme Court hears the appeal" },
         { when: "December 31, 2026", label: "Utah Supreme Court affirms the reconveyance order and interest award and remands attorney fees for additional findings", current: true }
+      ]
+    },
+    {
+      id: "live-577",
+      seoTitle: "Rolling Meadows Lease: Imperial Realty Win Over IBA Force Upheld",
+      seoDescription: "Illinois appeals court upheld Imperial Realty's trial win over IBA Force on a Rolling Meadows commercial lease, citing no affidavit and no transcript.",
+      property: {"name": null, "address": null, "city": "Rolling Meadows", "state": "IL"},
+      addedDate: "2027-01-01",
+      title: "Rolling Meadows Commercial Lease: Illinois Appeals Court Affirms Imperial Realty's Win Over Tenant IBA Force",
+      brief: "An Illinois appeals court upheld a bench-trial ruling for Imperial Realty against business tenant IBA Force over a Rolling Meadows commercial lease. The appeal record had no trial transcript.",
+      category: "lease-disputes",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "Appellate Court of Illinois, First District",
+      state: "IL",
+      amount: "Unpaid rent, costs and fees sought; amount not stated",
+      source: "live",
+      sourceUrl: "https://www.illinoiscourts.gov/resources/8063cd56-1268-453e-be4c-012b40b6a586/file",
+      summary: "The Appellate Court of Illinois affirmed a judgment for Imperial Realty Company, agent for Klairmont Enterprises, Inc., in its lease suit against IBA Force Inc. The court found no error in denying a second trial continuance. It also found no error on the defendants' challenge to the exclusion of emails, presuming the trial court was correct because there was no transcript.",
+      significance: "The order shows two procedural risks in commercial lease litigation. A continuance sought because of missing evidence was properly denied without the required affidavit. Without a transcript or bystander's report, the appeals court presumed the trial court's ruling was correct. The order is not precedential except in limited circumstances.",
+      body: [
+        "On May 6, 2019, Imperial leased a commercial property in Rolling Meadows to IBA Force, according to the order. An accounting dispute about money owed arose in August 2022. On June 23, 2023, Imperial filed a breach of contract complaint seeking recovery for unpaid rent, costs, fees and attorney fees under the lease. The lease's guarantor, an individual, was also a defendant and joined the appeal.",
+        "The trial court denied IBA Force's second motion to continue the trial and ruled for Imperial after a bench trial on March 12, 2025. The motion had cited an effort to locate a key witness and a conflicting trial date for counsel. The appeals court held that, with no supporting affidavit, there was no error in denying it on the ground of missing evidence. The scheduling conflict was within the trial court's discretion, and the court had been told the conflicting date was set later.",
+        "The defendants also argued that the trial court wrongly excluded emails that purportedly showed an accord and satisfaction between the parties. The appeals court said that without a transcript or bystander's report it could not tell whether the emails were admitted or denied. It presumed the trial court followed the law and found no error.",
+        "Presiding Justice Lyle delivered the judgment in the nonprecedential order, filed Dec. 31, 2026. The appeal came from the Circuit Court of Cook County, where Judge James P. Pieczonka presided."
+      ],
+      tags: ["commercial lease", "unpaid rent", "appeal record", "trial continuance", "illinois"],
+      parties: [
+        { name: "Imperial Realty Company", role: "Plaintiff-Appellee (as agent for Klairmont Enterprises, Inc.)" },
+        { name: "Klairmont Enterprises, Inc.", role: "Principal for which Imperial Realty Company acts as agent" },
+        { name: "IBA Force Inc.", role: "Tenant; Defendant-Appellant" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "May 6, 2019", label: "Imperial leases a Rolling Meadows commercial property to IBA Force" },
+        { when: "August 2022", label: "Accounting dispute arises over money owed" },
+        { when: "June 23, 2023", label: "Imperial files breach of contract complaint" },
+        { when: "March 11, 2025", label: "Trial court denies second motion to continue" },
+        { when: "March 12, 2025", label: "Bench trial; ruling for Imperial" },
+        { when: "December 31, 2026", label: "Appellate court affirms", current: true }
       ]
     }
   ],
