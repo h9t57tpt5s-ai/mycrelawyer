@@ -220,6 +220,66 @@
     "https://www.paloaltoonline.com/palo-alto/2026/12/14/palo-alto-council-oks-lawsuit-challenging-menlo-park-skyscraper-project/"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-443",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-489",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-490",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-497",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-517",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
+  },
+  {
+   "id": "live-537",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [],
+   "secondCheck": null
   }
  ]
 }

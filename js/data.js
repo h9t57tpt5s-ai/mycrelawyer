@@ -14635,8 +14635,7 @@ const RELAW_DATA = {
         { when: "August 29, 2022", label: "Archangel and Mellontikos enter into construction contract for the restaurant" },
         { when: "May 30, 2025", label: "Archangel submits pay application seeking $607,473.54, per its complaint" },
         { when: "June 3, 2026", label: "Archangel files lien foreclosure suit in the Circuit Court for Brevard County" },
-        { when: "July 21, 2026", label: "Mellontikos files answer and counterclaim" },
-        { when: "November 18, 2026", label: "The Space Coast Rocket reports the suit; no final judgment entered", current: true }
+        { when: "July 21, 2026", label: "Mellontikos files answer and counterclaim", current: true }
       ]
     },
     {
@@ -16400,8 +16399,7 @@ const RELAW_DATA = {
       judge: null,
       amountUsd: null,
       timeline: [
-        { when: "December 1, 2026", label: "JPMorgan Chase files foreclosure suit against SoLa Impact's Fund II in Los Angeles County Superior Court" },
-        { when: "December 9, 2026", label: "The Real Deal reports the suit; SoLa responds, JPMorgan declines to comment", current: true }
+        { when: "December 1, 2026", label: "JPMorgan Chase files foreclosure suit against SoLa Impact's Fund II in Los Angeles County Superior Court", current: true }
       ]
     },
     {
@@ -16441,8 +16439,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "2016", label: "Ohio EPA tells SITE Centers that stormwater through steel slag under the parking lot is creating an alkaline discharge" },
         { when: "March 4, 2022", label: "AIG Specialty Insurance Company v. SITE Centers Corp. filed in the Northern District of Ohio (No. 1:22-cv-00361)" },
-        { when: "December 1, 2026", label: "After a four-day bench trial, the court orders AIG Specialty to pay $2.5 million plus interest and costs", current: true },
-        { when: "December 3, 2026", label: "Business Insurance reports the ruling" }
+        { when: "December 1, 2026", label: "After a four-day bench trial, the court orders AIG Specialty to pay $2.5 million plus interest and costs", current: true }
       ]
     },
     {
@@ -16713,8 +16710,7 @@ const RELAW_DATA = {
         { when: "July 15, 2026", label: "Final walkthrough of the store, according to the complaint" },
         { when: "August 31, 2026", label: "20-year tenancy at 827 Madison Ave. expires, according to the complaint" },
         { when: "September 11, 2026", label: "Property manager provides key-return instructions, the lawsuit alleges; keys hand-delivered four days later" },
-        { when: "December 10, 2026", label: "Dolce & Gabbana files its complaint in Manhattan Supreme Court", current: true },
-        { when: "December 11, 2026", label: "New York Post reports the suit; landlord's attorney declines comment on pending litigation" }
+        { when: "December 10, 2026", label: "Dolce & Gabbana files its complaint in Manhattan Supreme Court", current: true }
       ]
     },
     {
@@ -17500,7 +17496,6 @@ const RELAW_DATA = {
       amountUsd: null,
       timeline: [
         { when: "December 14, 2026", label: "ZP 359 Perla LLC files a 28-count suit in Leon County Circuit Court, per Fox 49", current: true },
-        { when: "December 15, 2026", label: "Fox 49 and WCTV report the suit; Hedrick tells WCTV it looks forward to responding" },
         { when: "December 16, 2026", label: "Hedrick issues a statement disputing the allegations, per WCTV" }
       ]
     },
@@ -18299,8 +18294,7 @@ const RELAW_DATA = {
       amountBasis: "loan",
       timeline: [
         { when: "July 25, 2022", label: "Reedmont signs a $24.75 million promissory note, according to the complaint" },
-        { when: "December 4, 2026", label: "Simmons Bank files its complaint in Craighead County Circuit Court" },
-        { when: "December 21, 2026", label: "KAIT reports the suit", current: true }
+        { when: "December 4, 2026", label: "Simmons Bank files its complaint in Craighead County Circuit Court", current: true }
       ]
     },
     {
