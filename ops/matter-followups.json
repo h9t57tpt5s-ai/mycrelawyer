@@ -562,7 +562,74 @@
    "id": "live-036",
    "noted": "2027-01-01",
    "notes": [
-    "Fact-checker on Jan. 1 noted the matter shows status ruling with date 2024-08-12, which by its own text is the day the borrower filed its answer, not a ruling. Review the status and date fields."
+    "Fact-checker on Jan. 1 noted the matter shows status ruling with date 2024-08-12, which by its own text is the day the borrower filed its answer, not a ruling. Review the status and date fields.",
+    "Connect CRE reportedly reports a final judgment with $49.9 million owed, no day given. Seen by a checker on Jan. 1, 2027; verify before adding."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-024",
+   "noted": "2027-01-01",
+   "notes": [
+    "Out of date beyond the filing day: a sworn declaration in In re FIHPNP LLC (Bankr. D.N.J. No. 26-20876, Doc 23) reportedly says a receiver was appointed by an order entered Sept. 18, 2026 and affiliates filed Chapter 11; the write-up still says the lender asks for a receiver. Seen by a checker on Jan. 1, 2027; verify before adding."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-174",
+   "noted": "2027-01-01",
+   "notes": [
+    "NYSCEF (Monroe County, Index No. E2026018121) reportedly shows an answer filed Aug. 4, 2026, a receiver order filed Oct. 1, 2026 and a summary-judgment motion filed Oct. 23, 2026. Seen by a checker on Jan. 1, 2027; verify before adding."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-501",
+   "noted": "2027-01-01",
+   "notes": [
+    "Delaware docket for N26C-12-053 reportedly shows the defendant's Dec. 21, 2026 motion to extend time granted with amendments the same day, and lists the assigned judge (the matter's judge field is empty). Seen by a checker on Jan. 1, 2027; verify before adding."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-401",
+   "noted": "2027-01-01",
+   "notes": [
+    "Two open points: no opened source gives the filing day (the date shown is the day of Crain's article; The Real Deal says only 'this week'), and The Real Deal's June 2025 story says a May 2024 loan modification brought in the current owner while the write-up says 2023. Verify before changing."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-187",
+   "noted": "2027-01-01",
+   "notes": [
+    "A checker on Jan. 1, 2027 found no opened source supporting the status 'settled'. Review the status against the sources."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-136",
+   "noted": "2027-01-01",
+   "notes": [
+    "NYSCEF (Nassau County, Index No. 606358/2026) caption reportedly leads with a different plaintiff entity than the one the write-up leads with. Review the parties against the court record."
    ],
    "tries": 0,
    "lastTried": null,
