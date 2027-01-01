@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:25:31+00:00",
+ "updatedAt": "2027-01-01T17:39:08+00:00",
  "source": "CourtListener RECAP archive (federal courts only). Entries appear when CourtListener receives them, so some are late or missing.",
  "requestsUsed": 23,
  "errors": [],
@@ -149,6 +149,13 @@
   "66581116": {
    "entries": [
     {
+     "date": "2026-12-31",
+     "number": 197,
+     "text": "Stipulation",
+     "url": "https://www.courtlistener.com/docket/66581116/197/dillard-store-services-inc-v-winrock-partners-llc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-30",
      "number": null,
      "text": "Order",
@@ -196,13 +203,6 @@
      "text": "Compel",
      "url": "https://www.courtlistener.com/docket/66581116/190/dillard-store-services-inc-v-winrock-partners-llc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-09",
-     "number": 189,
-     "text": "Status Conference",
-     "url": "https://www.courtlistener.com/docket/66581116/189/dillard-store-services-inc-v-winrock-partners-llc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -212,7 +212,7 @@
    "docketNumber": "1:22-cv-00921",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/66581116/dillard-store-services-inc-v-winrock-partners-llc/",
-   "lastEntryDate": "2026-12-30"
+   "lastEntryDate": "2026-12-31"
   },
   "66730007": {
    "entries": [
@@ -1549,6 +1549,13 @@
   "73673010": {
    "entries": [
     {
+     "date": "2026-12-31",
+     "number": 151,
+     "text": "Miscellaneous Relief",
+     "url": "https://www.courtlistener.com/docket/73673010/151/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/",
+     "ruling": false
+    },
+    {
      "date": "2026-11-17",
      "number": 149,
      "text": "Order on Motion for Extension of Time AND Order on Motion for Leave to File Excess Pages",
@@ -1563,7 +1570,7 @@
    "docketNumber": "1:26-cv-08860",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/73673010/powerhouse-hillwood-holding-llc-v-commonwealth-edison-company/",
-   "lastEntryDate": "2026-11-17"
+   "lastEntryDate": "2026-12-31"
   },
   "73680947": {
    "entries": [],
@@ -2546,6 +2553,13 @@
   "75047315": {
    "entries": [
     {
+     "date": "2026-12-31",
+     "number": 157,
+     "text": "Proof of Service (BK)",
+     "url": "https://www.courtlistener.com/docket/75047315/157/zom-holding-inc/",
+     "ruling": false
+    },
+    {
      "date": "2026-12-28",
      "number": 156,
      "text": "Proof of Service (BK)",
@@ -2593,13 +2607,6 @@
      "text": "Chapter 11 Monthly Operating Report UST Form 11-MOR",
      "url": "https://www.courtlistener.com/docket/75047315/150/zom-holding-inc/",
      "ruling": false
-    },
-    {
-     "date": "2026-12-23",
-     "number": 149,
-     "text": "Compliance (BK)",
-     "url": "https://www.courtlistener.com/docket/75047315/149/zom-holding-inc/",
-     "ruling": false
     }
    ],
    "caseIds": [
@@ -2609,7 +2616,7 @@
    "docketNumber": "6:26-bk-08509",
    "dateTerminated": null,
    "url": "https://www.courtlistener.com/docket/75047315/zom-holding-inc/",
-   "lastEntryDate": "2026-12-28"
+   "lastEntryDate": "2026-12-31"
   },
   "75308949": {
    "entries": [
