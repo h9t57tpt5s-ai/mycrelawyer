@@ -916,7 +916,7 @@ const RELAW_DATA = {
       brief: "A developer and the owner of the 115-unit Pinnacle apartments in Washington, D.C. sued JLL for about $12.4 million, alleging it inflated income projections to clear a lender's debt-yield test; JLL did not comment.",
       category: "business-disputes",
       status: "filed",
-      date: "2026-08-21",
+      date: "2026-08-18",
       jurisdiction: "Circuit Court of Cook County, Illinois",
       parties: [
         { name: "9 New York Ave LLC", role: "Plaintiff" },
@@ -942,7 +942,7 @@ const RELAW_DATA = {
         { when: "May 2022", label: "Hingham Institution for Savings makes a $23.7 million construction loan" },
         { when: "2024", label: "The 115-unit Pinnacle is delivered" },
         { when: "April 2026", label: "Building sells to July Residential for $30.5 million" },
-        { when: "August 2026", label: "Developer and 9 New York Ave LLC sue JLL in Cook County Circuit Court", current: true }
+        { when: "August 18, 2026", label: "Developer and 9 New York Ave LLC sue JLL in Cook County Circuit Court", current: true }
       ],
       tags: ["broker fraud", "NOI projections", "debt yield", "construction lending", "multifamily"],
       propertyType: "Multifamily"
@@ -4150,7 +4150,7 @@ const RELAW_DATA = {
       brief: "Former owners of a 474-unit College Park, Georgia apartment complex are suing Arbor Realty Trust for $175 million, alleging it held out a Fannie Mae refinancing before foreclosing; Arbor denies the claims and has moved to dismiss.",
       category: "lending-foreclosure",
       status: "pending",
-      date: "2026-03-27",
+      date: "2026-03-25",
       jurisdiction: "New York state court",
       parties: [
         { name: "Arbor Realty Trust", role: "Defendant" },
@@ -4179,7 +4179,7 @@ const RELAW_DATA = {
         { when: "March 2024", label: "The two-year rate cap expires; an Arbor engineer rates the property a three on a follow-up visit (Arbor's account)" },
         { when: "April 2024", label: "Arbor's loan committee concludes the refinancing can't proceed until repairs are done (Arbor's account)" },
         { when: "2025", label: "Arbor forecloses; its affiliate buys the property at auction for $40M" },
-        { when: "Late March 2026", label: "The Cimerrings sue Arbor and Velocity Consulting in New York state court, seeking $175M" },
+        { when: "March 25, 2026", label: "The Cimerrings sue Arbor and Velocity Consulting in New York state court, seeking $175M" },
         { when: "June 2026", label: "Arbor moves to dismiss; Velocity also moves to dismiss", current: true }
       ]
     },
@@ -5588,8 +5588,8 @@ const RELAW_DATA = {
       title: "From $97.3M Default to Rebrand: ACORE Capital Repositions Salt Lake City's Industry SLC as Foundry43",
       brief: "After suing over a $97.3 million loan default, ACORE Capital took control of Salt Lake City's Industry SLC office campus and has relaunched it as Foundry43 with Lincoln Property Company.",
       category: "lending-foreclosure",
-      status: "settled",
-      date: "2026-09-24",
+      status: "pending",
+      date: "2026-08-13",
       jurisdiction: "Utah Business and Chancery Court",
       state: "UT",
       amount: "$97.3M loan default alleged",
@@ -5598,7 +5598,7 @@ const RELAW_DATA = {
       summary: "ACORE Capital and Lincoln Property Company have relaunched Industry SLC, a 230,000-square-foot office campus in Salt Lake City's Granary District, as Foundry43, with JLL leading leasing, Building Salt Lake reported on September 24, 2026. ACORE Capital Mortgage sued in Utah's Business and Chancery Court in fall 2025, alleging Catalyst Opportunity Funds had defaulted on a $97.3 million loan; the property went into receivership and a foreclosure sale was scheduled for early March 2026. A deed signed March 9 and recorded June 1 conveyed the parcels from ACORE to Marwood Investment Trust, a Delaware statutory trust.",
       significance: "The relaunch shows a lender finishing and re-leasing a defaulted adaptive-reuse campus rather than selling it. Work on the remaining office and fitness space is still under way.",
       body: [
-        "The Granary District office campus formerly known as Industry SLC has been renamed Foundry43, Building Salt Lake reported on September 24, 2026. Lincoln Property Company and lender ACORE Capital announced the relaunch, and JLL is leading leasing. The parking structure and retail space are complete, and work continues on more than 64,000 square feet of creative office space and a 34,000-square-foot fitness center. The announcement describes a 230,000-square-foot campus and 12,000 square feet of retail to be added at the 1,000-stall garage.",
+        "The Granary District office campus formerly known as Industry SLC has been renamed Foundry43, Building Salt Lake reported on September 24, 2026. Lincoln Property Company announced the relaunch, in partnership with lender ACORE Capital, in a press release dated August 13, 2026, and JLL is leading leasing. The parking structure and retail space are complete, and work continues on more than 64,000 square feet of creative office space and a 34,000-square-foot fitness center. The announcement describes a 230,000-square-foot campus and 12,000 square feet of retail to be added at the 1,000-stall garage.",
         "Industry SLC, which opened in 2020 in a converted 1943 foundry, was widely seen as a catalyst for the Granary District. After developer Makers Line collapsed in 2023, Catalyst Opportunity Funds took over the office building and the unfinished garage. In fall 2025, ACORE Capital Mortgage sued Catalyst in Utah's Business and Chancery Court, alleging it had defaulted on a $97.3 million loan that September. The property went into receivership, garage construction stalled, and a foreclosure sale was scheduled for early March 2026.",
         "According to Building Salt Lake, ACORE conveyed the parcels at 513 and 517 W. 600 South to Marwood Investment Trust, a Delaware statutory trust, by a deed signed March 9 and recorded June 1, 2026."
       ],
@@ -5608,7 +5608,7 @@ const RELAW_DATA = {
         { when: "Fall 2025", label: "ACORE Capital Mortgage sues Catalyst in Utah's Business and Chancery Court over the $97.3M loan" },
         { when: "March 9, 2026", label: "Deed conveying the parcels from ACORE to Marwood Investment Trust is signed" },
         { when: "June 1, 2026", label: "Deed is recorded" },
-        { when: "September 24, 2026", label: "ACORE and Lincoln Property Company relaunch the campus as Foundry43", current: true }
+        { when: "August 13, 2026", label: "Lincoln Property Company announces the campus's relaunch as Foundry43, in partnership with ACORE", current: true }
       ],
       judge: null,
       parties: [

@@ -584,6 +584,50 @@
     "https://www.stlpr.org/news-briefs/2026-09-17/developer-st-louis-data-center-armory-files-lawsuit-against-city"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-035",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://usaherald.com/jll-developers-12m-fraud-suit-alleges-numbers-were-cooked-to-fit-the-loan/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-136",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://iapps.courts.state.ny.us/nyscef/DocumentList?docketId=cYQucOZYVNKR26A6DfrnUw==&display=all",
+    "https://therealdeal.com/new-york/2026/07/16/arbor-sued-for-fraud/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-187",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body",
+    "date",
+    "status"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://buildingsaltlake.com/foreclosed-industry-slc-rebrands-as-foundry43-under-lender-acore/",
+    "https://lpc.com/press-releases/lincoln-and-acore-capital-launch-foundry43/",
+    "https://www.connectcre.com/stories/lincoln-acore-converting-historic-slc-foundry/"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

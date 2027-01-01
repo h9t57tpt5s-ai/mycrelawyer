@@ -635,6 +635,28 @@
    "lastTried": null,
    "done": null,
    "result": null
+  },
+  {
+   "id": "live-200",
+   "noted": "2027-01-01",
+   "notes": [
+    "Out of date: Missouri Case.net (No. 2622-CC13508) and St. Louis Public Radio reportedly show the judge removed both challenged permit conditions on Nov. 12, 2026, and a notice of appeal was filed Dec. 22, 2026 (sent to the Missouri Court of Appeals Eastern District Dec. 29). A draft outcome update failed its check on Jan. 1, 2027 only because it left out the appeal; the docket does not make clear who appealed, so do not say. Verify and update (status appeal, date 2026-12-22)."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-050",
+   "noted": "2027-01-01",
+   "notes": [
+    "The date shown (2026-07-01) is a 'by July 1' deadline, not an event. One reader saw a June 1, 2026 order appointing the receiver's property manager on NYSCEF (index 850068/2026, Docs. 199-200), but the independent checker met a CAPTCHA and could not confirm it. Change the date only when the order can be opened without a CAPTCHA. Separately, NYSCEF and The Real Deal reportedly show the complaint filed Feb. 21, 2026."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
   }
  ]
 }

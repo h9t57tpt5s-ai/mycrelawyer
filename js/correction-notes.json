@@ -3,6 +3,21 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "caseId": "live-035",
+   "now": "The suit was filed August 18, 2026, according to USA Herald."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-136",
+   "now": "The summons and complaint were filed March 25, 2026."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-187",
+   "now": "The relaunch was announced August 13, 2026; no source reports a settlement, so the status is Pending."
+  },
+  {
+   "date": "2027-01-01",
    "caseId": "live-036",
    "now": "The date shown is July 30, 2024, the day of the order appointing a receiver."
   },
