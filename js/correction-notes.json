@@ -3,6 +3,21 @@
  "entries": [
   {
    "date": "2027-01-01",
+   "caseId": "live-036",
+   "now": "The date shown is July 30, 2024, the day of the order appointing a receiver."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-058",
+   "now": "The date shown is January 7, 2025, the day of the default judgment; the August 4, 2025 order directed the clerk to close the case after judgment for the bank."
+  },
+  {
+   "date": "2027-01-01",
+   "caseId": "live-174",
+   "now": "The summons and complaint were filed July 10, 2026."
+  },
+  {
+   "date": "2027-01-01",
    "caseId": "live-501",
    "now": "The complaint was filed December 7, 2026; the redacted public version followed on December 11."
   },

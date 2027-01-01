@@ -526,6 +526,64 @@
     "https://www.yahoo.com/news/us/articles/speedway-drops-eminent-domain-action-172706057.html"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-036",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://local12.com/news/local/downtown-cincinnati-office-towers-fetch-32-million-dollars-auction-elm-plum",
+    "https://local12.com/news/local/downtown-cincinnati-office-towers-headed-sheriff-sale-foreclosure-elm-plum-commercial-real-estate-auctioned-auction",
+    "https://www.colliers.com/en/news/cincinnati/receiver-appointed-for-prominent-downtown-office-building-facing-foreclosure"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-058",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "body",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.tnmd.96833/gov.uscourts.tnmd.96833.51.0_1.pdf",
+    "https://storage.courtlistener.com/recap/gov.uscourts.tnmd.96833/gov.uscourts.tnmd.96833.55.0.pdf",
+    "https://www.courtlistener.com/docket/67940311/oakworth-capital-bank-v-rc-nashville-development-partners-llc/"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-174",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "date"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://13wham.com/news/local/foreclosure-lawsuit-filed-against-shuttered-wyndham-rochester-downtown-hotel-cogent-bank",
+    "https://iapps.courts.state.ny.us/nyscef/DocumentList?docketId=pfTEn93VRjvMdYtNaOdrXg==&display=all"
+   ],
+   "secondCheck": "pass"
+  },
+  {
+   "id": "live-200",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.courts.mo.gov/cnet/cases/newHeader.do?inputVO.caseNumber=2622-CC13508&inputVO.courtId=CT22",
+    "https://www.stlpr.org/news-briefs/2026-09-17/developer-st-louis-data-center-armory-files-lawsuit-against-city"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

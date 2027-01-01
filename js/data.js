@@ -957,7 +957,7 @@ const RELAW_DATA = {
       brief: "Rubenstein Partners admitted defaulting on the $46.1M note on 312 Elm St., a Cincinnati office tower, in Wilmington Trust's 2024 foreclosure; the tower later sold at auction and reverted to its lender.",
       category: "lending-foreclosure",
       status: "ruling",
-      date: "2024-08-12",
+      date: "2024-07-30",
       jurisdiction: "Hamilton County Court of Common Pleas, Ohio",
       parties: [
         { name: "Wilmington Trust", role: "Plaintiff/Lender" },
@@ -984,7 +984,6 @@ const RELAW_DATA = {
         { when: "July 30, 2024", label: "Judge Lisa Allen appoints a Colliers receiver for 312 Elm St." },
         { when: "August 12, 2024", label: "Rubenstein files an answer admitting every allegation, including the default" },
         { when: "December 30, 2024", label: "Wilmington Trust sues to foreclose on 312 Plum St., claiming $16.2M" },
-        { when: "May 2026", label: "Business Courier reports both foreclosure cases resolved and the towers listed for sheriff's sale" },
         { when: "June 17, 2026", label: "Hamilton County sheriff's online auction of both towers was set to begin; the Business Courier later reported that both sold and reverted to their lenders" },
         { when: "December 7, 2026", label: "Deed transfer posts for 312 Plum St." },
         { when: "December 14, 2026", label: "Deed transfer posts for 312 Elm St.", current: true }
@@ -1728,7 +1727,7 @@ const RELAW_DATA = {
       brief: "Oakworth Capital Bank sued the developer of a planned Ritz-Carlton tower in Nashville over a $10 million loan; the site later sold at foreclosure for $35 million and the court entered judgments for the bank.",
       category: "lending-foreclosure",
       status: "ruling",
-      date: "2023-10-28",
+      date: "2025-01-07",
       jurisdiction: "U.S. District Court, Middle District of Tennessee (No. 3:23-cv-01145); foreclosure sale at Metro Nashville Courthouse",
       parties: [
         { name: "Oakworth Capital Bank", role: "Plaintiff" },
@@ -1746,7 +1745,7 @@ const RELAW_DATA = {
       body: [
         "Oakworth Capital Bank, an Alabama lender, sued RC Nashville Development Partners, LLC and its principal on October 28, 2023 in the U.S. District Court for the Middle District of Tennessee, alleging default on a $10 million note that matured and came due on August 9 and seeking $10,470,772.90 plus interest, the Nashville Post reported. The loan was tied to a planned two-tower development at 401-417 Seventh Ave. S.: a building for a Ritz-Carlton hotel, condominiums and a rooftop restaurant, alongside a 32-story apartment tower, in a $585 million project. The developer told the Post the project remained viable, cited inflation and rapid interest-rate increases, and said he was talking with two other lenders. The Post also reported that Oakworth had sued him and 6101 Sligo LLC over a separate $5.3 million loan for a Washington, D.C. project.",
         "On April 11, 2024, the triangular 1.2-acre lot at 727 Korean Veterans Boulevard, planned for a 46-story Ritz-Carlton tower, was sold at a foreclosure auction at the Metro Nashville Courthouse to R Squared Properties LLC of Washington for $35 million, the same price the site sold for in March 2020, the Tennessean reported. The developer had said in court filings that it was fair for Oakworth to take the property by deed in lieu of foreclosure and sell it, and that the bank would be \"more than 100% whole.\" R Squared did not immediately respond to questions about its plans for the site.",
-        "The federal case continued after the sale. According to the docket, the court entered default against RC Nashville in April 2024, granted Oakworth summary judgment against the principal on October 30, 2024, entered a default judgment against RC Nashville on January 7, 2025, and entered an order dismissing the case on August 4, 2025."
+        "The federal case continued after the sale. According to the docket, the court entered default against RC Nashville in April 2024, granted Oakworth summary judgment against the principal on October 30, 2024, entered a default judgment against RC Nashville on January 7, 2025, and directed the clerk to close the case on August 4, 2025."
       ],
       timeline: [
         { when: "March 2020", label: "The site sells for $35 million, according to the Tennessean" },
@@ -1754,7 +1753,7 @@ const RELAW_DATA = {
         { when: "April 11, 2024", label: "The site sells at a foreclosure auction to R Squared Properties LLC for $35 million" },
         { when: "October 30, 2024", label: "Court grants Oakworth summary judgment against the principal" },
         { when: "January 7, 2025", label: "Court enters a default judgment against RC Nashville Development Partners" },
-        { when: "August 4, 2025", label: "Court enters an order dismissing the case", current: true }
+        { when: "August 4, 2025", label: "Court directs the clerk to close the case, noting judgments against both defendants", current: true }
       ],
       tags: ["Ritz-Carlton", "loan default", "foreclosure auction", "hospitality development", "Nashville"],
       docketUrl: "https://www.courtlistener.com/docket/67940311/oakworth-capital-bank-v-rc-nashville-development-partners-llc/",
@@ -5266,7 +5265,7 @@ const RELAW_DATA = {
       brief: "Cogent Bank is seeking to foreclose on the shuttered Wyndham Rochester Downtown, alleging $6,347,940.30 was owed as of July 7 on an SBA loan and a conventional loan, 13WHAM reported.",
       category: "lending-foreclosure",
       status: "filed",
-      date: "2026-07-07",
+      date: "2026-07-10",
       jurisdiction: "Supreme Court of the State of New York, Monroe County",
       judge: null,
       amountUsd: 6347940.3,
@@ -5293,7 +5292,7 @@ const RELAW_DATA = {
         { when: "May 2026", label: "Lender and borrowers sign a second forbearance agreement, which the bank says the borrowers later defaulted on" },
         { when: "June 2026", label: "City of Rochester shuts the hotel over 13 fire code and 10 building code violations" },
         { when: "July 7, 2026", label: "Date as of which the bank calculates $6,347,940.30 owed" },
-        { when: "September 1, 2026", label: "13WHAM reports Cogent Bank's foreclosure suit in Monroe County Supreme Court", current: true }
+        { when: "July 10, 2026", label: "Cogent Bank files its foreclosure suit in Monroe County Supreme Court", current: true }
       ]
     },
     {
@@ -5980,7 +5979,7 @@ const RELAW_DATA = {
       timeline: [
         { when: "July 29, 2026", label: "Board of Adjustment votes unanimously to let the data center's conditional use permit proceed with amendments" },
         { when: "August 28, 2026", label: "Missouri Coalition for the Environment and other opponents sue the city, arguing the permit was illegally granted" },
-        { when: "September 2026", label: "A TerraWatt partner sues the Board of Adjustment to strike two conditions from the permit", current: true }
+        { when: "September 16, 2026", label: "A TerraWatt partner sues the Board of Adjustment to strike two conditions from the permit", current: true }
       ],
       tags: ["data-center", "zoning", "missouri", "community-benefits-agreement", "conditional-use-permit"]
     },
