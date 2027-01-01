@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-31T21:01:17+00:00",
- "pagesChecked": 1219,
+ "generatedAt": "2027-01-01T21:27:16+00:00",
+ "pagesChecked": 1232,
  "pagesByFolder": {
-  "root": 247,
-  "matters": 481,
-  "chapter-11": 286,
-  "federal-cases": 205
+  "root": 249,
+  "matters": 488,
+  "chapter-11": 288,
+  "federal-cases": 207
  },
  "summary": {
   "zeroStatCounters": 0,
@@ -24,18 +24,18 @@
   "imagesWithoutAlt": 0,
   "heavyPages": 1,
   "staleFeeds": 0,
-  "staleGuideCounts": 1
+  "staleGuideCounts": 0
  },
  "freshness": {
-  "matters": 481,
-  "newestMatterAdded": "2026-12-31",
+  "matters": 488,
+  "newestMatterAdded": "2027-01-01",
   "daysSinceNewestMatter": 0,
-  "ch11Petitions": 286,
-  "newestCh11Petition": "2026-12-29",
-  "daysSinceNewestCh11": 2,
-  "federalSuits": 207,
+  "ch11Petitions": 288,
+  "newestCh11Petition": "2026-12-31",
+  "daysSinceNewestCh11": 1,
+  "federalSuits": 209,
   "newestFederalSuit": "2026-12-31",
-  "daysSinceNewestSuit": 0
+  "daysSinceNewestSuit": 1
  },
  "findings": {
   "zeroStatCounters": [],
@@ -63,12 +63,6 @@
    }
   ],
   "staleFeeds": [],
-  "staleGuideCounts": [
-   {
-    "page": "new-york-lease-disputes.html",
-    "stated": 19,
-    "actual": 20
-   }
-  ]
+  "staleGuideCounts": []
  }
 }

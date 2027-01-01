@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T21:01:18+00:00",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T21:27:17+00:00",
  "mostBehind": [
   "calculator",
   "conversion",
@@ -13,12 +13,12 @@
    "behind": [
     "googleLandings7"
    ],
-   "gap": 0.117,
+   "gap": 0.12,
    "metrics": {
-    "visits7": 678,
-    "googleLandings7": 153,
-    "visits28": 4457,
-    "visits7Adjusted": 726
+    "visits7": 691,
+    "googleLandings7": 152,
+    "visits28": null,
+    "visits7Adjusted": 723
    },
    "targets": {
     "visits7": 350,
@@ -28,16 +28,17 @@
   "conversion": {
    "status": "behind",
    "behind": [
+    "signUps7",
     "follows7"
    ],
-   "gap": 0.25,
+   "gap": 0.35,
    "metrics": {
-    "signUps7": 7,
+    "signUps7": 3,
     "follows7": 0,
     "newsletterSignups7": 3,
-    "multiPageRate7": 0.0959,
+    "multiPageRate7": 0.081,
     "contactSends7": 1,
-    "multiPageRate7Adjusted": 0.1143,
+    "multiPageRate7Adjusted": 0.0941,
     "botFlaggedDays7": []
    },
    "targets": {
@@ -52,16 +53,16 @@
    "behind": [],
    "gap": 0.0,
    "metrics": {
-    "sourcedMatters7": 33,
-    "freshSourcedMatters7": 19,
-    "medianDaysEventToAdded": 7.0,
-    "leadsReviewedTotal": 1487,
-    "leadsToMattersTotal": 79,
-    "leadsReviewedWindow7": 164,
-    "leadsToMattersWindow7": 0,
-    "leadsToMattersRatio7": 0.0,
-    "leadsToMattersLastDate": "2026-12-09",
-    "leadsToMattersStaleDays": 22
+    "sourcedMatters7": 36,
+    "freshSourcedMatters7": 22,
+    "medianDaysEventToAdded": 7,
+    "leadsReviewedTotal": 1512,
+    "leadsToMattersTotal": 80,
+    "leadsReviewedWindow7": 153,
+    "leadsToMattersWindow7": 1,
+    "leadsToMattersRatio7": 0.0065,
+    "leadsToMattersLastDate": "2026-12-31",
+    "leadsToMattersStaleDays": 1
    },
    "targets": {
     "freshSourcedMatters7": 7,
@@ -75,14 +76,14 @@
     "finalRangeHitRate",
     "calculatorViews7"
    ],
-   "gap": 0.493,
+   "gap": 0.503,
    "metrics": {
     "version": "v4.4.2 (no-API run)",
     "finalRangeHitRate": 0.67,
     "casesScored": 127,
     "medianBestGuessError": -0.214,
     "resultsGeneratedAt": "2026-12-22T17:39:19+00:00",
-    "calculatorViews7": 6
+    "calculatorViews7": 5
    },
    "targets": {
     "finalRangeHitRate": 0.75,

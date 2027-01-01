@@ -1,0 +1,367 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T21:27:16+00:00",
+ "note": "Visits are tab sessions from js/track.js (crawlers filtered). From 2026-11-03 a visit counts only after a human action (scroll, click, key, touch or mouse movement); automated contact-page bursts had tripled visits in late October, so compare windows that start on or after 2026-11-04 with each other, not with earlier ones. The site is small: read 7- and 28-day windows, not single days.",
+ "last1Day": {
+  "visits": 96,
+  "pageViews": 98,
+  "multiPageVisits": 2,
+  "multiPageRate": 0.0208,
+  "engagedVisits": 59,
+  "engagedRate": 0.6146,
+  "returningVisits": 22,
+  "newTabContinuations": 0,
+  "reachedPageEnd": 55,
+  "funnel": {
+   "viewedAMatter": 34,
+   "sawSignInPrompt": 0,
+   "openedSignIn": 1,
+   "signedUpOrIn": 0,
+   "readFullWriteUp": 34,
+   "clickedWatchlist": 0,
+   "shared": 0
+  },
+  "signUps": 0,
+  "follows": 0,
+  "newsletterSignups": 0,
+  "contactSends": 0,
+  "sourceClicks": 1,
+  "searches": 2,
+  "byEvent": {
+   "page_view": 64,
+   "read_end": 55,
+   "full_read": 41,
+   "matter_page_view": 34,
+   "panel_open": 7,
+   "search": 2,
+   "signin_open": 1,
+   "source_click": 1
+  },
+  "topPages": [
+   [
+    "/litigation.html",
+    6
+   ],
+   [
+    "/cmbs/rohnert-park-center-rohnert-park-ca-reo-2026-12.html",
+    4
+   ],
+   [
+    "/cmbs/torrey-corner-san-diego-ca-foreclosure-2026-12.html",
+    3
+   ],
+   [
+    "/matters/live-571.html",
+    3
+   ],
+   [
+    "/matters/live-550.html",
+    3
+   ],
+   [
+    "/cre-distress-index-2026-12.html",
+    2
+   ],
+   [
+    "/cre-distress-index-2026-11.html",
+    2
+   ],
+   [
+    "/federal-cases/amstar-property-rights-holding-l-l-c-v-tripadvisor-l-l-c-mad-1-26-cv-15712.html",
+    2
+   ],
+   [
+    "/matters/live-557.html",
+    1
+   ],
+   [
+    "/matters/live-286.html",
+    1
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 1,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 0,
+   "-tracker": 1
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    67
+   ],
+   [
+    "utm:credocket",
+    12
+   ],
+   [
+    "google.com",
+    12
+   ],
+   [
+    "utm:chatgpt.com",
+    4
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-573",
+    8
+   ],
+   [
+    "live-571",
+    3
+   ],
+   [
+    "live-550",
+    3
+   ],
+   [
+    "live-557",
+    1
+   ],
+   [
+    "live-286",
+    1
+   ],
+   [
+    "live-507",
+    1
+   ],
+   [
+    "live-546",
+    1
+   ],
+   [
+    "live-274",
+    1
+   ],
+   [
+    "live-040",
+    1
+   ],
+   [
+    "live-494",
+    1
+   ]
+  ]
+ },
+ "last7Days": {
+  "visits": 691,
+  "pageViews": 844,
+  "multiPageVisits": 56,
+  "multiPageRate": 0.081,
+  "engagedVisits": 364,
+  "engagedRate": 0.5268,
+  "returningVisits": 185,
+  "newTabContinuations": 17,
+  "reachedPageEnd": 313,
+  "funnel": {
+   "viewedAMatter": 297,
+   "sawSignInPrompt": 2,
+   "openedSignIn": 11,
+   "signedUpOrIn": 4,
+   "readFullWriteUp": 295,
+   "clickedWatchlist": 1,
+   "shared": 0
+  },
+  "signUps": 3,
+  "follows": 0,
+  "newsletterSignups": 3,
+  "contactSends": 1,
+  "sourceClicks": 21,
+  "searches": 9,
+  "byEvent": {
+   "page_view": 539,
+   "full_read": 355,
+   "read_end": 321,
+   "matter_page_view": 305,
+   "panel_open": 52,
+   "source_click": 21,
+   "signin_open": 11,
+   "search": 9,
+   "signup": 3,
+   "gate_shown": 2,
+   "contact_email_click": 1,
+   "contact_submit": 1,
+   "signin": 1,
+   "watchlist_cta": 1,
+   "magic_link_sent": 1
+  },
+  "topPages": [
+   [
+    "/bank-cre-stress.html",
+    69
+   ],
+   [
+    "/litigation.html",
+    46
+   ],
+   [
+    "/matters/live-502.html",
+    23
+   ],
+   [
+    "/",
+    22
+   ],
+   [
+    "/matters/live-266.html",
+    13
+   ],
+   [
+    "/data-center-litigation-tracker.html",
+    13
+   ],
+   [
+    "/distress-radar.html",
+    12
+   ],
+   [
+    "/matters/live-489.html",
+    12
+   ],
+   [
+    "/matters/live-550.html",
+    12
+   ],
+   [
+    "/matters/live-539.html",
+    10
+   ]
+  ],
+  "toolViews": {
+   "case-valuation": 5,
+   "lease-clause-redline": 0,
+   "settlement-benchmarks": 0,
+   "litigation-index": 4,
+   "-tracker": 18
+  },
+  "landingReferrers": [
+   [
+    "direct or unknown",
+    405
+   ],
+   [
+    "google.com",
+    152
+   ],
+   [
+    "utm:chatgpt.com",
+    42
+   ],
+   [
+    "utm:credocket",
+    28
+   ],
+   [
+    "internal",
+    17
+   ],
+   [
+    "duckduckgo.com",
+    15
+   ],
+   [
+    "bing.com",
+    12
+   ],
+   [
+    "facebook.com",
+    5
+   ],
+   [
+    "search.yahoo.com",
+    3
+   ],
+   [
+    "gemini.google.com",
+    1
+   ]
+  ],
+  "topMatters": [
+   [
+    "live-502",
+    24
+   ],
+   [
+    "live-560",
+    18
+   ],
+   [
+    "live-266",
+    13
+   ],
+   [
+    "live-489",
+    12
+   ],
+   [
+    "live-550",
+    12
+   ],
+   [
+    "live-539",
+    10
+   ],
+   [
+    "live-087",
+    10
+   ],
+   [
+    "live-548",
+    9
+   ],
+   [
+    "live-573",
+    8
+   ],
+   [
+    "live-547",
+    7
+   ]
+  ]
+ },
+ "last28Days": null,
+ "audit": {
+  "summary": {
+   "zeroStatCounters": 0,
+   "unstyledHeroClasses": 0,
+   "hiddenUpdatesButton": 0,
+   "brokenLinks": 0,
+   "missingTitle": 0,
+   "longTitle": 0,
+   "missingDescription": 3,
+   "weakDescription": 0,
+   "missingCanonical": 0,
+   "duplicateTitles": 0,
+   "orphanPages": 0,
+   "missingFromSitemap": 0,
+   "sitemapUrlsWithoutFile": 0,
+   "imagesWithoutAlt": 0,
+   "heavyPages": 1,
+   "staleFeeds": 0,
+   "staleGuideCounts": 0
+  },
+  "freshness": {
+   "matters": 488,
+   "newestMatterAdded": "2027-01-01",
+   "daysSinceNewestMatter": 0,
+   "ch11Petitions": 288,
+   "newestCh11Petition": "2026-12-31",
+   "daysSinceNewestCh11": 1,
+   "federalSuits": 209,
+   "newestFederalSuit": "2026-12-31",
+   "daysSinceNewestSuit": 1
+  },
+  "pagesChecked": 1232
+ },
+ "pipelines": {
+  "chapter11Petitions": 288,
+  "federalSuits": 209,
+  "secLeads": 80,
+  "wireLeads": 14,
+  "leadsHandled": 1512
+ }
+}
