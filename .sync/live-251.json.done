@@ -1,1 +1,22 @@
-{"id": "live-251", "title": "Deutsche Bank National Trust Co. v. Pembroke Lakes Mall LLC (CMBS Foreclosure & Receivership)", "category": "lending-foreclosure", "status": "filed", "date": "2026-10-08", "jurisdiction": "Circuit Court of the 17th Judicial Circuit, Broward County, Florida", "state": "FL", "amount": "$263.8M owed (principal, interest, and default interest) on a $260M loan", "source": "live", "source_url": "https://therealdeal.com/miami/2026/10/08/pembroke-lakes-mall-faces-260-million-foreclosure/", "summary": "Deutsche Bank National Trust Company, as trustee for the GSMS 2013-PEMB CMBS trust, sued Pembroke Lakes Mall LLC in Broward County Circuit Court to foreclose on the roughly 750,000-square-foot Pembroke Pines, Florida mall owned by Brookfield's BGRE platform, after the $260 million loan matured unpaid on March 1, 2025. Deutsche Bank says the borrower now owes approximately $263.8 million as of September 1, 2026, and is separately asking the court to immediately appoint Carmen Spinoso of Spinoso Real Estate Group as receiver over the property.", "significance": "The mall's April 2026 appraisal of $112 million, down 73% from its $427 million value at the loan's 2013 closing, left the lender severely undersecured once a three-year extension request was denied -- illustrating how special servicers are moving quickly to foreclosure and receivership, rather than continued forbearance, once a valuation gap of this size is documented on legacy retail CMBS debt nationally.", "judge": null, "tags": ["cmbs", "commercial-mortgage-foreclosure", "retail", "receivership", "florida"]}
+{
+ "id": "live-251",
+ "title": "Deutsche Bank Sues to Foreclose on Pembroke Lakes Mall Over $260M Loan",
+ "category": "lending-foreclosure",
+ "status": "filed",
+ "date": "2026-09-30",
+ "jurisdiction": "Circuit Court of the 17th Judicial Circuit, Broward County, Florida",
+ "state": "FL",
+ "amount": "$260M loan",
+ "source": "live",
+ "source_url": "https://therealdeal.com/miami/2026/10/08/pembroke-lakes-mall-faces-260-million-foreclosure/",
+ "summary": "Deutsche Bank filed a foreclosure suit in September 2026 against the ownership of Pembroke Lakes Mall, a 748,800-square-foot shopping center at 11701 Pines Boulevard in Pembroke Pines, Florida, The Real Deal reported, citing the South Florida Business Journal. The lender alleges the owner did not repay the $260 million loan, issued in 2013, by its March 2025 maturity date, and it has asked the court to appoint Carmen Spinoso of Spinoso Real Estate Group as receiver. The mall is owned by BGRE, formerly Brookfield Properties, which was not named in the suit.",
+ "significance": "The mall still earns more than its debt payments, but its appraised value is now well below the loan, and its 3.6% rate is far below what a new loan would cost. That combination makes a maturity default hard to fix by refinancing. Owners with older CMBS loans coming due should expect lenders to ask for a receiver at the start of a foreclosure.",
+ "judge": null,
+ "tags": [
+  "cmbs",
+  "commercial-mortgage-foreclosure",
+  "retail",
+  "receivership",
+  "florida"
+ ]
+}
