@@ -341,6 +341,33 @@
     "https://www.wweek.com/news/courts/2026/12/23/investors-line-up-against-paul-brenneke-in-court/"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-202",
+   "date": "2027-01-01",
+   "changed": [
+    "timeline",
+    "title",
+    "seoTitle",
+    "seoDescription",
+    "brief",
+    "summary",
+    "significance",
+    "body",
+    "parties",
+    "jurisdiction",
+    "amount",
+    "amountUsd",
+    "sourceUrl"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://finance.yahoo.com/real-estate/articles/lender-takes-downtown-dallas-tower-154537263.html",
+    "https://therealdeal.com/texas/2026/09/24/thomas-dundon-faces-foreclosure-on-downtown-dallas-tower/",
+    "https://www.bisnow.com/news/dallas-ft-worth/office/unpaid-79m-loan-puts-downtown-dallas-office-tower-at-risk-of-foreclosure",
+    "https://www.credaily.com/briefs/dallas-office-foreclosure-looms-for-woods-capitals-2100-ross/"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

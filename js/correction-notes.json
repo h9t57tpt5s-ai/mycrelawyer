@@ -2,6 +2,11 @@
  "note": "Correction notes shown on a matter when a party, figure, date or outcome was wrong. Written by scripts/log_correction.py; the full record is kept outside this repository.",
  "entries": [
   {
+   "date": "2027-01-01",
+   "caseId": "live-202",
+   "now": "The owner was a partnership affiliated with Woods Capital and Pacific Elm Properties, not Dundon Capital Partners; a Dundon-led partnership bought the tower in 2015 and later sold it. The $98 million was the original 2016 loan; just over $78 million was owed at the October 2026 foreclosure sale, where the lender took the tower on a $52 million credit bid."
+  },
+  {
    "date": "2026-12-31",
    "caseId": "live-219",
    "now": "The petitioner of record is Willow Project LLC, the property's owner; the case is captioned Willow Project LLC v. City of Menlo Park, No. 26-CIV-07675. An earlier version named N17 Development as the plaintiff."
@@ -855,11 +860,6 @@
    "date": "2026-11-16",
    "caseId": "live-208",
    "now": "One suit, filed Sept. 29, 2026 against The Davis Companies, which also sets out the investors' fraud allegations against Kohan | The fraud allegations are aimed at Mike Kohan; The Davis Companies is the defendant the article names | Davis used a credit bid to acquire an equity stake, which its attorney said puts it on a path to control the property"
-  },
-  {
-   "date": "2026-11-16",
-   "caseId": "live-202",
-   "now": "Owned by Dundon Capital Partners, Thomas Dundon's firm; Pacific Elm Properties manages the building"
   },
   {
    "date": "2026-11-16",

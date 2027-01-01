@@ -6033,43 +6033,47 @@ const RELAW_DATA = {
     },
     {
       id: "live-202",
-      seoTitle: "2100 Ross Avenue Dallas: $98M Foreclosure Posting on Office Tower",
-      seoDescription: "2100 Ross Avenue, a 33-story Dallas office tower owned by Thomas Dundon's Dundon Capital Partners, was posted for an October 2026 foreclosure auction on a $98 million loan.",
+      seoTitle: "2100 Ross Avenue Dallas: Lender Takes Office Tower on $52M Credit Bid",
+      seoDescription: "Investors in a CMBS trust took 2100 Ross Avenue, a 33-story Dallas office tower, at an October 2026 foreclosure sale with a $52 million credit bid; just over $78 million was owed.",
       property: {"address": "2100 Ross Avenue", "city": "Dallas", "state": "TX"},
       addedDate: "2026-09-29",
-      title: "Dundon Capital Partners' 2100 Ross Avenue Dallas Office Tower Posted for Foreclosure on $98M Loan",
-      brief: "2100 Ross Avenue, a 33-story downtown Dallas office tower owned by Dundon Capital Partners, was posted for an October 6, 2026 foreclosure auction over a $98 million Wells Fargo loan the owner allegedly defaulted on.",
+      title: "2100 Ross Avenue Dallas Office Tower Goes Back to Lender at Foreclosure Sale on $52 Million Credit Bid",
+      brief: "Investors in a commercial mortgage-backed securities trust took 2100 Ross Avenue, a 33-story downtown Dallas office tower, at an October 2026 foreclosure sale with a $52 million credit bid, The Dallas Morning News reported. Just over $78 million was owed.",
       category: "lending-foreclosure",
       status: "pending",
       date: "2026-09-24",
-      jurisdiction: "Dallas County, Texas (foreclosure posting)",
+      jurisdiction: "Dallas County, Texas (foreclosure sale)",
       state: "TX",
-      amount: "$98 million loan alleged in default",
+      amount: "$52 million credit bid; just over $78 million owed at the auction (originally a $98 million loan)",
       source: "live",
-      sourceUrl: "https://therealdeal.com/texas/2026/09/24/thomas-dundon-faces-foreclosure-on-downtown-dallas-tower/",
-      summary: "2100 Ross Avenue, a 33-story, 840,000-square-foot office tower in downtown Dallas's Arts District, was listed for an October 6, 2026 foreclosure auction, The Real Deal reported, citing Roddy's Foreclosure Listing Service. The owner, Dallas billionaire Thomas Dundon's Dundon Capital Partners, allegedly defaulted on a $98 million loan Wells Fargo made in 2016. Pacific Elm Properties manages the building. The Real Deal noted that the owner could still reach a deal with the lender before the sale date.",
-      significance: "A foreclosure posting makes a loan default public and fixes a sale date, which leaves the owner and lender a few weeks to negotiate before the auction. The tower's history also shows how one office building can go through foreclosure twice in about 15 years under different owners.",
+      sourceUrl: "https://finance.yahoo.com/real-estate/articles/lender-takes-downtown-dallas-tower-154537263.html",
+      summary: "2100 Ross Avenue, a 33-story, 840,000-square-foot office tower in downtown Dallas's Arts District, went back to its lender at an October 2026 foreclosure sale, The Dallas Morning News reported. Investors of the Morgan Stanley Capital I Trust 2016-UBS9, a commercial mortgage-backed securities trust for which Wells Fargo was acting as trustee, took control of the tower with a winning credit bid of $52 million. The tower had been owned by a partnership affiliated with Dallas-based Woods Capital and Pacific Elm Properties, which originally owed $98 million against the property and owed just over $78 million at the time of the auction, the newspaper reported. The auction had been posted for October 6, 2026; the report does not give the day the sale was held.",
+      significance: "The winning credit bid, $52 million, was less than the just over $78 million owed on the loan at the time of the auction. The tower's history also shows how one office building can go through foreclosure twice in about 15 years under different owners.",
       body: [
-        "2100 Ross Avenue, a 33-story office tower in downtown Dallas's Arts District, was flagged for an October 6, 2026 foreclosure auction, according to The Real Deal, which cited Roddy's Foreclosure Listing Service. The building has about 840,000 square feet. It was built in 1982 and last renovated in 2014.",
-        "The tower is owned by Dundon Capital Partners, the firm of Dallas billionaire Thomas Dundon, which allegedly defaulted on a $98 million loan that Wells Fargo made in 2016. Pacific Elm Properties manages the building. The Real Deal noted that the owner could still work out an agreement with the lender before the auction.",
-        "The previous owner, Atlanta-based Cousins Properties, bought the tower out of foreclosure in 2012 for $59 million. It renovated the building, leased it to 90 percent occupancy, and sold it to Dundon Capital in 2015 for $131 million, The Real Deal reported, citing The Dallas Morning News."
+        "2100 Ross Avenue, a 33-story office tower in downtown Dallas's Arts District, has returned to its lender after a foreclosure sale, The Dallas Morning News reported. Investors of the Morgan Stanley Capital I Trust 2016-UBS9, a commercial mortgage-backed securities trust, took control of the tower, and Wells Fargo was acting as trustee. The winning credit bid was $52 million, according to Assured Lender Services Inc., a foreclosure trustee firm that assisted in the process, the newspaper reported. The sale had not been recorded in Dallas County records as of October 15, 2026, and the report does not give the day the sale was held.",
+        "The tower had been owned by a partnership affiliated with Dallas-based Woods Capital and Pacific Elm Properties, according to The Dallas Morning News and Bisnow. The group originally owed $98 million against the property and owed just over $78 million at the time of the auction, the Morning News reported. Fitch Ratings classified the debt in May as a $79 million nonperforming matured balloon loan, meaning it was not paid off or refinanced before it was due, according to the newspaper. In September, The Real Deal, citing Roddy's Foreclosure Listing Service, reported that the tower had been flagged for foreclosure ahead of an October 6, 2026 auction. A Dallas County court named Trigild IVL receiver for the building, Bisnow reported in September, and neither Woods Capital nor Pacific Elm Properties responded to its requests for comment.",
+        "The building has about 840,000 square feet. It was built in 1982 and last renovated in 2014, The Real Deal reported. Atlanta-based Cousins Properties bought the tower out of foreclosure in 2012 for $59 million, The Real Deal and Bisnow reported. A partnership headed by Dallas businessman Tom Dundon purchased it from Cousins in 2015 for $131 million, according to The Dallas Morning News. The partnership affiliated with Woods Capital and Pacific Elm Properties bought the building from Dundon's partnership after it was listed in 2019, Bisnow reported."
       ],
       tags: ["foreclosure", "office", "cmbs", "dallas", "receivership"],
       parties: [
-        { name: "Dundon Capital Partners", role: "Owner/Borrower" },
-        { name: "Wells Fargo", role: "Lender" },
-        { name: "Pacific Elm Properties", role: "Property Manager" }
+        { name: "Woods Capital", role: "Affiliate of the owner/borrower partnership" },
+        { name: "Pacific Elm Properties", role: "Affiliate of the owner/borrower partnership" },
+        { name: "Morgan Stanley Capital I Trust 2016-UBS9", role: "Lender (CMBS trust)" },
+        { name: "Wells Fargo", role: "Trustee for the trust" },
+        { name: "Trigild IVL", role: "Receiver" }
       ],
       judge: null,
-      amountUsd: 98000000,
+      amountUsd: 78000000,
       amountBasis: "loan",
       propertyType: "Office",
       timeline: [
         { when: "2012", label: "Cousins Properties buys 2100 Ross Avenue out of foreclosure for $59 million" },
-        { when: "2015", label: "Cousins sells the tower to Dundon Capital for $131 million" },
-        { when: "2016", label: "Wells Fargo makes the $98 million loan" },
+        { when: "2015", label: "Cousins sells the tower to a partnership headed by Dallas businessman Tom Dundon for $131 million" },
+        { when: "2016", label: "A $98 million loan is made on the tower" },
+        { when: "2019", label: "Dundon's partnership lists the tower for sale; a partnership affiliated with Woods Capital and Pacific Elm Properties later buys it" },
         { when: "September 2026", label: "Tower is listed for foreclosure by Roddy's Foreclosure Listing Service" },
-        { when: "October 6, 2026", label: "Scheduled foreclosure auction date; the result has not been reported", current: true }
+        { when: "October 6, 2026", label: "Date for which the foreclosure auction was posted" },
+        { when: "October 2026", label: "Investors of the Morgan Stanley Capital I Trust 2016-UBS9 take control of the tower at the foreclosure sale with a $52 million credit bid; the report does not give the day of the sale", current: true }
       ]
     },
     {
