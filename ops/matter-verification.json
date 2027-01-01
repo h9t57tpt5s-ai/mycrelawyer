@@ -2730,6 +2730,22 @@
      "https://www.yahoo.com/news/dakota-vanleeuwen-replaces-peter-foley-103219128.html"
     ]
    }
+  },
+  "live-572": {
+   "verifiedOn": "2027-01-01",
+   "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml",
+   "urls": [
+    "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml"
+   ],
+   "quotes": 21,
+   "confirmedByChecker": 21,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml"
+    ]
+   }
   }
  }
 }

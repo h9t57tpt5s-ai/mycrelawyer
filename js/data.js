@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2026-12-31",
+  lastUpdatedDate: "2027-01-01",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -19651,6 +19651,46 @@ const RELAW_DATA = {
       timeline: [
         { when: "2025", label: "Two lawsuits are filed and later consolidated" },
         { when: "December 29, 2026", label: "Morgan Superior Court rules in favor of the Morgan County Board of Commissioners", current: true }
+      ]
+    },
+    {
+      id: "live-572",
+      seoTitle: "Binghamton Sports Facility Collapse: Kashou v. Colton Construction",
+      seoDescription: "A New York appeals court let Kashou Enterprises' claim against Hanover Insurance proceed over a collapsed Binghamton steel building; $3,455,408.08 sought.",
+      property: {"name": null, "address": null, "city": "Binghamton", "state": "NY"},
+      addedDate: "2027-01-01",
+      title: "Kashou Enterprises, Inc. v. Colton Construction, LLC: Third Department Lets Owner's Insurance Claim Over Collapsed Binghamton Sports Facility Proceed, Dismisses Cross-Claims Against Insurer",
+      brief: "A New York appeals court let a Binghamton property owner's claim against Hanover Insurance proceed over the November 2021 collapse of a steel sports building under construction. The owner seeks $3,455,408.08.",
+      category: "construction-defect",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "New York Supreme Court, Appellate Division, Third Department",
+      state: "NY",
+      amount: "$3,455,408.08 in damages sought",
+      source: "live",
+      sourceUrl: "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_07856.shtml",
+      summary: "The Appellate Division, Third Department, ruled on December 31, 2026 in a suit by Kashou Enterprises, Inc., the owner of commercial property in Binghamton, over the November 2021 collapse of a partially assembled steel building that was to serve as a sports facility. The court affirmed the denial of Hanover Insurance Company's motion for summary judgment dismissing the owner's claims against it, and reversed the part of the order that had denied Hanover summary judgment on the cross-claims against it for contribution and indemnification, dismissing those cross-claims.",
+      significance: "Hanover, the owner's insurance carrier, disclaimed coverage on the ground that the loss was caused by faulty workmanship. The court held that Hanover had not demonstrated that the exclusion applied, and that even assuming Hanover had met its initial burden, the owner's expert report raised a triable issue of fact, so the denial of summary judgment on the owner's claims against Hanover stands. The court dismissed the cross-claims against Hanover, noting that the record had no evidence that Colton Construction or Tyrrell Steel was a named insured under the owner's policy and that there is no allegation that Hanover was negligent.",
+      body: [
+        "According to the opinion, Kashou Enterprises, Inc. owns commercial property in the City of Binghamton, Broome County, that had housed an inflatable sports dome. After that structure collapsed, the owner contracted with Colton Construction, LLC to build a steel building as the new sports facility, and Colton Construction subcontracted the assembly of the steel structure to Tyrrell Steel Erectors, LLC. In November 2021, while work was paused for the weekend, the partially assembled structure also collapsed.",
+        "The owner's insurance carrier, Hanover Insurance Company, disclaimed coverage, citing faulty workmanship as the cause. The owner sued for breach of contract and negligence, among other things, seeking $3,455,408.08. The owner, Hanover and Colton Construction each moved for summary judgment, and Supreme Court, Broome County, denied each motion in an order entered September 22, 2025, finding questions of fact about the cause of the collapse. Hanover appealed, arguing that the record showed faulty workmanship was the dominant cause of the loss, which would put it outside the policy's coverage.",
+        "The Third Department held that Hanover had not demonstrated the applicability of the exclusion and that Supreme Court appropriately denied its motion as to the owner's claims. The court added that, even assuming Hanover had met its initial burden, the report of the owner's expert raised a triable issue of fact as to whether wind may have been the dominant cause of the collapse, and that at this stage the owner was required only to raise a triable issue of fact on the applicability of the exception to the exclusion.",
+        "On the cross-claims against Hanover for indemnification and contribution, the court agreed with Hanover. Under the policy a contractor or subcontractor had to be added as a named insured to be entitled to coverage, and the record had no evidence that Colton Construction or Tyrrell Steel was one. The court also said there is no allegation that Hanover was negligent and that the claims against it relate solely to its obligations as the owner's insurer. The court modified the order by granting Hanover summary judgment dismissing those cross-claims and otherwise affirmed."
+      ],
+      tags: ["construction collapse", "insurance coverage", "faulty workmanship exclusion", "summary judgment"],
+      parties: [
+        { name: "Kashou Enterprises, Inc.", role: "Plaintiff-Respondent" },
+        { name: "Colton Construction, LLC", role: "Defendant-Respondent" },
+        { name: "Tyrrell Steel Erectors, LLC", role: "Defendant-Respondent" },
+        { name: "Hanover Insurance Company", role: "Defendant-Appellant" }
+      ],
+      judge: null,
+      amountUsd: 3455408.08,
+      amountBasis: "damages sought",
+      timeline: [
+        { when: "November 2021", label: "Partially assembled steel structure collapses while work is paused for the weekend" },
+        { when: "September 22, 2025", label: "Supreme Court, Broome County, order denying the summary judgment motions is entered" },
+        { when: "December 31, 2026", label: "Appellate Division, Third Department, dismisses the cross-claims against Hanover and otherwise affirms", current: true }
       ]
     }
   ],
