@@ -4118,6 +4118,25 @@
    "baseline": null,
    "checkAfter": "2027-01-14",
    "status": "watching"
+  },
+  {
+   "id": "imp-174",
+   "date": "2027-01-01",
+   "track": "audit",
+   "title": "Fix a fourth drifted state/category guide-page count (illinois-lease-disputes.html)",
+   "why": "Step 1: ran site_audit.py --print before anything else, per the playbook, and found staleGuideCounts=1: illinois-lease-disputes.html's lede stated \"5 matters currently tracked in Illinois courts\" against an actual, independently recomputed count of 6 -- the same ordinary steady-state drift imp-162/164/165/166/168/169/172 have each fixed on a different guide page as new matters land via the digest, not a bug in the check itself. Per Step 3.1 (\"fix real breakage first\") and CLAUDE.md's accuracy rule, fixed before picking any goal work: corrected the lede to 6. Step 2: no watching entry had a checkAfter on or before today beyond the four this morning's run (imp-142/143/157/169) already judged -- confirmed directly against ops/improvement-log.json. Step 3: goal_scoreboard.py mostBehind [calculator (gap 0.493, behind on finalRangeHitRate/calculatorViews7), conversion (gap 0.25, behind on follows7 only -- multiPageRate7/signUps7/newsletterSignups7 are all at or above target), traffic (gap 0.117, behind on googleLandings7 only)]; news on track (gap 0.0). Checked every behind goal's real lever by metric before concluding gridlock, not just by track label: calculatorViews7 sits inside imp-161's open watcher (until 2027-01-03), and finalRangeHitRate stays Jeff-gated -- grepped ops/calculator-proposals.md directly and confirmed no new Jeff annotation since the 2026-12-02 approvals, and case_valuation_project/backtest/'s results-v4.4* directories are all unchanged in size since imp-153's 2026-12-23 write-up (results-v4.4.2-sub/-sub-b still 173 each, the rest still 1 each) -- no new evidence to add, so imp-083's \"no tenth unreviewed G15 decision\" rule still applies. Conversion's one real behind metric, follows7, is G17/G45's reconfirmed structural dead end (js/auth.js off-limits, magic-link gate, only ~17% of matters followable) with no new angle since imp-141's \"no clear effect\"; its other three metrics are already at or above target and not worth a further test. Traffic's googleLandings7 carries two open structured-data watchers (imp-145 until 2027-01-02, imp-146 until 2027-01-03), and today's own imp-142 morning verdict (no clear effect) already showed a third such experiment wouldn't read cleanly against the same lever right now. News's own three main metrics sit inside imp-167's open watcher (until 2027-01-06), and news is on track anyway. Subscription was touched two days ago (imp-168, 2026-12-30) and its checklist has been swept repeatedly in the last two weeks (imp-148/158/168) with nothing new found on the last pass (monitor.html/procurement.html confirmed to have no comparable live-date/count gap, imp-158). Full gridlock on every scored goal's real lever, the same recurring G20 shape. Sampled the 71 ops/leads-handled.json entries logged since 2026-12-30 for a new recurring skip-reason or dedup fingerprint (the G16/G18/G21/G23/G26/G27/G30/G31/G41 method) and a fresh docket-ID duplicate-key scan (the imp-110/131/140 method): found nothing new -- every skip reads as an individually-correct, diverse research judgment (residential/individual-party exclusions, boilerplate loan-document clauses, thin sourcing), and the duplicate-key count is still 97 of 376 distinct dockets (unchanged from imp-140's 2026-12-17 baseline), the same already-diagnosed cosmetic-slug-variant/pre-fix-dated set, not a new wasted-research instance. With every goal-metric lever genuinely blocked or Jeff-gated and no fresh backlog angle found, this run's substantive work is the audit fix above.",
+   "files": [
+    "illinois-lease-disputes.html"
+   ],
+   "commit": "5200cb530ede81b12186fb9f2a445fd0e1ee70bf",
+   "metric": "ops/metrics/audit.json summary.staleGuideCounts",
+   "window": "n/a (correctness check, not a goals.json metric -- same shape as imp-151/156/162/164/165/166/169/172)",
+   "baseline": {
+    "staleGuideCounts_before_fix": 1,
+    "staleGuideCounts_after_fix": 0
+   },
+   "checkAfter": "2027-01-02",
+   "status": "watching"
   }
  ]
 }
