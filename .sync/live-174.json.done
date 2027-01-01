@@ -1,1 +1,22 @@
-{"id": "live-174", "title": "Cogent Bank v. Horizon Edge Hospitality LLC (SBA-Backed Foreclosure on Shuttered Rochester Wyndham)", "category": "lending-foreclosure", "status": "filed", "date": "2026-07-07", "jurisdiction": "Supreme Court of the State of New York, Monroe County", "state": "NY", "amount": "$6,347,940.30 alleged owed as of July 7, 2026 on a $5 million SBA-guaranteed loan and an $850,000 conventional loan", "source": "live", "source_url": "https://13wham.com/news/local/foreclosure-lawsuit-filed-against-shuttered-wyndham-rochester-downtown-hotel-cogent-bank", "summary": "Cogent Bank filed a foreclosure complaint in Monroe County Supreme Court against hotel owner Nayan K. Patel and his entities Horizon Edge Hospitality LLC and Horizon Edge Capital LP, alleging more than $6.3 million owed on an SBA-guaranteed loan and a conventional loan secured by the now-shuttered Wyndham Rochester Downtown. The filing follows a second forbearance agreement that the bank alleges also went into default, and comes weeks after the City of Rochester ordered the hotel closed over fire and building code violations.", "significance": "Shows how a municipal code-enforcement closure can independently trigger or accelerate a loan default by eliminating a hospitality property's operating revenue, and underscores that SBA guarantees reduce a lender's credit exposure without substituting for ongoing post-closing monitoring of a borrower's maintenance and compliance practices.", "judge": null, "tags": ["hotel foreclosure", "sba loan", "new york", "receivership", "code violations"]}
+{
+ "id": "live-174",
+ "title": "Cogent Bank v. Horizon Edge Hospitality LLC (SBA-Backed Foreclosure on Shuttered Rochester Wyndham)",
+ "category": "lending-foreclosure",
+ "status": "filed",
+ "date": "2026-07-10",
+ "jurisdiction": "Supreme Court of the State of New York, Monroe County",
+ "state": "NY",
+ "amount": "$6,347,940.30 alleged owed as of July 7, 2026 on a $5 million SBA-guaranteed loan and an $850,000 conventional loan",
+ "source": "live",
+ "source_url": "https://13wham.com/news/local/foreclosure-lawsuit-filed-against-shuttered-wyndham-rochester-downtown-hotel-cogent-bank",
+ "summary": "Cogent Bank has sued in Monroe County Supreme Court to foreclose on the Wyndham Rochester Downtown at 32-70 State Street, naming the owner's companies, Horizon Edge Hospitality LLC and Horizon Edge Capital LP, and other parties with interests in the property, 13WHAM News reported on September 1, 2026. The bank alleges the borrowers defaulted on a $5 million SBA loan and an $850,000 conventional loan, and then on a second forbearance agreement signed in May. It says $6,347,940.30 was owed as of July 7, with interest still accruing.",
+ "significance": "The suit lands on a hotel the city has already closed over code violations, and the bank wants a receiver to take possession while the foreclosure proceeds. Who controls the property will matter because it cannot reopen until the violations are fixed and a new certificate of occupancy is issued.",
+ "judge": null,
+ "tags": [
+  "hotel foreclosure",
+  "sba loan",
+  "new york",
+  "receivership",
+  "code violations"
+ ]
+}
