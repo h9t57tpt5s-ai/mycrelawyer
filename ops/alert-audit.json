@@ -1,14 +1,14 @@
 {
  "ok": true,
- "generatedAt": "2027-01-01T19:02:08.767Z",
+ "generatedAt": "2027-01-02T02:54:09.996Z",
  "days": 30,
  "portfolios": 2,
  "entitiesWatched": 2,
  "sources": {
   "courtlistener": {
-   "stored": 712,
+   "stored": 717,
    "liveSince": "2026-09-19",
-   "lagSample": 712,
+   "lagSample": 717,
    "medianLagDays": 1,
    "p90LagDays": 2
   },
@@ -172,6 +172,11 @@
   },
   "2027-01-01": {
    "stored": 37,
+   "alerts": 0,
+   "emailed": 0
+  },
+  "2027-01-02": {
+   "stored": 5,
    "alerts": 0,
    "emailed": 0
   }
