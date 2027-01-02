@@ -1,4 +1,20 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": []
+ "leads": [
+  {
+   "found": "2027-01-02",
+   "beat": "17utc-leasing-and-development",
+   "kind": "update",
+   "caseId": "live-457",
+   "title": "Simon Property Group v. Zaytinya (Stanford Shopping Center) eviction suit resolved -- update live-457's timeline/status, don't add as a new matter",
+   "urls": [
+    "https://www.paloaltoonline.com/courts/2026/12/30/stanford-mall-sued-4-businesses-in-2026-for-unpaid-rents/",
+    "https://www.paloaltoonline.com/palo-alto/2026/11/23/jose-andres-zaytinya-faces-eviction-from-stanford-shopping-center/",
+    "https://www.bisnow.com/news/national/retail/simon-sues-to-evict-jose-andres-restaurant-over-2m-in-unpaid-rent",
+    "https://www.credaily.com/briefs/simon-pursues-zaytinya-eviction-over-2m-in-unpaid-rent/"
+   ],
+   "why": "live-457 tracks Simon Property Group's Nov. 17, 2026 unlawful-detainer suit against Zaytinya (Jose Andres's restaurant) at Stanford Shopping Center over ~$2M in claimed unpaid rent, with no outcome in its timeline yet. A Palo Alto Online piece (Dec. 30, 2026; WebSearch snippet only, not opened) reports a Zaytinya representative confirmed the parties reached an agreement and there is no current threat of eviction -- i.e. the case appears to have settled, but the snippet does not give the settlement's terms, whether back rent was paid, or the exact date of the agreement (only 'confirmed Monday,' undated in the snippet). The same Dec. 30 piece also covers two other Stanford Shopping Center tenant suits -- Simon Property Group v. Gregory's Coffee (filed June 2026, ~$74K disputed) and True Food Kitchen's October 2026 Chapter 11 listing ~$618K owed to the shopping center -- both already evaluated and left out by yesterday's 2027-01-01 17utc beat as outside the freshness window; not re-queued here.",
+   "eventDate": "2026-12-29"
+  }
+ ]
 }
