@@ -1,4 +1,15 @@
 {
  "note": "Leads queued by the cloud digest routine (which cannot open web pages) for the local newsroom to verify and publish. Since 2026-11-17 the cloud routine does not publish matters itself.",
- "leads": []
+ "leads": [
+  {
+   "found": "2027-01-02",
+   "title": "Mt View Apartments, LLC v. Synergy Title Insurance Agency, LLC et al. (Utah Ct. App., 2026 UT App 197, No. 20250827-CA)",
+   "urls": [
+    "https://www.courtlistener.com/opinion/11459783/mt-view-v-synergy-title/",
+    "https://legacy.utcourts.gov/opinions/appopin/Mt View v. Synergy Title20261231_20250827_197.pdf"
+   ],
+   "why": "Published Utah Court of Appeals opinion, filed December 31, 2026 (from ops/opinion-leads.json, full opinion text in hand -- primary source, no WebFetch needed). Mt View Apartments, LLC sought a $3.2M loan from America First Credit Union (AFCU) to refinance the loan on its apartment complex; AFCU required first lien position, but Allure Pebble, LLC held senior liens. Escrow agent Ryan Goodrich/Synergy Title Insurance Agency, LLC arranged to use $239,000 of the AFCU loan to pay off Allure Pebble's liens, with title insurer Attorneys Title Guaranty Fund, Inc. to insure AFCU's first position -- but after closing, Synergy absconded with the $239,000 without recording AFCU's trust deed or releasing Allure Pebble's liens. Mt View, Allure Pebble and AFCU settled their own dispute (Allure Pebble released its liens for $150,000 from Mt View plus $50,000 from AFCU), each reserving claims against Attorneys Title over the stolen $239,000. The district court then dismissed Mt View's breach-of-settlement claim against Allure Pebble and denied Mt View summary judgment on both its vicarious-liability claim against Attorneys Title and its request for a declaratory judgment on who is entitled to the $239,000. On interlocutory appeal, the Utah Court of Appeals (Judge Michele M. Christiansen Forster, writing, joined by Judges Gregory K. Orme and David N. Mortensen) affirmed the dismissal against Allure Pebble and affirmed denial of summary judgment on the vicarious-liability claim, but reversed denial of summary judgment on the declaratory-judgment claim and remanded with instructions to enter declaratory judgment for Mt View. Commercial real estate (multifamily refinancing) lending/title dispute with a named judge, a stated dollar figure, and a real mixed outcome -- likely category lending-foreclosure or the new title-property-rights category, state UT. (A second same-day Utah Ct. App. opinion, NORTH v. SAN JUAN COUNTY, 2026 UT App 201 -- a short-term-rental zoning-estoppel appeal -- was reviewed and left out: the lead appellant is named personally in the caption (Cristie J. North) alongside five LLCs, and CLAUDE.md bars storing or alerting on an individual's name from court files; the underlying dispute is also closer to vacation-rental/STR zoning than core CRE and the ALJ's denial was affirmed with no new development, so it did not clear the bar either way.)",
+   "eventDate": "2026-12-31"
+  }
+ ]
 }
