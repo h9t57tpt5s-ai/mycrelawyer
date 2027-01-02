@@ -4176,6 +4176,30 @@
    },
    "checkAfter": "2027-01-09",
    "status": "watching"
+  },
+  {
+   "id": "imp-176",
+   "date": "2027-01-02",
+   "track": "traffic",
+   "title": "Build florida-zoning-land-use.html, the tied-largest uncovered state+category combo (G12)",
+   "why": "No entries due to judge this run (earliest open checkAfter is imp-146's 2027-01-03, confirmed against ops/improvement-log.json). site_audit.py --print clean before this run's own change (pagesChecked 1233; missingDescription 3/heavyPages 1, both pre-existing and already explained; staleGuideCounts 0). goal_scoreboard.py mostBehind [calculator (gap 0.503, behind on finalRangeHitRate/calculatorViews7), conversion (gap 0.35, behind on signUps7/follows7), traffic (gap 0.12, behind on googleLandings7)]; news on track. Checked every goal by metric per the one-open-experiment-per-goal rule: calculator's calculatorViews7 has imp-161 open until 2027-01-03 (plus imp-149/153/171 as evidence-only G15 entries) and finalRangeHitRate stays Jeff-gated with no new ops/calculator-proposals.md annotation since the 2026-12-02 approvals (grepped directly); conversion's multiPageRate7/newsletterSignups7 sit inside imp-175's open watcher (shipped this morning, until 2027-01-09); news/subscription both carry their own open watchers too (imp-167/154/170/173 and imp-158/168/148). Full gridlock on every goal -- but traffic's own track field had gone 9 days without a tracked change (last was imp-146, 2026-12-24), past the playbook's 7-day floor ('every goal must get at least one change every 7 days'), which overrides the gridlock rule per Step 3's own instruction. Recounted every state+category combination in js/data.js the same way imp-012/038/053/068/074/088/142/162 have (via check_case_fields.py's own Node-based js/data.js loader, cross-checked against the live state-guides.html A-Z list of 19 existing pages, landlord-tenant pages included this time): FL|zoning-land-use, OH|zoning-land-use, MI|zoning-land-use and VA|zoning-land-use are now tied-largest at 7 matters each, matching imp-162's 2026-12-28 standing pointer ('florida-zoning-land-use.html (8 matters, just ahead of OH's 7)', since revised down to 7 by this recount). Picked Florida. Built florida-zoning-land-use.html from pennsylvania-zoning-land-use.html (same category, the most recently built page in this family), substituting every Pennsylvania/PA reference for Florida/FL and the lede's named example case for the most recent of Florida's 7 real, already-published zoning-land-use matters (live-532, the Miami Seaquarium redevelopment 99-year-lease ruling, Dec. 17, 2026) -- no new research, every fact already in js/data.js. Linked it from state-guides.html's GUIDES array and its separate static A-Z link list (imp-053's own finding: editing only the array leaves a page orphaned, since non-JS crawlers only see the static list), and added it to sitemap.xml by hand.",
+   "files": [
+    "florida-zoning-land-use.html",
+    "state-guides.html",
+    "sitemap.xml"
+   ],
+   "commit": "2c1420ef9f6068a3a71b9f871b49a0e6fbef58b5",
+   "metric": "ops/metrics/goals.json traffic.metrics.visits7/googleLandings7 (same weak, joint-effect caveat this lever's four prior entries -- imp-053/068/074/088 -- have all needed; imp-146 is already open on this same metric until 2027-01-03)",
+   "window": "14 days (Google-dependent, per imp-088's own precedent of using the longer window after three straight 7-day reads on this lever came back inconclusive)",
+   "baseline": {
+    "visits7": 691,
+    "googleLandings7": 152,
+    "visits7Adjusted": 723,
+    "date": "2027-01-02"
+   },
+   "checkAfter": "2027-01-16",
+   "status": "watching",
+   "note": "Validated: HTML tag-balance check (Python html.parser, void-element-aware) clean on both touched HTML files, nothing left open; check_case_fields.py (489 matters) and site_audit.py --print both re-run clean, no count regressed (orphanPages 0; staleGuideCounts 0 -- the new page's lede '7 matters' matches its live count exactly); sitemap.xml re-parsed as valid XML; git status --short showed exactly the three intended files after reverting this run's own incidental goal_scoreboard.py regeneration of ops/metrics/goals.json; git fetch showed no upstream drift to rebase onto."
   }
  ]
 }
