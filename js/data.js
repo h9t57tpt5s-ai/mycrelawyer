@@ -17758,7 +17758,7 @@ const RELAW_DATA = {
       property: {"name": "Project Rancho", "address": null, "city": "Hobbs", "state": "NM"},
       addedDate: "2026-12-21",
       title: "New Mexico Department of Justice Sues Lea County, Google LLC and Developers Over $130 Billion in Bonds for the Project Rancho Data Center",
-      brief: "The New Mexico Department of Justice sued Lea County, Google LLC and developers, alleging the county violated state laws when it approved $130 billion in industrial revenue bonds for the Project Rancho data center near Hobbs.",
+      brief: "The New Mexico Department of Justice sued Lea County, Google LLC and developers over $130 billion in industrial revenue bonds for the Project Rancho data center near Hobbs. The state Supreme Court temporarily halted the bond deal on Dec. 29.",
       category: "zoning-land-use",
       status: "filed",
       date: "2026-12-17",
@@ -17768,12 +17768,12 @@ const RELAW_DATA = {
       source: "live",
       sourceUrl: "https://www.abqjournal.com/news/new-mexico-doj-sues-lea-county-google-over-data-center-deal/3183515",
       propertyType: "Data Center",
-      summary: "The Albuquerque Journal reported that the New Mexico Department of Justice filed a 68-page civil complaint in New Mexico's 5th Judicial District in Lea County against the county, Google LLC and developers behind a Google data center proposed for land northwest of Hobbs, known as Project Rancho. The state alleges that county officials violated state laws in their haste to support the development. Lea County commissioners voted 4-1 on Nov. 19 to approve $130 billion in industrial revenue bonds, the Journal reported. A Google spokesperson told the Journal the company was reviewing the complaint.",
+      summary: "The Albuquerque Journal reported that the New Mexico Department of Justice filed a 68-page civil complaint in New Mexico's 5th Judicial District in Lea County against the county, Google LLC and developers behind a Google data center proposed for land northwest of Hobbs, known as Project Rancho. The state alleges that county officials violated state laws in their haste to support the development. Lea County commissioners voted 4-1 on Nov. 19 to approve $130 billion in industrial revenue bonds, the Journal reported. A Google spokesperson told the Journal the company was reviewing the complaint. On Dec. 29, the New Mexico Supreme Court temporarily halted the bond deal, the Journal reported.",
       significance: "According to the Journal, the complaint asks the court to declare the county's ordinances invalid, to decide whether county officials exceeded their legal authority, and to halt the transactions while the case is pending. The Journal reported that similar criticisms were aimed at Doña Ana County when it approved $165 billion in industrial revenue bonds for Project Jupiter, a data center under construction in Santa Teresa.",
       body: [
         "The New Mexico Department of Justice is taking Lea County to court along with developers behind a Google data center proposed for land northwest of Hobbs, the Albuquerque Journal reported. The Journal's article, published Friday, Dec. 18, 2026, says the lawsuit was filed Thursday, which was Dec. 17. The 68-page civil complaint was filed in New Mexico's 5th Judicial District in Lea County. In addition to the county and its board of commissioners, the Journal reported, the lawsuit names Google LLC, investment firm Mosaic Ventures LLC, Design LLC, which the Journal describes as a Google subsidiary, and developers behind the Caprock Plains solar projects.",
         "According to the Journal, Lea County commissioners voted 4-1 on Nov. 19 to approve $130 billion in industrial revenue bonds, under which the county leases the project property to the developer in exchange for direct payments in lieu of taxes and other community investments or services. Commissioners then approved $4.8 billion in bonds for the solar projects. The complaint alleges that the deed transferring county land did not disclose a purchase price, that other documentation lacked details on contractual terms, and that the ordinances authorized county officials to negotiate and finalize terms after the public vote, the Journal reported. It also alleges that the county did not establish required payments to local school districts and violated statutes including the County Industrial Revenue Bond Act, the Local Economic Development Act, the Open Meetings Act and the Joint Powers Agreements Act, as well as the New Mexico Constitution's anti-donation clause.",
-        "The complaint asks the court to declare the ordinances invalid and decide whether county officials exceeded their legal authority, and it seeks an order halting the transactions while the case is pending, according to the Journal. A Google spokesperson told the Journal that the company has been open and transparent about its Lea County data center and that Google was reviewing the complaint. Other defendants did not immediately respond to queries from the Journal."
+        "The complaint asks the court to declare the ordinances invalid and decide whether county officials exceeded their legal authority, and it seeks an order halting the transactions while the case is pending, according to the Journal. A Google spokesperson told the Journal that the company has been open and transparent about its Lea County data center and that Google was reviewing the complaint. Other defendants did not immediately respond to queries from the Journal. On Dec. 29, the New Mexico Supreme Court temporarily halted the bond deal, pending further review. In a Dec. 24 filing, Mosaic Ventures, Design LLC and Google had contended that an injunction pausing the deal would put investments in Lea County at risk, the Journal reported. Earlier on Dec. 29, the county commissioners denied that the process was secretive and argued the Department of Justice had not shown irreparable harm, according to the Journal. A Google spokesperson said, \"We respect the court and we look forward to providing our response,\" according to the Journal. The county said on Dec. 30 that it would comply with the stay and remains confident it acted lawfully, KOAT reported. Responses are due Jan. 5, 2027, according to a KWES report carried by Yahoo."
       ],
       tags: ["data center", "industrial revenue bonds", "open meetings act", "google", "new mexico"],
       parties: [
@@ -17787,7 +17787,11 @@ const RELAW_DATA = {
       amountUsd: null,
       timeline: [
         { when: "November 19, 2026", label: "Lea County commissioners vote 4-1 to approve $130 billion in industrial revenue bonds, per the Albuquerque Journal" },
-        { when: "December 17, 2026", label: "New Mexico Department of Justice files a 68-page civil complaint in the 5th Judicial District in Lea County (the Journal's Dec. 18 article says it was filed Thursday)", current: true }
+        { when: "December 17, 2026", label: "New Mexico Department of Justice files a 68-page civil complaint in the 5th Judicial District in Lea County (the Journal's Dec. 18 article says it was filed Thursday)" },
+        { when: "December 24, 2026", label: "In a filing, Mosaic Ventures LLC, Design LLC and Google LLC contend that an injunction pausing the deal would put investments at risk, per the Albuquerque Journal" },
+        { when: "December 29, 2026", label: "New Mexico Supreme Court temporarily halts Lea County's bond deal, per the Albuquerque Journal" },
+        { when: "December 30, 2026", label: "Lea County says it will comply with the stay, per KOAT", current: true },
+        { when: "January 5, 2027", label: "Responses due in the New Mexico Supreme Court", upcoming: true }
       ]
     },
     {
@@ -19974,6 +19978,46 @@ const RELAW_DATA = {
         { when: "December 12, 2025", label: "Trial court consolidates the two administrative appeals" },
         { when: "May 5, 2026", label: "Trial court affirms the board" },
         { when: "December 31, 2026", label: "Eleventh District dismisses the appeals for lack of jurisdiction", current: true }
+      ]
+    },
+    {
+      id: "live-581",
+      seoTitle: "Atlantic Fields Sussex County: Delaware Court Refuses Appeal",
+      seoDescription: "Delaware's Supreme Court refused Sussex County's early appeal, so the suit over the denied Atlantic Fields shopping center rezoning goes on.",
+      property: {"name": "Atlantic Fields", "address": null, "city": null, "state": "DE"},
+      addedDate: "2027-01-02",
+      title: "Sussex County Council v. Mulberry Knoll Associates, LLC: Delaware Supreme Court Refuses County's Early Appeal in Atlantic Fields Shopping Center Rezoning Fight",
+      brief: "Delaware's high court refused Sussex County's bid for an immediate appeal, leaving in Superior Court a challenge to the county's denial of rezoning for a proposed shopping center on about 73.5 acres.",
+      category: "zoning-land-use",
+      status: "ruling",
+      date: "2026-12-31",
+      jurisdiction: "Delaware Supreme Court",
+      state: "DE",
+      amount: "Rezoning of about 73.5 acres",
+      source: "live",
+      sourceUrl: "https://courts.delaware.gov/opinions/download.aspx?id=405620",
+      propertyType: "Retail",
+      summary: "The Delaware Supreme Court on December 31, 2026 refused Sussex County Council's interlocutory appeal of a ruling that declined to dismiss a rezoning challenge as untimely. The challenge was brought by Mulberry Knoll Associates, LLC and J.G. Townsend, Jr. & Co.",
+      significance: "The order leaves in place, for now, a Superior Court ruling that let a land-use challenge first filed in the Court of Chancery proceed after transfer. It does not decide whether the county's rezoning denial was justified.",
+      body: [
+        "Sussex County Council denied a rezoning application on January 16, 2026, submitted by Mulberry Knoll Associates for property owned by J.G. Townsend. WBOC reported that Atlantic Fields was a proposed shopping center on about 73.5 acres near Route 24 and Mulberry Knoll Road, with nearly 700,000 square feet of commercial space.",
+        "The two companies sued in the Court of Chancery on February 12. That court ruled on May 11 that it would dismiss for lack of jurisdiction unless they elected to move the case to Superior Court, and transferred it on June 25. The county then argued that the sixty-day period to challenge the denial had expired on March 17. The Superior Court refused to dismiss on October 16, holding that dismissal would be inconsistent with the remedial purpose of the transfer statute.",
+        "The Superior Court declined to certify an immediate appeal, although it agreed with the county that such review might end the litigation. The Supreme Court agreed that the criteria did not weigh in favor of early review, finding no exceptional circumstances and that the potential benefits did not outweigh the disruption and probable costs. The case continues in Superior Court."
+      ],
+      tags: ["rezoning", "shopping center", "interlocutory appeal", "delaware"],
+      parties: [
+        { name: "Sussex County Council", role: "Appellant" },
+        { name: "Mulberry Knoll Associates, LLC", role: "Appellee / Applicant" },
+        { name: "J.G. Townsend, Jr. & Co.", role: "Appellee / Property owner" }
+      ],
+      judge: null,
+      amountUsd: null,
+      timeline: [
+        { when: "January 16, 2026", label: "Sussex County Council denies the rezoning application" },
+        { when: "February 12, 2026", label: "Companies file suit in the Court of Chancery" },
+        { when: "June 25, 2026", label: "Case transferred to Superior Court" },
+        { when: "October 16, 2026", label: "Superior Court denies the county's motion to dismiss" },
+        { when: "December 31, 2026", label: "Delaware Supreme Court refuses the interlocutory appeal", current: true }
       ]
     }
   ],

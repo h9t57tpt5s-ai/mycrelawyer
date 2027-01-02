@@ -674,6 +674,25 @@
     "https://storage.courtlistener.com/pdf/2026/12/21/simon_property_group_inc._aka_simon_property_group_l.p._v._kaya_p.r..pdf"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-524",
+   "date": "2027-01-02",
+   "changed": [
+    "timeline",
+    "brief",
+    "summary",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.abqjournal.com/business/nm-supreme-court-temporarily-halts-lea-countys-130-billion-deal-with-project-rancho-developers/3190040",
+    "https://www.koat.com/article/followed-the-legal-framework-lea-county-responds-to-stay-on-google-project/74821432",
+    "https://www.koat.com/article/new-mexico-supreme-court-allows-nmdoj-to-halt-lea-county-data-center-deal/74813607",
+    "https://www.lascrucesnewmexican.com/local_news/state-supreme-court-hits-pause-on-lea-county-data-center-deal/article_fde4e0a9-e717-473b-8c06-a585ba7572ff.html",
+    "https://www.yahoo.com/news/politics/articles/mexico-supreme-court-freezes-transactions-214133703.html"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

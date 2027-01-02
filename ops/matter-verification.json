@@ -2865,6 +2865,24 @@
      "https://ground.news/article/auburn-faces-federal-lawsuit-over-development-denial-geauga-county-maple-leaf"
     ]
    }
+  },
+  "live-581": {
+   "verifiedOn": "2027-01-02",
+   "sourceUrl": "https://courts.delaware.gov/opinions/download.aspx?id=405620",
+   "urls": [
+    "https://courts.delaware.gov/opinions/download.aspx?id=405620",
+    "https://www.wboc.com/news/delaware-supreme-court-refuses-appeal-in-atlantic-fields-lawsuit/article_cd070c96-48cd-5ce7-a254-084b6a5a0fc1.html"
+   ],
+   "quotes": 17,
+   "confirmedByChecker": 15,
+   "secondCheck": {
+    "verdict": "pass",
+    "checker": "independent fact-checker",
+    "urlsOpened": [
+     "https://courts.delaware.gov/opinions/download.aspx?id=405620",
+     "https://www.wboc.com/news/delaware-supreme-court-refuses-appeal-in-atlantic-fields-lawsuit/article_cd070c96-48cd-5ce7-a254-084b6a5a0fc1.html"
+    ]
+   }
   }
  }
 }
