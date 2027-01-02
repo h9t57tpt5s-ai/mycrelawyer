@@ -693,6 +693,23 @@
     "https://www.yahoo.com/news/politics/articles/mexico-supreme-court-freezes-transactions-214133703.html"
    ],
    "secondCheck": "pass"
+  },
+  {
+   "id": "live-426",
+   "date": "2027-01-02",
+   "changed": [
+    "timeline",
+    "brief",
+    "summary",
+    "significance",
+    "body"
+   ],
+   "outcomeNotFound": 0,
+   "urls": [
+    "https://www.yahoo.com/news/articles/lenox-township-rezoning-request-possible-200048540.html",
+    "https://www.yahoo.com/news/us/articles/judge-stops-lenox-township-rezoning-222337299.html"
+   ],
+   "secondCheck": "pass"
   }
  ]
 }

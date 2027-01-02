@@ -13949,7 +13949,7 @@ const RELAW_DATA = {
       property: {"name": null, "address": null, "city": "Lenox Township", "state": "MI"},
       addedDate: "2026-11-18",
       title: "Lenox Township 1,402-Acre Light Industrial Rezoning: Restraining Order Halts Planning Commission Meeting in Suit by Shoreline Steel Supply and Landowners",
-      brief: "A Lenox Township planning meeting set for Nov. 16 on rezoning roughly 1,402 acres to light industrial use was canceled after a Macomb County judge issued a restraining order, The Detroit News reported. A hearing is set for Nov. 24.",
+      brief: "A Macomb County judge's restraining orders stopped Lenox Township meetings set for Nov. 16 and Dec. 4 on rezoning roughly 1,402 acres to light industrial use, The Detroit News reported. Between the orders, on Nov. 24, he denied a preliminary injunction.",
       category: "zoning-land-use",
       status: "pending",
       date: "2026-11-16",
@@ -13959,13 +13959,13 @@ const RELAW_DATA = {
       source: "live",
       sourceUrl: "https://www.yahoo.com/news/articles/restraining-order-axes-lenox-twp-215148906.html",
       propertyType: "Land/Development",
-      summary: "The Detroit News reported that a Lenox Township Planning Commission meeting scheduled for Nov. 16, 2026 was canceled after Macomb County Circuit Judge Michael Servitto issued a restraining order. The order came in a suit by Shoreline Steel Supply and two property owners against the township, its planning commission and the Lenox and Chesterfield Economic Development Alliance LLC, which had asked to rezone roughly 1,402 acres to light industrial use. The plaintiffs' lawyer said a Nov. 24 hearing has been set on a preliminary injunction.",
-      significance: "According to The Detroit News, the judge issued the order on the grounds that the township did not give proper notice and withheld information from the public. The plaintiffs' lawyer and some residents contend the rezoning is for a data center; the township supervisor has said the correspondence they cite does not definitively establish the intended use. A hearing on a preliminary injunction is set for Nov. 24.",
+      summary: "The Detroit News reported that a Lenox Township Planning Commission meeting scheduled for Nov. 16, 2026 was canceled after Macomb County Circuit Judge Michael Servitto issued a restraining order. The order came in a suit by Shoreline Steel Supply and two property owners against the township, its planning commission and the Lenox and Chesterfield Economic Development Alliance LLC, which had asked to rezone roughly 1,402 acres to light industrial use. The Detroit News later reported that Servitto denied a preliminary injunction on Nov. 24 and then issued another temporary restraining order that stopped a planning commission meeting set for Dec. 4; the plaintiffs' lawyer said that order was granted Dec. 2.",
+      significance: "According to The Detroit News, the judge issued the order on the grounds that the township did not give proper notice and withheld information from the public. The plaintiffs' lawyer and some residents contend the rezoning is for a data center; the township supervisor has said the correspondence they cite does not definitively establish the intended use. The judge denied a preliminary injunction on Nov. 24, then issued another temporary restraining order, granted Dec. 2 according to the plaintiffs' lawyer, The Detroit News reported.",
       body: [
-        "A request to rezone roughly 1,402 acres in Lenox Township, in eastern Macomb County, to light industrial use is on hold after a judge issued a restraining order, The Detroit News reported. The planning commission meeting on the request was scheduled for Nov. 16, 2026 at the township hall and was canceled after the order. The article does not give the date the order was signed or the date the suit was filed.",
+        "A request to rezone roughly 1,402 acres in Lenox Township, in eastern Macomb County, to light industrial use was put on hold after a judge issued a restraining order, The Detroit News reported. The planning commission meeting on the request was scheduled for Nov. 16, 2026 at the township hall and was canceled after the order. The paper's first article does not give the date that order was signed or the date the suit was filed.",
         "According to The Detroit News, Macomb County Circuit Judge Michael Servitto issued the order on the grounds that the township did not give proper notice and withheld information from the public. The suit was brought by Shoreline Steel Supply and two property owners against Lenox Township, the Lenox Township Planning Commission and the applicant, the Lenox and Chesterfield Economic Development Alliance LLC. The complaint, as quoted by the paper, says: \"The (Nov. 2) mailed notice the township's own ordinance requires was given one day late.\"",
-        "The plaintiffs' lawyer and some residents contend the township has obscured that the rezoning is for a data center, pointing to a May 4 letter from an attorney for the applicant that refers to a proposed data center campus. The township supervisor has said that correspondence does not definitively establish the intended use, the paper reported. The article reports no response from the applicant.",
-        "The plaintiffs' lawyer told the paper that a Nov. 24 hearing has been set in Macomb Circuit Court on a preliminary injunction."
+        "The plaintiffs' lawyer and some residents contend the township has obscured that the rezoning is for a data center, pointing to a May 4 letter from an attorney for the applicant that refers to a proposed data center campus. The township supervisor has said that correspondence does not definitively establish the intended use, the paper reported. That first article reports no response from the applicant.",
+        "Servitto denied a preliminary injunction on Nov. 24, The Detroit News reported, and the township's attorney said the lawsuit was not \"brought in good faith.\" The judge later issued another temporary restraining order stopping the Dec. 4 meeting. The plaintiffs' lawyer told the paper that the order was granted Dec. 2, that Servitto called the meeting notices \"improper,\" denied the developer's motion for rehearing on Dec. 4 and set a Dec. 17 status conference."
       ],
       tags: ["rezoning", "light industrial", "restraining order", "public notice", "data center"],
       parties: [
@@ -13977,8 +13977,11 @@ const RELAW_DATA = {
       judge: "Michael Servitto",
       amountUsd: null,
       timeline: [
-        { when: "November 16, 2026", label: "The Detroit News reports that the planning commission meeting scheduled for this date was canceled after a restraining order; the date of the order is not reported", current: true },
-        { when: "November 24, 2026", label: "Preliminary injunction hearing set in Macomb Circuit Court" }
+        { when: "November 16, 2026", label: "The Detroit News reports that the planning commission meeting scheduled for this date was canceled after a restraining order; the date of the order is not reported" },
+        { when: "November 24, 2026", label: "Judge Michael Servitto denies the plaintiffs' request for a preliminary injunction to stop a December 4 planning commission hearing, The Detroit News reported" },
+        { when: "December 2, 2026", label: "Judge Servitto grants another temporary restraining order, stopping the December 4 planning commission meeting, according to the plaintiffs' lawyer" },
+        { when: "December 4, 2026", label: "Judge Servitto denies a motion for rehearing by the developer's attorney, according to the plaintiffs' lawyer" },
+        { when: "December 17, 2026", label: "A status conference was set in Macomb Circuit Court for this date; the outcome has not been found.", current: true }
       ]
     },
     {
