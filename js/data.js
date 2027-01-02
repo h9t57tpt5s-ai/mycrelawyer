@@ -16,7 +16,7 @@ const RELAW_DATA = {
      Drives the homepage's "New Today" pill: it only shows when this
      equals the visitor's local today. Updated by the digest automation
      each time Step 4 successfully adds a case — never touched otherwise. */
-  lastUpdatedDate: "2027-01-01",
+  lastUpdatedDate: "2027-01-02",
   categories: [
     { id: "landlord-tenant", label: "Landlord–Tenant", color: "var(--cat-landlord)" },
     { id: "zoning-land-use", label: "Zoning & Land Use", color: "var(--cat-zoning)" },
@@ -1921,18 +1921,19 @@ const RELAW_DATA = {
       amount: "~$59M unpaid principal balance on an original $74M loan",
       source: "live",
       sourceUrl: "https://gazette.com/2026/08/25/colorado-springs-tallest-most-prominent-buildings-fall-into-foreclosure/",
-      summary: "El Paso County Public Trustee's Office records show a foreclosure notice filed against RPalmer LLC, Overland Palmer LLC and Palmer Center Owner LLC, Delaware companies controlled by real estate firms with principal offices in California and Canada, The Gazette reported on August 25, 2026. The owners have an unpaid principal balance of about $59 million on a $74 million loan now held by a trustee for Bank of America, and a foreclosure auction was scheduled for October 21. The filings cover the Wells Fargo Tower and FirstBank Building at Palmer Center, the city's two tallest buildings, and several business-suite properties; the adjacent Antlers hotel is not in foreclosure.",
+      summary: "El Paso County Public Trustee's Office records show a foreclosure notice filed against RPalmer LLC, Overland Palmer LLC and Palmer Center Owner LLC, Delaware companies controlled by real estate firms with principal offices in California and Canada, The Gazette reported on August 25, 2026. The owners have an unpaid principal balance of about $59 million on a $74 million loan now held by a trustee for Bank of America, and a foreclosure auction originally set for October 21 was continued multiple times and is scheduled for January 6, 2027, The Gazette reported on December 31, 2026. The filings cover the Wells Fargo Tower and FirstBank Building at Palmer Center, the city's two tallest buildings, and several business-suite properties; the adjacent Antlers hotel is not in foreclosure.",
       significance: "The filing puts the two most prominent office buildings in downtown Colorado Springs into Colorado's non-judicial public trustee foreclosure process. The Gazette reported that it was unclear what led to the default, while a longtime local developer it quoted tied the foreclosures to wider office-market conditions.",
       body: [
         "The Wells Fargo Tower at 90 S. Cascade Ave. and the FirstBank Building at 2 N. Cascade Ave., the two tallest buildings in Colorado Springs and part of the downtown Palmer Center, have fallen into foreclosure, The Gazette reported on August 25, 2026, citing El Paso County Public Trustee's Office records. A foreclosure notice was filed against RPalmer LLC, Overland Palmer LLC and Palmer Center Owner LLC, Delaware companies controlled by real estate firms with principal offices in California and Canada. A fourth entity, DPalmer LLC, was also noticed; it withdrew its authority to do business in Colorado in January 2021. Several business-suite properties reached through either building or the adjacent Antlers hotel are also in foreclosure, though The Gazette updated its story to clarify that the Antlers itself is not.",
-        "The owner entities bought the buildings in 2015, according to the county assessor. Records show an unpaid principal balance of about $59 million on a $74 million loan, which a trustee for Bank of America now holds, and a foreclosure auction was scheduled for October 21. The Gazette said it was unclear what caused the default and that it could not reach the attorney listed on the filing. The paper reported that tenants could likely keep operating as before.",
+        "The owner entities bought the buildings in 2015, according to the county assessor. Records show an unpaid principal balance of about $59 million on a $74 million loan, which a trustee for Bank of America now holds. The foreclosure auction, originally set for October 21, was continued multiple times; The Gazette reported on December 31, 2026, that the properties remained in foreclosure as of the end of December and that the sale was scheduled for January 6, 2027. The Gazette said it was unclear what caused the default and that it could not reach the attorney listed on the filing. The paper reported that tenants could likely keep operating as before.",
         "The Gazette cited a Downtown Partnership report putting downtown office vacancy at 10.4% in the second quarter of 2026, against 12% citywide, with downtown Class A vacancy rising to 8.2% from 7.4%. A longtime Colorado Springs developer who is a FirstBank Building tenant called the foreclosures \"a function of market circumstances.\""
       ],
       tags: ["foreclosure", "office", "public trustee", "colorado springs", "loan default"],
       timeline: [
         { when: "2015", label: "The owner entities buy the Palmer Center buildings" },
         { when: "August 2026", label: "Foreclosure notice filed with the El Paso County Public Trustee; The Gazette reports it August 25" },
-        { when: "October 21, 2026", label: "Scheduled date for the foreclosure auction", current: true }
+        { when: "October 21, 2026", label: "The foreclosure sale set for this date is continued to October 28, The Gazette reported, citing El Paso County Public Trustee records.", current: true },
+        { when: "January 6, 2027", label: "Scheduled date for the foreclosure auction, after multiple continuances", upcoming: true }
       ]
     },
     {
@@ -3395,15 +3396,15 @@ const RELAW_DATA = {
     },
     {
       id: "live-115",
-      seoTitle: "Greenwood Park Mall Shooting Suit vs Simon: Indiana Supreme Court",
-      seoDescription: "Indiana's Supreme Court heard Simon Property Group's bid to dismiss a 2022 Greenwood Park Mall shooting suit, the Indiana Capital Chronicle reported.",
+      seoTitle: "Greenwood Park Mall Shooting: Indiana Supreme Court Backs Simon",
+      seoDescription: "Indiana's Supreme Court held Simon's motion to dismiss a Greenwood Park Mall shooting suit should have been granted; the security firm must still face it.",
       property: {"name": "Greenwood Park Mall", "state": "IN"},
       addedDate: "2026-09-10",
-      title: "Greenwood Park Mall Shooting Negligent-Security Suit Against Simon Property Group (Indiana Supreme Court)",
-      brief: "The Indiana Supreme Court heard argument Jan. 15, 2026 on whether Simon Property Group and its security contractor can be sued over the 2022 Greenwood Park Mall shooting.",
+      title: "Greenwood Park Mall Shooting: Indiana Supreme Court Rules for Simon, Lets Security Company Claim Proceed",
+      brief: "The Indiana Supreme Court ruled Dec. 21, 2026 that a family's claim against Simon Property Group over the 2022 Greenwood Park Mall shooting should have been dismissed, but their negligence claim against the mall's security company may proceed.",
       category: "premises-liability",
-      status: "appeal",
-      date: "2026-01-15",
+      status: "ruling",
+      date: "2026-12-21",
       jurisdiction: "Supreme Court of Indiana",
       parties: [
         { name: "Simon Property Group, L.P.", role: "Appellant-Defendant" },
@@ -3415,19 +3416,21 @@ const RELAW_DATA = {
       amount: "Unspecified compensatory damages sought; underlying premises-liability and negligence claims",
       source: "live",
       sourceUrl: "https://indianacapitalchronicle.com/2026/01/16/fate-of-greenwood-mall-shooting-lawsuit-now-with-indiana-supreme-court/",
-      summary: "The Indiana Supreme Court heard oral argument on January 15, 2026 in a negligence suit brought by a woman wounded in the attack and her family against Greenwood Park Mall owner Simon Property Group, L.P. and security contractor Universal Protection Service, LLC over the July 17, 2022 food-court shooting that killed three people, the Indiana Capital Chronicle reported. The defendants argue the suit should be dismissed because such an attack could not be foreseen. A Marion County trial court and the Indiana Court of Appeals both refused to dismiss the case.",
-      significance: "The court's answer will shape whether Indiana negligent-security claims against mall owners and their security contractors over a mass shooting can get past a motion to dismiss and into discovery. Related wrongful-death suits are on hold until it rules.",
+      summary: "The Indiana Supreme Court heard oral argument on January 15, 2026 in a negligence suit brought by a woman wounded in the attack and her family against Greenwood Park Mall owner Simon Property Group, L.P. and security contractor Universal Protection Service, LLC over the July 17, 2022 food-court shooting that killed three people, the Indiana Capital Chronicle reported. The defendants argued they had no duty to protect against an unforeseeable criminal attack. A Marion County trial court and the Indiana Court of Appeals both refused to dismiss the case. On December 21, 2026, the Supreme Court held that Simon's motion should have been granted and affirmed the denial of Universal's motion.",
+      significance: "The court held that under Indiana precedent a mall owner has no duty to proactively protect against a mass shooting, though it must respond reasonably if it learns of an imminent threat. A security company that contracts to safeguard the premises can face a negligence claim without such knowledge. Related wrongful-death suits were on hold pending the ruling.",
       body: [
         "A gunman opened fire in the food court of Greenwood Park Mall, south of Indianapolis, on July 17, 2022, killing three people before an armed bystander shot and killed him. A woman who was shot in the leg and her family sued the mall's owner, Simon Property Group, L.P., and its security contractor, Universal Protection Service, LLC (d/b/a Allied Universal Security Services), in Marion Superior Court in 2024. According to the Court of Appeals' June 9, 2025 opinion, the amended complaint alleges the gunman walked through the parking lot and into the mall past security patrols and cameras carrying a long backpack of the kind used for rifles, spent more than an hour in a food-court restroom stall assembling weapons, and that no security personnel were in the food court when the shooting began.",
         "Simon and Universal moved to dismiss, arguing a mall shooting is not foreseeable as a matter of law, so no duty arises. Judge Christina R. Klineman denied the motions on May 14, 2024, and the Court of Appeals affirmed on June 9, 2025. The Indiana Capital Chronicle described both courts as rejecting the dismissal bids on procedural grounds.",
-        "At the January 15, 2026 argument, according to the Capital Chronicle, the family's attorney said the victims should be able to investigate the mall's security as the gunman passed at least a dozen cameras. Simon's attorney argued that seeing someone walk into a mall with a backpack does not put anyone on notice of a mass shooting, and pointed to Indiana law allowing people to carry guns openly. Justice Christopher Goff asked whether the security contractor should take steps to recognize a potential shooter; the attorney warned against 'judicially sanctioned profiling.' Wrongful-death suits by the families of the three people killed are on hold until the court rules."
+        "At the January 15, 2026 argument, according to the Capital Chronicle, the family's attorney said the victims should be able to investigate the mall's security as the gunman passed at least a dozen cameras. Simon's attorney argued that seeing someone walk into a mall with a backpack does not put anyone on notice of a mass shooting, and pointed to Indiana law allowing people to carry guns openly. Justice Christopher Goff asked whether the security contractor should take steps to recognize a potential shooter; the attorney warned against 'judicially sanctioned profiling.' Wrongful-death suits by the families of the three people killed were on hold pending the ruling.",
+        "In a December 21, 2026 opinion by Justice Molter, joined by Justices Massa and Slaughter, the court vacated the Court of Appeals' opinion, reversed the order denying Simon's motion and affirmed the order denying Universal's. The majority said the family alleged Simon was unaware of an imminent threat, and noted that court rules let them amend if they meant to allege actual knowledge. It rejected Universal's argument that its liability was limited to the same extent as Simon's, and held the allegations state a valid, though not yet proven, claim. Chief Justice Rush, dissenting in part, agreed Simon had no general duty to anticipate a mass shooting but read the complaint to allege the gunman was seen. Justice Goff, also dissenting in part, said such a shooting is generally foreseeable and Simon owed a duty to prevent it. The case returns to the trial court; the opinion bars action in reliance on it until it is certified."
       ],
       timeline: [
         { when: "July 17, 2022", label: "Gunman kills three people in the Greenwood Park Mall food court; an armed bystander shoots and kills him" },
         { when: "January 30, 2024", label: "The wounded woman and her family file an amended complaint against Simon Property Group and Universal Protection Service in Marion Superior Court" },
         { when: "May 14, 2024", label: "Trial court denies the defendants' motions to dismiss" },
         { when: "June 9, 2025", label: "Indiana Court of Appeals affirms the denial" },
-        { when: "January 15, 2026", label: "Indiana Supreme Court hears oral argument", current: true }
+        { when: "January 15, 2026", label: "Indiana Supreme Court hears oral argument" },
+        { when: "December 21, 2026", label: "Indiana Supreme Court rules that Simon's motion to dismiss should have been granted, affirms the denial of Universal Protection Service's motion and remands", current: true }
       ],
       tags: ["negligent security", "premises liability", "mall shooting", "foreseeability", "open carry", "Indiana Supreme Court"]
     },
@@ -4219,7 +4222,7 @@ const RELAW_DATA = {
         { when: "October 5, 2026", label: "The court moves Schuster's surrender date to November 17, 2026" },
         { when: "October 7, 2026", label: "The court enters an order of restitution" },
         { when: "October 13, 2026", label: "The court enters an amended judgment", current: true },
-        { when: "November 17, 2026", label: "Schuster is scheduled to surrender" }
+        { when: "November 17, 2026", label: "Schuster was scheduled to surrender on this date; the outcome has not been found.", outcomeChecked: "2027-01-02" }
       ],
       judge: "Valerie E. Caproni",
       docketUrl: "https://www.courtlistener.com/docket/70189262/united-states-v-schuster/",
