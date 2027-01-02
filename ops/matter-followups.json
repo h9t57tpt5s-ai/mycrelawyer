@@ -101,11 +101,12 @@
   },
   {
    "id": "live-442",
-   "noted": "2026-12-31",
+   "noted": "2027-01-02",
    "notes": [
     "condemnation refiled Dec. 21",
     "eminent domain suit refiled against Wilshaw Hotel LLC, announced Dec. 21",
-    "suit refiled Dec. 21"
+    "suit refiled Dec. 21",
+    "Speedway reportedly refiled its condemnation case against the Wilshaw Hotel property on Dec. 21, 2026 in Marion Superior Court. https://www.yahoo.com/news/us/articles/speedway-refiles-eminent-domain-lawsuit-174630437.html . Not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -179,11 +180,12 @@
   },
   {
    "id": "live-201",
-   "noted": "2026-12-31",
+   "noted": "2027-01-02",
    "notes": [
     "preliminary injunction Dec. 7 barring Victor 2040 LLC from the town's condemnation plan, per Fingerlakes1 and RBJ",
     "judge blocks the eminent domain plan, The Real Deal, Dec. 14",
-    "Propmodo, Dec. 15, on the injunction"
+    "Propmodo, Dec. 15, on the injunction",
+    "WROC via Yahoo, Dec. 23, 2026: the Town of Victor reportedly dropped its eminent domain plan for five Eastview Mall parcels after Victor 2040 terminated its acquisition agreement. https://www.yahoo.com/news/us/articles/victor-declines-move-forward-eastview-122827446.html . Opened, summary only."
    ],
    "tries": 0,
    "lastTried": null,
@@ -283,10 +285,11 @@
   },
   {
    "id": "live-457",
-   "noted": "2026-12-31",
+   "noted": "2027-01-02",
    "notes": [
     "the Almanac names the parties as SPG Center LLC, Mezze South Bay LLC and Think Food Group LLC, a $1,990,004.39 claim, and reports that a Zaytinya representative said on Nov. 23 the parties reached an agreement",
-    "Palo Alto Online headline says the center is no longer considering eviction"
+    "Palo Alto Online headline says the center is no longer considering eviction",
+    "Palo Alto Online reported Dec. 30, 2026 that Zaytinya no longer faces eviction from Stanford Shopping Center, without saying why. https://www.paloaltoonline.com/courts/2026/12/30/stanford-mall-sued-4-businesses-in-2026-for-unpaid-rents/ . Opened by the lease beat through a WebFetch summary only; the quote needs checking on the page."
    ],
    "tries": 0,
    "lastTried": null,
@@ -476,10 +479,11 @@
   },
   {
    "id": "live-176",
-   "noted": "2026-12-31",
+   "noted": "2027-01-02",
    "notes": [
     "sheriff's sale set Dec. 28",
-    "sheriff's sale was due Dec. 28, no outcome found"
+    "sheriff's sale was due Dec. 28, no outcome found",
+    "The Dec. 28, 2026 sheriff's sale date for 625 N. Michigan in Chicago has passed; the lending beat found no report of the outcome. Bisnow pre-sale story not opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -538,9 +542,10 @@
   },
   {
    "id": "live-366",
-   "noted": "2027-01-01",
+   "noted": "2027-01-02",
    "notes": [
-    "Rochester Tech Park: RBJ (Dec. 30) reportedly says Wells Fargo asked the court on Dec. 28 for summary judgment and a foreclosure sale, with nearly 97 million dollars owed, and that the owner is not contesting default or sale. https://rbj.net/2026/12/30/wells-fargo-seeks-foreclosure-sale-of-rochester-tech-park/ . Not opened (403); search summaries only."
+    "Rochester Tech Park: RBJ (Dec. 30) reportedly says Wells Fargo asked the court on Dec. 28 for summary judgment and a foreclosure sale, with nearly 97 million dollars owed, and that the owner is not contesting default or sale. https://rbj.net/2026/12/30/wells-fargo-seeks-foreclosure-sale-of-rochester-tech-park/ . Not opened (403); search summaries only.",
+    "Rochester Business Journal, Dec. 30, 2026: Wells Fargo is reportedly still asking the court to approve a foreclosure sale of Rochester Tech Park, with nearly 97 million dollars owed. https://rbj.net/2026/12/30/wells-fargo-seeks-foreclosure-sale-of-rochester-tech-park/ . Not opened (403)."
    ],
    "tries": 0,
    "lastTried": null,
@@ -560,10 +565,11 @@
   },
   {
    "id": "live-036",
-   "noted": "2027-01-01",
+   "noted": "2027-01-02",
    "notes": [
     "Fact-checker on Jan. 1 noted the matter shows status ruling with date 2024-08-12, which by its own text is the day the borrower filed its answer, not a ruling. Review the status and date fields.",
-    "Connect CRE reportedly reports a final judgment with $49.9 million owed, no day given. Seen by a checker on Jan. 1, 2027; verify before adding."
+    "Connect CRE reportedly reports a final judgment with $49.9 million owed, no day given. Seen by a checker on Jan. 1, 2027; verify before adding.",
+    "The 312 Elm St. tower in Cincinnati reportedly went back to its lender at sheriff's auction, deed transfer posted about Dec. 14, 2026. Local12 (https://local12.com/news/local/downtown-cincinnati-office-towers-fetch-32-million-dollars-auction-elm-plum) and Cincinnati Business Courier, Dec. 16. Neither opened."
    ],
    "tries": 0,
    "lastTried": null,
@@ -652,6 +658,39 @@
    "noted": "2027-01-01",
    "notes": [
     "The date shown (2026-07-01) is a 'by July 1' deadline, not an event. One reader saw a June 1, 2026 order appointing the receiver's property manager on NYSCEF (index 850068/2026, Docs. 199-200), but the independent checker met a CAPTCHA and could not confirm it. Change the date only when the order can be opened without a CAPTCHA. Separately, NYSCEF and The Real Deal reportedly show the complaint filed Feb. 21, 2026."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-579",
+   "noted": "2027-01-02",
+   "notes": [
+    "Pagosa Springs Sun, Dec. 30, 2026: the Springs Resort investor suit was reportedly filed Oct. 26 in Comal County District Court; the defendants filed a response denying the allegations Dec. 8 and removed the case to the Texas Business Court, Third Division, on Dec. 15. https://www.pagosasun.com/stories/texas-lawsuit-alleges-fraud-in-springs-resort-expansion,164535 . Opened through WebFetch excerpts only; confirm the dates on the page."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-526",
+   "noted": "2027-01-02",
+   "notes": [
+    "Wisconsin Law Journal, Dec. 23, 2026: Wisconsin Rapids reportedly answered the DC Rapids suit, the Wood County judges recused and a Portage County judge was assigned. https://wislawjournal.com/2026/12/23/wisconsin-rapids-answers-dc-rapids-data-center-suit-wood-county-judges-recuse/ . Not opened."
+   ],
+   "tries": 0,
+   "lastTried": null,
+   "done": null,
+   "result": null
+  },
+  {
+   "id": "live-524",
+   "noted": "2027-01-02",
+   "notes": [
+    "Jan. 2 fact-checker, from the Albuquerque Journal's Dec. 29 article (opened): the case was assigned to a judge on Dec. 23 after several judges recused or were excused; the judge field is still empty. Also, KOAT and the Las Cruces New Mexican give Dec. 18 as the complaint date while the Journal gives Dec. 17; the docket or complaint would settle it. Responses in the New Mexico Supreme Court are due Jan. 5, 2027."
    ],
    "tries": 0,
    "lastTried": null,
